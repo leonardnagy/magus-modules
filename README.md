@@ -70,7 +70,7 @@ short caption), copied from `tools/modul-polcok.json` — a new module gets its 
 
 | Bundle | Raw link |
 |---|---|
-| Everything (736 practices, 75 modules, 83 quotes) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/everything.json` |
+| Everything (749 practices, 76 modules, 83 quotes) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/everything.json` |
 
 ## Quote packs (Idézetek és titkok)
 
@@ -92,7 +92,7 @@ Downloadable packs of example practices for the in-app Practice Library
 (Practice Journal → ⋯ → Gyakorlat-tár → + → paste a link or scan a QR).
 Installed packs **add to** the app's built-in seed practices.
 
-Together these packs hold **736 practices** (installed packs de-duplicate by id, so the built-in seed is never doubled).
+Together these packs hold **749 practices** (installed packs de-duplicate by id, so the built-in seed is never doubled).
 
 | Pack | Raw link |
 |---|---|
@@ -101,7 +101,7 @@ Together these packs hold **736 practices** (installed packs de-duplicate by id,
 | Bardon — the ten Steps (14) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/bardon-steps.json` |
 | The elements & vital energy (10) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/elements.json` |
 | Soul work & mirrors (12) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/soul.json` |
-| Egyptian masters (15) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/egyptian.json` |
+| Egyptian masters (18) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/egyptian.json` |
 | Channeled masters (13) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/channeled.json` |
 | Modern masters & the shield (12) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/modern.json` |
 | Remote Viewing — core practices (31) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/rv-basics.json` |
