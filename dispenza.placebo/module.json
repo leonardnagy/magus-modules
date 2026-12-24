@@ -1,16 +1,16 @@
 {
   "formatVersion": 1,
   "id": "dispenza.placebo",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "nevek": {
     "hu": "Joe Dispenza — A placebo te magad légy",
     "en": "Joe Dispenza — You Are the Placebo",
     "ro": "Joe Dispenza — You Are the Placebo"
   },
   "description": {
-    "hu": "Gyakorlati modul Joe Dispenza hiedelem-átalakító meditációs módszeréhez: mentális próba, emelkedett érzelem és tiszta szándék párosítása. A modul Dispenza saját modelljeként mutatja be a tanítást, és a belső gyümölcsökkel — hangulat, szokások, szemlélet — méri a haladást. Nem orvosi kezelés, és nem helyettesíti azt.",
-    "en": "A practical module on Joe Dispenza’s belief-change meditation method: mental rehearsal and elevated emotion paired with clear intention. The teaching is presented as Dispenza’s own model, and progress is measured by inner fruits — mood, habits, outlook. This is not medical treatment and never replaces it.",
-    "ro": "Un modul practic despre metoda de meditație a lui Joe Dispenza pentru schimbarea credințelor: repetiție mentală și emoție elevată asociate cu o intenție clară. Învățătura este prezentată ca modelul propriu al lui Dispenza, iar progresul se măsoară după roadele lăuntrice — dispoziție, obiceiuri, perspectivă. Aceasta nu este un tratament medical și nu îl înlocuiește niciodată."
+    "hu": "Gyakorlati modul Joe Dispenza „A placebo te magad légy” című könyvéhez. Megmutatja, miből áll a placebo hatása, majd végigvezet a hiedelemváltó meditáción: kettéosztott lap, nyitott fókusz, jelen pillanat, döntés, az új hiedelem átélése, hála. Három hét alatt épül fel, időzítőkkel és naplóval; a haladást a hangulatodon, a szokásaidon és a döntéseiden méred.",
+    "en": "A practical module for Joe Dispenza's book You Are the Placebo. It shows what the placebo effect is made of, then leads you through the belief-changing meditation: divided sheet, open focus, present moment, decision, living the new belief, gratitude. It builds up over three weeks, with timers and a diary; you measure progress by your mood, your habits and your decisions.",
+    "ro": "Modul practic pentru cartea lui Joe Dispenza You Are the Placebo. Arată din ce este făcut efectul placebo, apoi te conduce prin meditația de schimbare a credinței: foaia împărțită, focusul deschis, momentul prezent, hotărârea, trăirea noii credințe, recunoștința. Se construiește în trei săptămâni, cu cronometre și jurnal; progresul îl măsori după dispoziție, obiceiuri și hotărâri."
   },
   "audioBase": "https://raw.githubusercontent.com/leonardnagy/magus-modules/main/dispenza.placebo/audio",
   "items": [
@@ -18,14 +18,28 @@
       "id": "dp-intro",
       "kind": "markdown",
       "nevek": {
-        "hu": "Ki Joe Dispenza, és mit ígér ez a modul?",
-        "en": "Who Is Joe Dispenza, and What Does This Module Promise?",
-        "ro": "Cine este Joe Dispenza și ce promite acest modul?"
+        "hu": "Ki Joe Dispenza, és mire jó ez a modul?",
+        "en": "Who Is Joe Dispenza, and What Is This Module For?",
+        "ro": "Cine este Joe Dispenza și la ce folosește acest modul?"
       },
       "text": {
-        "hu": "„Mindig is mi magunk voltunk a placebo.” — Joe Dispenza\n\nJoe Dispenza kiropraktőr, előadó és író, aki a placebohatás gondolatát fordította meg: ha az emberek egy hatóanyag nélküli tablettától is képesek jobban lenni pusztán azért, mert hisznek benne, akkor a hit és a várakozás belső állapota önmagában is átformálja a testet: amit a tudatod tartósan igaznak fogad el, azt a test előbb-utóbb magára ölti. * Könyve, „A placebo te magad légy”, erre a modellre épít: meditációval, mentális próbával és érzelmi átállítással tanítja az olvasót arra, hogy régi, önkorlátozó hiedelmeit új létállapotra cserélje.\n\n**Őszinte keret.** Ebben a modulban Dispenza tanítását az ő saját modelljeként mutatjuk be, nem bizonyított tényként. A könyvben szereplő gyógyulástörténetek és workshop-beszámolók a hagyomány állításai — inspirálóak lehetnek, de nem tekintjük őket bizonyítéknak. A gyakorlat értékét itt kizárólag belső gyümölcsökkel mérjük: nyugodtabb lettél-e, változtak-e a szokásaid, derűsebb-e a szemléleted, kitartóbb vagy-e a mindennapi fegyelmedben.\n\n**Orvosi korlát — ez nem alku tárgya.** Ez a gyakorlat nem orvosi kezelés, nem diagnózis és nem terápia. Soha ne hagyd abba és ne módosítsd a gyógyszereidet vagy a kezelésedet, kizárólag orvosoddal egyeztetve. A meditáció a gondozás mellett használható, soha nem helyette. Semmilyen gyógyulási eredményt nem ígérünk — csak egy fegyelmezett belső munkát, amelynek gyümölcseit te magad figyelheted meg a naplódban.[FINE]* A csillaggal jelölt kijelentés a hagyomány saját, rendkívüli állítása — a belső gyümölcsök szerint mérd, ne bizonyított tényként.",
-        "en": "„We ourselves have always been the placebo.” — Joe Dispenza\n\nJoe Dispenza is a chiropractor, lecturer and author who turned the idea of the placebo effect around: if people can improve after taking a pill with no active ingredient simply because they believe in it, then the inner state of belief and expectation itself remakes the body: what your mind holds as true for long enough, the flesh eventually takes on. * His book, You Are the Placebo, builds on this model: through meditation, mental rehearsal and emotional re-conditioning, he teaches the reader to exchange old, self-limiting beliefs for a new state of being.\n\n**Honest framing.** In this module Dispenza’s teaching is presented as his own model, not as established fact. The healing stories and workshop reports in the book are the tradition’s claims — they may inspire, but we do not treat them as proof. Here the value of the practice is measured only by inner fruits: whether you become calmer, whether your habits shift, whether your outlook brightens, whether your daily discipline deepens.\n\n**Medical fence — non-negotiable.** This practice is not medical treatment, diagnosis or therapy. Never stop or alter your medication or treatment except in consultation with your doctor. Meditation may be used alongside medical care, never instead of it. No healing outcome is promised — only a disciplined inner work whose fruits you can observe for yourself in your diary.[FINE]* A statement marked with an asterisk is the tradition’s own extraordinary claim — measure it by its inner fruits, not as a proven fact.",
-        "ro": "„Noi înșine am fost întotdeauna placebo-ul.” — Joe Dispenza\n\nJoe Dispenza este un chiropractician, lector și autor care a întors pe dos ideea efectului placebo: dacă oamenii se pot ameliora după ce iau o pastilă fără ingredient activ pur și simplu pentru că cred în ea, atunci starea interioară de credință și așteptare însăși reface corpul: ceea ce mintea ta ține drept adevărat suficient de mult timp, carnea sfârșește prin a-l lua asupra sa. * Cartea sa, You Are the Placebo, construiește pe acest model: prin meditație, repetiție mentală și recondiționare emoțională, el îl învață pe cititor să schimbe vechile credințe autolimitative cu o nouă stare de a fi.\n\n**Încadrare onestă.** În acest modul, învățătura lui Dispenza este prezentată ca modelul său propriu, nu ca fapt stabilit. Poveștile de vindecare și rapoartele de la workshopuri din carte sunt pretențiile tradiției — pot inspira, dar nu le tratăm ca dovezi. Aici valoarea practicii se măsoară doar după roadele lăuntrice: dacă devii mai calm, dacă ți se schimbă obiceiurile, dacă perspectiva ți se luminează, dacă disciplina ta zilnică se adâncește.\n\n**Gard medical — non-negociabil.** Această practică nu este tratament medical, diagnostic sau terapie. Nu opri și nu modifica niciodată medicația sau tratamentul decât consultându-te cu medicul tău. Meditația poate fi folosită alături de îngrijirea medicală, niciodată în locul ei. Niciun rezultat de vindecare nu este promis — doar o muncă lăuntrică disciplinată ale cărei roade le poți observa tu însuți în jurnal.[FINE]* Afirmațiile marcate cu asterisc sunt pretențiile extraordinare proprii tradiției — măsoară-le după roadele lor lăuntrice, nu ca pe fapte dovedite."
+        "hu": "„Mindig is mi magunk voltunk a placebo.” — Joe Dispenza\n\nJoe Dispenza kiropraktőr, előadó és író, aki megfordította a placebohatás gondolatát. Ha az emberek egy hatóanyag nélküli tablettától is jobban lehetnek, mert hisznek benne, akkor a kérdés nem az, mi van a tablettában, hanem mi történik abban, aki beveszi. A könyve, „A placebo te magad légy”, ebből épít módszert: amit a tudatod tartósan igaznak fogad el, azt a tested előbb-utóbb magára ölti. *\n\n**Mit csinálsz ebben a modulban?** Kiválasztasz egyetlen régi mondatot, amelyet magadról vagy az életről hiszel, és egy háromrészes meditációval újra cseréled. A munka papíron kezdődik, és a naplóban mérhető.\n\n**Az út, sorrendben**\n\n1. Olvasd el, miből áll a placebo hatása: kondicionálás, várakozás, jelentés.\n2. Ismerd meg a modellt: hogyan lesz a gondolatból hiedelem, a hiedelemből szűrő.\n3. Írd meg a kettéosztott lapot.\n4. Első hét: csak a nyitott fókusz, naponta 15 perc.\n5. Második hét: hozzáveszed a jelen pillanatot.\n6. Harmadik héttől: a teljes, 45 perces meditáció, legalább három-négy hétig ugyanazzal a hiedelemmel.\n\n**Hogyan bánj a könyv történeteivel?** Gyógyulásokról és rendkívüli élményekről is mesél. Ezek a szerző és a résztvevők beszámolói; olvasd őket kedvcsinálónak. A te mércéd közelebb van: nyugodtabban ébredsz-e, ritkábban ragad-e el a régi kör, könnyebben döntesz-e, másképp szólsz-e az emberekhez. Ezeket írd a naplóba, mert ezekből látod, dolgozik-e benned az új mondat.[FINE]* A csillaggal jelölt kijelentés a hagyomány saját, rendkívüli állítása — a saját tapasztalatod szerint mérd, ne bizonyított tényként.",
+        "en": "“We ourselves have always been the placebo.” — Joe Dispenza\n\nJoe Dispenza is a chiropractor, lecturer and author who turned the idea of the placebo effect around. If people can feel better even from a pill with no active ingredient, because they believe in it, then the question is not what is in the pill but what happens in the person who takes it. His book, *You Are the Placebo*, builds a method out of this: what your mind accepts as true for long enough, your body sooner or later takes on. *\n\n**What do you do in this module?** You choose one single old sentence that you believe about yourself or about life, and you exchange it for a new one with a three-part meditation. The work begins on paper and can be measured in your diary.\n\n**The path, in order**\n\n1. Read what the placebo effect is made of: conditioning, expectation, meaning.\n2. Get to know the model: how a thought becomes a belief and a belief becomes a filter.\n3. Write the divided sheet.\n4. First week: only the open focus, 15 minutes a day.\n5. Second week: add the present moment.\n6. From the third week: the full 45-minute meditation, for at least three or four weeks with the same belief.\n\n**What to make of the stories in the book.** It also tells of healings and extraordinary experiences. These are the accounts of the author and the participants; read them as encouragement. Your own yardstick is closer to home: do you wake up calmer, does the old loop carry you off less often, do you decide more easily, do you speak to people differently? Write these in your diary, because they show you whether the new sentence is at work in you.[FINE]* The statements marked with an asterisk are the tradition's own extraordinary claims — measure them by your own experience, not as proven fact.",
+        "ro": "„Noi înșine am fost întotdeauna placebo-ul.” — Joe Dispenza\n\nJoe Dispenza este chiropractician, conferențiar și autor, care a răsturnat ideea efectului placebo. Dacă oamenii se pot simți mai bine și de la o pastilă fără substanță activă, pentru că ei cred în ea, atunci întrebarea nu este ce se află în pastilă, ci ce se întâmplă în cel care o ia. Cartea lui, *You Are the Placebo*, clădește din asta o metodă: ce acceptă mintea ta drept adevărat destul de mult timp, corpul ajunge mai devreme sau mai târziu să poarte. *\n\n**Ce faci în acest modul?** Alegi o singură propoziție veche pe care o crezi despre tine sau despre viață și o schimbi cu una nouă, printr-o meditație în trei părți. Munca începe pe hârtie și se poate măsura în jurnal.\n\n**Drumul, în ordine**\n\n1. Citește din ce este făcut efectul placebo: condiționare, așteptare, sens.\n2. Cunoaște modelul: cum devine gândul credință și credința filtru.\n3. Scrie foaia împărțită în două.\n4. Prima săptămână: doar focusul deschis, 15 minute pe zi.\n5. A doua săptămână: adaugi momentul prezent.\n6. Din a treia săptămână: meditația completă, de 45 de minute, cel puțin trei-patru săptămâni cu aceeași credință.\n\n**Cum să iei poveștile din carte?** Ea povestește și despre vindecări și experiențe ieșite din comun. Sunt relatările autorului și ale participanților; citește-le ca pe o încurajare. Măsura ta e mai aproape: te trezești mai liniștit, te ia mai rar vechiul cerc, hotărăști mai ușor, le vorbești altfel oamenilor? Scrie toate acestea în jurnal, fiindcă din ele vezi dacă noua propoziție lucrează în tine.[FINE]* Afirmațiile marcate cu asterisc sunt pretențiile extraordinare proprii tradiției — măsoară-le după propria ta experiență, nu ca pe fapte dovedite."
+      }
+    },
+    {
+      "id": "dp-osszetevok",
+      "kind": "markdown",
+      "nevek": {
+        "hu": "Hogyan működik a placebo: három összetevő",
+        "en": "How the Placebo Works: Three Components",
+        "ro": "Cum funcționează placebo: trei componente"
+      },
+      "text": {
+        "hu": "Dispenza szerint a placebo hatása három dologból áll össze, és mindhármat meg lehet tanulni tudatosan használni. Ezért olvasd el ezt a leckét a módszer előtt: a gyakorlatok erre a háromra épülnek.\n\n**1. Kondicionálás — amit a tested megjegyzett.** Fáj a fejed, beveszel egy aszpirint, elmúlik. Ha ez sokszor megtörténik, a tested összekapcsolja a kettőt: a tabletta formáját, a pohár vizet, a nyelést azzal, hogy mindjárt jobb lesz. Egy idő után egy ugyanolyan kinézetű cukorka is elindíthatja a megkönnyebbülést. A jel önmagában is előhívja a választ.\n\n*Hol használod?* A meditációt mindig ugyanott, ugyanabban az időben, ugyanazzal a székkel és ugyanazzal a kezdéssel végzed. Két hét múlva a leülés maga is jel lesz, és a tested magától lassul.\n\n**2. Várakozás — okod van másra számítani.** Valaki, akiben bízol, lelkesen elmondja, hogy ez az új szer segíteni fog. Elhiszed, és mire beveszed, már egy jobb kimenetelre készülsz. Más jövőt vársz, ezért már most más állapotba kerülsz.\n\n*Hol használod?* Az új hiedelemnél és a mentális próbánál. Nem azt mondogatod, hogy jobb lesz, hanem részletesen elképzeled, hogyan élsz akkor, addig, amíg a tested is várni kezdi.\n\n**3. Jelentés — érted, miért teszed.** Alia Crum és Ellen Langer kutatók szállodai szobalányokat vizsgáltak. Az egyik csoportnak elmondták, hogy a napi munkájuk kiadós testmozgásnak számít, a másiknak nem szóltak semmit. A könyv beszámolója szerint egy hónap múlva az első csoport tagjai átlagosan egy kilót fogytak, és a vérnyomásuk is alacsonyabb lett, pedig ugyanúgy dolgoztak, mint azelőtt. Ugyanaz a porszívózás új értelmet kapott.\n\n*Hol használod?* A kettéosztott lap jobb oldalán. Az új hiedelem alá írd oda egy mondatban, **miért** fontos neked, és mi lesz más tőle a hétköznapjaidban. Olvasd el minden ülés előtt.\n\n**Ugyanez visszafelé is működik.** Aki évek óta azt mondogatja, hogy „nyilvánosan nem tudok beszélni”, az ugyanezt a három eszközt használja: begyakorolta a rossz érzést, előre várja, és jelentést ad minden akadozó mondatnak. A módszer nem új képességet ad, hanem más irányba fordítja azt, amit eddig is csináltál.\n\n**Próbáld ki most, három perc alatt.** Írj fel egyetlen dolgot, amitől szinte mindig rossz kedved lesz. Mi a jel, ami elindítja? Mit vársz olyankor? Mit jelent neked? Ezzel már a régi hiedelmed nyomában jársz.",
+        "en": "According to Dispenza the placebo effect is made of three things, and you can learn to use all three consciously. That is why you should read this lesson before the method: the exercises are built on these three.\n\n**1. Conditioning — what your body has memorized.** You have a headache, you take an aspirin, it goes away. If this happens many times, your body links the two: the shape of the pill, the glass of water, the swallowing, and the fact that you will soon feel better. After a while a sweet that looks the same can start the relief too. The signal alone calls up the response.\n\n*Where do you use it?* You always do the meditation in the same place, at the same time, on the same chair and with the same beginning. After two weeks sitting down becomes a signal in itself, and your body slows down on its own.\n\n**2. Expectation — you have reason to count on something different.** Someone you trust tells you enthusiastically that this new remedy will help. You believe it, and by the time you take it you are already preparing for a better outcome. You expect a different future, so you are already in a different state now.\n\n*Where do you use it?* With the new belief and in the mental rehearsal. You do not keep repeating that things will get better; you picture in detail how you will live then, until your body begins to expect it too.\n\n**3. Meaning — you understand why you are doing it.** The researchers Alia Crum and Ellen Langer studied hotel maids. They told one group that their daily work counted as a good amount of exercise; they told the other group nothing. According to the book, a month later the members of the first group had lost a kilo on average and their blood pressure was lower too, although they worked just as before. The same vacuuming had been given a new meaning.\n\n*Where do you use it?* On the right side of the divided sheet. Under the new belief write in one sentence **why** it matters to you and what will be different in your everyday life because of it. Read it before every session.\n\n**It works backwards as well.** Someone who has been saying for years “I can't speak in public” is using the same three tools: they have rehearsed the bad feeling, they expect it in advance, and they give meaning to every stumbling sentence. The method does not give you a new ability; it turns what you have been doing all along in another direction.\n\n**Try it now, in three minutes.** Write down one thing that almost always puts you in a bad mood. What is the signal that starts it? What do you expect at such times? What does it mean to you? With this you are already on the trail of your old belief.",
+        "ro": "După Dispenza, efectul placebo se compune din trei lucruri, iar pe toate trei poți învăța să le folosești conștient. De aceea citește lecția aceasta înaintea metodei: exercițiile se sprijină pe ele.\n\n**1. Condiționarea — ce a memorat corpul tău.** Te doare capul, iei o aspirină, trece. Dacă asta se întâmplă de multe ori, corpul le leagă: forma pastilei, paharul cu apă, înghițitul și faptul că imediat va fi mai bine. După o vreme și o bomboană care arată la fel poate porni ușurarea. Semnalul singur cheamă răspunsul.\n\n*Unde o folosești?* Faci meditația mereu în același loc, la aceeași oră, pe același scaun și cu același început. După două săptămâni, simplul fapt că te așezi devine semnal, iar corpul încetinește singur.\n\n**2. Așteptarea — ai motiv să te aștepți la altceva.** Cineva în care ai încredere îți spune cu entuziasm că acest leac nou te va ajuta. Îl crezi, iar când îl iei te pregătești deja pentru un deznodământ mai bun. Aștepți alt viitor, așa că ești deja acum în altă stare.\n\n*Unde o folosești?* La noua credință și la repetiția mentală. Nu repeți întruna că va fi mai bine, ci îți închipui în amănunt cum vei trăi atunci, până când și corpul începe să aștepte asta.\n\n**3. Sensul — înțelegi de ce o faci.** Cercetătoarele Alia Crum și Ellen Langer au studiat cameriste de hotel. Unui grup i s-a spus că munca lor zilnică înseamnă mișcare serioasă, celuilalt nu i s-a spus nimic. După relatarea cărții, peste o lună femeile din primul grup slăbiseră în medie un kilogram și aveau și tensiunea mai mică, deși munceau la fel ca înainte. Același aspirat primise un sens nou.\n\n*Unde îl folosești?* În partea dreaptă a foii împărțite. Sub noua credință scrie într-o propoziție **de ce** contează pentru tine și ce va fi altfel în viața ta de zi cu zi. Citește-o înainte de fiecare ședință.\n\n**Funcționează și invers.** Cine își spune de ani de zile „nu pot vorbi în public” folosește aceleași trei unelte: a exersat senzația neplăcută, o așteaptă dinainte și dă un sens fiecărei propoziții poticnite. Metoda nu îți dă o capacitate nouă, ci întoarce în altă direcție ce făceai și până acum.\n\n**Încearcă acum, în trei minute.** Scrie un singur lucru care îți strică aproape mereu dispoziția. Care e semnalul care îl pornește? La ce te aștepți atunci? Ce înseamnă pentru tine? Ești deja pe urmele vechii tale credințe."
       }
     },
     {
@@ -37,9 +51,9 @@
         "ro": "Modelul: De la gând la credință la percepție"
       },
       "text": {
-        "hu": "Dispenza modelljében a belső világ rétegesen épül fel. Egy gondolat, amelyet újra és újra elgondolunk és átérzünk, idővel **attitűddé** rögzül. Amikor több rokon attitűd hosszú időn át együtt jár, a modell szerint **hiedelem** szilárdul belőlük; a megcsontosodott hiedelmek összessége pedig **percepcióvá** válik — azzá a többnyire tudattalan szűrővé, amelyen át a világot és önmagunkat látjuk. Ezért egy hiedelmet észérvekkel megcáfolni soha nem elég: magát a testet is át kell hangolni, mert sokéves ismétlés után a test maga vált a tudatalatti elmévé, és onnantól önmagától irányítja az életed. *\n\nEbből következik a módszer két kulcsfogalma. Az első a **mentális próba**: ha egy cselekvést vagy állapotot képzeletben, összeszedett figyelemmel gyakorolsz, az idegrendszer pontosan úgy kezdi újrahangolni magát, mintha valóban végeznéd — és a változás legbelül végbemegy, még mielőtt egyetlen külső körülmény is elmozdulna. * A második az **emelkedett érzelem és a tiszta szándék párosítása**: egy világosan megfogalmazott új döntés önmagában csak gondolat; a test számára abban a pillanatban válik eleven valósággá, amint hálával, lelkesedéssel és szeretettel — felemelt érzelmi állapotban — átéled, mintha már meg is történt volna. *\n\nFontos józanul látni: ez Dispenza értelmezési kerete, amely tudományos fogalmakat — agyhullámok, gének, kvantummező — a saját tanítása nyelveként használ. A gyakorlónak nem kell elfogadnia a magyarázatot ahhoz, hogy a gyakorlatból hasznot merítsen. Amit mérni tudsz, az a saját tapasztalatod: figyelmed minősége, érzelmi alaphangod, döntéseid és szokásaid lassú átrendeződése.[FINE]* A csillaggal jelölt kijelentés a hagyomány saját, rendkívüli állítása — a belső gyümölcsök szerint mérd, ne bizonyított tényként.",
-        "en": "In Dispenza’s model the inner world is built in layers. A thought that is thought and felt again and again hardens over time into an **attitude**. When several kindred attitudes travel together long enough, the model holds, a **belief** solidifies out of them; and the sum of one’s hardened beliefs becomes a **perception** — the largely unconscious filter through which we see the world and ourselves. This is why refuting a belief with arguments alone is never enough: the body itself must be re-tuned, for after years of repetition the body has become the subconscious mind, running your life on its own. *\n\nTwo key concepts of the method follow from this. The first is **mental rehearsal**: when you practise an action or a state in imagination with gathered attention, the nervous system begins to retune itself exactly as if you were truly doing it, and the change takes hold within you long before a single outer circumstance has moved. * The second is the **pairing of elevated emotion with clear intention**: a clearly formulated new decision is, by itself, only a thought; it becomes a living reality in the body the moment you feel it with gratitude, enthusiasm and love — an uplifted emotional state the body receives as though it had already happened. *\n\nIt is important to stay sober here: this is Dispenza’s interpretive framework, which uses scientific vocabulary — brainwaves, genes, the quantum field — as the language of his own teaching. The practitioner need not accept the explanation in order to benefit from the exercise. What you can measure is your own experience: the quality of your attention, your emotional baseline, and the slow reordering of your decisions and habits.[FINE]* A statement marked with an asterisk is the tradition’s own extraordinary claim — measure it by its inner fruits, not as a proven fact.",
-        "ro": "În modelul lui Dispenza, lumea interioară este construită pe straturi. Un gând care este gândit și simțit iar și iar se întărește în timp într-o **atitudine**. Când mai multe atitudini înrudite călătoresc împreună suficient de mult, modelul susține că o **credință** se solidifică din ele; iar suma credințelor întărite devine o **percepție** — filtrul în mare parte inconștient prin care vedem lumea și pe noi înșine. De aceea a combate o credință doar cu argumente nu este niciodată de ajuns: corpul însuși trebuie reacordat, căci după ani de repetiție corpul a devenit mintea subconștientă, care îți conduce viața de una singură. *\n\nDouă concepte-cheie ale metodei decurg de aici. Primul este **repetiția mentală**: când exersezi o acțiune sau o stare în imaginație cu atenția adunată, sistemul nervos începe să se reacordeze exact ca și cum ai face-o cu adevărat, iar schimbarea prinde rădăcini în tine cu mult înainte ca vreo împrejurare exterioară să se fi mișcat. * Al doilea este **asocierea emoției elevate cu o intenție clară**: o decizie nouă, formulată clar, este prin ea însăși doar un gând; devine o realitate vie în corp în clipa în care o simți cu recunoștință, entuziasm și iubire — o stare emoțională înălțată pe care corpul o primește ca și cum s-ar fi întâmplat deja. *\n\nEste important să rămâi lucid aici: acesta este cadrul interpretativ al lui Dispenza, care folosește vocabular științific — unde cerebrale, gene, câmpul cuantic — ca limbaj al propriei sale învățături. Practicianul nu trebuie să accepte explicația ca să beneficieze de exercițiu. Ceea ce poți măsura este propria ta experiență: calitatea atenției tale, linia ta de bază emoțională și reordonarea lentă a deciziilor și obiceiurilor tale.[FINE]* Afirmațiile marcate cu asterisc sunt pretențiile extraordinare proprii tradiției — măsoară-le după roadele lor lăuntrice, nu ca pe fapte dovedite."
+        "hu": "Dispenza szerint a belső világod rétegenként épül, és mindegyik réteg ismétlésből lesz. Kövess végig egyetlen mondatot.\n\n1. **Gondolat.** Átfut rajtad, érzést hoz magával, aztán eltűnik. „Ezt most elrontottam.”\n\n2. **Attitűd.** Ugyanazt a gondolatot és érzést sokszor végigjárod, és beáll hozzáállássá. „Inkább nem vállalok új dolgot.”\n\n3. **Hiedelem.** Több rokon attitűd összeáll egy mondattá, amelyet már nem vizsgálsz. „Nekem az ilyesmi nem megy.”\n\n4. **Percepció.** A hiedelmeidből szűrő lesz. A dicséretet elengeded a füled mellett, a kritikát hetekig őrzöd, és mindkettő magától történik.\n\nDispenza hozzáteszi: sokévnyi ismétlés után a tested lesz a tudatalatti elméd, és magától futtatja a régi programot. * Ezért kevés, ha csak megcáfolod a hiedelmet. Az érv a gondolatot éri el, a mondat pedig a gyomrodban, a válladban és a hangodban is ott van. Ide két eszköz kell.\n\n**Mentális próba.** Összeszedett figyelemmel elképzeled, amit tenni akarsz, újra és újra. Egy sokat idézett kísérletben (Pascual-Leone és munkatársai, 1995) az egyik csoport öt napon át, napi két órát gyakorolt egy ötujjas zongorafeladatot, a másik ugyanennyi ideig csak elképzelte. Az ujjmozgást irányító agyi terület mindkét csoportnál hasonló mértékben nőtt, és az elképzelők játéka is javult, bár valamivel lassabban. Dispenza ennél tovább megy: szerinte a változás belül akkor is végbemegy, ha körülötted még semmi nem mozdult. *\n\n**Emelkedett érzelem és tiszta szándék együtt.** A szándék megmondja, mit akarsz. Az érzelem megmutatja a testednek, milyen ott lenni. Egy új döntés magában csak gondolat. Dispenza szerint a tested számára akkor válik valósággá, amikor hálával, lelkesedéssel vagy szeretettel úgy éled át, mintha már megtörtént volna. *\n\n**Kövesd vissza a saját mondatodat (öt perc, papíron)**\n\n1. Írj le egy mondatot, amelyet gyakran mondasz magadról.\n\n2. Írd alá: *mit kerülök el miatta?*\n\n3. Írd alá: *mi mondott neki ellent a héten, és hogyan magyaráztam ki?*\n\nPéldául: „Engem nem hallgatnak meg.” Elkerülöm, hogy elsőként szóljak. Kedden ketten is megkérdezték a véleményemet, és azt gondoltam, csak udvariasak.\n\nA harmadik sor ritkán marad üresen, és ez a legfontosabb. Itt kapod rajta a szűrőt, miközben válogat. Ezt a mondatot tartsd meg: ebből lesz a kettéosztott lap bal oldala az „Egy hiedelem átírása a gyakorlatban” leckében.\n\n**A magyarázat nyelvéről.** Dispenza agyhullámokról, génekről és kvantummezőről beszél. Ezek a szavak nála a saját tanítását hordozzák. A gyakorlathoz nem kell elfogadnod őket; elég a mondatod, a napi ülés és a naplód.[FINE]* A csillaggal jelölt kijelentés a hagyomány saját, rendkívüli állítása — a saját tapasztalatod szerint mérd, ne bizonyított tényként.",
+        "en": "According to Dispenza your inner world is built in layers, and every layer is made by repetition. Follow a single sentence all the way through.\n\n1. **Thought.** It passes through you, brings a feeling with it and disappears. “I got that wrong.”\n\n2. **Attitude.** You go through the same thought and feeling many times, and it settles into a stance. “I would rather not take on anything new.”\n\n3. **Belief.** Several related attitudes come together in one sentence that you no longer examine. “I am no good at this kind of thing.”\n\n4. **Perception.** Your beliefs turn into a filter. Praise goes past your ears, criticism is kept for weeks, and both happen by themselves.\n\nDispenza adds: after many years of repetition your body becomes your subconscious mind and runs the old program on its own. * That is why refuting a belief is not enough. The argument reaches the thought, while the sentence also lives in your stomach, your shoulders and your voice. This calls for two tools.\n\n**Mental rehearsal.** With gathered attention you imagine what you want to do, again and again. In a much-quoted experiment (Pascual-Leone and colleagues, 1995) one group practised a five-finger piano exercise two hours a day for five days, while another spent the same time only imagining it. The brain area that controls the finger movements grew to a similar extent in both groups, and the playing of those who only imagined it improved too, though somewhat more slowly. Dispenza goes further: in his view the change takes place inside you even when nothing around you has moved yet. *\n\n**Elevated emotion together with clear intention.** The intention says what you want. The emotion shows your body what it is like to be there. A new decision by itself is only a thought. According to Dispenza it becomes real for your body when you live through it with gratitude, enthusiasm or love, as if it had already happened. *\n\n**Trace your own sentence back (five minutes, on paper)**\n\n1. Write down a sentence you often say about yourself.\n\n2. Under it write: *what do I avoid because of it?*\n\n3. Under that: *what contradicted it this week, and how did I explain it away?*\n\nFor example: “Nobody listens to me.” I avoid speaking first. On Tuesday two people asked for my opinion, and I thought they were only being polite.\n\nThe third line rarely stays empty, and it is the most important one. Here you catch the filter in the act of selecting. Keep this sentence: it will be the left side of the divided sheet in the lesson “Rewriting a Belief in Practice”.\n\n**On the language of the explanation.** Dispenza speaks of brainwaves, genes and the quantum field. In his work these words carry his own teaching. You need not accept them in order to practise; your sentence, the daily sitting and your diary are enough.[FINE]* A statement marked with an asterisk is the tradition's own extraordinary claim — measure it by your own experience, not as a proven fact.",
+        "ro": "După Dispenza, lumea ta interioară se clădește în straturi, iar fiecare strat se face prin repetiție. Urmărește o singură propoziție de la început până la capăt.\n\n1. **Gând.** Trece prin tine, aduce cu el un sentiment și dispare. „Asta am greșit-o.”\n\n2. **Atitudine.** Parcurgi de multe ori același gând și același sentiment, iar ele se așază într-o poziție. „Mai bine nu mă apuc de nimic nou.”\n\n3. **Credință.** Mai multe atitudini înrudite se strâng într-o propoziție pe care n-o mai verifici. „Eu nu mă pricep la așa ceva.”\n\n4. **Percepție.** Credințele tale devin un filtru. Lauda îți trece pe lângă ureche, critica o păstrezi săptămâni întregi, și amândouă se întâmplă de la sine.\n\nDispenza adaugă: după mulți ani de repetiție, corpul tău devine mintea ta subconștientă și rulează singur vechiul program. * De aceea nu ajunge să combați o credință. Argumentul ajunge la gând, dar propoziția trăiește și în stomac, în umeri, în vocea ta. Aici e nevoie de două instrumente.\n\n**Repetiția mentală.** Îți imaginezi, cu atenția adunată, ce vrei să faci, iar și iar. Într-un experiment des citat (Pascual-Leone și colaboratorii, 1995), un grup a exersat timp de cinci zile, câte două ore pe zi, un exercițiu de pian pentru cinci degete, iar altul și l-a imaginat doar, tot atâta timp. Zona din creier care conduce mișcarea degetelor a crescut în măsură asemănătoare la ambele grupuri, iar cei care doar își imaginau au ajuns și ei să cânte mai bine, deși ceva mai încet. Dispenza merge mai departe: după el, schimbarea are loc înăuntru chiar dacă în jurul tău încă nu s-a mișcat nimic. *\n\n**Emoție elevată împreună cu intenție clară.** Intenția spune ce vrei. Emoția îi arată corpului cum e să fii acolo. O hotărâre nouă e, singură, doar un gând. După Dispenza, ea devine reală pentru corp când o trăiești cu recunoștință, entuziasm sau iubire, ca și cum s-ar fi întâmplat deja. *\n\n**Mergi pe urma propoziției tale (cinci minute, pe hârtie)**\n\n1. Scrie o propoziție pe care o spui des despre tine.\n\n2. Sub ea scrie: *ce evit din cauza ei?*\n\n3. Apoi: *ce a contrazis-o săptămâna asta și cum am găsit o explicație ca să nu conteze?*\n\nDe exemplu: „Pe mine nu mă ascultă nimeni.” Evit să vorbesc primul. Marți doi oameni mi-au cerut părerea și m-am gândit că sunt doar politicoși.\n\nAl treilea rând rămâne rar gol și e cel mai important. Aici prinzi filtrul chiar în timp ce alege. Păstrează propoziția: ea va fi partea stângă a foii împărțite din lecția „Rescrierea unei credințe în practică”.\n\n**Despre limbajul explicației.** Dispenza vorbește despre unde cerebrale, gene și câmpul cuantic. La el, cuvintele acestea poartă propria lui învățătură. Ca să exersezi nu trebuie să le accepți; îți ajung propoziția ta, ședința zilnică și jurnalul.[FINE]* Afirmațiile marcate cu asterisc sunt pretențiile extraordinare proprii tradiției — măsoară-le după propria ta experiență, nu ca pe fapte dovedite."
       }
     },
     {
@@ -51,9 +65,9 @@
         "ro": "Metoda de meditație pas cu pas"
       },
       "text": {
-        "hu": "A gyakorlat három szakaszból áll, és Dispenza szerint naponta érdemes végezni, lehetőleg ugyanabban az időben.\n\n**Előkészület.** A legalkalmasabb időpont közvetlenül ébredés után vagy lefekvés előtt, amikor az elme természetes módon lassabb, befelé fordulóbb állapotban van. Válassz csendes, zavartalan helyet — ne az ágyat —, ülj egyenes gerinccel, kapcsold ki a telefont, viselj kényelmes ruhát. A test lazuljon el, de a figyelem maradjon éber.\n\n**1. szakasz — nyitott fókusz (kb. 10–15 perc).** Csukott szemmel a figyelmedet nem tárgyakra, hanem a **térre** irányítod: előbb a tested egyes részei által elfoglalt térre, majd a tested körüli térre, végül a helyiség és az egész tér tágasságára. Mivel a tér nem „valami”, amin gondolkodni lehet, az elme fokozatosan elcsendesedik, és tágabb, nyugodtabb állapotba kerül.\n\n**2. szakasz — a jelen pillanat (kb. 10–15 perc).** Engedd el a nevedet, a szerepeidet, a teendőidet, a múltat és a várható jövőt, és időzz el egyszerű, tiszta tudatosságként a jelenben. Amikor a figyelem visszatér ismerős emberekhez, gondokhoz vagy a testhez, csak vedd észre — ítélkezés nélkül —, és tereld vissza a nyitott jelenlétbe: türelmesen, de határozottan, ahányszor csak szükséges.\n\n**3. szakasz — hiedelemváltás (kb. 20–30 perc).** Idézd fel az előre kiválasztott régi hiedelmet, és tedd fel a kérdést: akarom-e még ezt hinni? Ha nem, hozz olyan határozott belső döntést, amelynek ereje emlékezetes élménnyé teszi a pillanatot. Majd fogalmazd meg az új hiedelmet, és éld át — mentális próbaként — milyen lenne már most így élni: milyen döntéseket hoznál, hogyan viselkednél, mit éreznél. Párosítsd a tiszta szándékot emelkedett érzelemmel, végül zárd hálával, mintha a változás már elkezdődött volna, és jegyezd le a tapasztalatot a naplódba.",
-        "en": "The practice has three stages, and Dispenza recommends doing it daily, ideally at the same time.\n\n**Preparation.** The best times are right after waking or just before sleep, when the mind is naturally in a slower, more inward state. Choose a quiet, undisturbed place — not your bed —, sit with an upright spine, switch off the phone, wear comfortable clothes. Let the body relax while the attention stays alert.\n\n**Stage 1 — open focus (about 10–15 minutes).** With closed eyes, direct your attention not at objects but at **space**: first the space occupied by parts of your body, then the space around your body, finally the spaciousness of the room and of space itself. Because space is not a thing one can think about, the mind gradually grows quiet and settles into a wider, calmer state.\n\n**Stage 2 — the present moment (about 10–15 minutes).** Release your name, your roles, your tasks, the past and the expected future, and rest as simple, clear awareness in the present. Whenever attention drifts back to familiar people, problems or the body, simply notice it — without judgement — and guide it back into open presence: patiently but firmly, as many times as it takes.\n\n**Stage 3 — belief change (about 20–30 minutes).** Bring up the old belief you chose in advance and ask: do I still want to believe this? If not, make an inner decision so firm that its intensity turns the moment into a memorable experience. Then formulate the new belief and live it as a mental rehearsal: what decisions would you make, how would you act, what would you feel if you already lived this way. Pair the clear intention with an elevated emotion, close with gratitude as if the change had already begun, and record the experience in your diary.",
-        "ro": "Practica are trei etape, iar Dispenza recomandă să o faci zilnic, ideal la aceeași oră.\n\n**Pregătire.** Cele mai bune momente sunt imediat după trezire sau chiar înainte de somn, când mintea se află firesc într-o stare mai lentă, mai întoarsă spre interior. Alege un loc liniștit, unde nu ești deranjat — nu patul tău —, stai cu coloana dreaptă, închide telefonul, poartă haine confortabile. Lasă corpul să se relaxeze în timp ce atenția rămâne trează.\n\n**Etapa 1 — focus deschis (aproximativ 10–15 minute).** Cu ochii închiși, îndreaptă-ți atenția nu spre obiecte, ci spre **spațiu**: mai întâi spațiul ocupat de părțile corpului tău, apoi spațiul din jurul corpului, în cele din urmă spațialitatea camerei și a spațiului însuși. Pentru că spațiul nu este un lucru la care te poți gândi, mintea se liniștește treptat și se așază într-o stare mai largă, mai calmă.\n\n**Etapa 2 — momentul prezent (aproximativ 10–15 minute).** Eliberează-ți numele, rolurile, sarcinile, trecutul și viitorul așteptat, și odihnește-te ca simplă, clară conștiență în prezent. Ori de câte ori atenția alunecă înapoi spre oameni familiari, probleme sau corp, observ-o pur și simplu — fără judecată — și ghideaz-o înapoi în prezența deschisă: cu răbdare, dar ferm, de câte ori e nevoie.\n\n**Etapa 3 — schimbarea credinței (aproximativ 20–30 minute).** Adu în față vechea credință pe care ai ales-o dinainte și întreabă-te: mai vreau să cred asta? Dacă nu, ia o decizie interioară atât de fermă încât intensitatea ei transformă momentul într-o experiență memorabilă. Apoi formulează noua credință și trăiește-o ca pe o repetiție mentală: ce decizii ai lua, cum ai acționa, ce ai simți dacă ai trăi deja așa. Asociază intenția clară cu o emoție elevată, încheie cu recunoștință ca și cum schimbarea ar fi început deja, și notează experiența în jurnal."
+        "hu": "A meditáció három szakaszból áll. Naponta egyszer végzed, lehetőleg ugyanabban az időben: ébredés után vagy lefekvés előtt, amikor az elme amúgy is lassabb.\n\n**Előkészület.** Csendes hely, de ne az ágy. Ülj egyenes gerinccel, széken vagy a földön. Telefon ki, ruha laza, egy pohár víz kéznél. Olvasd át a kettéosztott lapot. Ha valamikorra végezned kell, állíts jelzést tíz perccel a vége elé.\n\n**1. szakasz — nyitott fókusz (10–15 perc).** Csukott szemmel a **térre** figyelsz, nem a tárgyakra. Előbb a test tereire: a szemek közti térre, a halántékok közti térre, az orr és a torok üregére, a fülek körüli térre, a nyak, a mellkas, a váll körüli térre, a hátad mögé, a térdek közé. Aztán a tested köré, a szobára, végül az egész térre. A teret nem lehet elemezni, ezért csendesedik el közben a gondolkodás.\n\n**2. szakasz — a jelen pillanat (10–15 perc).** Elengeded a nevedet, a szerepeidet, a teendőidet, a múltat és a várható jövőt, és egyszerű figyelemként maradsz jelen. Amikor egy ismerős arc, gond vagy testérzet visszahúz, vedd észre, és térj vissza. Ez a visszatérés a gyakorlat lényege, ahányszor csak kell.\n\n**3. szakasz — hiedelemváltás (20–30 perc két hiedelemhez, kb. feleannyi egyhez).**\n\n1. **Régi hiedelem.** Idézd fel, és kérdezd meg: akarom ezt továbbra is hinni?\n2. **Döntés.** Ha nem, dönts olyan erővel, hogy a tested is megérezze. A régi mondatot engedd vissza a lehetőségek közé.\n3. **Új hiedelem.** Mit akarok hinni helyette, és milyen ebben élni? Hogyan döntesz, hogyan beszélsz, mit érzel? Maradj benne néhány percig.\n4. **Átadás, kb. 1 perc.** Az új hiedelmet nem szorongatod. Rábízod egy nálad nagyobb értelemre, hogy a neked legjobb módon rendezze el.\n5. **Áldás, kb. 2 perc.** Tedd a bal kezed a szívedre, és áldd meg sorban a tested, az életed, a jövőd, a múltad és a nehézségeidet, végül a lelked. Egy-egy rövid mondat elég: „Áldott legyen a múltam, váljon bölcsességgé.”\n6. **Hála.** Köszönd meg az új életed, mielőtt látszana belőle valami.\n\n**Visszatérés.** Jegyezd meg az érzést, mint egy illatot. Térj vissza a testedhez és a szobához, nyisd ki a szemed, és írj néhány sort a naplóba. Akkor sikerült, ha másképp állsz fel, mint ahogy leültél.",
+        "en": "The meditation has three stages. You do it once a day, if possible at the same time: after waking or before going to bed, when the mind is slower anyway.\n\n**Preparation.** A quiet place, but not your bed. Sit with a straight spine, on a chair or on the floor. Phone off, loose clothes, a glass of water at hand. Read through the divided sheet. If you have to finish by a certain time, set a signal for ten minutes before the end.\n\n**Stage 1 — open focus (10–15 minutes).** With eyes closed you attend to **space**, not to objects. First to the spaces of the body: the space between your eyes, between your temples, the hollow of the nose and the throat, the space around your ears, around the neck, chest and shoulders, behind your back, between your knees. Then to the space around your body, the room, and finally all of space. Space cannot be analysed, and that is why thinking quietens down meanwhile.\n\n**Stage 2 — the present moment (10–15 minutes).** You let go of your name, your roles, your tasks, the past and the expected future, and stay present as simple attention. When a familiar face, a worry or a body sensation pulls you back, notice it and return. This returning is the heart of the exercise, as many times as needed.\n\n**Stage 3 — changing the belief (20–30 minutes for two beliefs, about half for one).**\n\n1. **The old belief.** Recall it and ask: do I want to go on believing this?\n2. **The decision.** If not, decide with such force that your body feels it too. Let the old sentence go back among the possibilities.\n3. **The new belief.** What do I want to believe instead, and what is it like to live in it? How do you decide, how do you speak, what do you feel? Stay in it for a few minutes.\n4. **Handing over, about 1 minute.** You do not clutch the new belief. You entrust it to an intelligence greater than yourself, to arrange it in the way that is best for you.\n5. **Blessing, about 2 minutes.** Put your left hand on your heart and bless in turn your body, your life, your future, your past and your difficulties, and finally your soul. One short sentence each is enough: “Blessed be my past; may it turn into wisdom.”\n6. **Gratitude.** Give thanks for your new life before any of it shows.\n\n**Return.** Memorize the feeling, like a scent. Come back to your body and the room, open your eyes and write a few lines in your diary. It has worked if you get up different from the way you sat down.",
+        "ro": "Meditația are trei etape. O faci o dată pe zi, pe cât se poate la aceeași oră: după trezire sau înainte de culcare, când mintea e oricum mai lentă.\n\n**Pregătirea.** Un loc liniștit, dar nu patul. Stai cu coloana dreaptă, pe scaun sau pe jos. Telefonul închis, haine lejere, un pahar cu apă la îndemână. Recitește foaia împărțită în două. Dacă trebuie să termini la o anumită oră, pune un semnal cu zece minute înainte de sfârșit.\n\n**Etapa 1 — focusul deschis (10–15 minute).** Cu ochii închiși ești atent la **spațiu**, nu la obiecte. Întâi la spațiile corpului: spațiul dintre ochi, dintre tâmple, golul nasului și al gâtului, spațiul din jurul urechilor, din jurul gâtului, al pieptului și al umerilor, din spatele tău, dintre genunchi. Apoi la spațiul din jurul corpului, la cameră și, la urmă, la tot spațiul. Spațiul nu poate fi analizat, de aceea se liniștește între timp gândirea.\n\n**Etapa 2 — momentul prezent (10–15 minute).** Dai drumul numelui, rolurilor, treburilor, trecutului și viitorului previzibil și rămâi prezent ca simplă atenție. Când te trage înapoi un chip cunoscut, o grijă sau o senzație din corp, observă și întoarce-te. Această întoarcere e miezul exercițiului, de câte ori e nevoie.\n\n**Etapa 3 — schimbarea credinței (20–30 de minute pentru două credințe, cam jumătate pentru una).**\n\n1. **Vechea credință.** Adu-ți-o în minte și întreabă-te: vreau să cred asta și de acum înainte?\n2. **Hotărârea.** Dacă nu, hotărăște cu atâta putere încât să simtă și corpul. Lasă vechea propoziție să se întoarcă printre posibilități.\n3. **Noua credință.** Ce vreau să cred în locul ei și cum e să trăiești în ea? Cum hotărăști, cum vorbești, ce simți? Rămâi câteva minute acolo.\n4. **Încredințarea, cam 1 minut.** Nu strângi în pumn noua credință. O încredințezi unei inteligențe mai mari decât tine, ca să o așeze în felul cel mai bun pentru tine.\n5. **Binecuvântarea, cam 2 minute.** Pune mâna stângă pe inimă și binecuvântează pe rând corpul, viața, viitorul, trecutul și greutățile tale, iar la urmă sufletul. Ajunge câte o propoziție scurtă: „Binecuvântat fie trecutul meu; să devină înțelepciune.”\n6. **Recunoștința.** Mulțumește pentru noua ta viață înainte să se vadă ceva din ea.\n\n**Întoarcerea.** Ține minte sentimentul ca pe o mireasmă. Revino la corp și la cameră, deschide ochii și scrie câteva rânduri în jurnal. A reușit dacă te ridici altfel decât te-ai așezat."
       }
     },
     {
@@ -65,23 +79,23 @@
         "ro": "Rescrierea unei credințe în practică"
       },
       "text": {
-        "hu": "A meditáció előtt papírmunka vár rád — ez adja a gyakorlat gerincét.\n\n**1. Válaszd ki a régi hiedelmet.** Fogj egy lapot, és húzd ketté egy függőleges vonallal. A bal oldalra írd fel azt az egy-két önkorlátozó hiedelmet vagy percepciót, amelyet le akarsz cserélni. Ilyen lehet például: „az élet küzdelem”, „én már nem tudok megváltozni”, „nem vagyok elég jó”. Légy pontos: minél konkrétabb a régi mondat, annál világosabb a munka.\n\n**2. Fogalmazd meg az újat.** A jobb oldalra írd fel, mit akarsz ehelyett hinni és észlelni — és azt is, milyen **érzés** volna már ebben élni. Az új mondat legyen tömör, jelen idejű és belülről fakadó; ne külső eredményt ígérjen, hanem létállapotot fogalmazzon meg.\n\n**3. Dolgozz naponta.** A meditáció 3. szakaszában ezzel a lappal dolgozol: régi hiedelem — döntés — új hiedelem — átélt érzelem — hála. Kezdőknek Dispenza fokozatos felépítést ajánl: az első héten csak a nyitott fókuszt gyakorold, a másodikon vedd hozzá a jelen pillanatot, a harmadiktól a teljes folyamatot.\n\n**4. Mérj belső gyümölcsökkel.** Ne azt figyeld, „megtörtént-e a csoda”, hanem azt, ami valóban megfigyelhető: nyugodtabban ébredsz-e, ritkábban ragadnak el a régi érzelmi körök, könnyebben tartod-e a napi fegyelmet, derűsebben nézel-e az emberekre. Ezeket jegyezd a naplódba minden gyakorlás után. Ha egészségi állapotot érintő hiedelmen dolgozol, a keret változatlan: a gyakorlat a kezelésed **mellett** fut, soha nem helyette, és minden gyógyszert pontosan úgy szedsz tovább, ahogy orvosod rendelte.",
-        "en": "Before the meditation there is paperwork — it forms the backbone of the practice.\n\n**1. Choose the old belief.** Take a sheet of paper and divide it with a vertical line. On the left, write the one or two self-limiting beliefs or perceptions you want to replace. For example: life is a struggle; I can no longer change; I am not good enough. Be precise: the more concrete the old sentence, the clearer the work.\n\n**2. Formulate the new one.** On the right, write what you want to believe and perceive instead — and also what it would **feel** like to live in it already. The new sentence should be short, present-tense and inwardly sourced; it should describe a state of being, not promise an external outcome.\n\n**3. Work daily.** In stage 3 of the meditation you work with this sheet: old belief — decision — new belief — felt emotion — gratitude. For beginners Dispenza recommends a gradual build-up: in the first week practise only the open focus, in the second add the present moment, from the third do the whole process.\n\n**4. Measure by inner fruits.** Do not watch for a miracle; watch what is actually observable: do you wake calmer, do the old emotional loops seize you less often, is your daily discipline easier to keep, do you look at people with more warmth. Note these in your diary after every session. If you work on a health-related belief, the frame does not change: the practice runs **alongside** your treatment, never instead of it, and you keep taking every medication exactly as your doctor prescribed.",
-        "ro": "Înainte de meditație există munca pe hârtie — ea formează coloana vertebrală a practicii.\n\n**1. Alege vechea credință.** Ia o foaie de hârtie și împarte-o cu o linie verticală. În stânga, scrie una sau două credințe ori percepții care te limitează și pe care vrei să le înlocuiești. De exemplu: viața e o luptă; nu mai pot să mă schimb; nu sunt destul de bun. Fii precis: cu cât propoziția veche e mai concretă, cu atât munca e mai limpede.\n\n**2. Formulează-o pe cea nouă.** În dreapta, scrie ce vrei să crezi și să percepi în schimb — și totodată cum s-ar **simți** să trăiești deja în ea. Propoziția nouă să fie scurtă, la timpul prezent și izvorâtă dinăuntru; să descrie o stare de a fi, nu să promită un rezultat exterior.\n\n**3. Lucrează zilnic.** În etapa 3 a meditației lucrezi cu această foaie: vechea credință — decizie — noua credință — emoția simțită — recunoștință. Pentru începători Dispenza recomandă o construire treptată: în prima săptămână practică doar focusul deschis, în a doua adaugă momentul prezent, din a treia fă întregul proces.\n\n**4. Măsoară după roadele lăuntrice.** Nu urmări un miracol; privește ce e de fapt observabil: dacă te trezești mai calm, dacă buclele emoționale vechi te cuprind mai rar, dacă disciplina zilnică ți-e mai ușor de ținut, dacă privești oamenii cu mai multă căldură. Notează-le în jurnal după fiecare sesiune. Dacă lucrezi la o credință legată de sănătate, cadrul nu se schimbă: practica merge **alături** de tratamentul tău, niciodată în locul lui, și continui să iei fiecare medicament exact cum ți-a prescris medicul."
+        "hu": "A meditáció előtt papírmunka vár rád. Fél órát szánj rá, és tényleg írd le, fejben nem ugyanaz.\n\n**1. Keresd meg a régi hiedelmet.** Húzz egy lapot ketté egy függőleges vonallal. Ha nem tudod, mit írj balra, felelj erre a négyre:\n\n— Mit mondok magamról, amikor hibázom?\n— Mire szoktam azt felelni, hogy „én már csak ilyen vagyok”?\n— Kitől hallottam ezt először?\n— Mit nem próbálok meg emiatt?\n\nA mondat legyen konkrét, és úgy szóljon, ahogy a fejedben szól: „engem úgysem vesznek komolyan”.\n\n**2. Írd mellé az újat.** Jobbra az kerül, amit helyette hinni akarsz: rövid, jelen idejű mondat, amely állapotot ír le, nem külső eredményt. Alá írd oda, milyen **érzés** ebben élni, és egy mondatban azt is, miért fontos neked.\n\n**Négy példa**\n\n— „Nem tudok megváltozni.” → „Tanulok, és ezt a mai napon is látom.” Érzés: kíváncsi lendület.\n— „Nem vagyok elég jó.” → „Elég vagyok, és van mit adnom.” Érzés: nyugodt erő.\n— „Az élet küzdelem.” → „Van segítségem, és haladok.” Érzés: könnyebbség.\n— „Mindig egyedül maradok.” → „Tudok kapcsolódni.” Érzés: melegség.\n\nHa az új mondat hazugságnak hangzik, vegyél vissza belőle: az „elég vagyok” helyett jó az is, hogy „ma egy kicsit könnyebb elhinnem, hogy elég vagyok”.\n\n**3. Dolgozz naponta.** Egyszerre egy, legfeljebb két hiedelemmel, és legalább három-négy hétig ugyanazzal. Az első héten csak a nyitott fókuszt gyakorold, a másodikon vedd hozzá a jelen pillanatot, a harmadiktól jön a teljes meditáció, és abban a lap.\n\n**4. Mérj azzal, ami látszik.** Hetente egyszer olvasd vissza a naplót, és keress három dolgot: hányszor jutott eszedbe magától az új mondat; volt-e helyzet, ahol az új szerint tettél; mennyi idő alatt jöttél ki a régi érzésből. Ezek mozdulnak először, a nagyobb változás utánuk jön.",
+        "en": "Before the meditation there is paperwork. Give it half an hour and really write it down; doing it in your head is not the same.\n\n**1. Find the old belief.** Divide a sheet with a vertical line. If you do not know what to write on the left, answer these four questions:\n\n— What do I say about myself when I make a mistake?\n— To what do I usually reply “that's just the way I am”?\n— Who did I first hear it from?\n— What do I not even try because of it?\n\nThe sentence should be concrete and sound the way it sounds in your head: “nobody takes me seriously anyway”.\n\n**2. Write the new one next to it.** On the right goes what you want to believe instead: a short sentence in the present tense that describes a state, not an external result. Under it write what it **feels** like to live in it, and in one sentence why it matters to you.\n\n**Four examples**\n\n— “I can't change.” → “I am learning, and I can see it today too.” Feeling: curious drive.\n— “I'm not good enough.” → “I am enough, and I have something to give.” Feeling: calm strength.\n— “Life is a struggle.” → “I have help, and I am moving forward.” Feeling: ease.\n— “I always end up alone.” → “I can connect.” Feeling: warmth.\n\nIf the new sentence sounds like a lie, tone it down: instead of “I am enough” you can also say “today it is a little easier to believe that I am enough”.\n\n**3. Work daily.** With one belief at a time, two at most, and with the same one for at least three or four weeks. In the first week practise only the open focus, in the second add the present moment, and from the third comes the full meditation, with the sheet in it.\n\n**4. Measure by what can be seen.** Once a week reread your diary and look for three things: how often the new sentence came to mind by itself; whether there was a situation in which you acted according to it; how quickly you got out of the old feeling. These move first; the larger change comes after them.",
+        "ro": "Înainte de meditație te așteaptă munca pe hârtie. Dă-i o jumătate de oră și scrie cu adevărat; în minte nu e același lucru.\n\n**1. Găsește vechea credință.** Împarte o foaie cu o linie verticală. Dacă nu știi ce să scrii în stânga, răspunde la aceste patru întrebări:\n\n— Ce spun despre mine când greșesc?\n— La ce răspund de obicei „așa sunt eu”?\n— De la cine am auzit asta prima dată?\n— Ce nici nu încerc din cauza asta?\n\nPropoziția să fie concretă și să sune cum sună în capul tău: „oricum nu mă ia nimeni în serios”.\n\n**2. Scrie alături noua credință.** În dreapta vine ce vrei să crezi în loc: o propoziție scurtă, la prezent, care descrie o stare, nu un rezultat din afară. Sub ea scrie cum se **simte** să trăiești în ea și, într-o propoziție, de ce contează pentru tine.\n\n**Patru exemple**\n\n— „Nu mă pot schimba.” → „Învăț și văd asta și astăzi.” Sentiment: elan curios.\n— „Nu sunt destul de bun.” → „Sunt destul și am ce dărui.” Sentiment: putere liniștită.\n— „Viața e o luptă.” → „Am ajutor și înaintez.” Sentiment: ușurare.\n— „Rămân mereu singur.” → „Știu să mă apropii de oameni.” Sentiment: căldură.\n\nDacă propoziția nouă sună ca o minciună, mai domolește-o: în loc de „sunt destul” e bun și „azi îmi e puțin mai ușor să cred că sunt destul”.\n\n**3. Lucrează zilnic.** Cu o credință odată, cel mult două, și cel puțin trei-patru săptămâni cu aceeași. În prima săptămână exersează doar focusul deschis, în a doua adaugă momentul prezent, iar din a treia vine meditația completă, cu foaia în ea.\n\n**4. Măsoară cu ce se vede.** O dată pe săptămână recitește jurnalul și caută trei lucruri: de câte ori ți-a venit singură în minte propoziția nouă; dacă a fost o situație în care ai făcut după ea; în cât timp ai ieșit din vechiul sentiment. Acestea se mișcă primele; schimbarea mai mare vine după ele."
       }
     },
     {
       "id": "dp-etika",
       "kind": "markdown",
       "nevek": {
-        "hu": "Etika, józanság és orvosi korlát",
-        "en": "Ethics, Sobriety and the Medical Fence",
-        "ro": "Etică, sobrietate și gardul medical"
+        "hu": "Ha visszaszól a régi hiedelem",
+        "en": "When the Old Belief Talks Back",
+        "ro": "Când vechea credință îți răspunde"
       },
       "text": {
-        "hu": "**A modell nem tény, hanem tanítás.** Dispenza rendszere ihletett, de vitatott értelmezési keret. A könyv esettörténetei — a workshopokon leírt gyógyulások és rendkívüli élmények — a hagyomány saját állításai, nem független bizonyítékok. Ez nem ok az elutasításra, de ok az alázatra: gyakorolj nyitott elmével és kritikus ítélőképességgel egyszerre.\n\n**Ne ígérj magadnak kimenetelt.** Aki a gyakorlathoz gyógyulási határidőt vagy garantált eredményt köt, csalódásra és önvádra készíti fel magát — ha pedig elmarad a remélt fordulat, könnyen a „nem hittem eléggé” mérgező következtetésébe fut. A helyes mérce mindig a belső gyümölcs: a hangulat, a szokások, a szemlélet és a kitartás lassú érése. Ezek fölött van hatalmad; a többit engedd el.\n\n**Orvosi korlát, harmadszor és nyomatékkal.** Ez a modul nem orvosi kezelés. Semmilyen gyakorlat, döntés vagy „új hiedelem” nem indokolja, hogy gyógyszert hagyj el, adagot módosíts, kezelést szakíts meg vagy vizsgálatot halassz el — ilyen lépésről kizárólag orvosoddal együtt dönthetsz. A meditáció a gondozás kiegészítője, soha nem helyettesítője. Ez felnőtteknek szóló, önvezérelt gyakorlat: nem gyerekeknek való, és akut lelki válságban vagy pszichiátriai kezelés alatt csak a kezelőorvos jóváhagyásával és felügyeletével ajánlott belefogni. Ha a gyakorlás alatt testi tünetet, erős szorongást vagy nyomasztó élményt tapasztalsz, szüneteltesd a gyakorlatot, és fordulj szakemberhez; ha bármely tünet súlyos vagy vészhelyzetre utal, hívj sürgősségi segítséget.\n\n**Bardoni szemmel.** A mágikus napló hagyományában a hiedelemmunka az introspekció rokona: a fekete tükör őszinte feltárása nélkül az új hiedelem csak máz a régi szerkezeten. Előbb ismerd meg, mit hiszel valójában — aztán dönts arról, mit akarsz hinni.",
-        "en": "**The model is a teaching, not a fact.** Dispenza’s system is an inspired but contested interpretive framework. The case stories in the book — the healings and extraordinary experiences described at workshops — are the tradition’s own claims, not independent proof. This is no reason to dismiss the practice, but it is a reason for humility: practise with an open mind and a critical judgement at the same time.\n\n**Promise yourself no outcome.** Whoever ties the practice to a healing deadline or a guaranteed result prepares themselves for disappointment and self-blame — and if the hoped-for turn does not come, slides easily into the toxic conclusion of not having believed hard enough. The right measure is always the inner fruit: the slow ripening of mood, habits, outlook and perseverance. Over these you have power; release the rest.\n\n**The medical fence, a third time and with emphasis.** This module is not medical treatment. No exercise, decision or new belief ever justifies stopping a medication, changing a dose, interrupting a treatment or postponing an examination — such steps are decided only together with your doctor. Meditation complements care; it never replaces it. This is a self-directed practice for adults: it is not for children, and anyone in acute psychological crisis or under psychiatric care should begin only with the approval and supervision of their treating professional. If during practice you notice physical symptoms, strong anxiety or distressing experiences, pause the practice and consult a professional; if any symptom is severe or feels like an emergency, seek emergency help.\n\n**Through Bardonian eyes.** In the tradition of the magical diary, belief-work is kin to introspection: without the honest exploration of the black mirror, a new belief is only varnish on the old structure. First learn what you actually believe — then decide what you want to believe.",
-        "ro": "**Modelul este o învățătură, nu un fapt.** Sistemul lui Dispenza este un cadru interpretativ inspirat, dar contestat. Poveștile de caz din carte — vindecările și experiențele extraordinare descrise la workshopuri — sunt pretențiile proprii ale tradiției, nu dovezi independente. Asta nu e un motiv să respingi practica, dar e un motiv de umilință: practică cu mintea deschisă și cu judecată critică în același timp.\n\n**Nu-ți promite niciun rezultat.** Cine leagă practica de un termen de vindecare sau de un rezultat garantat se pregătește pentru dezamăgire și autoînvinovățire — iar dacă cotitura nădăjduită nu vine, alunecă ușor în concluzia toxică că n-a crezut destul de tare. Măsura potrivită e întotdeauna rodul lăuntric: coacerea lentă a stării de spirit, a obiceiurilor, a perspectivei și a perseverenței. Asupra acestora ai putere; lasă restul.\n\n**Gardul medical, a treia oară și cu accent.** Acest modul nu este tratament medical. Niciun exercițiu, nicio decizie și nicio credință nouă nu justifică oprirea unui medicament, schimbarea dozei, întreruperea unui tratament sau amânarea unui control — astfel de pași se decid doar împreună cu medicul tău. Meditația completează îngrijirea; nu o înlocuiește niciodată. Aceasta este o practică autodirijată pentru adulți: nu e pentru copii, iar oricine se află într-o criză psihologică acută sau sub îngrijire psihiatrică ar trebui să înceapă doar cu aprobarea și supravegherea profesionistului care îl tratează. Dacă în timpul practicii observi simptome fizice, anxietate puternică sau experiențe tulburătoare, întrerupe practica și consultă un profesionist; dacă vreun simptom e sever sau pare o urgență, caută ajutor de urgență.\n\n**Prin ochi bardonieni.** În tradiția jurnalului magic, munca cu credințele e înrudită cu introspecția: fără explorarea cinstită a oglinzii negre, o credință nouă e doar lac pe vechea structură. Mai întâi află ce crezi cu adevărat — apoi decide ce vrei să crezi."
+        "hu": "**Vissza fog szólni.** Egy mondat, amelyet húsz éve ismételsz, nem hallgat el három hét alatt. Többnyire fáradtan jön elő, vita után, vagy éppen akkor, amikor már jól ment. Ez nem jelenti azt, hogy az eddigi munka elveszett. A régi út még megvan, csak már nem az egyetlen.\n\n**Mit tegyél, amikor megszólal?**\n\n1. Vedd észre, és nevezd meg: „ez a régi mondat”.\n2. Ne vitatkozz vele. A vita is ismétlés.\n3. Mondd ki az újat egyszer, és tegyél hozzá egyetlen apró tettet, amely az új szerint van: küldd el a levelet, tedd fel a kérdést, menj be a szobába.\n4. Este írd fel, mi hívta elő. Ha háromszor ugyanaz, az lesz a következő mentális próbád jelenete.\n\n**Ha hetek óta nem mozdul semmi,** ellenőrizd ezeket. Valóban a tiéd-e a mondat, vagy csak jól hangzott? Nem túl nagy-e az ugrás a kettő között? Volt-e érzés a döntésedben, vagy csak végigmondtad? Naponta ültél-e? A legtöbb elakadás a négy közül valamelyiken múlik.\n\n**Mikor válts új hiedelemre?** Akkor, ha az új mondat már magától jut eszedbe, és legalább három valódi helyzetben e szerint tettél. Ehhez kezdetnek adj három-négy hetet. Ha közben kiderül, hogy a mondat alatt egy mélyebb áll („nem vesznek komolyan” alatt „nem vagyok fontos”), térj át arra, és kezdd újra a papírnál.\n\n**Ne tűzz ki határidőt az eredménynek.** Ha elmarad, amit reméltél, nem azért marad el, mert „nem hittél eléggé”. Amiről te döntesz, az a gyakorlás és az, hogyan viselkedsz ma.\n\n**Az egészségedről.** A modul hiedelmekkel és szokásokkal dolgozik, nem kezelés. A gyógyszereidről és a vizsgálatokról az orvosoddal dönts; a meditáció jól megfér mellettük. Ha egy ülés felkavar, nyisd ki a szemed, sétálj egyet, és másnap rövidebben folytasd.",
+        "en": "**It will talk back.** A sentence you have been repeating for twenty years does not fall silent in three weeks. It usually turns up when you are tired, after an argument, or just when things were going well. This does not mean that your work so far is lost. The old road is still there; it is just no longer the only one.\n\n**What should you do when it speaks?**\n\n1. Notice it and name it: “this is the old sentence”.\n2. Do not argue with it. Arguing is repetition too.\n3. Say the new one once, and add one small action that belongs to it: send the e-mail, ask the question, walk into the room.\n4. In the evening write down what called it up. If it is the same thing three times, that will be the scene of your next mental rehearsal.\n\n**If nothing has moved for weeks,** check these. Is the sentence really yours, or did it just sound good? Is the leap between the two not too big? Was there feeling in your decision, or did you only recite it? Did you sit every day? Most blocks come down to one of these four.\n\n**When should you move on to a new belief?** When the new sentence comes to mind by itself and you have acted on it in at least three real situations. For a start, give it three or four weeks. If it turns out along the way that there is a deeper sentence under this one (under “nobody takes me seriously” there is “I don't matter”), go over to that and begin again with the paper.\n\n**Do not set a deadline for the result.** If what you hoped for does not come, it is not because you “did not believe enough”. What is up to you is the practice and how you behave today.\n\n**About your health.** The module works with beliefs and habits; it is not a treatment. Decide about your medication and check-ups with your doctor; meditation goes well alongside them. If a session stirs you up, open your eyes, take a walk, and continue the next day with a shorter one.",
+        "ro": "**Îți va răspunde.** O propoziție pe care o repeți de douăzeci de ani nu tace în trei săptămâni. Apare de obicei când ești obosit, după o ceartă sau tocmai când mergea bine. Asta nu înseamnă că munca de până acum s-a pierdut. Vechiul drum există încă, doar că nu mai e singurul.\n\n**Ce faci când se aude?**\n\n1. Observ-o și numește-o: „asta e vechea propoziție”.\n2. Nu te certa cu ea. Și cearta e tot repetiție.\n3. Spune-o o dată pe cea nouă și adaugă o singură faptă mică, după ea: trimite mesajul, pune întrebarea, intră în cameră.\n4. Seara notează ce a chemat-o. Dacă e de trei ori același lucru, aceea va fi scena următoarei tale repetiții mentale.\n\n**Dacă nu se mișcă nimic de săptămâni,** verifică acestea. E cu adevărat a ta propoziția sau doar suna bine? Nu e prea mare saltul dintre cele două? A fost sentiment în hotărârea ta sau doar ai rostit-o? Ai stat în fiecare zi? Cele mai multe blocaje țin de unul dintre aceste patru lucruri.\n\n**Când treci la o credință nouă?** Când propoziția nouă îți vine singură în minte și ai făcut după ea în cel puțin trei situații reale. Pentru început, dă-i trei-patru săptămâni. Dacă iese la iveală că sub ea stă una mai adâncă (sub „nu mă ia nimeni în serios” este „nu contez”), treci la aceea și ia-o de la capăt cu hârtia.\n\n**Nu pune termen rezultatului.** Dacă nu vine ce sperai, nu e pentru că „nu ai crezut destul”. De tine țin practica și felul în care te porți azi.\n\n**Despre sănătatea ta.** Modulul lucrează cu credințe și obiceiuri; nu este un tratament. Despre medicamente și analize hotărăște împreună cu medicul; meditația merge bine alături de ele. Dacă o ședință te răscolește, deschide ochii, fă o plimbare și continuă a doua zi cu una mai scurtă."
       }
     },
     {
@@ -145,17 +159,17 @@
           {
             "key": "c7",
             "nevek": {
-              "hu": "Tudomásul vettem: ez nem orvosi kezelés — minden gyógyszert és kezelést változatlanul folytatok, módosítás csak orvosommal",
-              "en": "I acknowledge: this is not medical treatment — I continue all medication and treatment unchanged; changes only with my doctor",
-              "ro": "Recunosc: aceasta nu este tratament medical — continui toate medicamentele și tratamentele neschimbate; modificări doar cu medicul meu"
+              "hu": "Tudom, meddig megyek ma: 1. hét nyitott fókusz, 2. hét jelen pillanattal, 3. héttől a teljes meditáció",
+              "en": "I know how far I go today: week 1 open focus, week 2 with the present moment, from week 3 the full meditation",
+              "ro": "Știu până unde merg azi: săptămâna 1 focusul deschis, săptămâna 2 cu momentul prezent, din săptămâna 3 meditația completă"
             }
           },
           {
             "key": "c8",
             "nevek": {
-              "hu": "A gyakorlás után naplóbejegyzést írok a belső gyümölcsökről",
-              "en": "After practice I will write a diary entry on the inner fruits",
-              "ro": "După practică voi scrie o însemnare în jurnal despre roadele lăuntrice"
+              "hu": "A gyakorlás után kitöltöm a hiedelemnaplót",
+              "en": "After practice I will fill in the belief diary",
+              "ro": "După practică voi completa jurnalul credințelor"
             }
           }
         ]
@@ -172,41 +186,129 @@
       "timer": {
         "durationSeconds": 900,
         "instructions": {
-          "hu": "Ülj egyenes gerinccel, csukd be a szemed, végy néhány lassú, mély lélegzetet. A figyelmedet ne tárgyakra irányítsd, hanem a térre: előbb a tested egyes részei által elfoglalt térre, majd a tested körüli térre, végül a helyiség és a tér egészének tágasságára. Ha a figyelem elkalandozik, ítélkezés nélkül tereld vissza. Ez figyelemgyakorlat, nem orvosi kezelés — a gondozásod mellett használd, soha nem helyette.",
-          "en": "Sit with an upright spine, close your eyes, take a few slow, deep breaths. Direct your attention not at objects but at space: first the space occupied by parts of your body, then the space around your body, finally the spaciousness of the room and of space as a whole. When attention wanders, guide it back without judgement. This is an attention exercise, not medical treatment — use it alongside your care, never instead of it.",
-          "ro": "Stai cu coloana dreaptă, închide ochii, ia câteva respirații lente și adânci. Îndreaptă-ți atenția nu spre obiecte, ci spre spațiu: mai întâi spațiul ocupat de părțile corpului tău, apoi spațiul din jurul corpului, în cele din urmă spațiozitatea camerei și a spațiului ca întreg. Când atenția rătăcește, adu-o înapoi fără judecată. Acesta este un exercițiu de atenție, nu tratament medical — folosește-l alături de îngrijirea ta, niciodată în locul ei."
+          "hu": "Az első hét napi ülése. Ülj egyenes gerinccel, csukd be a szemed, és végy öt lassú lélegzetet. Minden jelzésnél egy új teret érzékelsz. Ne képzeld el és ne gondolkodj rajta, csak figyeld, milyen tágas, mennyi hely van ott. Ha a figyelmed elkalandozik, térj vissza ahhoz a térhez, amelynél a jelzés jár. A végén pihenj egy percig az egész tér csendjében.",
+          "en": "The daily session of the first week. Sit with a straight spine, close your eyes and take five slow breaths. With every signal you sense a new space. Do not picture it and do not think about it, just notice how wide it is, how much room there is. If your attention wanders, return to the space the signal has reached. At the end rest for a minute in the silence of all space.",
+          "ro": "Ședința zilnică din prima săptămână. Stai cu coloana dreaptă, închide ochii și respiră rar de cinci ori. La fiecare semnal simți un spațiu nou. Nu ți-l închipui și nu te gândești la el, doar observi cât e de larg, cât loc este acolo. Dacă îți fuge atenția, întoarce-te la spațiul la care a ajuns semnalul. La final odihnește-te un minut în liniștea întregului spațiu."
         },
         "intervals": [
           {
-            "atSecond": 120,
+            "atSecond": 50,
             "label": {
-              "hu": "Érzékeld a tested részei által elfoglalt teret",
-              "en": "Sense the space occupied by parts of your body",
-              "ro": "Simte spațiul ocupat de părțile corpului tău"
+              "hu": "A szemek közti tér",
+              "en": "The space between your eyes",
+              "ro": "Spațiul dintre ochi"
             }
           },
           {
-            "atSecond": 360,
+            "atSecond": 105,
             "label": {
-              "hu": "Tágítsd a figyelmet a tested körüli térre",
-              "en": "Widen attention to the space around your body",
-              "ro": "Lărgește atenția spre spațiul din jurul corpului tău"
+              "hu": "A halántékok közti tér",
+              "en": "The space between your temples",
+              "ro": "Spațiul dintre tâmple"
+            }
+          },
+          {
+            "atSecond": 160,
+            "label": {
+              "hu": "Az orr ürege",
+              "en": "The hollow of the nose",
+              "ro": "Golul nasului"
+            }
+          },
+          {
+            "atSecond": 215,
+            "label": {
+              "hu": "A nyelv és a torok közti tér",
+              "en": "The space between tongue and throat",
+              "ro": "Spațiul dintre limbă și gât"
+            }
+          },
+          {
+            "atSecond": 270,
+            "label": {
+              "hu": "A fülek körüli tér",
+              "en": "The space around the ears",
+              "ro": "Spațiul din jurul urechilor"
+            }
+          },
+          {
+            "atSecond": 325,
+            "label": {
+              "hu": "Az áll alatt, a nyak körül",
+              "en": "Below the chin, around the neck",
+              "ro": "Sub bărbie, în jurul gâtului"
+            }
+          },
+          {
+            "atSecond": 380,
+            "label": {
+              "hu": "A mellkas körül",
+              "en": "Around the chest",
+              "ro": "În jurul pieptului"
+            }
+          },
+          {
+            "atSecond": 435,
+            "label": {
+              "hu": "A vállak körül",
+              "en": "Around the shoulders",
+              "ro": "În jurul umerilor"
+            }
+          },
+          {
+            "atSecond": 490,
+            "label": {
+              "hu": "A hátad mögött",
+              "en": "Behind your back",
+              "ro": "În spatele tău"
+            }
+          },
+          {
+            "atSecond": 545,
+            "label": {
+              "hu": "A combok és a térdek között",
+              "en": "Between the thighs and the knees",
+              "ro": "Între coapse și genunchi"
             }
           },
           {
             "atSecond": 600,
             "label": {
-              "hu": "Nyugodj meg a tér egészének tágasságában",
-              "en": "Rest in the spaciousness of space itself",
-              "ro": "Odihnește-te în spațiozitatea spațiului însuși"
+              "hu": "A lábfejek között és azon túl",
+              "en": "Between and beyond the feet",
+              "ro": "Între tălpi și dincolo de ele"
             }
           },
           {
-            "atSecond": 840,
+            "atSecond": 655,
+            "label": {
+              "hu": "Az egész test körül",
+              "en": "Around the whole body",
+              "ro": "În jurul întregului corp"
+            }
+          },
+          {
+            "atSecond": 710,
+            "label": {
+              "hu": "A tested és a szoba falai között",
+              "en": "Between your body and the walls",
+              "ro": "Între corp și pereții camerei"
+            }
+          },
+          {
+            "atSecond": 765,
+            "label": {
+              "hu": "Az egész tér",
+              "en": "All of space",
+              "ro": "Tot spațiul"
+            }
+          },
+          {
+            "atSecond": 850,
             "label": {
               "hu": "Lassan térj vissza, nyisd ki a szemed",
-              "en": "Return slowly and open your eyes",
-              "ro": "Revino încet și deschide ochii"
+              "en": "Return slowly, open your eyes",
+              "ro": "Întoarce-te încet, deschide ochii"
             }
           }
         ]
@@ -216,56 +318,72 @@
       "id": "dp-timer-hiedelem",
       "kind": "timer",
       "nevek": {
-        "hu": "Hiedelemváltó meditáció — teljes folyamat",
-        "en": "Belief-Change Meditation — Full Process",
-        "ro": "Meditația de schimbare a credinței — Procesul complet"
+        "hu": "Hiedelemváltó meditáció — 45 perc",
+        "en": "Belief-Changing Meditation — 45 min",
+        "ro": "Meditația pentru schimbarea credinței — 45 min"
       },
       "timer": {
-        "durationSeconds": 2400,
+        "durationSeconds": 2700,
         "instructions": {
-          "hu": "Készítsd elő a kettéosztott lapot a régi és az új hiedelemmel. A folyamat: nyitott fókusz — jelen pillanat — döntés a régi hiedelemről — az új hiedelem átélése tiszta szándékkal és emelkedett érzelemmel — hála — visszatérés. Ne kimenetelt várj: a mércéd a belső gyümölcs, amit utána a naplódba jegyzel. Ez a gyakorlat nem orvosi kezelés; gyógyszert, kezelést soha ne hagyj el és ne módosíts, kizárólag orvosoddal egyeztetve — a meditáció a gondozásod mellett fut, nem helyette.",
-          "en": "Prepare your divided sheet with the old and the new belief. The process: open focus — present moment — decision about the old belief — living the new belief with clear intention and elevated emotion — gratitude — return. Expect no outcome: your measure is the inner fruit, which you record in your diary afterwards. This practice is not medical treatment; never stop or alter medication or treatment except in consultation with your doctor — the meditation runs alongside your care, not instead of it.",
-          "ro": "Pregătește foaia împărțită cu vechea și noua credință. Procesul: focus deschis — momentul prezent — decizia despre vechea credință — trăirea noii credințe cu intenție clară și emoție elevată — recunoștință — revenire. Nu aștepta niciun rezultat: măsura ta e rodul lăuntric, pe care îl notezi în jurnal după aceea. Această practică nu este tratament medical; nu opri și nu modifica niciodată medicamentele sau tratamentul decât în consultare cu medicul tău — meditația merge alături de îngrijirea ta, nu în locul ei."
+          "hu": "A teljes folyamat egy hiedelemre, a harmadik héttől. Előtte olvasd át a kettéosztott lapot: a régi mondatot, az újat, a hozzá tartozó érzést és azt, miért fontos. A jelzések vezetnek végig: nyitott fókusz, jelen pillanat, döntés, az új hiedelem átélése, átadás és áldás, hála. Ha két hiedelemmel dolgozol, a harmadik szakaszt a régi hiedelemtől az átadásig végezd el még egyszer; az úgy nagyjából egy óra. A végén írj néhány sort a naplóba.",
+          "en": "The full process for one belief, from the third week. Before it, read through the divided sheet: the old sentence, the new one, the feeling that belongs to it and why it matters. The signals lead you through: open focus, present moment, decision, living the new belief, handing over and blessing, gratitude. If you work with two beliefs, go through the third stage once more, from the old belief to the handing over; that makes about an hour. At the end write a few lines in your diary.",
+          "ro": "Procesul complet pentru o singură credință, din săptămâna a treia. Înainte recitește foaia împărțită: propoziția veche, cea nouă, sentimentul care ține de ea și de ce contează. Semnalele te conduc: focus deschis, momentul prezent, hotărârea, trăirea noii credințe, încredințarea și binecuvântarea, recunoștința. Dacă lucrezi cu două credințe, parcurge încă o dată etapa a treia, de la vechea credință până la încredințare; așa durează cam o oră. La final scrie câteva rânduri în jurnal."
         },
         "intervals": [
           {
-            "atSecond": 120,
+            "atSecond": 60,
             "label": {
-              "hu": "Nyitott fókusz: figyelem a térre",
-              "en": "Open focus: attention on space",
-              "ro": "Focus deschis: atenția pe spațiu"
+              "hu": "Nyitott fókusz: a test terei, aztán a szoba",
+              "en": "Open focus: the spaces of the body, then the room",
+              "ro": "Focus deschis: spațiile corpului, apoi camera"
             }
           },
           {
             "atSecond": 720,
             "label": {
-              "hu": "Jelen pillanat: engedd el a szerepeket, a múltat és a jövőt",
-              "en": "Present moment: release roles, past and future",
-              "ro": "Momentul prezent: eliberează rolurile, trecutul și viitorul"
+              "hu": "Jelen pillanat: engedd el a neved, a szerepeid, az időt",
+              "en": "Present moment: let go of your name, your roles, time",
+              "ro": "Momentul prezent: dă drumul numelui, rolurilor, timpului"
             }
           },
           {
-            "atSecond": 1320,
+            "atSecond": 1500,
             "label": {
-              "hu": "Régi hiedelem: akarod-e még hinni? Hozz határozott döntést",
-              "en": "Old belief: do you still want it? Make a firm decision",
-              "ro": "Vechea credință: o mai vrei? Ia o decizie fermă"
+              "hu": "Régi hiedelem: akarom még hinni? Dönts",
+              "en": "The old belief: do I still want it? Decide",
+              "ro": "Vechea credință: o mai vreau? Hotărăște"
             }
           },
           {
-            "atSecond": 1740,
+            "atSecond": 1800,
             "label": {
-              "hu": "Új hiedelem: éld át emelkedett érzelemmel, tiszta szándékkal",
-              "en": "New belief: live it with elevated emotion and clear intention",
-              "ro": "Noua credință: trăiește-o cu emoție elevată și intenție clară"
+              "hu": "Új hiedelem: éld át, milyen így élni",
+              "en": "The new belief: feel what it is like to live this way",
+              "ro": "Noua credință: simte cum e să trăiești așa"
             }
           },
           {
-            "atSecond": 2160,
+            "atSecond": 2340,
             "label": {
-              "hu": "Hála és visszatérés — utána naplóbejegyzés",
-              "en": "Gratitude and return — then write your diary entry",
-              "ro": "Recunoștință și revenire — apoi scrie însemnarea în jurnal"
+              "hu": "Átadás, majd áldás, bal kéz a szíven",
+              "en": "Handing over, then blessing, left hand on the heart",
+              "ro": "Încredințare, apoi binecuvântare, mâna stângă pe inimă"
+            }
+          },
+          {
+            "atSecond": 2520,
+            "label": {
+              "hu": "Hála, mielőtt látszana belőle valami",
+              "en": "Gratitude, before any of it shows",
+              "ro": "Recunoștință, înainte să se vadă ceva"
+            }
+          },
+          {
+            "atSecond": 2640,
+            "label": {
+              "hu": "Jegyezd meg az érzést, térj vissza, írj",
+              "en": "Memorize the feeling, return, write",
+              "ro": "Ține minte sentimentul, întoarce-te, scrie"
             }
           }
         ]
@@ -282,9 +400,9 @@
       "timer": {
         "durationSeconds": 600,
         "instructions": {
-          "hu": "Rövid gyakorlat a nap végére vagy elejére. Csukott szemmel válassz egy közelgő helyzetet, amelyben az új hiedelmed szerint akarsz jelen lenni. Játszd le képzeletben, összeszedett figyelemmel: hogyan lépsz be, hogyan döntesz, hogyan érzel. A cél nem a külső eredmény irányítása, hanem a belső hozzáállás begyakorlása. Nem orvosi gyakorlat — a kezelésed mellett, soha nem helyette.",
-          "en": "A short practice for the end or start of the day. With closed eyes, choose an upcoming situation in which you want to be present according to your new belief. Play it through in imagination with gathered attention: how you enter, how you decide, how you feel. The aim is not to control the external result but to rehearse the inner stance. Not a medical exercise — alongside your treatment, never instead of it.",
-          "ro": "O practică scurtă pentru sfârșitul sau începutul zilei. Cu ochii închiși, alege o situație care urmează în care vrei să fii prezent conform noii tale credințe. Parcurge-o în imaginație cu atenție adunată: cum intri, cum decizi, cum te simți. Scopul nu e să controlezi rezultatul exterior, ci să repeți atitudinea interioară. Nu e un exercițiu medical — alături de tratamentul tău, niciodată în locul lui."
+          "hu": "Tíz perc a nap elejére vagy végére. Válassz egy közelgő helyzetet, amelyben az új hiedelmed szerint akarsz jelen lenni. Két perc elcsendesedés után hívd elő az új mondatot és az érzését. Aztán játszd le a helyzetet háromszor, belülről nézve: hogyan lépsz be, mi az első mondatod, hogyan döntesz, mit érzel. Ha a régi változat tolakszik be, állítsd meg, és kezdd elölről. A többi ember viselkedését ne írd meg, csak a sajátodat.",
+          "en": "Ten minutes for the beginning or the end of the day. Choose an upcoming situation in which you want to be present according to your new belief. After two minutes of settling, call up the new sentence and its feeling. Then play the situation through three times, seen from inside: how you enter, what your first sentence is, how you decide, what you feel. If the old version pushes in, stop it and start again. Do not script the behaviour of the others, only your own.",
+          "ro": "Zece minute pentru începutul sau sfârșitul zilei. Alege o situație care urmează, în care vrei să fii prezent după noua ta credință. După două minute de liniștire cheamă propoziția nouă și sentimentul ei. Apoi joacă situația de trei ori, văzută dinăuntru: cum intri, care e prima ta propoziție, cum hotărăști, ce simți. Dacă se bagă vechea variantă, oprește-o și ia-o de la capăt. Nu scrie purtarea celorlalți, doar pe a ta."
         },
         "intervals": [
           {
@@ -409,9 +527,9 @@
       "id": "dp-naplo",
       "kind": "journalTemplate",
       "nevek": {
-        "hu": "Napló a belső gyümölcsökről",
-        "en": "Diary of Inner Fruits",
-        "ro": "Jurnalul roadelor lăuntrice"
+        "hu": "Hiedelemnapló",
+        "en": "Belief Diary",
+        "ro": "Jurnalul credințelor"
       },
       "journalTemplate": {
         "aspektusKeys": [
@@ -420,9 +538,9 @@
           "dp-asp-onmegfigyeles"
         ],
         "prompts": {
-          "hu": "Melyik hiedelmen dolgoztam ma, és milyen mély volt a döntésem? Mennyire sikerült a jelenben maradnom — hányszor kalandozott el a figyelmem, és milyen könnyen tért vissza? Milyen érzelmi állapotban keltem fel a meditációból, és különbözött-e attól, ahogyan leültem? Milyen belső gyümölcsöt figyeltem meg ma: hangulat, szokások, szemlélet, kitartás? (A gyakorlat a kezelésem mellett fut; gyógyszert, kezelést csak orvosommal módosítok.)",
-          "en": "Which belief did I work on today, and how deep was my decision? How well did I stay in the present — how often did attention wander, and how easily did it return? In what emotional state did I rise from the meditation, and did it differ from how I sat down? What inner fruit did I observe today: mood, habits, outlook, perseverance? (The practice runs alongside my treatment; I change medication or treatment only with my doctor.)",
-          "ro": "La ce credință am lucrat azi și cât de adâncă a fost decizia mea? Cât de bine am rămas în prezent — de câte ori a rătăcit atenția și cât de ușor s-a întors? În ce stare emoțională m-am ridicat din meditație și a fost diferită de cum m-am așezat? Ce roadă lăuntrică am observat azi: dispoziție, obiceiuri, perspectivă, perseverență? (Practica merge alături de tratamentul meu; schimb medicația sau tratamentul doar cu medicul meu.)"
+          "hu": "MA — Melyik hiedelmen dolgoztam, és melyik szakaszig jutottam? ___\n\nFIGYELEM — Nagyjából hányszor kalandoztam el, és milyen könnyen tértem vissza? ___\n\nDÖNTÉS — Megérezte-e a testem (borzongás, melegség, sóhaj, könny)? ___\n\nÉRZELEM — Hogyan ültem le, és hogyan álltam fel? ___\n\nNAPKÖZBEN — Mikor szólalt meg a régi mondat, és mit tettem? Volt-e helyzet, ahol az új szerint cselekedtem? ___",
+          "en": "TODAY — Which belief did I work on, and which stage did I reach? ___\n\nATTENTION — Roughly how many times did I wander off, and how easily did I return? ___\n\nDECISION — Did my body feel it (shivers, warmth, a sigh, tears)? ___\n\nEMOTION — How did I sit down, and how did I get up? ___\n\nDURING THE DAY — When did the old sentence speak up, and what did I do? Was there a situation in which I acted on the new one? ___",
+          "ro": "AZI — La ce credință am lucrat și până la ce etapă am ajuns? ___\n\nATENȚIE — Cam de câte ori mi-a fugit gândul și cât de ușor m-am întors? ___\n\nHOTĂRÂRE — A simțit-o corpul (fior, căldură, oftat, lacrimi)? ___\n\nEMOȚIE — Cum m-am așezat și cum m-am ridicat? ___\n\nÎN TIMPUL ZILEI — Când s-a auzit vechea propoziție și ce am făcut? A fost vreo situație în care am acționat după cea nouă? ___"
         }
       }
     },
@@ -430,128 +548,157 @@
       "id": "dp-kviz",
       "kind": "quiz",
       "nevek": {
-        "hu": "Önellenőrzés — józan keretek",
-        "en": "Self-Check — Sober Frames",
-        "ro": "Auto-verificare — cadre sobre"
+        "hu": "Önellenőrzés — a módszer",
+        "en": "Self-Check — The Method",
+        "ro": "Autoverificare — metoda"
       },
       "quiz": {
-        "passThreshold": 2,
+        "passThreshold": 4,
         "questions": [
           {
             "id": "q1",
             "prompt": {
-              "hu": "Mit ígér ez a modul a gyakorlónak?",
-              "en": "What does this module promise the practitioner?",
-              "ro": "Ce îi promite acest modul practicianului?"
+              "hu": "Az aszpirinre hasonlító cukorka is enyhíti a fejfájást, mert a tested sokszor átélte ugyanezt. Melyik összetevő ez?",
+              "en": "A sweet that looks like an aspirin eases the headache too, because your body has lived through this many times. Which component is this?",
+              "ro": "O bomboană care arată ca o aspirină alină și ea durerea de cap, fiindcă trupul tău a trăit asta de multe ori. Care componentă este?"
             },
             "options": {
               "hu": [
-                "Garantált gyógyulást, ha elég erősen hiszek",
-                "Fegyelmezett belső munkát, amelynek eredményét a belső gyümölcsök — hangulat, szokások, szemlélet — mutatják",
-                "Hogy a betegségek a hiedelmeim hibájából alakulnak ki",
-                "Hogy három hét után minden külső körülmény megváltozik"
+                "Jelentés",
+                "Várakozás",
+                "Kondicionálás",
+                "Áldás"
               ],
               "en": [
-                "Guaranteed healing if I believe hard enough",
-                "A disciplined inner work whose results show in inner fruits — mood, habits, outlook",
-                "That illnesses arise through the fault of my beliefs",
-                "That after three weeks every external circumstance will change"
+                "Meaning",
+                "Expectation",
+                "Conditioning",
+                "Blessing"
               ],
               "ro": [
-                "Vindecare garantată dacă cred destul de tare",
-                "O muncă interioară disciplinată ale cărei rezultate se arată în roade lăuntrice — dispoziție, obiceiuri, perspectivă",
-                "Că bolile apar din vina credințelor mele",
-                "Că după trei săptămâni fiecare împrejurare exterioară se va schimba"
-              ]
-            },
-            "correctIndex": 1
-          },
-          {
-            "id": "q2",
-            "prompt": {
-              "hu": "Mi a helyes viszony a gyakorlat és az orvosi kezelés között?",
-              "en": "What is the right relationship between the practice and medical treatment?",
-              "ro": "Care este relația corectă între practică și tratamentul medical?"
-            },
-            "options": {
-              "hu": [
-                "Ha jól haladok a meditációval, fokozatosan elhagyhatom a gyógyszereimet",
-                "A meditáció kiváltja az orvosi vizsgálatokat",
-                "A gyakorlat a kezelés mellett fut; gyógyszert vagy kezelést kizárólag orvosommal egyeztetve módosítok",
-                "Elég az orvost utólag tájékoztatni, ha már csökkentettem az adagot"
-              ],
-              "en": [
-                "If the meditation goes well, I can gradually drop my medication",
-                "Meditation replaces medical examinations",
-                "The practice runs alongside treatment; I change medication or treatment only in consultation with my doctor",
-                "It is enough to inform the doctor afterwards, once I have already reduced the dose"
-              ],
-              "ro": [
-                "Dacă meditația merge bine, pot renunța treptat la medicație",
-                "Meditația înlocuiește examenele medicale",
-                "Practica merge alături de tratament; schimb medicația sau tratamentul doar consultându-mă cu medicul meu",
-                "E suficient să-l informez pe medic după aceea, odată ce am redus deja doza"
+                "Sensul",
+                "Așteptarea",
+                "Condiționarea",
+                "Binecuvântarea"
               ]
             },
             "correctIndex": 2
           },
           {
-            "id": "q3",
+            "id": "q2",
             "prompt": {
-              "hu": "Hogyan tekintsünk a könyvben szereplő gyógyulástörténetekre?",
-              "en": "How should we regard the healing stories in the book?",
-              "ro": "Cum ar trebui să privim poveștile de vindecare din carte?"
+              "hu": "Mit mutatott a szállodai szobalányok vizsgálata a könyv szerint?",
+              "en": "What did the study of the hotel maids show, according to the book?",
+              "ro": "Ce a arătat, după carte, studiul cu cameristele de hotel?"
             },
             "options": {
               "hu": [
-                "Tudományosan igazolt bizonyítékok, amelyek garantálják a módszer hatását",
-                "A hagyomány saját állításai: inspirálhatnak, de nem bizonyítékok — a saját mércém a belső gyümölcs",
-                "Jogi értelemben kötelező érvényű ígéretek",
-                "Jelentéktelenek, ezért az egész módszer értéktelen"
+                "Hogy a takarítás nem számít mozgásnak",
+                "Hogy ugyanannak a munkának más lett a hatása, amikor új jelentést kapott",
+                "Hogy csak az fogy, aki többet dolgozik",
+                "Hogy a meditáció helyettesíti az edzést"
               ],
               "en": [
-                "Scientifically proven evidence guaranteeing the method works",
-                "The tradition’s own claims: they may inspire, but they are not proof — my own measure is the inner fruit",
-                "Legally binding promises",
-                "Meaningless, so the whole method is worthless"
+                "That cleaning does not count as exercise",
+                "That the same work had a different effect once it was given a new meaning",
+                "That only those who work more lose weight",
+                "That meditation replaces training"
               ],
               "ro": [
-                "Probe dovedite științific care garantează că metoda funcționează",
-                "Afirmațiile proprii ale tradiției: pot inspira, dar nu sunt dovezi — măsura mea proprie este roada lăuntrică",
-                "Promisiuni cu putere juridică",
-                "Fără sens, deci întreaga metodă e fără valoare"
+                "Că munca de curățenie nu contează ca mișcare",
+                "Că aceeași muncă a avut alt efect după ce a primit un sens nou",
+                "Că slăbește doar cine muncește mai mult",
+                "Că meditația înlocuiește antrenamentul"
               ]
             },
             "correctIndex": 1
           },
           {
-            "id": "q4",
+            "id": "q3",
             "prompt": {
-              "hu": "Mi a hiedelemváltó meditáció két fő összetevője Dispenza modelljében?",
-              "en": "What are the two main ingredients of the belief-change meditation in Dispenza’s model?",
-              "ro": "Care sunt cele două ingrediente principale ale meditației de schimbare a credințelor în modelul lui Dispenza?"
+              "hu": "Mire figyelsz a nyitott fókusz alatt?",
+              "en": "What do you attend to during open focus?",
+              "ro": "La ce ești atent în timpul focusului deschis?"
             },
             "options": {
               "hu": [
-                "Tiszta szándék és emelkedett érzelem párosítása",
+                "A légzés számolására",
+                "Az új hiedelem szavaira",
+                "Egy gyertyaláng képére",
+                "A térre: a test tereire, a szobára, az egész térre"
+              ],
+              "en": [
+                "To counting the breath",
+                "To the words of the new belief",
+                "To the image of a candle flame",
+                "To space: the spaces of the body, the room, all of space"
+              ],
+              "ro": [
+                "La numărarea respirațiilor",
+                "La cuvintele noii credințe",
+                "La imaginea unei flăcări de lumânare",
+                "La spațiu: spațiile corpului, camera, tot spațiul"
+              ]
+            },
+            "correctIndex": 3
+          },
+          {
+            "id": "q4",
+            "prompt": {
+              "hu": "Mi a hiedelemváltó szakasz két fő összetevője Dispenza modelljében?",
+              "en": "What are the two main components of the belief-changing stage in Dispenza's model?",
+              "ro": "Care sunt cele două componente principale ale etapei de schimbare a credinței în modelul lui Dispenza?"
+            },
+            "options": {
+              "hu": [
+                "Tiszta szándék és emelkedett érzelem együtt",
                 "Hangos ismételgetés és akaraterő",
                 "Külső megerősítés és mások meggyőzése",
                 "Böjt és virrasztás"
               ],
               "en": [
-                "The pairing of clear intention and elevated emotion",
+                "Clear intention and elevated emotion together",
                 "Loud repetition and willpower",
-                "External validation and convincing others",
-                "Fasting and vigils"
+                "Outside confirmation and convincing others",
+                "Fasting and keeping vigil"
               ],
               "ro": [
-                "Îmbinarea intenției clare cu emoția elevată",
-                "Repetarea cu voce tare și forța de voință",
-                "Validarea externă și convingerea altora",
-                "Postul și privegherile"
+                "Intenția clară și emoția înălțată, împreună",
+                "Repetarea cu voce tare și voința",
+                "Confirmarea din afară și convingerea altora",
+                "Postul și privegherea"
               ]
             },
             "correctIndex": 0
+          },
+          {
+            "id": "q5",
+            "prompt": {
+              "hu": "Meditáció közben eszedbe jut egy holnapi teendő. Mit teszel?",
+              "en": "During the meditation something you have to do tomorrow comes to mind. What do you do?",
+              "ro": "În timpul meditației îți vine în minte o treabă de mâine. Ce faci?"
+            },
+            "options": {
+              "hu": [
+                "Gyorsan végiggondolom, hogy ne zavarjon",
+                "Észreveszem, és visszatérek a jelenbe, ahányszor csak kell",
+                "Abbahagyom, mert a mai ülés elromlott",
+                "Hangosan elismétlem az új hiedelmet"
+              ],
+              "en": [
+                "I quickly think it through so that it does not bother me",
+                "I notice it and return to the present, as many times as needed",
+                "I stop, because today's session is ruined",
+                "I repeat the new belief out loud"
+              ],
+              "ro": [
+                "O gândesc repede până la capăt, ca să nu mă deranjeze",
+                "Observ și mă întorc în prezent, de câte ori e nevoie",
+                "Mă opresc, fiindcă ședința de azi s-a stricat",
+                "Repet cu voce tare noua credință"
+              ]
+            },
+            "correctIndex": 1
           }
         ]
       }

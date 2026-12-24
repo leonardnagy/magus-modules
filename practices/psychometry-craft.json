@@ -20,41 +20,51 @@
         "ro": "Inventar senzorial — obiectul cu ochii închiși"
       },
       "cel": {
-        "hu": "A hétköznapi érzékelés kiélesítése tárgyakon: súly, hő, felület, szag tudatos leltára — a becsületes alap, amelyre minden későbbi olvasás épül.",
-        "en": "Sharpening ordinary perception on objects: a conscious inventory of weight, temperature, surface and smell — the honest base every later reading builds on.",
-        "ro": "Ascuțirea percepției obișnuite pe obiecte: un inventar conștient al greutății, temperaturii, suprafeței și mirosului — temelia cinstită pe care se clădește orice citire de mai târziu."
+        "hu": "Tíz perc alatt csukott szemmel végigmérni három különböző anyagú tárgyat: súly, hő, felület, szag. Erre a pontos figyelemre épül minden későbbi tárgyolvasás.",
+        "en": "In ten minutes, with your eyes closed, to take the measure of three objects of different material: weight, warmth, surface, smell. All later object reading is built on this exact attention.",
+        "ro": "În zece minute, cu ochii închiși, să iei măsura a trei obiecte din materiale diferite: greutate, căldură, suprafață, miros. Pe atenția aceasta precisă se clădește orice citire de obiecte de mai târziu."
       },
       "modszer": [
         {
-          "hu": "Gyűjts össze három-négy különböző anyagú tárgyat — fém, fa, kő, textil —, és ülj le velük nyugodt helyen.",
-          "en": "Gather three or four objects of different materials — metal, wood, stone, fabric — and sit down with them in a quiet place.",
-          "ro": "Adună trei-patru obiecte din materiale diferite — metal, lemn, piatră, țesătură — și așază-te cu ele într-un loc liniștit."
+          "hu": "Tegyél az asztalra egy fém-, egy fa- és egy textiltárgyat, például egy kanalat, egy fakockát és egy sálat. Mellé lap és toll. Egy tárgyra három perc jut.",
+          "en": "Put a metal, a wooden and a textile object on the table, for example a spoon, a wooden block and a scarf. Add paper and pen. You have three minutes for each object.",
+          "ro": "Pune pe masă un obiect de metal, unul de lemn și unul textil, de pildă o lingură, un cub de lemn și un fular. Alături hârtie și pix. Fiecărui obiect îi revin trei minute."
         },
         {
-          "hu": "Csukott szemmel vedd kézbe az elsőt, és járd végig lassan: súly, hőmérséklet, felület, élek, kopások.",
-          "en": "With closed eyes take the first in hand and walk through it slowly: weight, temperature, surface, edges, wear.",
-          "ro": "Cu ochii închiși ia-l pe primul în mână și străbate-l încet: greutate, temperatură, suprafață, muchii, urme de uzură."
+          "hu": "Csukd be a szemed, és vedd kézbe az elsőt. Súly: tedd át egyik tenyeredből a másikba. Melyik vége nehezebb?",
+          "en": "Close your eyes and take the first in your hand. Weight: pass it from one palm to the other. Which end is heavier?",
+          "ro": "Închide ochii și ia primul în mână. Greutate: treci-l dintr-o palmă în cealaltă. Care capăt e mai greu?"
         },
         {
-          "hu": "Emeld az orrodhoz, és jegyezd a szagát is — a legtöbb tárgynak van, csak sosem figyeltél rá.",
-          "en": "Raise it to your nose and note its smell too — most objects have one, you have just never attended to it.",
-          "ro": "Ridică-l la nas și notează-i și mirosul — cele mai multe obiecte au unul, doar că n-ai fost niciodată atent la el."
+          "hu": "Hő: hidegnek vagy langyosnak érzed? Figyeld meg, milyen gyorsan veszi át a kezed melegét.",
+          "en": "Warmth: does it feel cold or lukewarm? Notice how quickly it takes on the warmth of your hand.",
+          "ro": "Căldură: îl simți rece sau călduț? Observă cât de repede preia căldura mâinii tale."
         },
         {
-          "hu": "Tedd le, nyisd ki a szemed, és írj minden csatornáról egy-két szót a naplóba.",
-          "en": "Put it down, open your eyes, and write one or two words per channel into the diary.",
-          "ro": "Pune-l jos, deschide ochii și scrie în jurnal unul-două cuvinte despre fiecare canal."
+          "hu": "Felület: menj végig rajta egyetlen ujjheggyel, lassan, és keress két helyet, amelyik eltér a többitől: karcot, horpadást, varrást.",
+          "en": "Surface: go over it slowly with a single fingertip and look for two places that differ from the rest: a scratch, a dent, a seam.",
+          "ro": "Suprafață: parcurge-l încet cu un singur vârf de deget și caută două locuri care se deosebesc de rest: o zgârietură, o adâncitură, o cusătură."
         },
         {
-          "hu": "Ismételd a többi tárggyal, majd zárásként hasonlítsd össze: melyik csatornád a legélesebb, melyik a leghomályosabb?",
-          "en": "Repeat with the other objects, then close by comparing: which of your channels is sharpest, which the dimmest?",
-          "ro": "Repetă cu celelalte obiecte, apoi încheie comparând: care dintre canalele tale e cel mai ascuțit, care cel mai tulbure?"
+          "hu": "Szag: tartsd az orrodhoz, és várj két lélegzetet.",
+          "en": "Smell: hold it to your nose and wait two breaths.",
+          "ro": "Miros: ține-l la nas și așteaptă două respirații."
+        },
+        {
+          "hu": "Nyisd ki a szemed, és írj mind a négyhez egy-két szót. Csak tulajdonság legyen, például „hűvös, lassan melegszik”. Utána jöhet a következő tárgy.",
+          "en": "Open your eyes and write a word or two for each of the four. Qualities only, for example “cool, warms slowly”. Then take the next object.",
+          "ro": "Deschide ochii și scrie pentru fiecare dintre cele patru un cuvânt-două. Numai însușiri, de pildă „răcoros, se încălzește încet”. Apoi ia obiectul următor."
+        },
+        {
+          "hu": "A végén karikázd be a legpontosabb szavadat, és írd fel, melyik érzéked volt a legszűkszavúbb.",
+          "en": "At the end circle your most exact word and note which of your senses had the least to say.",
+          "ro": "La sfârșit încercuiește cuvântul cel mai exact și notează care simț a avut cel mai puțin de spus."
         }
       ],
       "keret": {
-        "hu": "Itt még semmi rendkívüli nem történik — és pontosan ez a lényeg. A tárgy valós jeleinek pontos érzékelése önértékű megfigyelői készség, és nélküle a későbbi benyomás-munka levegőben lógna.",
-        "en": "Nothing extraordinary happens here yet — and that is exactly the point. Precise perception of an object's real signals is an observer's skill of inherent worth, and without it the later impression work would hang in the air.",
-        "ro": "Aici nu se întâmplă încă nimic extraordinar — și tocmai asta e ideea. Percepția precisă a semnalelor reale ale unui obiect e o pricepere de observator cu valoare în sine, iar fără ea lucrul de mai târziu cu impresiile ar atârna în aer."
+        "hu": "Jól ment, ha minden tárgyon találtál legalább egy olyan részletet, amelyről nyitott szemmel nem tudtál. Ha hamar végzel, lassíts a felére: egyetlen él mentén tíz másodperc alatt menj végig. Ha a tárgy története jut eszedbe, térj vissza a hőmérséklethez, az mindig a jelenben van. Végezd öt napon át, minden nap más tárgyakkal, és kezdd mindig a legszűkszavúbb érzékeddel. Innen a „Nyers benyomások — megnevezés nélkül” következik.",
+        "en": "It went well if on every object you found at least one detail you did not know of with your eyes open. If you finish early, slow down by half: take ten seconds to go along a single edge. If the object’s story comes to mind, return to the temperature, which is always in the present. Do it for five days, with different objects each day, and always begin with the sense that had the least to say. Next comes “Raw impressions — without naming”.",
+        "ro": "A mers bine dacă la fiecare obiect ai găsit cel puțin un amănunt despre care nu știai cu ochii deschiși. Dacă termini repede, încetinește la jumătate: parcurge o singură muchie în zece secunde. Dacă îți vine în minte povestea obiectului, întoarce-te la temperatură, ea e mereu în prezent. Fă exercițiul cinci zile, în fiecare zi cu alte obiecte, și începe mereu cu simțul care a avut cel mai puțin de spus. Urmează „Impresii brute — fără numire”."
       },
       "sorszam": 1
     },
@@ -70,41 +80,41 @@
         "ro": "Impresii brute — fără numire"
       },
       "cel": {
-        "hu": "A benyomás-csatornák megnyitása egy saját tárgyon: kép, hang, hő, íz, szag, érzelem és testérzet fogadása úgy, hogy egyiket sem címkézed tárggyá vagy történetté.",
-        "en": "Opening the impression channels on an object of your own: receiving image, sound, temperature, taste, smell, emotion and body sense without labelling any of them into an object or a story.",
-        "ro": "Deschiderea canalelor de impresie pe un obiect al tău: să primești imagine, sunet, temperatură, gust, miros, emoție și senzație trupească fără să etichetezi vreuna dintre ele ca obiect sau ca poveste."
+        "hu": "Tíz percig egy saját tárgyadat tartani a kezedben, és egy-két szóval leírni, ami érkezik, úgy, hogy semmit nem nevezel meg.",
+        "en": "For ten minutes, to hold an object of your own and write down in a word or two what arrives, without naming anything.",
+        "ro": "Timp de zece minute, să ții în mână un obiect al tău și să scrii în unul-două cuvinte ce sosește, fără să numești nimic."
       },
       "modszer": [
         {
-          "hu": "Válassz egy saját tárgyat, ülj le vele nyugodt helyen, és hunyd le a szemed.",
-          "en": "Choose an object of your own, sit down with it in a quiet place, and close your eyes.",
-          "ro": "Alege un obiect al tău, așază-te cu el într-un loc liniștit și închide ochii."
+          "hu": "Válassz egy régi, sokat használt tárgyadat. Ülj asztalhoz, írd a lapra a dátumot és az időt, és indítsd el az „Első benyomás ülés — 10 perc” időzítőt.",
+          "en": "Choose an old, much-used object of yours. Sit at a table, write the date and the time on the page, and start the timer “First Impression Sitting — 10 min”.",
+          "ro": "Alege un obiect vechi de-al tău, mult folosit. Așază-te la masă, scrie pe foaie data și ora și pornește cronometrul „Ședința primei impresii — 10 min”."
         },
         {
-          "hu": "Tartsd lazán a kezedben, és várj — ne kergess semmit, csak fogadd, ami érkezik.",
-          "en": "Hold it loosely in your hand and wait — chase nothing, only receive what arrives.",
-          "ro": "Ține-l lejer în mână și așteaptă — nu vâna nimic, doar primește ce vine."
+          "hu": "0–2. perc: vedd a tárgyat a nem író kezedbe, tartsd lazán, és csukd be a szemed. Csak várj, és számolj végig tíz lassú kilégzést.",
+          "en": "Minutes 0–2: take the object in the hand you do not write with, hold it loosely and close your eyes. Just wait, and count ten slow out-breaths.",
+          "ro": "Minutele 0–2: ia obiectul în mâna cu care nu scrii, ține-l lejer și închide ochii. Doar așteaptă și numără zece expirații lente."
         },
         {
-          "hu": "Minden benyomást egy-két szóval jegyezz le, időrendben: szín, hangfoszlány, hőérzet, halvány íz, érzelem, testérzet.",
-          "en": "Note every impression in one or two words, in order: a colour, a scrap of sound, a temperature, a faint taste, an emotion, a body sense.",
-          "ro": "Notează fiecare impresie în unul-două cuvinte, în ordine: o culoare, un crâmpei de sunet, o temperatură, un gust slab, o emoție, o senzație trupească."
+          "hu": "2–6. perc: írd egymás alá, ami jön, egy-két szóval, abban a sorrendben, ahogy érkezik. Lehet kép, hang, hőérzet, íz vagy szag, érzelem, testérzet. Például: „barna”, „zsongás”, „hideg csukló”, „sietség”.",
+          "en": "Minutes 2–6: write what comes one under another, in a word or two, in the order in which it arrives. It may be an image, a sound, a temperature, a taste or smell, an emotion, a body sense. For example: “brown”, “humming”, “cold wrist”, “hurry”.",
+          "ro": "Minutele 2–6: scrie una sub alta ce vine, în unul-două cuvinte, în ordinea sosirii. Poate fi imagine, sunet, temperatură, gust sau miros, emoție, senzație din corp. De pildă: „maro”, „zumzet”, „încheietură rece”, „grabă”."
         },
         {
-          "hu": "Ha kész történet vagy tárgynév ugrik be, ne kövesd — jegyezd egy szóval, és térj vissza a nyershez.",
-          "en": "If a finished story or an object name pops up, do not follow it — note it in one word and return to the raw.",
-          "ro": "Dacă apare o poveste gata făcută sau numele unui obiect, nu o urma — notează-o într-un cuvânt și întoarce-te la brut."
+          "hu": "A 6 perces jelzésre olvasd át a listát. Ahol főnév vagy történet áll, húzz alá vonalat, és írj mellé egy tulajdonságot, ami benne volt. Utána várd tovább a benyomásokat.",
+          "en": "At the six-minute signal read the list through. Where there is a noun or a story, underline it and write beside it one quality that was in it. Then go on waiting for impressions.",
+          "ro": "La semnalul de la minutul 6 recitește lista. Unde stă un substantiv sau o poveste, subliniază și scrie alături o însușire care era în ea. Apoi așteaptă mai departe impresiile."
         },
         {
-          "hu": "Öt-tíz perc után zárd le az ülést, és olvasd vissza a listád: nyersanyagot gyűjtöttél, nem mesét.",
-          "en": "After five to ten minutes close the sitting and read back your list: you have gathered raw material, not a tale.",
-          "ro": "După cinci-zece minute încheie ședința și recitește-ți lista: ai adunat material brut, nu o poveste."
+          "hu": "A 8 és fél perces jelzésre tedd le a tárgyat, dörzsöld össze a kezed, és írd alá az időt. A listához többet nem írsz.",
+          "en": "At the signal at eight and a half minutes put the object down, rub your hands together and write the time at the bottom. You add nothing more to the list.",
+          "ro": "La semnalul de la opt minute și jumătate pune obiectul jos, freacă-ți mâinile și scrie ora dedesubt. La listă nu mai adaugi nimic."
         }
       ],
       "keret": {
-        "hu": "Hogy a benyomások a tárgy „lenyomatából” érkeznének, a hagyomány saját modellje — mi feljegyezzük őket, forrásmegjelölés nélkül. A mérce itt egyszerű: elevenebb és fegyelmezettebb lesz-e a figyelmed ülésről ülésre.",
-        "en": "That the impressions would arrive from the object's 'imprint' is the tradition's own model — we record them without assigning a source. The measure here is simple: does your attention grow more vivid and more disciplined from sitting to sitting.",
-        "ro": "Că impresiile ar veni din „amprenta” obiectului e modelul propriu al tradiției — noi le consemnăm fără să le atribuim o sursă. Măsura de aici e simplă: dacă atenția ta devine mai vie și mai disciplinată de la o ședință la alta."
+        "hu": "Jól ment, ha legalább hat szó van a lapon, és legalább három különböző csatornából valók. Ha semmi nem jön, írd be: „csend”, és maradj még egy-két percig; az üres ülés is teljes ülés. Ha mindig csak képek érkeznek, kérdezd meg egyszer: mit érez közben a nyakam, a hasam, a kezem? A hagyomány szerint a benyomás a tárgy lenyomatából jön; saját tárgynál az emlékeid is beleszólnak, ezért ezt az ülést nem pontozod. Három ülés után jöhet az „AOL-fegyelem — a címke megnevezése”.",
+        "en": "It went well if there are at least six words on the page and they come from at least three different channels. If nothing comes, write “silence” and stay another minute or two; an empty sitting is a full sitting too. If only images ever arrive, ask once: what do my neck, my belly, my hands feel meanwhile? The tradition holds that the impression comes from the object’s imprint; with an object of your own your memories have a say as well, so you do not score this sitting. After three sittings go on to “AOL discipline — naming the label”.",
+        "ro": "A mers bine dacă pe foaie sunt cel puțin șase cuvinte și vin din cel puțin trei canale diferite. Dacă nu vine nimic, scrie „tăcere” și mai rămâi un minut-două; și o ședință goală e o ședință întreagă. Dacă sosesc mereu doar imagini, întreabă o dată: ce simt între timp gâtul, burta, mâinile mele? Potrivit tradiției, impresia vine din amprenta obiectului; la un obiect al tău se amestecă și amintirile, de aceea ședința aceasta n-o punctezi. După trei ședințe poate urma „Disciplina AOL — numirea etichetei”."
       },
       "sorszam": 2
     },
@@ -120,41 +130,46 @@
         "ro": "Disciplina AOL — numirea etichetei"
       },
       "cel": {
-        "hu": "A megnevezés csapdájának begyakorolt kezelése: a felbukkanó címkét és történet-kezdeményt „AOL:” jelöléssel a papírra tenni, majd egy lélegzettel visszatérni a nyers csatornákhoz.",
-        "en": "Trained handling of the naming trap: putting each surfacing label and story-seed on paper with the 'AOL:' mark, then returning to the raw channels with one breath.",
-        "ro": "Mânuirea exersată a capcanei numirii: să pui pe hârtie fiecare etichetă și sămânță de poveste care se ivește, cu marcajul „AOL:”, apoi să te întorci la canalele brute cu o singură respirație."
+        "hu": "Tízperces olvasás közben minden kész nevet és történetet egy lélegzettel a papírra tenni, és visszatérni a nyers csatornákhoz.",
+        "en": "During a ten-minute reading, to put every finished name and story on paper with one breath and return to the raw channels.",
+        "ro": "În timpul unei citiri de zece minute, să pui pe hârtie, cu o singură respirație, orice nume și orice poveste gata făcută și să te întorci la canalele brute."
       },
       "modszer": [
         {
-          "hu": "Kezdj egy szokásos nyers-benyomás ülést egy tárggyal, papírral és tollal.",
-          "en": "Begin an ordinary raw-impression sitting with an object, paper and pen.",
-          "ro": "Începe o ședință obișnuită de impresii brute, cu un obiect, hârtie și pix."
+          "hu": "Vegyél elő egy tárgyat, amelynek a történetét nem ismered, például egy bolhapiacról valót. Húzz a lap jobb szélén egy sávot, és írd fölé: „AOL”. Így jelöljük azt, amit az elme hozzágondol.",
+          "en": "Take an object whose story you do not know, one from a flea market, for example. Mark off a strip at the right edge of the page and head it “AOL”. This is how we mark what the mind adds.",
+          "ro": "Ia un obiect a cărui poveste n-o cunoști, de pildă unul dintr-un târg de vechituri. Trage la marginea dreaptă a foii o fâșie și scrie deasupra ei: „AOL”. Așa însemnăm ce adaugă mintea."
         },
         {
-          "hu": "Ezen az ülésen kifejezetten vadászd a címkéket: amint tárgynév, személy vagy történet jelenik meg, ismerd fel a kerekségéről.",
-          "en": "In this sitting, deliberately hunt the labels: the moment an object name, a person or a story appears, recognise it by its roundness.",
-          "ro": "În această ședință vânează anume etichetele: în clipa în care apare numele unui obiect, o persoană sau o poveste, recunoaște-o după rotunjimea ei."
+          "hu": "Kezdj tízperces olvasást úgy, ahogy a „Nyers benyomások” gyakorlatban. A nyers szavak a bal oldalra kerülnek.",
+          "en": "Begin a ten-minute reading as in the practice “Raw impressions”. The raw words go on the left side.",
+          "ro": "Începe o citire de zece minute ca în exercițiul „Impresii brute”. Cuvintele brute merg în partea stângă."
         },
         {
-          "hu": "Írd a papírra: „AOL:” és a címke egy-két szava — se el ne fojtsd, se ne kövesd.",
-          "en": "Write on the paper: 'AOL:' and one or two words of the label — neither suppress it nor follow it.",
-          "ro": "Scrie pe hârtie: „AOL:” și unul-două cuvinte din etichetă — nici n-o înăbuși, nici n-o urma."
+          "hu": "Címke minden, ami megmondja, mi ez vagy kié volt: „óra”, „katona”, „kórház”. Amint feltűnik, írd a sávba: „AOL: katona”.",
+          "en": "A label is anything that says what this is or whose it was: “watch”, “soldier”, “hospital”. As soon as it appears, write in the strip: “AOL: soldier”.",
+          "ro": "Etichetă e tot ce spune ce este obiectul sau al cui a fost: „ceas”, „soldat”, „spital”. Îndată ce apare, scrie în fâșie: „AOL: soldat”."
         },
         {
-          "hu": "Végy egy lassú lélegzetet, és kérdezd újra a nyers csatornákat: milyen szín, milyen hő, milyen érzelem?",
-          "en": "Take one slow breath and ask the raw channels again: what colour, what temperature, what emotion?",
-          "ro": "Trage o singură respirație lentă și întreabă din nou canalele brute: ce culoare, ce temperatură, ce emoție?"
+          "hu": "Lélegezz ki egyszer, lassan, és közben lazítsd el az ujjaidat a tárgy körül.",
+          "en": "Breathe out once, slowly, and meanwhile loosen your fingers around the object.",
+          "ro": "Expiră o dată, lent, și relaxează-ți între timp degetele în jurul obiectului."
         },
         {
-          "hu": "Az ülés végén számold meg az AOL-jelöléseket — a szám csökkenése hétről hétre a fejlődésed egyik legtisztább mércéje.",
-          "en": "At the end of the sitting count the AOL marks — their decline week by week is one of the cleanest measures of your progress.",
-          "ro": "La sfârșitul ședinței numără marcajele AOL — scăderea lor de la o săptămână la alta e una dintre cele mai curate măsuri ale progresului tău."
+          "hu": "Tegyél fel egyet a három kérdés közül, sorban váltogatva őket: Milyen szín? Milyen hőérzet? Milyen érzelem? Az első szót írd a bal oldalra, és folytasd.",
+          "en": "Ask one of three questions, taking them in turn: What colour? What temperature? What emotion? Write the first word on the left side and go on.",
+          "ro": "Pune una dintre cele trei întrebări, luându-le pe rând: Ce culoare? Ce temperatură? Ce emoție? Scrie primul cuvânt în stânga și continuă."
+        },
+        {
+          "hu": "Az ülés után nézd meg, melyik nyers szó állt közvetlenül az egyes címkék előtt, és karikázd be: abból csinált nevet az elméd.",
+          "en": "After the sitting see which raw word stood directly before each label, and circle it: this is what your mind made a name out of.",
+          "ro": "După ședință vezi ce cuvânt brut stătea chiar înaintea fiecărei etichete și încercuiește-l: din el a făcut mintea ta un nume."
         }
       ],
       "keret": {
-        "hu": "Az AOL-fegyelem a távolbalátás módszertanából érkezik — a szabaddá tett Stargate-jegyzőkönyvek visszatérő fogása —, és minden benyomás-munkában ugyanúgy véd: a megnevezett vendég nem veszi át a házat.",
-        "en": "AOL discipline comes from remote-viewing methodology — a recurring device of the declassified Stargate protocols — and it protects all impression work the same way: a guest called by name does not take over the house.",
-        "ro": "Disciplina AOL vine din metodologia remote viewing — un instrument recurent al protocoalelor Stargate declasificate — și apără la fel orice lucru cu impresii: un oaspete chemat pe nume nu pune stăpânire pe casă."
+        "hu": "Jól megy, ha egy címke után fél percen belül megint nyers szó áll a lapon. Ha egyetlen címkét sem jelöltél, olvasd végig a bal oldalt, és keress benne főneveket; ott szoktak elbújni. Ha ugyanaz a címke harmadszor jön vissza, tedd le a tárgyat egy percre, aztán kezdd a hőérzettel. A címke akár igaz is lehet, ezért nem húzod ki; ez majd a visszajelzésnél derül ki, addig viszont nem építesz rá. Ha három egymás utáni ülésen menet közben jelölöd mindet, jöhet „A teljes jegyzőkönyv — fejléctől az állításokig”.",
+        "en": "It is going well if within half a minute of a label there is a raw word on the page again. If you marked no label at all, read through the left side and look for nouns; that is where they tend to hide. If the same label comes back for the third time, put the object down for one minute, then start again with the temperature. A label may even be true, which is why you do not cross it out; that will show at the feedback, and until then you do not build on it. When you mark them all as they come in three sittings running, go on to “The full protocol — from header to claims”.",
+        "ro": "Merge bine dacă la cel mult o jumătate de minut după o etichetă stă din nou pe foaie un cuvânt brut. Dacă n-ai marcat nicio etichetă, recitește partea stângă și caută substantive; acolo se ascund de obicei. Dacă aceeași etichetă revine a treia oară, pune obiectul jos un minut, apoi reia cu temperatura. Eticheta poate fi și adevărată, de aceea n-o tai; asta se va vedea la feedback, dar până atunci nu clădești pe ea. Când le marchezi pe toate pe loc, în trei ședințe la rând, poate urma „Protocolul complet — de la antet la afirmații”."
       },
       "sorszam": 3
     },
@@ -170,41 +185,46 @@
         "ro": "Protocolul complet — de la antet la afirmații"
       },
       "cel": {
-        "hu": "A teljes jegyzőkönyv-szerkezet begyakorlása egyetlen ülésben: fejléc, időrendi benyomások, AOL-jelölések, majd — még minden visszajelzés előtt — konkrét, ellenőrizhető állítások rögzítése.",
-        "en": "Practising the complete protocol structure in a single sitting: header, chronological impressions, AOL marks, then — before any feedback — recording concrete, verifiable claims.",
-        "ro": "Exersarea structurii complete a protocolului într-o singură ședință: antet, impresii în ordine cronologică, marcaje AOL, apoi — înainte de orice feedback — consemnarea unor afirmații concrete, verificabile."
+        "hu": "Húsz perc alatt egy teljes ülést végigvinni a fejléctől a lezárt, ellenőrizhető állításokig, még mielőtt bármit megtudnál a tárgyról.",
+        "en": "In twenty minutes, to carry a full sitting through from the header to sealed, verifiable claims, before you learn anything about the object.",
+        "ro": "În douăzeci de minute, să duci până la capăt o ședință întreagă, de la antet la afirmații sigilate și verificabile, înainte să afli ceva despre obiect."
       },
       "modszer": [
         {
-          "hu": "Nyisd meg a jegyzőkönyvet: dátum, időpont, tárgykód (sosem a tárgy neve), állapotod egy szóban.",
-          "en": "Open the protocol: date, time, object code (never the object's name), your state in one word.",
-          "ro": "Deschide protocolul: data, ora, codul obiectului (niciodată numele obiectului), starea ta într-un cuvânt."
+          "hu": "1 perc, fejléc. Kérj kölcsön egy tárgyat egy ismerősödtől, akinek a családjában régóta megvan, és előre mondd meg, hogy a végén kérdezni fogsz. Írd a lapra: dátum, idő, a tárgy kódja, például „T-07”, és egy szóban, hogy vagy.",
+          "en": "1 minute, header. Borrow an object from someone you know whose family has had it for a long time, and tell them beforehand that you will ask questions at the end. Write on the page: date, time, the object’s code, “T-07”, for example, and in one word how you are.",
+          "ro": "1 minut, antetul. Împrumută un obiect de la un cunoscut în a cărui familie se află de mult timp și spune-i dinainte că la sfârșit îi vei pune întrebări. Scrie pe foaie: data, ora, codul obiectului, de pildă „T-07”, și într-un cuvânt cum ești."
         },
         {
-          "hu": "Vezesd az ülést a tanult módon: nyers benyomások időrendben, AOL-jelölések a helyükön.",
-          "en": "Run the sitting as learned: raw impressions in order, AOL marks in place.",
-          "ro": "Desfășoară ședința așa cum ai învățat: impresii brute în ordine, marcaje AOL la locul lor."
+          "hu": "10 perc, ülés. Nyers benyomások a bal oldalon, időrendben, AOL-jelölések a jobb szélen.",
+          "en": "10 minutes, the sitting. Raw impressions on the left side in order of time, AOL marks at the right edge.",
+          "ro": "10 minute, ședința. Impresii brute în stânga, în ordinea timpului, marcaje AOL la marginea dreaptă."
         },
         {
-          "hu": "Az ülés végén válaszd ki azokat a benyomásokat, amelyekből konkrét, ellenőrizhető állítást mersz tenni, és írd le őket számozva.",
-          "en": "At the end of the sitting choose the impressions from which you dare make concrete, verifiable claims, and write them down numbered.",
-          "ro": "La sfârșitul ședinței alege impresiile din care îndrăznești să faci afirmații concrete, verificabile, și scrie-le numerotat."
+          "hu": "6 perc, állítások. Karikázd be a négy legerősebb benyomást, és írj mindegyikből egy számozott mondatot, amelyre igennel vagy nemmel lehet felelni. A „hideg” és a „hullámzik” szavakból ez lehet: „Vízparthoz kötődik.”",
+          "en": "6 minutes, claims. Circle the four strongest impressions and from each write a numbered sentence that can be answered yes or no. From the words “cold” and “rippling” it might be: “It is tied to a waterside.”",
+          "ro": "6 minute, afirmațiile. Încercuiește cele mai puternice patru impresii și scrie din fiecare o propoziție numerotată la care se poate răspunde cu da sau nu. Din cuvintele „rece” și „unduiește” poate ieși: „E legat de un mal de apă.”"
         },
         {
-          "hu": "Ellenőrizd magad: „vízparthoz kötődik” — ellenőrizhető; „gazdája sokat küzdött” — mindenkire igaz, húzd ki.",
-          "en": "Check yourself: 'tied to a waterside' — verifiable; 'its owner struggled a lot' — true of everyone, strike it.",
-          "ro": "Verifică-te: „legat de un mal de apă” — verificabil; „stăpânul lui s-a chinuit mult” — adevărat despre oricine, taie-o."
+          "hu": "Tedd próbára mindegyiket: tíz idegenből hánynak a tárgyára lenne igaz? Ha hétnél többnek a tárgyára, húzd ki. „A gazdája sokat küzdött”: ez kiesik.",
+          "en": "Put each to the test: of ten strangers, for how many would it be true of their object? If for more than seven, cross it out. “Its owner struggled a lot”: this one goes.",
+          "ro": "Pune-le pe toate la încercare: din zece necunoscuți, la câți ar fi adevărat despre obiectul lor? Dacă la mai mult de șapte, tai propoziția. „Stăpânul lui s-a chinuit mult”: aceasta cade."
         },
         {
-          "hu": "Zárd le az ülést aláírással vagy időponttal — ettől kezdve a jegyzőkönyvhöz utólag hozzáírni nem szabad.",
-          "en": "Seal the sitting with a signature or timestamp — from this point nothing may be added to the protocol after the fact.",
-          "ro": "Sigilează ședința cu o semnătură sau cu ora exactă — din acest punct nu se mai poate adăuga nimic la protocol după fapt."
+          "hu": "1 perc, lezárás. Írd alá az időt és a monogramodat. Innen kezdve nem írsz hozzá, és nem is javítasz benne.",
+          "en": "1 minute, sealing. Write the time and your initials at the bottom. From here on you add nothing and correct nothing.",
+          "ro": "1 minut, sigilarea. Scrie dedesubt ora și inițialele tale. De aici înainte nu mai adaugi și nu mai corectezi nimic."
+        },
+        {
+          "hu": "2 perc, visszajelzés. Add oda a gazdájának a számozott mondatokat. Ő írja mindegyik mellé: igaz, hamis vagy nem tudom. Te közben ne magyarázz.",
+          "en": "2 minutes, feedback. Give the owner the numbered sentences. They write beside each: true, false or don’t know. Do not explain anything meanwhile.",
+          "ro": "2 minute, feedbackul. Dă-i proprietarului propozițiile numerotate. El scrie lângă fiecare: adevărat, fals sau nu știu. Tu nu explica nimic între timp."
         }
       ],
       "keret": {
-        "hu": "A jegyzőkönyv nem a gyakorlat kerete, hanem a gyakorlat maga: a szubjektív validáció — hogy a homályos állítás utólag találatnak érződik — csak az előre rögzített, konkrét állítással szemben tehetetlen.",
-        "en": "The protocol is not the frame of the practice, it is the practice: subjective validation — a vague claim feeling like a hit in hindsight — is powerless only against the pre-registered, concrete claim.",
-        "ro": "Protocolul nu e rama practicii, el e practica: validarea subiectivă — o afirmație vagă care, privind înapoi, pare o potrivire — e neputincioasă doar în fața afirmației concrete, înregistrate dinainte."
+        "hu": "Kész, ha legalább két ellenőrizhető állítás maradt, és a lezárás ideje korábbi, mint a visszajelzésé. Ha minden mondatod kiesik, menj vissza a nyers szavakhoz, és kérdezd meg: hol, mikor, kitől? Ha a gazdája beszélgetni kezd közben, kérd meg, hogy előbb írja le a válaszokat, és utána meséljen. Heti két ilyen ülés elég. Innen a „Fotóolvasás borítékból — vak célpont” következik, ott már te sem látod, mit tartasz a kezedben.",
+        "en": "It is complete if at least two verifiable claims remained and the time of sealing is earlier than that of the feedback. If all your sentences drop out, go back to the raw words and ask: where, when, from whom? If the owner starts talking meanwhile, ask them to write the answers first and tell the story afterwards. Two such sittings a week are enough. Next comes “Photo reading from an envelope — a blind target”, where you no longer see what you are holding either.",
+        "ro": "E gata dacă au rămas cel puțin două afirmații verificabile și ora sigilării e mai devreme decât a feedbackului. Dacă îți cad toate propozițiile, întoarce-te la cuvintele brute și întreabă: unde, când, de la cine? Dacă proprietarul începe să povestească, roagă-l să scrie întâi răspunsurile și să povestească după aceea. Două asemenea ședințe pe săptămână ajung. Urmează „Citirea unei fotografii din plic — o țintă oarbă”, unde nici tu nu mai vezi ce ții în mână."
       },
       "sorszam": 4
     },
@@ -220,46 +240,51 @@
         "ro": "Citirea unei fotografii din plic — o țintă oarbă"
       },
       "cel": {
-        "hu": "A teljes protokoll alkalmazása fényképre mint vak célpontra: benyomások gyűjtése lezárt borítékon, előre rögzített állítások, majd nyitás és tételes értékelés.",
-        "en": "Applying the full protocol to a photograph as a blind target: gathering impressions on a sealed envelope, pre-registered claims, then opening and item-by-item evaluation.",
-        "ro": "Aplicarea protocolului complet pe o fotografie ca țintă oarbă: adunarea impresiilor pe un plic sigilat, afirmații înregistrate dinainte, apoi deschiderea și evaluarea punct cu punct."
+        "hu": "Zárt borítékban lévő fényképről benyomásokat gyűjteni, és tételesen ellenőrizni őket. Húsz perc egy kör, hetente kettő.",
+        "en": "To gather impressions of a photograph in a sealed envelope and check them item by item. Twenty minutes a round, two rounds a week.",
+        "ro": "Să aduni impresii despre o fotografie dintr-un plic închis și să le verifici punct cu punct. Douăzeci de minute o rundă, două runde pe săptămână."
       },
       "modszer": [
         {
-          "hu": "Kérj meg egy segítőt, hogy saját archívumából — az érintettek hozzájárulásával használt — fényképeket tegyen egyforma, lezárt borítékokba, és keverje össze őket.",
-          "en": "Ask a helper to place photographs from their own archive — used with the consent of those pictured — into identical sealed envelopes, and to shuffle them.",
-          "ro": "Roagă un ajutor să pună fotografii din propria arhivă — folosite cu acordul celor din poze — în plicuri sigilate identice și să le amestece."
+          "hu": "Kérj meg valakit, hogy válasszon tíz fényképet a saját albumából: tájat, épületet, tárgyat, családi eseményt. Az élő szereplők tudjanak róla. Tegye őket egyforma, átlátszatlan borítékba, keverje össze, és számozza meg.",
+          "en": "Ask someone to choose ten photographs from their own album: landscape, building, object, family event. Any living people in them should know about it. Have them put into identical opaque envelopes, shuffled and numbered.",
+          "ro": "Roagă pe cineva să aleagă zece fotografii din propriul album: peisaj, clădire, obiect, eveniment de familie. Persoanele în viață din ele să știe. Să le pună în plicuri identice, netransparente, să le amestece și să le numeroteze."
         },
         {
-          "hu": "Húzz egy borítékot, adj neki kódot, és nyisd meg a jegyzőkönyvet.",
-          "en": "Draw one envelope, give it a code, and open the protocol.",
-          "ro": "Trage un plic, dă-i un cod și deschide protocolul."
+          "hu": "Húzz egyet. Írd a lapra a dátumot, az időt és a boríték számát.",
+          "en": "Draw one. Write the date, the time and the number of the envelope on the page.",
+          "ro": "Trage unul. Scrie pe foaie data, ora și numărul plicului."
         },
         {
-          "hu": "Tartsd a borítékot a kezedben, és vezesd az ülést: nyers csatornák, AOL-jelölések — a borítékot ki ne nyisd.",
-          "en": "Hold the envelope in your hand and run the sitting: raw channels, AOL marks — do not open the envelope.",
-          "ro": "Ține plicul în mână și desfășoară ședința: canale brute, marcaje AOL — nu deschide plicul."
+          "hu": "Tartsd a két tenyered közt, és tíz percig írd, ami jön: szín, tapintás, hőmérséklet, hang, alak, hangulat. Ha kész kép vagy név ugrik be, írd mellé: AOL, és menj tovább.",
+          "en": "Hold it between your palms and for ten minutes write what comes: colour, touch, temperature, sound, shape, mood. If a finished picture or a name jumps in, write AOL beside it and go on.",
+          "ro": "Ține-l între palme și scrie zece minute ce vine: culoare, atingere, temperatură, sunet, formă, stare. Dacă apare o imagine gata făcută sau un nume, scrie alături AOL și mergi mai departe."
         },
         {
-          "hu": "Rögzítsd az ellenőrizhető állításokat, és zárd le a jegyzőkönyvet.",
-          "en": "Record the verifiable claims and seal the protocol.",
-          "ro": "Consemnează afirmațiile verificabile și sigilează protocolul."
+          "hu": "Írj a jegyzeteidből öt állítást, amelyre igennel vagy nemmel lehet felelni: „a képen van víz”, „több ember van rajta”. Húzz alá egy vonalat.",
+          "en": "From your notes write five statements that can be answered yes or no: “there is water in the picture”, “there are several people in it”. Draw a line under them.",
+          "ro": "Din însemnări scrie cinci afirmații la care se poate răspunde cu da sau nu: „în imagine e apă”, „sunt mai mulți oameni”. Trage o linie dedesubt."
         },
         {
-          "hu": "Csak ezután nyisd ki a borítékot, és értékelj tételesen: állításonként találat vagy tévesztés — mindkettőt jegyezd.",
-          "en": "Only then open the envelope and evaluate item by item: hit or miss per claim — record both.",
-          "ro": "Abia atunci deschide plicul și evaluează punct cu punct: potrivire sau ratare la fiecare afirmație — consemnează-le pe amândouă."
+          "hu": "Nyisd ki a borítékot, és jelöld mind az ötöt: talált, nem talált. A vonal fölé már ne írj.",
+          "en": "Open the envelope and mark all five: hit or miss. Write nothing more above the line.",
+          "ro": "Deschide plicul și însemnează-le pe toate cinci: nimerit sau ratat. Deasupra liniei nu mai scrie nimic."
+        },
+        {
+          "hu": "Ellenpróbának nézd meg, az öt állításból hány illene egy másik, véletlenül húzott képre a sorozatból.",
+          "en": "As a counter-check see how many of the five would fit another picture drawn at random from the series.",
+          "ro": "Ca probă de control vezi câte din cele cinci s-ar potrivi altei fotografii trase la întâmplare din serie."
         }
       ],
       "keret": {
-        "hu": "A fotó mint célpont a távolbalátó hagyomány klasszikusa, és a borítékos vak-réteg ingyen adja a fegyelmet: amit nem tudsz, azt az emlékezeted sem súghatja. Kis mintán a kilengés természetes — a mintázat tíz-húsz kör után beszél.",
-        "en": "The photo as target is a classic of the remote-viewing tradition, and the envelope blind layer gives discipline for free: what you do not know, your memory cannot whisper. On a small sample swings are natural — the pattern speaks after ten or twenty rounds.",
-        "ro": "Fotografia ca țintă e un clasic al tradiției remote viewing, iar stratul orb al plicului îți dă disciplină pe gratis: ce nu știi, memoria nu-ți poate șopti. Pe un eșantion mic, oscilațiile sunt firești — tiparul vorbește abia după zece-douăzeci de runde."
+        "hu": "Egy-egy kör sokat csal, tíz-húsz kör után nézd meg az összképet: több-e a találat a saját képnél, mint az ellenpróbánál? Ha minden állításod szinte bármelyik képre igaz („világos és sötét részek”), írj szűkebbet. Ha csupa AOL jön, menj vissza a „Nyers benyomások” gyakorlathoz egy hétre. Kezdetnek a táj és a tárgy a legjobb célpont. Ha a tíz boríték elfogyott, kérj új képeket, ne keverd vissza a régieket.",
+        "en": "A single round can mislead a good deal; after ten or twenty look at the whole: are there more hits with the right picture than in the counter-check? If each of your statements is true of almost any picture (“light and dark areas”), write narrower ones. If only AOL comes, go back to “Raw impressions” for a week. Landscapes and objects make the best targets at first. When the ten envelopes are used up, ask for new pictures; do not shuffle the old ones back in.",
+        "ro": "O singură rundă înșală mult; după zece-douăzeci privește ansamblul: sunt mai multe reușite la fotografia trasă decât la proba de control? Dacă afirmațiile tale sunt adevărate pentru aproape orice imagine („zone luminoase și întunecate”), scrie unele mai precise. Dacă vin numai AOL, întoarce-te o săptămână la „Impresii brute”. La început peisajele și obiectele sunt cele mai bune ținte. Când s-au terminat cele zece plicuri, cere fotografii noi, nu le amesteca pe cele vechi."
       },
       "etika": {
-        "hu": "Csak olyan fényképpel dolgozz, amelyet a segítőd jogosan, az érintettek tudtával oszt meg veled. Idegen, nyilvános vagy megrendült helyzetben lévő emberek fotóit ne olvasd — és bűnügyhöz, eltűnt személyhez kapcsolódó képet soha, semmilyen kérésre ne végy kézbe.",
-        "en": "Work only with photographs your helper shares rightfully, with the knowledge of those pictured. Do not read photos of strangers, public figures or people in shaken circumstances — and never, on no request, take in hand an image tied to a crime or a missing person.",
-        "ro": "Lucrează numai cu fotografii pe care ajutorul tău le împărtășește pe drept, cu știrea celor din poze. Nu citi fotografii ale unor necunoscuți, ale unor persoane publice sau ale unor oameni aflați în împrejurări zguduite — și niciodată, la nicio rugăminte, nu lua în mână o imagine legată de o crimă sau de o persoană dispărută."
+        "hu": "Bűnügyről vagy eltűnt emberről szóló képet ne vállalj: egy téves állítás ott a családnak fáj.",
+        "en": "Do not take on a picture connected with a crime or a missing person: there a wrong statement hurts the family.",
+        "ro": "Nu accepta fotografii legate de o crimă sau de un om dispărut: acolo o afirmație greșită doare familia."
       },
       "sorszam": 5
     },
@@ -281,45 +306,50 @@
       },
       "modszer": [
         {
-          "hu": "Kérj ismerőseidtől olyan tárgyakat, amelyek történetét nem ismered — mondd el, hogy gyakorláshoz kellenek, és a végén kérdezni fogsz.",
-          "en": "Ask friends for objects whose history you do not know — explain that they are for practice and that you will ask questions at the end.",
-          "ro": "Cere-le prietenilor obiecte a căror istorie nu o cunoști — lămurește-i că sunt pentru exercițiu și că la sfârșit le vei pune întrebări."
+          "hu": "Kérj meg egy segítőt, hogy három-öt embertől gyűjtsön egy-egy régóta használt tárgyat. Mindenki tudja, hogy gyakorláshoz kell, és hogy a végén írásban válaszol majd néhány állításra.",
+          "en": "Ask a helper to collect from three to five people one object each that has long been in use. Everyone knows that it is for practice and that at the end they will answer a few statements in writing.",
+          "ro": "Roagă un ajutor să adune de la trei-cinci oameni câte un obiect folosit de mult timp. Fiecare știe că e pentru exercițiu și că la sfârșit va răspunde în scris la câteva afirmații."
         },
         {
-          "hu": "Tedd a tárgyakat egyforma dobozokba vagy zacskókba, és keverd össze őket segítővel vagy csukott szemmel.",
-          "en": "Place the objects into identical boxes or pouches and shuffle them with a helper or with closed eyes.",
-          "ro": "Pune obiectele în cutii sau săculeți identici și amestecă-le cu un ajutor sau cu ochii închiși."
+          "hu": "A segítő egyforma, átlátszatlan zacskóba teszi és megszámozza őket. A lista, hogy melyik szám kié, nála marad. Te csak számokat látsz.",
+          "en": "The helper puts them into identical, opaque pouches and numbers them. The list of which number belongs to whom stays with the helper. You see only numbers.",
+          "ro": "Ajutorul le pune în săculețe identice, opace, și le numerotează. Lista cu al cui este fiecare număr rămâne la el. Tu vezi doar numere."
         },
         {
-          "hu": "Húzz egyet, és vezesd végig a teljes jegyzőkönyvet: fejléc, nyers benyomások, AOL, előre rögzített állítások, lezárás.",
-          "en": "Draw one and run the complete protocol: header, raw impressions, AOL, pre-registered claims, seal.",
-          "ro": "Trage unul și desfășoară protocolul complet: antet, impresii brute, AOL, afirmații înregistrate dinainte, sigiliu."
+          "hu": "Húzz egyet, írd meg a fejlécet, és nyiss két oszlopot: „zárt” és „kézben”.",
+          "en": "Draw one, write the header, and open two columns: “closed” and “in hand”.",
+          "ro": "Trage unul, scrie antetul și deschide două coloane: „închis” și „în mână”."
         },
         {
-          "hu": "A visszajelzésnél a tulajdonos állításonként igazoljon vagy cáfoljon — hangulat-szintű „igen, valami ilyesmi” nem elég.",
-          "en": "At feedback, the owner confirms or refutes claim by claim — a mood-level 'yes, something like that' is not enough.",
-          "ro": "La feedback, proprietarul confirmă sau infirmă afirmație cu afirmație — un „da, cam așa ceva” la nivel de simțire generală nu e de ajuns."
+          "hu": "Első szakasz, 5 perc: a zárt zacskót tartod a kezedben, ki nem nyitod, és nem tapogatod végig a formáját. A nyers benyomások az első oszlopba mennek.",
+          "en": "First stage, 5 minutes: hold the closed pouch without opening it and without feeling out its shape. The raw impressions go into the first column.",
+          "ro": "Prima etapă, 5 minute: ții în mână săculețul închis, fără să-l deschizi și fără să-i pipăi forma. Impresiile brute merg în prima coloană."
         },
         {
-          "hu": "Könyveld a naplóban a találatot és a tévesztést is, majd add vissza a tárgyat köszönettel.",
-          "en": "Book both hit and miss in the diary, then return the object with thanks.",
-          "ro": "Înregistrează în jurnal și potrivirea, și ratarea, apoi înapoiază obiectul cu mulțumiri."
+          "hu": "Második szakasz, 5 perc: csukott szemmel vedd ki a tárgyat, tartsd lazán, és írd a második oszlopba, ami érkezik. Itt már a súly, az anyag és a kopás is beszél, ezért kell a külön oszlop.",
+          "en": "Second stage, 5 minutes: with eyes closed take the object out, hold it loosely, and write what arrives into the second column. Here weight, material and wear speak too, which is why the column is separate.",
+          "ro": "A doua etapă, 5 minute: cu ochii închiși scoate obiectul, ține-l lejer și scrie în a doua coloană ce sosește. Aici vorbesc deja și greutatea, materialul, uzura, de aceea coloana e separată."
         },
         {
-          "hu": "Hetente olvasd vissza a köröket, és keresd a mintázatot: mely csatornáid pontosak, hol nyílik AOL-kapu?",
-          "en": "Re-read the rounds weekly and look for the pattern: which of your channels run true, where does an AOL gate open?",
-          "ro": "Recitește rundele săptămânal și caută tiparul: care dintre canalele tale merg drept, unde se deschide o poartă de AOL?"
+          "hu": "Írj mindkét oszlopból két-három ellenőrizhető állítást, számozva, és zárd le a lapot. Jó állítás: „ajándékba kapta”. Rossz: „sokat jelent neki”.",
+          "en": "From each column write two or three verifiable statements, numbered, and seal the sheet. A good statement: “it was a gift”. A bad one: “it means a lot to them”.",
+          "ro": "Scrie din fiecare coloană două-trei afirmații verificabile, numerotate, și închide foaia. Afirmație bună: „l-a primit în dar”. Rea: „înseamnă mult pentru el”."
+        },
+        {
+          "hu": "A tulajdonos a listán egyedül, írásban jelöl: igaz, hamis, nem tudom. Vezesd be a naplóba oszloponként, aztán a tárgy köszönettel visszamegy.",
+          "en": "The owner marks the list alone and in writing: true, false, don’t know. Enter it in the journal column by column, then the object goes back with thanks.",
+          "ro": "Proprietarul notează singur, în scris, pe listă: adevărat, fals, nu știu. Trece rezultatul în jurnal pe coloane, apoi obiectul se întoarce cu mulțumiri."
         }
       ],
       "keret": {
-        "hu": "A tévesztés ugyanolyan értékes adat, mint a találat — együtt rajzolják ki, mit tud a figyelmed és mit tesz hozzá a képzeleted. A visszajelzés nélküli kör edzésnek jó, mérésnek semmit sem ér.",
-        "en": "A miss is data as valuable as a hit — together they draw what your attention can do and what your imagination adds. A round without feedback is fine as training and worth nothing as measurement.",
-        "ro": "O ratare e un dat la fel de valoros ca o potrivire — împreună desenează ce poate atenția ta și ce adaugă imaginația ta. O rundă fără feedback e bună ca antrenament și nu valorează nimic ca măsurătoare."
+        "hu": "Heti egy kör elég, körülbelül húsz perc. Nézd külön a két oszlopot: ha csak a „kézben” oszlop pontos, a megfigyelőképességed dolgozik, és ez is szép eredmény. A tévesztés ugyanolyan értékes adat, mint a találat. Gyakori hiba, hogy élőszóban kéred a visszajelzést: a jó szándékú ismerős udvariasságból is bólint. Ez a kör tanít, de még nem mér; méréshez a húszas sorozat való.",
+        "en": "One round a week is enough, about twenty minutes. Look at the two columns separately: if only the “in hand” column is accurate, your power of observation is at work, and that is a fine result too. A miss is data as valuable as a hit. A common mistake is to ask for feedback in conversation: a well-meaning friend nods out of politeness. This round teaches but does not yet measure; for measuring there is the series of twenty.",
+        "ro": "O rundă pe săptămână ajunge, cam douăzeci de minute. Privește separat cele două coloane: dacă doar coloana „în mână” e exactă, lucrează spiritul tău de observație, și acesta e un rezultat frumos. Ratarea e o informație la fel de valoroasă ca nimerirea. O greșeală frecventă este să ceri feedbackul prin viu grai: un prieten binevoitor încuviințează și din politețe. Runda aceasta te învață, dar încă nu măsoară; pentru măsurat e seria de douăzeci."
       },
       "etika": {
-        "hu": "Kölcsöntárgyat csak a tulajdonos tudtával és beleegyezésével olvass, és a visszajelzésnél tiszteld a határait: ami magánügy, arra nem kérdezel rá. Élő személy „letapogatása” a tárgyán keresztül, beleegyezés nélkül — tilos.",
-        "en": "Read a borrowed object only with the owner's knowledge and consent, and respect their boundaries at feedback: what is private you do not probe. 'Scanning' a living person through their object, without consent — forbidden.",
-        "ro": "Citește un obiect împrumutat numai cu știrea și cu acordul proprietarului și respectă-i limitele la feedback: ce e privat nu iscodești. „Scanarea” unui om viu prin obiectul lui, fără acordul lui — interzisă."
+        "hu": "Olyan tárgyat olvass, amelynek a gazdája tud róla és beleegyezett. Ha a visszajelzésnél magánügyhöz értek, ő dönti el, mennyit mond el.",
+        "en": "Read an object whose owner knows about it and has agreed. If the feedback touches on something private, the owner decides how much to tell.",
+        "ro": "Citește un obiect al cărui proprietar știe și a fost de acord. Dacă la feedback ajungeți la ceva personal, el hotărăște cât povestește."
       },
       "sorszam": 6
     },
@@ -335,41 +365,41 @@
         "ro": "Ochiul lucid — citirea contextului într-o trecere separată"
       },
       "cel": {
-        "hu": "A két csatorna szétválasztása: előbb tudatos, hétköznapi következtetés a tárgy valós jeleiből — anyag, kopás, stílus, kor —, majd külön menetben nyers benyomások; a kettő összevetése tanítja meg, mit ad az egyik és mit a másik.",
-        "en": "Separating the two channels: first conscious, everyday inference from the object's real signals — material, wear, style, age — then raw impressions in a separate pass; comparing the two teaches what each provides.",
-        "ro": "Separarea celor două canale: mai întâi deducția conștientă, de fiecare zi, din semnalele reale ale obiectului — material, uzură, stil, vechime —, apoi impresiile brute într-o trecere separată; compararea celor două te învață ce dă fiecare."
+        "hu": "Húsz perc alatt kétszer elolvasni ugyanazt a tárgyat, egyszer tapintással és benyomással, egyszer a szemeddel, és külön oszlopban tartani a kettőt.",
+        "en": "In twenty minutes, to read the same object twice, once by touch and impression and once with your eyes, and to keep the two in separate columns.",
+        "ro": "În douăzeci de minute, să citești de două ori același obiect, o dată prin atingere și impresie, o dată cu ochii, și să le ții pe cele două în coloane separate."
       },
       "modszer": [
         {
-          "hu": "Végy egy ismeretlen történetű tárgyat, és nyiss két oszlopot a naplóban: „józan szem” és „nyers benyomás”.",
-          "en": "Take an object of unknown history and open two columns in the diary: 'sober eye' and 'raw impression'.",
-          "ro": "Ia un obiect cu istorie necunoscută și deschide două coloane în jurnal: „ochiul lucid” și „impresie brută”."
+          "hu": "Kérj kölcsön egy ismeretlen történetű tárgyat, és kérd meg a gazdáját, hogy átlátszatlan tasakban adja oda. Oszd ketté a lapot: „nyers benyomás” és „józan szem”.",
+          "en": "Borrow an object of unknown history and ask its owner to give it to you in an opaque pouch. Divide the page in two: “raw impression” and “sober eye”.",
+          "ro": "Împrumută un obiect cu istorie necunoscută și roagă-l pe proprietar să ți-l dea într-o săculeță opacă. Împarte foaia în două: „impresie brută” și „ochiul lucid”."
         },
         {
-          "hu": "Első menet nyitott szemmel: vizsgáld meg tüzetesen, és írd az első oszlopba, mire következtetsz az anyagból, kopásból, stílusból, korból.",
-          "en": "First pass with open eyes: examine it closely and write in the first column what you infer from material, wear, style, age.",
-          "ro": "Prima trecere cu ochii deschiși: cercetează-l atent și scrie în prima coloană ce deduci din material, uzură, stil, vechime."
+          "hu": "6 perc, első menet. Csukott szemmel nyúlj a tasakba, tartsd lazán a tárgyat, és írd a „nyers benyomás” oszlopba, ami érkezik, AOL-jelöléssel, ahogy megszoktad. A tárgyra még ne nézz rá.",
+          "en": "6 minutes, first pass. With your eyes closed reach into the pouch, hold the object loosely, and write in the “raw impression” column what arrives, with AOL marks as you are used to. Do not look at the object yet.",
+          "ro": "6 minute, prima trecere. Cu ochii închiși bagă mâna în săculeță, ține obiectul lejer și scrie în coloana „impresie brută” ce sosește, cu marcaje AOL, cum te-ai obișnuit. Nu te uita încă la obiect."
         },
         {
-          "hu": "Tarts rövid szünetet, majd második menet csukott szemmel: nyers benyomások a tanult módon, AOL-jelöléssel, a második oszlopba.",
-          "en": "Take a short break, then a second pass with closed eyes: raw impressions as learned, with AOL marks, into the second column.",
-          "ro": "Ia o pauză scurtă, apoi a doua trecere cu ochii închiși: impresii brute așa cum ai învățat, cu marcaje AOL, în a doua coloană."
+          "hu": "6 perc, második menet. Vedd elő, és vizsgáld meg jó fényben. Írd a „józan szem” oszlopba, amit látsz, és mellé, mire következtetsz belőle. Például: „a jobb széle kopott, tehát jobbkezes használta”, „vésett évszám: 1978”.",
+          "en": "6 minutes, second pass. Take it out and examine it in good light. In the “sober eye” column write what you see and beside it what you infer from it. For example: “its right edge is worn, so a right-handed person used it”, “engraved year: 1978”.",
+          "ro": "6 minute, a doua trecere. Scoate-l și cercetează-l la lumină bună. Scrie în coloana „ochiul lucid” ce vezi și, alături, ce deduci din asta. De pildă: „marginea dreaptă e tocită, deci l-a folosit un dreptaci”, „an gravat: 1978”."
         },
         {
-          "hu": "Vesd össze a két oszlopot: mely benyomásaid vezethetők vissza a józan szem adataira, és mi az, ami sehonnan sem magyarázható kényelmesen?",
-          "en": "Compare the two columns: which of your impressions trace back to the sober eye's data, and what cannot be comfortably explained from anywhere?",
-          "ro": "Compară cele două coloane: care dintre impresiile tale se pot urmări înapoi până la datele ochiului lucid, și ce nu se lasă explicat comod de nicăieri?"
+          "hu": "3 perc, összevetés. Az első oszlopban tegyél „L” betűt minden benyomás mellé, amelyet a látható vagy tapintható jelek is megmagyaráznak.",
+          "en": "3 minutes, comparison. In the first column put a “V” beside every impression that visible or tangible signs would explain as well.",
+          "ro": "3 minute, compararea. În prima coloană pune un „V” lângă fiecare impresie pe care o explică și semnele vizibile sau pipăibile."
         },
         {
-          "hu": "A visszajelzésnél értékeld a két oszlopot külön — így látod, melyik csatorna milyen pontos.",
-          "en": "At feedback, evaluate the two columns separately — so you see how accurate each channel is.",
-          "ro": "La feedback, evaluează separat cele două coloane — ca să vezi cât de exact e fiecare canal."
+          "hu": "5 perc, állítások. Írj mindkét oszlopból két ellenőrizhető állítást, írd alá az időt, és csak ezután kérdezd meg a gazdáját.",
+          "en": "5 minutes, claims. From each column write two verifiable claims, write the time at the bottom, and only then ask the owner.",
+          "ro": "5 minute, afirmațiile. Scrie din fiecare coloană două afirmații verificabile, scrie ora dedesubt și abia apoi întreabă-l pe proprietar."
         }
       ],
       "keret": {
-        "hu": "Ez a gyakorlat a mentalizmus-modul hideg-olvasás pajzsának testvére: aki tudja, mennyit lát a józan szem, az nem tulajdonítja rendkívülinek a hétköznapit — és épp ettől lesz hiteles minden további tapasztalata.",
-        "en": "This practice is sibling to the mentalism module's cold-reading shield: whoever knows how much the sober eye sees does not credit the ordinary as extraordinary — and exactly that makes all their further experience credible.",
-        "ro": "Această practică e sora scutului împotriva cold reading-ului din modulul de mentalism: cine știe cât de mult vede ochiul lucid nu ia obișnuitul drept extraordinar — și tocmai de aceea devine credibilă toată experiența lui de mai departe."
+        "hu": "Jól ment, ha a visszajelzés után minden állításról tudod, melyik oszlopból való. Ha a „józan szem” hoz több találatot, jó megfigyelő vagy, és ezt érdemes külön is edzeni. Ha a két oszlop összefolyik, mert az első menetben kitapogattad a tárgyat, legközelebb ne nyúlj a tasakba, csak kívülről fogd. Havonta kétszer iktasd be a vak ülések közé. A találatok számolása a következő gyakorlat: „Találat-mérleg — a napló számai”.",
+        "en": "It went well if after the feedback you know of every claim which column it came from. If the “sober eye” brings more hits, you are a good observer, and that is worth training on its own. If the two columns run together because you felt out the object in the first pass, next time do not reach into the pouch but hold it only from outside. Fit this in between the blind sittings twice a month. Counting the hits is the next practice: “The hit ledger — the diary's numbers”.",
+        "ro": "A mers bine dacă după feedback știi despre fiecare afirmație din ce coloană vine. Dacă „ochiul lucid” aduce mai multe potriviri, ești un bun observator, iar asta merită antrenat și separat. Dacă cele două coloane se amestecă fiindcă la prima trecere ai pipăit obiectul, data viitoare nu băga mâna în săculeță, ține-o doar pe dinafară. Fă-i loc de două ori pe lună printre ședințele oarbe. Numărarea potrivirilor e exercițiul următor: „Balanța potrivirilor — cifrele jurnalului”."
       },
       "sorszam": 7
     },
@@ -385,41 +415,51 @@
         "ro": "Balanța potrivirilor — cifrele jurnalului"
       },
       "cel": {
-        "hu": "A gyakorlás mérhetővé tétele: az előre rögzített állítások találat-arányának vezetése körről körre, és a számok józan, kis mintához illő olvasása.",
-        "en": "Making the practice measurable: keeping the hit rate of pre-registered claims round by round, and reading the numbers soberly, as befits a small sample.",
-        "ro": "Să faci practica măsurabilă: să ții rundă cu rundă rata de potriviri a afirmațiilor înregistrate dinainte și să citești cifrele lucid, așa cum se cuvine unui eșantion mic."
+        "hu": "A találatok mellé odatenni, mennyi jönne össze belőlük tárgy nélkül is, és körről körre a kettő különbségét vezetni.",
+        "en": "To set beside your hits the number that would come together without any object, and to track the difference between the two from round to round.",
+        "ro": "Să pui lângă nimeririle tale câte s-ar aduna și fără niciun obiect și să ții, rundă cu rundă, diferența dintre cele două."
       },
       "modszer": [
         {
-          "hu": "Nyiss a naplóban egy mérleg-oldalt: dátum, tárgykód, rögzített állítások száma, igazolt, cáfolt, eldönthetetlen.",
-          "en": "Open a ledger page in the diary: date, object code, number of registered claims, confirmed, refuted, undecidable.",
-          "ro": "Deschide în jurnal o pagină de balanță: data, codul obiectului, numărul afirmațiilor înregistrate, confirmate, infirmate, nedecidabile."
+          "hu": "Nyiss a naplóban egy mérleg-oldalt ezekkel az oszlopokkal: dátum, tárgykód, állítás, becslés, válasz.",
+          "en": "Open a ledger page in the journal with these columns: date, object code, statement, estimate, answer.",
+          "ro": "Deschide în jurnal o pagină de balanță cu aceste coloane: data, codul obiectului, afirmația, estimarea, răspunsul."
         },
         {
-          "hu": "Minden visszajelzéses kör után vezesd fel a sort — aznap, ne emlékezetből.",
-          "en": "After every feedback round enter the row — that day, not from memory.",
-          "ro": "După fiecare rundă de feedback completează rândul — chiar în ziua aceea, nu din memorie."
+          "hu": "Az ülés végén, még a visszajelzés előtt, írj minden állítás mellé egy becslést: tíz idegen közül hányra lenne igaz? „Van testvére”: 8. „Zongorázott gyerekkorában”: 2.",
+          "en": "At the end of the sitting, before any feedback, write an estimate beside each statement: of ten strangers, for how many would it be true? “Has a sibling”: 8. “Played the piano as a child”: 2.",
+          "ro": "La sfârșitul ședinței, înainte de feedback, scrie lângă fiecare afirmație o estimare: din zece necunoscuți, pentru câți ar fi adevărată? „Are un frate sau o soră”: 8. „A cântat la pian în copilărie”: 2."
         },
         {
-          "hu": "Az eldönthetetlen állítást ne számold találatnak: az a megfogalmazásod hibája, tanulj belőle a következő körre.",
-          "en": "Do not count an undecidable claim as a hit: it is a fault of your wording — learn from it for the next round.",
-          "ro": "Nu socoti drept potrivire o afirmație nedecidabilă: e un cusur al formulării tale — învață din el pentru runda următoare."
+          "hu": "Ami 7-nél nagyobb becslést kapott, azt húzd ki, nem számít. Legközelebb írj helyette konkrétabbat.",
+          "en": "Strike out whatever received an estimate above 7; it does not count. Next time write something more specific instead.",
+          "ro": "Taie tot ce a primit o estimare peste 7; nu se socotește. Data viitoare scrie în loc ceva mai concret."
         },
         {
-          "hu": "Tíz kör után összesíts, és nézd meg a tévesztéseket is: melyik csatornád, melyik helyzeted termeli őket?",
-          "en": "After ten rounds, total up and look at the misses too: which channel, which situation of yours produces them?",
-          "ro": "După zece runde fă totalul și uită-te și la ratări: care canal, care situație de-a ta le produce?"
+          "hu": "A visszajelzést aznap vezesd fel: igaz, hamis, nem tudom. Az eldönthetetlen állítás nem találat, hanem rosszul fogalmazott mondat.",
+          "en": "Enter the feedback the same day: true, false, don’t know. An undecidable statement is a badly worded sentence, not a hit.",
+          "ro": "Trece feedbackul în aceeași zi: adevărat, fals, nu știu. O afirmație nedecidabilă e o propoziție prost formulată, nu o nimerire."
         },
         {
-          "hu": "Havonta írj egy rövid, őszinte összegzést: mit mutatnak a számok, és mit adott a gyakorlás a számokon túl?",
-          "en": "Monthly, write a short honest summary: what do the numbers show, and what has the practice given beyond the numbers?",
-          "ro": "Lunar, scrie un rezumat scurt și cinstit: ce arată cifrele și ce ți-a dat practica dincolo de cifre?"
+          "hu": "Számold ki a várható találatot: add össze a becsléseket, és oszd el tízzel. Négy állításnál, 2, 3, 5 és 6 becsléssel ez 1,6. Ha kettő volt igaz, a különbség +0,4.",
+          "en": "Work out the expected hits: add up the estimates and divide by ten. With four statements estimated at 2, 3, 5 and 6 this gives 1.6. If two were true, the difference is +0.4.",
+          "ro": "Calculează nimeririle așteptate: adună estimările și împarte la zece. La patru afirmații cu estimările 2, 3, 5 și 6 iese 1,6. Dacă două au fost adevărate, diferența este +0,4."
+        },
+        {
+          "hu": "Ha pontosabbat akarsz, mutasd meg ugyanezt a listát valakinek, akié nem a tárgy, és jelölje, mi igaz rá. Az ő „igaz” válaszainak száma lesz az alapvonal a becslés helyett.",
+          "en": "If you want it more exact, show the same list to someone who does not own the object and let them mark what is true of them. The number of their “true” answers then serves as the baseline instead of the estimate.",
+          "ro": "Dacă vrei mai exact, arată aceeași listă cuiva care nu e proprietarul și roagă-l să noteze ce e adevărat despre el. Numărul răspunsurilor lui „adevărat” devine linia de bază în locul estimării."
+        },
+        {
+          "hu": "Tíz kör után add össze a különbségeket, és írd le három mondatban: mennyi az összeg, melyik csatornád hozta a jó állításokat, és honnan jönnek a tévesztések.",
+          "en": "After ten rounds add up the differences and write three sentences: the total, which channel brought the good statements, and where the misses come from.",
+          "ro": "După zece runde adună diferențele și scrie trei propoziții: cât e totalul, care canal a adus afirmațiile bune și de unde vin ratările."
         }
       ],
       "keret": {
-        "hu": "Kis mintán a nagy kilengés a véletlen természetes viselkedése — öt körből semmit sem tudsz meg, ötvenből már látszik valami. A mérés nem a gyakorlat ellensége, hanem a gerince: enélkül a jóindulatú emlékezet írná a történetet.",
-        "en": "On a small sample large swings are chance behaving naturally — five rounds teach you nothing, fifty begin to show something. Measurement is not the practice's enemy but its spine: without it, kindly memory would write the story.",
-        "ro": "Pe un eșantion mic, oscilațiile mari sunt doar întâmplarea purtându-se firesc — cinci runde nu te învață nimic, cincizeci încep să arate ceva. Măsurătoarea nu e dușmanul practicii, ci șira ei spinării: fără ea, memoria binevoitoare ar scrie povestea."
+        "hu": "Tíz körnél a nulla körüli összeg a szokásos, és egyetlen szerencsés kör is elhúzhatja a számot. Akkor figyelj fel, ha a különbség húsz-harminc kör után is pozitív, és nem egyetlen kör hozza. Gyakori hiba, hogy utólag becsülsz: akkor már tudod a választ, és lejjebb húzod a számot. Aki szigorú alapvonalat akar becslés nélkül, annak a négyes vak párosítás való, ott a véletlen pontosan 1/4.",
+        "en": "At ten rounds a total around zero is usual, and a single lucky round can pull the number up. Take note if the difference is still positive after twenty or thirty rounds and does not come from one round alone. A common mistake is estimating afterwards: by then you know the answer and pull the number down. If you want a strict baseline without estimates, use the blind matching of four, where chance is exactly 1/4.",
+        "ro": "La zece runde, un total în jurul lui zero e obișnuit, iar o singură rundă norocoasă poate trage numărul în sus. Fii atent dacă diferența e pozitivă și după douăzeci-treizeci de runde și nu vine dintr-o singură rundă. O greșeală frecventă este să estimezi după: atunci știi deja răspunsul și cobori numărul. Cine vrea o linie de bază strictă, fără estimări, să folosească potrivirea oarbă din patru, unde întâmplarea e exact 1/4."
       },
       "sorszam": 8
     },
@@ -435,46 +475,56 @@
         "ro": "Seria de douăzeci — un arc, un verdict"
       },
       "cel": {
-        "hu": "Hosszú, egybefüggő gyakorlási ív: húsz vak-kör több segítővel, egységes protokollal és zárómérleggel — a saját képességed becsületes, elfogulatlan felmérése.",
-        "en": "A long, continuous arc of practice: twenty blind rounds with several helpers, a uniform protocol and a closing ledger — an honest, unbiased survey of your own ability.",
-        "ro": "Un arc lung și neîntrerupt de practică: douăzeci de runde oarbe cu mai multe ajutoare, cu protocol unitar și cu o balanță de încheiere — o măsurare cinstită și nepărtinitoare a propriei tale capacități."
+        "hu": "Húsz vak kör előre leírt szabályokkal, körönként négy lehetőséggel, hogy a végén egyetlen számból kiderüljön, eltér-e az eredményed a puszta tippeléstől.",
+        "en": "Twenty blind rounds under rules written down in advance, with four options in each, so that at the end a single number shows whether your result differs from plain guessing.",
+        "ro": "Douăzeci de runde oarbe după reguli scrise dinainte, cu patru variante la fiecare, ca la sfârșit un singur număr să arate dacă rezultatul tău se deosebește de simpla ghiceală."
       },
       "modszer": [
         {
-          "hu": "Tervezd meg előre a sorozatot: húsz kör, legalább három segítőtől származó tárgyakkal és fotókkal, heti kettő-három ülés ütemben.",
-          "en": "Plan the series in advance: twenty rounds, with objects and photos from at least three helpers, at a pace of two or three sittings a week.",
-          "ro": "Plănuiește seria dinainte: douăzeci de runde, cu obiecte și fotografii de la cel puțin trei ajutoare, în ritm de două-trei ședințe pe săptămână."
+          "hu": "Írd le a szabályokat az első kör előtt, és tedd rá a dátumot: húsz kör, heti két-három; körönként négy lehetőség; találat csak az első helyre tett célpont; az értékelés a huszadik kör után jön, előbb nem.",
+          "en": "Before the first round write down the rules and add the date: twenty rounds, two or three a week; four options per round; a hit is only the target ranked first; evaluation comes after the twentieth round, not before.",
+          "ro": "Înainte de prima rundă scrie regulile și pune data: douăzeci de runde, două-trei pe săptămână; patru variante la fiecare rundă; nimerire e doar ținta pusă pe primul loc; evaluarea vine după a douăzecea rundă, nu mai devreme."
         },
         {
-          "hu": "Rögzítsd előre a szabályokat is: egységes jegyzőkönyv, állításonkénti tételes visszajelzés, kihagyott kör nem pótolható utólag válogatással.",
-          "en": "Fix the rules in advance too: a uniform protocol, item-by-item feedback per claim, and a skipped round cannot be replaced by picking afterwards.",
-          "ro": "Fixează dinainte și regulile: un protocol unitar, feedback punct cu punct la fiecare afirmație, iar o rundă sărită nu poate fi înlocuită printr-o alegere făcută ulterior."
+          "hu": "A segítő minden körre összeállít négy jól különböző fotót vagy tárgyat, és kockával sorsolja ki az igazit: 1–4 számít, 5-re és 6-ra újra dob. Ha kevés a tárgy, ugyanaz a négyes visszatérhet, mert a kocka minden alkalommal újra dönt.",
+          "en": "For each round the helper puts together four clearly different photos or objects and draws the real one with a die: 1–4 counts, on 5 and 6 they roll again. If there are few objects, the same four may return, because the die decides anew each time.",
+          "ro": "Pentru fiecare rundă ajutorul alcătuiește un grup de patru fotografii sau obiecte bine diferite și trage la sorți cu zarul ținta: contează 1–4, la 5 și 6 aruncă din nou. Dacă sunt puține obiecte, același grup poate reveni, fiindcă zarul hotărăște de fiecare dată din nou."
         },
         {
-          "hu": "Vezesd végig a húsz kört a teljes fegyelemmel — akkor is, ha egy-egy ülés üresnek érződik; az üres kör is a sorozat része.",
-          "en": "Carry the twenty rounds through with full discipline — even when a sitting feels empty; the empty round is part of the series too.",
-          "ro": "Du cele douăzeci de runde până la capăt cu disciplină deplină — chiar și când o ședință pare goală; runda goală face și ea parte din serie."
+          "hu": "Az igazit lezárt borítékban vagy zacskóban kapod, számmal. A kódlista (melyik körben melyik volt az igazi) egy másik borítékba kerül, és a sorozat végéig zárva marad.",
+          "en": "You receive the real one in a sealed envelope or pouch, with a number. The code list (which one was real in which round) goes into another envelope and stays closed until the end of the series.",
+          "ro": "Ținta o primești într-un plic sau săculeț închis, cu un număr. Lista de coduri (care a fost ținta în fiecare rundă) intră în alt plic și rămâne închisă până la sfârșitul seriei."
         },
         {
-          "hu": "A sorozat végén készítsd el a zármérleget: állítások, találatok, tévesztések, AOL-számok alakulása az első körtől az utolsóig.",
-          "en": "At the end of the series draw the closing ledger: claims, hits, misses, and how the AOL counts moved from the first round to the last.",
-          "ro": "La sfârșitul seriei întocmește balanța de încheiere: afirmații, potriviri, ratări și cum s-au mișcat numerele AOL de la prima rundă până la ultima."
+          "hu": "Tartsd meg az ülést a teljes jegyzőkönyvvel, 10–15 percben, és zárd le a lapot. Üresnek érzett körben is írj legalább három benyomást.",
+          "en": "Hold the sitting with the full protocol, 10–15 minutes, and seal the sheet. Even in a round that feels empty, write at least three impressions.",
+          "ro": "Ține ședința cu protocolul complet, 10–15 minute, și închide foaia. Și într-o rundă care pare goală scrie cel puțin trei impresii."
         },
         {
-          "hu": "Írd meg a saját ítéleted egy oldalban: mit mutatnak a számok, mit adott az ív a figyelmednek — és e kettő alapján hogyan gyakorolsz tovább?",
-          "en": "Write your own verdict in one page: what the numbers show, what the arc gave your attention — and, from both, how you will practise on.",
-          "ro": "Scrie-ți propriul verdict într-o pagină: ce arată cifrele, ce a dat arcul atenției tale — și, din amândouă, cum vei practica mai departe."
+          "hu": "A segítő visszakeveri a célpontot a másik három közé, leteszi eléd a négyet, és kimegy a szobából, mert az arca is súghat. Te rangsorolsz 1-től 4-ig, és a sorrendet a lapra írod.",
+          "en": "The helper shuffles the target back among the other three, lays all four before you and leaves the room, because a face can give hints too. You rank them from 1 to 4 and write the order on the sheet.",
+          "ro": "Ajutorul amestecă ținta înapoi printre celelalte trei, ți le pune pe toate patru în față și iese din cameră, fiindcă și fața lui poate sugera. Tu le ordonezi de la 1 la 4 și scrii ordinea pe foaie."
+        },
+        {
+          "hu": "A huszadik kör után nyissátok ki együtt a kódlistát, és számold meg, hányszor állt az igazi az első helyen.",
+          "en": "After the twentieth round open the code list together and count how many times the real one stood in first place.",
+          "ro": "După a douăzecea rundă deschideți împreună lista de coduri și numără de câte ori ținta a stat pe primul loc."
+        },
+        {
+          "hu": "Írj egy oldalt: a találatok száma, melyik csatornád szokott stimmelni, hogyan alakultak az AOL-jelölések, és hogyan gyakorolsz tovább.",
+          "en": "Write one page: the number of hits, which of your channels tended to be right, how the AOL marks changed, and how you will practise on.",
+          "ro": "Scrie o pagină: numărul de nimeriri, care canal al tău a fost de obicei exact, cum au evoluat marcajele AOL și cum vei practica mai departe."
         }
       ],
       "keret": {
-        "hu": "A hosszú sorozat az egyetlen, ami a szerencsés hetek és a csüggedt hetek fölé emel: egyetlen ív, előre rögzített szabályokkal, amelynek a végén a saját naplód mondja ki az ítéletet — nem a reményed és nem a kételyed.",
-        "en": "The long series is the only thing that rises above lucky weeks and disheartened weeks: a single arc with rules fixed in advance, at whose end your own diary pronounces the verdict — not your hope and not your doubt.",
-        "ro": "Seria lungă e singurul lucru care se ridică deasupra săptămânilor norocoase și a săptămânilor descurajate: un singur arc, cu reguli fixate dinainte, la capătul căruia propriul tău jurnal rostește verdictul — nu speranța ta și nu îndoiala ta."
+        "hu": "Öt találat körül a véletlen beszél. Kilenctől érdemes egy új, ugyanilyen húszas sorozattal megismételni: ennyi puszta tippelésből nagyjából 4 százalék eséllyel jön össze. Hét vagy nyolc még belefér a szerencsébe. Az állításonkénti elemzés jó tanulság, de pontszámot ne adj rá. Gyakori hiba, hogy valaki menet közben kinyittatja a kódlistát, vagy egy rossz hét után abbahagyja: ilyenkor a sorozat elölről indul.",
+        "en": "Around five hits it is chance speaking. From nine on it is worth repeating with a new series of twenty of the same kind: by pure guessing that many come up with a probability of about 4 percent. Seven or eight still fall within luck. Analysing claim by claim teaches you a lot, but give it no score. A common mistake is to have the code list opened along the way, or to stop after a bad week: then the series starts over.",
+        "ro": "În jur de cinci nimeriri vorbește întâmplarea. De la nouă în sus merită repetat cu o nouă serie de douăzeci, la fel: din pură ghiceală se adună atâtea cu o probabilitate de vreo 4 la sută. Șapte sau opt încap încă în noroc. Analiza fiecărei afirmații te învață mult, dar nu-i da punctaj. O greșeală frecventă este deschiderea listei de coduri pe parcurs sau oprirea după o săptămână proastă: atunci seria începe de la capăt."
       },
       "etika": {
-        "hu": "A házvonal a sorozatban is áll: bűnügy, eltűnt személy, tragédia tárgyát vagy fotóját ne fogadd el, bármilyen bizalommal kérnék. A mérleged rólad szól — döntést, diagnózist, ítéletet másokról ne alapozz rá, és akut élethelyzetben szakemberhez fordulj, ne a tárgyakhoz.",
-        "en": "The house line stands within the series too: accept no object or photo tied to a crime, a missing person or a tragedy, with whatever trust it is asked. Your ledger is about you — base no decision, diagnosis or judgement of others on it, and in an acute life situation turn to a professional, not to objects.",
-        "ro": "Linia casei stă în picioare și înăuntrul seriei: nu accepta niciun obiect și nicio fotografie legată de o crimă, de o persoană dispărută sau de o tragedie, oricâtă încredere ți s-ar arăta când ți se cere. Balanța ta e despre tine — nu întemeia pe ea nicio decizie, niciun diagnostic și nicio judecată despre alții, iar într-o situație de viață acută întoarce-te către un profesionist, nu către obiecte."
+        "hu": "Hétköznapi tárgyakkal dolgozz, amelyeknek a gazdája tud a gyakorlásodról.",
+        "en": "Work with everyday objects whose owners know about your practice.",
+        "ro": "Lucrează cu obiecte obișnuite, ai căror proprietari știu de practica ta."
       },
       "sorszam": 9
     }

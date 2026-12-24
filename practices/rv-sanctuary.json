@@ -9,7 +9,6 @@
   "audioBase": "https://raw.githubusercontent.com/leonardnagy/magus-modules/main/audio/practices",
   "gyakorlatok": [
     {
-      "sorszam": 1,
       "id": "rvsp-csend-es-elrendezodes",
       "mester": "Remote Viewing",
       "szint": "kezdo",
@@ -21,40 +20,50 @@
         "ro": "Intrarea în liniște și împământarea corpului"
       },
       "cel": {
-        "hu": "Nyugodt, zavartalan belső kiindulóállapot kialakítása minden gyakorlat elé, hogy a figyelem tiszta és ne feszült legyen.",
-        "en": "Create a calm, undisturbed inner starting state before any exercise, so attention is clear rather than tense.",
-        "ro": "Să creezi o stare interioară de pornire calmă și netulburată înaintea oricărui exercițiu, ca atenția să fie limpede, nu încordată."
+        "hu": "Öt perc alatt lecsendesíteni a testet, és egy hét alatt eljutni oda, hogy három lassú lélegzet is elég legyen hozzá.",
+        "en": "To quiet the body in five minutes, and within a week to reach the point where three slow breaths are enough.",
+        "ro": "Să-ți liniștești corpul în cinci minute și să ajungi într-o săptămână să-ți ajungă trei respirații lente."
       },
       "modszer": [
         {
-          "hu": "Válassz egy csendes helyet és időt, ahol néhány percig senki és semmi nem szakít félbe.",
-          "en": "Choose a quiet place and time where nothing and no one will interrupt you for a few minutes.",
-          "ro": "Alege un loc și un moment liniștit, unde nimic și nimeni nu te va întrerupe câteva minute."
+          "hu": "Keress egy széket és öt percet, amikor senki nem zavar. Némítsd el a telefont. Ülj úgy, hogy mindkét talpad a földön legyen, a kezed a combodon.",
+          "en": "Find a chair and five minutes when nobody will disturb you. Silence your phone. Sit with both feet on the floor and your hands on your thighs.",
+          "ro": "Găsește un scaun și cinci minute în care nu te deranjează nimeni. Pune telefonul pe silențios. Stai cu ambele tălpi pe podea și cu mâinile pe coapse."
         },
         {
-          "hu": "Ülj kényelmesen, engedd el a vállad, és vegyél néhány lassú, természetes lélegzetet.",
-          "en": "Sit comfortably, let your shoulders drop, and take a few slow, natural breaths.",
-          "ro": "Așază-te confortabil, lasă umerii să cadă și ia câteva respirații lente, firești."
+          "hu": "1. perc: húzd fel a vállad a füledig, és kilégzésre ejtsd le, háromszor. Lazítsd el az állkapcsod, és hunyd be a szemed, ha jólesik.",
+          "en": "Minute 1: pull your shoulders up to your ears and let them drop on the out-breath, three times. Loosen your jaw, and close your eyes if you like.",
+          "ro": "Minutul 1: ridică umerii până la urechi și lasă-i să cadă la expirație, de trei ori. Relaxează maxilarul și închide ochii, dacă îți face bine."
         },
         {
-          "hu": "Vidd a figyelmed a talpad, az ülőfelület és a kezed érzetére, amíg a test megnyugszik.",
-          "en": "Bring attention to the feel of your feet, your seat and your hands until the body settles.",
-          "ro": "Adu-ți atenția la senzația tălpilor, a șezutului și a mâinilor, până când corpul se liniștește."
+          "hu": "2. perc: figyeld a talpadat, hol nyomja a padlót, meleg-e vagy hűvös.",
+          "en": "Minute 2: feel the soles of your feet, where they press the floor, whether they are warm or cool.",
+          "ro": "Minutul 2: fii atent la tălpi, unde apasă podeaua, dacă sunt calde sau reci."
         },
         {
-          "hu": "Amikor a sietség érzése alábbhagy, jelezd magadnak, hogy készen állsz a gyakorlásra.",
-          "en": "When the sense of hurry fades, note to yourself that you are ready to begin.",
-          "ro": "Când senzația de grabă se stinge, spune-ți în gând că ești gata să începi."
+          "hu": "3. perc: figyeld, hol tart meg a szék: a combodnál, az ülőcsontodnál, a hátadnál.",
+          "en": "Minute 3: feel where the chair holds you: at the thighs, the sitting bones, the back.",
+          "ro": "Minutul 3: simte unde te ține scaunul: la coapse, la oasele șezutului, la spate."
+        },
+        {
+          "hu": "4. perc: figyeld a két kezed súlyát és melegét.",
+          "en": "Minute 4: feel the weight and warmth of your two hands.",
+          "ro": "Minutul 4: simte greutatea și căldura celor două mâini."
+        },
+        {
+          "hu": "5. perc: érezd egyszerre mind a hármat, és hagyd, hogy a légzésed magától lassuljon. A végén nyisd ki a szemed, és mondd magadban: „Kezdhetem.”",
+          "en": "Minute 5: feel all three at once and let your breath slow down by itself. At the end open your eyes and say to yourself: “I can begin.”",
+          "ro": "Minutul 5: simte-le pe toate trei deodată și lasă respirația să se rărească de la sine. La sfârșit deschide ochii și spune-ți în gând: „Pot să încep.”"
         }
       ],
       "keret": {
-        "hu": "A hagyomány saját modellje szerint a nyugodt test tisztább belső figyelmet enged; ezt nem tényként állítjuk, hanem a saját tapasztalatod méri: nyugalom, jelenlét, tisztább fej.",
-        "en": "In this tradition's own model a calm body allows clearer inner attention; this is not asserted as fact, it is measured by your own experience of calm, presence and a clearer head.",
-        "ro": "În modelul propriu al acestei tradiții, un corp calm îngăduie o atenție lăuntrică mai limpede; asta nu o afirmăm ca pe un fapt, ci o măsoară propria ta experiență: calm, prezență, o minte mai limpede."
-      }
+        "hu": "Jó jel, ha a végén lejjebb van a vállad, mint az elején, és közben nem az órát lested. Ha elkalandozol, mondd magadban annak a nevét, amelyiknél tartasz: „talp”, „szék”, „kéz”, és menj vissza oda. Ha nyugtalan a tested, előtte járkálj két percet. Hét napig csináld öt percben. A nyolcadik naptól próbáld ki három lélegzettel: egy a talpadnak, egy a széknek, egy a kezednek. Utána jöhet a belső menedék vagy egy vak ülés.",
+        "en": "A good sign: your shoulders are lower at the end than at the start, and you were not watching the clock. If your mind wanders, silently name the one you are at, “feet”, “chair”, “hands”, and go back there. If your body is restless, walk about for two minutes beforehand. Do the five minutes for seven days. From the eighth day try it with three breaths: one for the feet, one for the chair, one for the hands. After that comes the inner sanctuary or a blind session.",
+        "ro": "Semn bun: la sfârșit ai umerii mai jos decât la început și nu te-ai uitat după ceas. Dacă îți fuge gândul, spune în gând numele locului la care ești, „tălpi”, „scaun”, „mâini”, și întoarce-te acolo. Dacă ai corpul neliniștit, plimbă-te două minute înainte. Fă cele cinci minute timp de șapte zile. Din a opta zi încearcă din trei respirații: una pentru tălpi, una pentru scaun, una pentru mâini. Apoi poate urma refugiul interior sau o ședință oarbă."
+      },
+      "sorszam": 1
     },
     {
-      "sorszam": 2,
       "id": "rvsp-foldeles-felelem-eseten",
       "mester": "Remote Viewing",
       "szint": "kezdo",
@@ -66,45 +75,45 @@
         "ro": "Împământare, când apare frica sau spaima"
       },
       "cel": {
-        "hu": "Egyszerű testi horgony, amely lecsendesíti a riadalmat, hogy a gyakorlás nyugodt és ne ijedt állapotból induljon.",
-        "en": "A simple bodily anchor that calms alarm, so practice starts from steadiness rather than fright.",
-        "ro": "O ancoră corporală simplă care potolește alarma, ca practica să pornească dintr-o stare așezată, nu din spaimă."
+        "hu": "Öt perc alatt visszatalálni a testedhez és a szobához, amikor egy hír vagy egy gondolat megijeszt.",
+        "en": "To find your way back to your body and the room within five minutes when a piece of news or a thought frightens you.",
+        "ro": "Să regăsești în cinci minute corpul și camera în care ești, când te sperie o știre sau un gând."
       },
       "modszer": [
         {
-          "hu": "Amikor katasztrofikus vagy ijesztő gondolat jelenik meg, állj meg, és nevezd meg magadban: ez félelem.",
-          "en": "When a catastrophic or frightening thought appears, pause and name it inwardly as fear.",
-          "ro": "Când apare un gând catastrofic sau înspăimântător, oprește-te și numește-l în gând: e frică."
+          "hu": "Tedd le, ami a kezedben van, és nevezd meg magadban: „Ez félelem.”",
+          "en": "Put down whatever is in your hands and name it to yourself: “This is fear.”",
+          "ro": "Lasă jos ce ai în mână și numește în gând: „Asta e frică.”"
         },
         {
-          "hu": "Lassítsd a kilégzést, és tedd hosszabbá, mint a belégzést, néhány körön át.",
-          "en": "Slow the out-breath and make it longer than the in-breath for a few rounds.",
-          "ro": "Încetinește expirația și fă-o mai lungă decât inspirația, timp de câteva runde."
+          "hu": "Ülj vagy állj úgy, hogy mindkét talpad a földön legyen. Nyomd le őket lassan, és engedd el, ötször.",
+          "en": "Sit or stand with both feet on the floor. Press them down slowly and let go, five times.",
+          "ro": "Stai pe scaun sau în picioare, cu ambele tălpi pe podea. Apasă-le încet și relaxează-le, de cinci ori."
         },
         {
-          "hu": "Sorolj fel csendben öt dolgot, amit most látsz, és hármat, amit hallasz vagy tapintasz.",
-          "en": "Silently name five things you can see now, and three you can hear or touch.",
-          "ro": "Numește în tăcere cinci lucruri pe care le vezi acum și trei pe care le auzi sau le atingi."
+          "hu": "Két percig lélegezz így: négyig számolva be, hatig számolva ki. Ha ez kényelmetlen, legyen három be és négy ki.",
+          "en": "Breathe like this for two minutes: in to a count of four, out to a count of six. If that is uncomfortable, make it three in and four out.",
+          "ro": "Respiră două minute așa: inspiri numărând până la patru, expiri numărând până la șase. Dacă nu ți-e comod, fă trei la inspirație și patru la expirație."
         },
         {
-          "hu": "Emlékeztesd magad, hogy egy gondolat vagy jóslat nem esemény, és most biztonságban vagy ebben a percben.",
-          "en": "Remind yourself that a thought or prediction is not an event, and that in this moment you are safe.",
-          "ro": "Amintește-ți că un gând sau o prezicere nu e un eveniment și că, în clipa aceasta, ești în siguranță."
+          "hu": "Nyitott szemmel nevezz meg öt dolgot, amit látsz, és hármat, amit hallasz vagy tapintasz. Lassan, egyenként.",
+          "en": "With your eyes open, name five things you can see and three you can hear or touch. Slowly, one at a time.",
+          "ro": "Cu ochii deschiși, numește cinci lucruri pe care le vezi și trei pe care le auzi sau le atingi. Încet, pe rând."
+        },
+        {
+          "hu": "Kérdezd meg magadtól: „Mi az az egy dolog, amit ma valóban megtehetek?” Válassz valami kicsit, és kezdj hozzá.",
+          "en": "Ask yourself: “What is the one thing I can really do today?” Choose something small and make a start on it.",
+          "ro": "Întreabă-te: „Care e singurul lucru pe care îl pot face cu adevărat azi?” Alege ceva mic și apucă-te de el."
         }
       ],
       "keret": {
-        "hu": "Ez nyugtató, jelenléti gyakorlat, nem a jövő megjövendölése; a hagyomány sötét jóslatai itt nem irányadók. A gyümölcse a lecsillapodás, nem a rettegés táplálása.",
-        "en": "This is a calming, present-moment practice, not fortune-telling; the tradition's dark predictions are not treated as guidance here. Its fruit is settling, not feeding dread.",
-        "ro": "Aceasta e o practică de liniștire, ancorată în clipa de față, nu ghicit în viitor; prezicerile sumbre ale tradiției nu sunt luate aici drept îndrumare. Rodul ei e așezarea, nu hrănirea spaimei."
+        "hu": "Akkor sikerült, ha hosszabb lett a kilégzésed, és újra látod magad körül a szobát. A félelemnek nem kell teljesen elmúlnia, elég, ha egy fokkal kisebb. Ha a gondolat közben visszajön, mondd újra: „Ez félelem”, és folytasd a számolást. Ha ülve nyugtalanabb vagy, sétálj, és a lépteidet számold négyig, majd hatig. Nyugodt napokon is gyakorold hetente kétszer, hogy kéznél legyen, amikor kell. Ha a félelem hetek óta vissza-visszajár, beszélj róla orvossal.",
+        "en": "It worked if your out-breath has become longer and you can see the room around you again. The fear does not have to vanish; it is enough if it is one degree smaller. If the thought comes back meanwhile, say again: “This is fear”, and go on counting. If sitting makes you more restless, walk, and count your steps up to four, then up to six. Practise it twice a week on calm days as well, so that it is at hand when you need it. If the fear has kept coming back for weeks, talk to a doctor about it.",
+        "ro": "A reușit dacă expirația s-a lungit și vezi din nou camera din jurul tău. Frica nu trebuie să dispară cu totul; e destul să fie cu o treaptă mai mică. Dacă gândul revine între timp, spune din nou: „Asta e frică” și continuă să numeri. Dacă stând jos ești mai neliniștit, plimbă-te și numără-ți pașii până la patru, apoi până la șase. Exersează de două ori pe săptămână și în zilele liniștite, ca să-ți fie la îndemână când ai nevoie. Dacă frica revine de săptămâni întregi, vorbește despre ea cu un medic."
       },
-      "etika": {
-        "hu": "Nem orvosi és nem pszichológiai kezelés. Tartós szorongás, pánik vagy krízis esetén fordulj szakemberhez; ez a gyakorlat nem helyettesíti az ellátást, és nem gyerekeknek vagy akut krízisben lévőknek szól.",
-        "en": "Not medical or psychological treatment. For lasting anxiety, panic or crisis, seek a professional; this practice does not replace care, and is not for children or people in acute crisis.",
-        "ro": "Nu e tratament medical sau psihologic. Pentru anxietate persistentă, panică sau criză, caută un profesionist; această practică nu înlocuiește îngrijirea și nu e pentru copii sau pentru oameni aflați în criză acută."
-      }
+      "sorszam": 2
     },
     {
-      "sorszam": 3,
       "id": "rvsp-media-higienia",
       "mester": "Remote Viewing",
       "szint": "kezdo",
@@ -116,40 +125,50 @@
         "ro": "Igiena media și consumul măsurat de știri"
       },
       "cel": {
-        "hu": "Tudatos keret a riasztó tartalmak fogyasztására, hogy a belső érzékelés ne torzuljon állandó vészhangulattá.",
-        "en": "A conscious frame for consuming alarming content, so inner perception is not distorted into constant alarm.",
-        "ro": "Un cadru conștient pentru consumul de conținut alarmant, ca percepția lăuntrică să nu fie deformată într-o alarmă continuă."
+        "hu": "Két héten át napi tizenöt percre szorítani a híreket, és észrevenni, mikor akar egy tartalom sürgetni vagy megijeszteni.",
+        "en": "To hold the news to fifteen minutes a day for two weeks, and to notice when a piece of content wants to rush you or frighten you.",
+        "ro": "Să restrângi știrile la cincisprezece minute pe zi timp de două săptămâni și să observi când un conținut vrea să te grăbească sau să te sperie."
       },
       "modszer": [
         {
-          "hu": "Jelölj ki egy rövid, meghatározott időt a hírekre, ahelyett hogy egész nap sodródnál velük.",
-          "en": "Set a short, defined time for news instead of drifting through it all day.",
-          "ro": "Stabilește un timp scurt și bine definit pentru știri, în loc să te lași purtat prin ele toată ziua."
+          "hu": "Válassz állandó időpontot a híreknek, például délután ötöt, és állíts be tizenöt percet. A hírek értesítéseit kapcsold ki.",
+          "en": "Choose a fixed time for the news, five in the afternoon for example, and set fifteen minutes. Turn off news notifications.",
+          "ro": "Alege o oră fixă pentru știri, de pildă cinci după-amiaza, și pune cronometrul la cincisprezece minute. Oprește notificările de știri."
         },
         {
-          "hu": "Vedd észre, amikor egy tartalom sürgetést, félelmet vagy végítélet-hangulatot próbál kelteni, és nevezd meg ezt magadban.",
-          "en": "Notice when content is trying to create urgency, fear or doom, and name that to yourself.",
-          "ro": "Observă când un conținut încearcă să creeze urgență, frică sau presimțirea dezastrului, și numește-ți asta în gând."
+          "hu": "Reggel az első fél órában és este az utolsóban ne nézz híreket.",
+          "en": "Look at no news in the first half hour of the morning or the last half hour of the evening.",
+          "ro": "Nu te uita la știri în prima jumătate de oră a dimineții și în ultima a serii."
         },
         {
-          "hu": "Zárás után szánj egy percet földelésre, mielőtt bármi máshoz kezdesz.",
-          "en": "After finishing, take a minute to ground yourself before moving on.",
-          "ro": "După ce termini, ia-ți un minut să te împământezi înainte de a merge mai departe."
+          "hu": "Olvasás közben figyeld a testedet. Ha összeszorul a gyomrod, vagy gyorsabban görgetsz, állj meg, és nevezd meg magadban: „Ez sürget.” „Ez ijeszt.”",
+          "en": "Watch your body while you read. If your stomach tightens or you scroll faster, stop and name it to yourself: “This is rushing me.” “This is frightening me.”",
+          "ro": "Fii atent la corp în timp ce citești. Dacă ți se strânge stomacul sau derulezi mai repede, oprește-te și numește în gând: „Asta mă grăbește.” „Asta mă sperie.”"
         },
         {
-          "hu": "Este kerüld a riasztó tartalmakat, hogy az alvásod és a nyugalmad ne sérüljön.",
-          "en": "Avoid alarming content late in the evening so your sleep and calm are protected.",
-          "ro": "Ocolește conținutul alarmant seara târziu, ca să-ți ferești somnul și calmul."
+          "hu": "Ijesztő jövendölésnél tedd fel a három kérdést: Le volt írva dátummal, mielőtt bármi történt? Hány korábbi jóslata nem vált be ugyanennek a forrásnak? Mit akar, hogy most tegyek?",
+          "en": "With a frightening prediction ask the three questions: Was it written down with a date before anything happened? How many earlier predictions of the same source failed? What does it want me to do now?",
+          "ro": "La o prezicere înfricoșătoare pune cele trei întrebări: A fost scrisă cu dată înainte să se întâmple ceva? Câte preziceri mai vechi ale aceleiași surse nu s-au împlinit? Ce vrea să fac acum?"
+        },
+        {
+          "hu": "Amikor letelt az idő, tedd le a telefont, és egy percig érezd a talpadat a földön. Nevezz meg öt dolgot, amit a szobában látsz, és vegyél három lélegzetet a menedékedben.",
+          "en": "When the time is up, put the phone down and feel your feet on the floor for one minute. Name five things you can see in the room, and take three breaths in your sanctuary.",
+          "ro": "Când expiră timpul, lasă telefonul jos și simte-ți un minut tălpile pe podea. Numește cinci lucruri pe care le vezi în cameră și respiră de trei ori în refugiul tău."
+        },
+        {
+          "hu": "Írj egy sort a naplóba: hány perc lett belőle, és hányszor mondtad, hogy „sürget” vagy „ijeszt”.",
+          "en": "Write one line in your journal: how many minutes it came to, and how often you said “rushing” or “frightening”.",
+          "ro": "Scrie un rând în jurnal: câte minute au ieșit și de câte ori ai spus „mă grăbește” sau „mă sperie”."
         }
       ],
       "keret": {
-        "hu": "Ez higiéniai szokás a figyelem védelmére, nem a világ eseményeinek tagadása; a cél a nyugodt tisztánlátás, nem a félelem. A gyümölcse méri: kevesebb sodródás, több belső egyensúly.",
-        "en": "This is a hygiene habit protecting attention, not denial of world events; the aim is calm clarity, not fear. It is measured by its fruit: less drift, more inner balance.",
-        "ro": "E un obicei de igienă care îți apără atenția, nu o negare a evenimentelor lumii; țelul e limpezimea calmă, nu frica. Se măsoară după rodul ei: mai puțină rătăcire, mai mult echilibru lăuntric."
-      }
+        "hu": "Jó jel, ha a sürgetést már az első mondatoknál felismered, és a nap többi részében nem nyúlsz a hírekhez. Ha túllépted a tizenöt percet, írd be a valódi számot, és másnap ugyanezzel a kerettel folytasd. Ha a munkádhoz kellenek hírek, annak adj külön időt, és csak a többit számold. Két hét után nézd meg a naplódban, milyen volt az ülésed és az alvásod azokon a napokon, amikor tartottad a keretet, és amikor nem.",
+        "en": "A good sign: you recognise the rushing within the first sentences, and you do not reach for the news in the rest of the day. If you went over fifteen minutes, enter the real number and carry on the next day with the same limit. If you need news for your work, give that its own time and count only the rest. After two weeks see in your journal how your sessions and your sleep were on the days you kept to the limit and on the days you did not.",
+        "ro": "Semn bun: recunoști graba încă de la primele propoziții, iar în restul zilei nu mai pui mâna pe știri. Dacă ai depășit cincisprezece minute, trece numărul real și continuă a doua zi cu aceeași limită. Dacă ai nevoie de știri la serviciu, dă-le un timp separat și numără doar restul. După două săptămâni vezi în jurnal cum ți-au fost ședințele și somnul în zilele în care ai ținut limita și în celelalte."
+      },
+      "sorszam": 3
     },
     {
-      "sorszam": 4,
       "id": "rvsp-belso-menedek-megalapozasa",
       "mester": "Remote Viewing",
       "szint": "kezdo",
@@ -161,40 +180,55 @@
         "ro": "Întemeierea refugiului interior"
       },
       "cel": {
-        "hu": "Egy belső, képzeletbeli hely kialakítása, ahol biztonságban és nyugodtan érzed magad, és amelyhez bármikor visszatérhetsz.",
-        "en": "Build an inner, imagined place where you feel safe and calm, and to which you can return at any time.",
-        "ro": "Să clădești un loc lăuntric, imaginat, unde te simți în siguranță și calm, și la care te poți întoarce oricând."
+        "hu": "Felépíteni egy képzeletbeli helyet, ahol a tested elenged, és ahová egy percen belül vissza tudsz találni.",
+        "en": "Build an imagined place where your body lets go and to which you can find your way back within a minute.",
+        "ro": "Să-ți clădești un loc imaginar în care corpul se destinde și la care te poți întoarce în mai puțin de un minut."
       },
       "modszer": [
         {
-          "hu": "Csukott szemmel engedd, hogy megjelenjen egy hely, ahol jól és biztonságban érzed magad; ne erőltesd, hagyd kibontakozni.",
-          "en": "With eyes closed, let a place appear where you feel well and safe; do not force it, let it emerge.",
-          "ro": "Cu ochii închiși, lasă să apară un loc unde te simți bine și în siguranță; nu-l forța, lasă-l să se ivească."
+          "hu": "Ülj vagy feküdj le, tíz percre lesz szükséged. Hunyd be a szemed, és vegyél öt lassú lélegzetet.",
+          "en": "Sit or lie down; you will need ten minutes. Close your eyes and take five slow breaths.",
+          "ro": "Așază-te sau întinde-te; îți trebuie zece minute. Închide ochii și respiră de cinci ori lent."
         },
         {
-          "hu": "Figyeld meg a tág vonalait: kültér vagy beltér, tágas vagy zárt, világos vagy árnyékos.",
-          "en": "Notice its broad shape: outdoors or indoors, open or enclosed, bright or shaded.",
-          "ro": "Observă-i forma largă: afară sau înăuntru, deschis sau închis, luminos sau umbrit."
+          "hu": "Mondd magadban: „Egy hely, ahol jól vagyok.” Várj két percig, és nézd, mi jön.",
+          "en": "Say to yourself: “A place where I feel well.” Wait for two minutes and see what comes.",
+          "ro": "Spune în gând: „Un loc în care mi-e bine.” Așteaptă două minute și vezi ce apare."
         },
         {
-          "hu": "Állj meg a hely közepén, és érezd, ahogy a talaj vagy a padló megtart.",
-          "en": "Stand at the centre of the place and feel the ground or floor holding you.",
-          "ro": "Stai în centrul locului și simte pământul sau podeaua care te ține."
+          "hu": "Ha nem jön kép, vegyél elő egy valós emléket, és kezdd a kezeddel vagy a füleddel: a fűszálak a tenyered alatt, a nagyi konyhájának zaja. A kép ráér.",
+          "en": "If no picture comes, take a real memory and start with your hands or ears: grass under your palm, the sounds of your grandmother’s kitchen. The picture can wait.",
+          "ro": "Dacă nu vine nicio imagine, ia o amintire reală și începe cu mâinile sau cu urechile: firele de iarbă sub palmă, zgomotele din bucătăria bunicii. Imaginea poate să mai aștepte."
         },
         {
-          "hu": "Mielőtt kilépsz, jegyezd meg, milyen érzés volt ott lenni, hogy legközelebb könnyebben visszatalálj.",
-          "en": "Before leaving, note how it felt to be there, so you can return more easily next time.",
-          "ro": "Înainte să pleci, ia seama cum a fost să fii acolo, ca data viitoare să te întorci mai ușor."
+          "hu": "Ha több hely váltakozik, maradj annál, ahol a vállad leenged.",
+          "en": "If several places alternate, stay with the one where your shoulders drop.",
+          "ro": "Dacă se perindă mai multe locuri, rămâi la cel în care ți se lasă umerii."
+        },
+        {
+          "hu": "Nézz körül: kint vagy bent van, tágas vagy szűk, honnan jön a fény. Aztán állj meg egy ponton, és érezd a talajt a talpad alatt. Maradj ott három percig.",
+          "en": "Look around: is it outdoors or indoors, wide or snug, where does the light come from? Then stop at one spot and feel the ground under your feet. Stay there for three minutes.",
+          "ro": "Privește în jur: e afară sau înăuntru, larg sau strâmt, de unde vine lumina. Apoi oprește-te într-un loc și simte pământul sub tălpi. Rămâi acolo trei minute."
+        },
+        {
+          "hu": "Válassz egy tárgyat, amelyet mindig ugyanott találsz majd: egy követ, egy kapukilincset, egy széket. Ezen át jössz vissza legközelebb.",
+          "en": "Choose an object you will always find in the same spot: a stone, a gate handle, a chair. Next time you come back by way of it.",
+          "ro": "Alege un obiect pe care îl vei găsi mereu în același loc: o piatră, o clanță de poartă, un scaun. Prin el te întorci data viitoare."
+        },
+        {
+          "hu": "Három mély lélegzet, nyisd ki a szemed, és írj egy mondatot a naplóba a helyről.",
+          "en": "Take three deep breaths, open your eyes and write one sentence about the place in your journal.",
+          "ro": "Trei respirații adânci, deschide ochii și scrie în jurnal o propoziție despre loc."
         }
       ],
       "keret": {
-        "hu": "A belső menedék a hagyomány saját belső eszköze: a képzelet és a nyugalom gyakorlása, nem valós hely és nem menekülési terv. A gyümölcse az élénkebb képzelet és a biztonságérzet.",
-        "en": "The inner sanctuary is this tradition's own inner tool: a practice of imagination and calm, not a real location or an escape plan. Its fruit is livelier imagination and a felt sense of safety.",
-        "ro": "Refugiul interior e instrumentul lăuntric propriu acestei tradiții: o practică a imaginației și a calmului, nu un loc real și nici un plan de scăpare. Rodul lui e o imaginație mai vie și un simț trăit al siguranței."
-      }
+        "hu": "Kész a menedék, ha kilépés után három részletét gondolkodás nélkül le tudod írni, és a negyedik napon egy percen belül újra ott vagy. Négy napon át mindennap ugyanide térj vissza, akkor is, ha szebb hely jutna eszedbe. Ha elalszol, ülve folytasd. Ez képzeleti gyakorlat, nem távérzékelés: itt semmit nem kell eltalálni. Ezután jöhet a víz, a növény vagy a fény.",
+        "en": "The sanctuary is ready if, on leaving it, you can write down three details without thinking, and on the fourth day you are back there within a minute. Return to the same place on four consecutive days, even if a prettier one comes to mind. If you fall asleep, continue sitting up. This is an exercise in imagination, not remote viewing: there is nothing to get right here. After this come water, the plant or the light.",
+        "ro": "Refugiul e gata dacă la ieșire poți scrie trei amănunte fără să te gândești, iar a patra zi ești din nou acolo în mai puțin de un minut. Întoarce-te în același loc patru zile la rând, chiar dacă îți vine în minte unul mai frumos. Dacă adormi, continuă stând pe scaun. E un exercițiu de imaginație, nu de remote viewing: aici nu e nimic de nimerit. Apoi pot urma apa, planta sau lumina."
+      },
+      "sorszam": 4
     },
     {
-      "sorszam": 5,
       "id": "rvsp-menedek-viz-kepe",
       "mester": "Remote Viewing",
       "szint": "kezdo",
@@ -206,40 +240,45 @@
         "ro": "Imaginea apei în refugiu"
       },
       "cel": {
-        "hu": "A belső menedék elmélyítése egy nyugodt vízfelület képével, amely a béke és a felfrissülés érzetét hordozza.",
-        "en": "Deepen the inner sanctuary with the image of calm water that carries a sense of peace and refreshment.",
-        "ro": "Să adâncești refugiul interior cu imaginea unei ape calme, care aduce cu sine pace și înviorare."
+        "hu": "Öt perc alatt a menedék vizéhez igazítani a lélegzetedet, amíg a kilégzés magától lelassul.",
+        "en": "Match your breath to the water in your sanctuary for five minutes, until the out-breath slows down by itself.",
+        "ro": "Să-ți potrivești timp de cinci minute respirația cu apa din refugiu, până când expirația se încetinește de la sine."
       },
       "modszer": [
         {
-          "hu": "Helyezz a menedékedbe egy vizet: tavat, patakot, forrást vagy tengert, amelyik jólesik.",
-          "en": "Place water in your sanctuary: a lake, stream, spring or sea, whichever feels good.",
-          "ro": "Așază apă în refugiul tău: un lac, un pârâu, un izvor sau marea — oricare îți face bine."
+          "hu": "Ülj le, lépj be a menedékedbe, és keress benne vizet: tó szélét, patakot, tengerpartot. Állj meg előtte.",
+          "en": "Sit down, enter your sanctuary and find water in it: the edge of a lake, a stream, a seashore. Stop in front of it.",
+          "ro": "Așază-te, intră în refugiu și caută acolo o apă: marginea unui lac, un pârâu, un țărm de mare. Oprește-te în fața ei."
         },
         {
-          "hu": "Figyeld a víz mozgását, hangját és fényét, és engedd, hogy megnyugtasson.",
-          "en": "Watch the water's movement, sound and light, and let it soothe you.",
-          "ro": "Privește mișcarea apei, sunetul și lumina ei, și las-o să te aline."
+          "hu": "Előbb hallgasd, csak aztán nézd. Milyen messziről szól, egyenletes-e?",
+          "en": "Listen first and only then look. How far away does it sound, and is it even?",
+          "ro": "Întâi ascultă și abia apoi privește. De cât de departe se aude, e egal?"
         },
         {
-          "hu": "Vegyél néhány lélegzetet a víz ritmusára hangolódva.",
-          "en": "Take a few breaths, tuning to the rhythm of the water.",
-          "ro": "Ia câteva respirații, acordându-te la ritmul apei."
+          "hu": "Kapcsold hozzá a lélegzetedet: 4 számolásra belégzés, ahogy a hullám emelkedik, 6 számolásra kilégzés, ahogy kifut. Patak mellett egy levél sodródását követheted ugyanígy.",
+          "en": "Tie your breath to it: breathe in for a count of 4 as the wave rises, breathe out for a count of 6 as it runs out. Beside a stream you can follow a drifting leaf in the same way.",
+          "ro": "Leagă-ți respirația de ea: inspiră numărând până la 4 cât urcă valul, expiră numărând până la 6 cât se retrage. Lângă un pârâu poți urmări la fel o frunză dusă de apă."
         },
         {
-          "hu": "Engedd, hogy a nyugalom érzete kísérjen, amikor kilépsz a képből.",
-          "en": "Let the feeling of calm stay with you as you step out of the image.",
-          "ro": "Lasă senzația de calm să rămână cu tine când ieși din imagine."
+          "hu": "Tizenöt-húsz ilyen kör után hagyd el a számolást, és hagyd, hogy a víz vezesse a ritmust.",
+          "en": "After fifteen or twenty such rounds, drop the counting and let the water lead the rhythm.",
+          "ro": "După cincisprezece-douăzeci de astfel de runde lasă numărătoarea și lasă apa să conducă ritmul."
+        },
+        {
+          "hu": "Végül mártsd bele a kezed, érezd a hőfokát, és nyisd ki a szemed. Írj egyetlen szót a naplóba.",
+          "en": "Finally dip your hand in, feel how cold or warm it is, and open your eyes. Write a single word in your journal.",
+          "ro": "La sfârșit pune mâna în apă, simte cât e de rece sau de caldă și deschide ochii. Scrie un singur cuvânt în jurnal."
         }
       ],
       "keret": {
-        "hu": "Ez képzeleti és nyugtató gyakorlat; a víz itt jelkép, nem valós erőforrás felkutatása. A hagyomány saját modellje szerint a képek belső állapotot formálnak, amit a nyugalmad mér.",
-        "en": "This is imaginative and calming; the water here is a symbol, not the seeking of a real resource. In this tradition's own model images shape inner state, measured by your calm.",
-        "ro": "E o lucrare de imaginație și de liniștire; apa e aici un simbol, nu căutarea unei resurse reale. În modelul propriu al acestei tradiții, imaginile modelează starea lăuntrică — măsura o dă calmul tău."
-      }
+        "hu": "Jele, hogy működik: a számolás elhagyása után is hosszabb marad a kilégzés. Ha kapkodni kezded a levegőt, vegyél rövidebb köröket: 3 be, 4 ki. Ha a víz viharossá válik, lépj hátra, amíg elcsendesedik, vagy keress kisebbet. Három-négy nap után a víz hangja egymagában is elindítja a lassú lélegzetet.",
+        "en": "A sign that it works: the out-breath stays longer even after you stop counting. If you find yourself short of air, take shorter rounds, 3 in and 4 out. If the water turns stormy, step back until it settles, or look for a smaller one. After three or four days the sound of the water is enough to start the slow breath.",
+        "ro": "Semn că merge: expirația rămâne mai lungă și după ce nu mai numeri. Dacă simți că nu-ți ajunge aerul, ia runde mai scurte: 3 la inspirație, 4 la expirație. Dacă apa se învolburează, fă un pas înapoi până se liniștește sau caută una mai mică. După trei-patru zile, sunetul apei pornește singur respirația lentă."
+      },
+      "sorszam": 5
     },
     {
-      "sorszam": 6,
       "id": "rvsp-menedek-elo-noveny",
       "mester": "Remote Viewing",
       "szint": "kezdo",
@@ -251,40 +290,45 @@
         "ro": "Lucruri vii, care cresc, în refugiu"
       },
       "cel": {
-        "hu": "A belső menedék gazdagítása élő növényzet és növekedés képével, amely a bőség és a gondoskodás nyugodt érzetét adja.",
-        "en": "Enrich the inner sanctuary with images of living plants and growth that give a calm sense of abundance and care.",
-        "ro": "Să îmbogățești refugiul interior cu imagini de plante vii și de creștere, care dau un simț calm al belșugului și al grijii."
+        "hu": "Három napon át ugyanazt az egyetlen növényt nézni a menedékben, mindennap egy új részletével, hogy a képzeleted megtanuljon egy dolognál maradni.",
+        "en": "Look at one and the same plant in your sanctuary for three days, with a new detail each day, so that your imagination learns to stay with one thing.",
+        "ro": "Să privești trei zile la rând aceeași plantă din refugiu, în fiecare zi cu un amănunt nou, ca imaginația să învețe să rămână la un singur lucru."
       },
       "modszer": [
         {
-          "hu": "Idézz fel a menedékedben növényeket: fűvet, fákat, kertet vagy gyümölcsöt, ami táplálónak érződik.",
-          "en": "Bring plants into your sanctuary: grass, trees, a garden or fruit that feels nourishing.",
-          "ro": "Adu plante în refugiul tău: iarbă, copaci, o grădină sau fructe care îți par hrănitoare."
+          "hu": "Lépj be a menedékbe, és válassz egy növényt, amely ott él: egy fát, egy bokrot, egy cserép bazsalikomot. Csak egyet.",
+          "en": "Enter the sanctuary and choose one plant that lives there: a tree, a shrub, a pot of basil. Only one.",
+          "ro": "Intră în refugiu și alege o plantă care trăiește acolo: un copac, un tufiș, un ghiveci cu busuioc. Doar una."
         },
         {
-          "hu": "Figyeld a színeket, a formákat és a növekedés csendes folyamatát.",
-          "en": "Notice the colours, shapes and the quiet process of growth.",
-          "ro": "Observă culorile, formele și procesul tăcut al creșterii."
+          "hu": "1. nap, 5 perc: a levele. Nézz meg egyetlen levelet mindkét oldaláról: a színét, az erezetét, a szélét.",
+          "en": "Day 1, 5 minutes: its leaf. Look at a single leaf from both sides: its colour, its veins, its edge.",
+          "ro": "Ziua 1, 5 minute: frunza. Privește o singură frunză pe ambele părți: culoarea, nervurile, marginea."
         },
         {
-          "hu": "Érezd, hogy a hely eltart és körülvesz, mintha része lennél egy élő körforgásnak.",
-          "en": "Feel the place sustaining and surrounding you, as if part of a living cycle.",
-          "ro": "Simte locul cum te susține și te înconjoară, ca și cum ai fi parte dintr-un ciclu viu."
+          "hu": "2. nap, 5 perc: a szára vagy a törzse. Fogd meg, és kövesd a kezeddel lefelé, amíg a földet el nem éred. Milyen a felülete, melegebb vagy hűvösebb, mint a kezed?",
+          "en": "Day 2, 5 minutes: its stem or trunk. Take hold of it and follow it down with your hand until you reach the soil. How does its surface feel, warmer or cooler than your hand?",
+          "ro": "Ziua 2, 5 minute: tulpina sau trunchiul. Prinde-o și coboară cu mâna pe ea până ajungi la pământ. Cum e la atingere, mai caldă sau mai rece decât mâna ta?"
         },
         {
-          "hu": "Zárásként vidd magaddal a gondoskodás és bőség belső érzetét.",
-          "en": "To close, carry with you the inner sense of care and abundance.",
-          "ro": "Pentru a încheia, ia cu tine simțul lăuntric al grijii și al belșugului."
+          "hu": "3. nap, 5 perc: a változása. Keresd meg rajta azt, ami tegnapelőtt még nem volt: rügyet, új hajtást, lehullott levelet.",
+          "en": "Day 3, 5 minutes: its change. Look for something that was not there two days ago: a bud, a new shoot, a fallen leaf.",
+          "ro": "Ziua 3, 5 minute: schimbarea. Caută pe ea ceva ce nu era acum două zile: un mugur, un lăstar nou, o frunză căzută."
+        },
+        {
+          "hu": "Minden nap végén nyisd ki a szemed, és írj egy szót vagy rajzolj egy vonást a naplóba arról az egy részletről.",
+          "en": "At the end of each day open your eyes and put one word or one stroke in your journal about that single detail.",
+          "ro": "La sfârșitul fiecărei zile deschide ochii și pune în jurnal un cuvânt sau o linie despre amănuntul acela."
         }
       ],
       "keret": {
-        "hu": "A növekedés itt belső kép a nyugalomért és a bőségérzetért, nem élelmiszer-felhalmozás vagy túlélési terv. A gyümölcse a képzelet gazdagsága és a nyugodt jelenlét.",
-        "en": "Growth here is an inner image for calm and a sense of plenty, not stockpiling food or a survival plan. Its fruit is richness of imagination and calm presence.",
-        "ro": "Creșterea e aici o imagine lăuntrică pentru calm și pentru simțul îndestulării, nu o strângere de provizii și nici un plan de supraviețuire. Rodul ei e bogăția imaginației și prezența calmă."
-      }
+        "hu": "Jól megy, ha a harmadik napon ugyanazt a növényt találod, és az első nap levelét is fel tudod idézni. Ha napról napra másik növény áll ott, kezdd a felismerhető részletével, például egy letört ággal. Ha semmit nem látsz, menj ki, nézz meg egy valódi növényt két percig, és utána hunyd be a szemed. Később bármelyik másik tárggyal ugyanígy megcsinálhatod.",
+        "en": "It is going well if on the third day you find the same plant and can also recall the leaf from day one. If a different plant stands there each day, start from a detail you can recognise, such as a broken branch. If you see nothing, go outside, look at a real plant for two minutes and then close your eyes. Later you can do the same with any other object.",
+        "ro": "Merge bine dacă a treia zi găsești aceeași plantă și îți poți aminti și frunza din prima zi. Dacă în fiecare zi stă acolo altă plantă, începe cu un amănunt după care o recunoști, de pildă o creangă ruptă. Dacă nu vezi nimic, ieși, privește două minute o plantă adevărată și apoi închide ochii. Mai târziu poți face la fel cu orice alt obiect."
+      },
+      "sorszam": 6
     },
     {
-      "sorszam": 7,
       "id": "rvsp-menedek-feny-melege",
       "mester": "Remote Viewing",
       "szint": "kezdo",
@@ -296,45 +340,45 @@
         "ro": "Lumină și căldură în refugiu"
       },
       "cel": {
-        "hu": "A menedék kiegészítése a fény és a kellemes meleg érzetével, amely a komfort és a biztonság hangulatát erősíti.",
-        "en": "Complete the sanctuary with a sense of light and pleasant warmth that strengthens comfort and safety.",
-        "ro": "Să întregești refugiul cu un simț al luminii și al unei călduri plăcute, care întărește tihna și siguranța."
+        "hu": "A menedék fényének melegét a tenyeredben felkelteni, és onnan a mellkasodig vezetni, öt perc alatt.",
+        "en": "Awaken the warmth of the sanctuary’s light in your palms and lead it from there to your chest, in five minutes.",
+        "ro": "Să trezești în palme căldura luminii din refugiu și s-o duci de acolo până în piept, în cinci minute."
       },
       "modszer": [
         {
-          "hu": "Engedj be a menedékbe egy fényforrást: napfényt, parazsat vagy lágy ragyogást, ami jólesik.",
-          "en": "Let a source of light into the sanctuary: sunlight, embers or a soft glow that feels good.",
-          "ro": "Lasă o sursă de lumină să intre în refugiu: lumina soarelui, jarul sau o strălucire blândă care îți face bine."
+          "hu": "Ülj le, a kezed a combodon, tenyérrel fölfelé. Lépj be a menedékbe, és keresd meg, honnan jön a fény: ablakon át, lombok közül, egy kályhából.",
+          "en": "Sit with your hands on your thighs, palms up. Enter the sanctuary and find where the light comes from: through a window, between leaves, from a stove.",
+          "ro": "Așază-te cu mâinile pe coapse, cu palmele în sus. Intră în refugiu și caută de unde vine lumina: pe o fereastră, printre frunze, dintr-o sobă."
         },
         {
-          "hu": "Érezd a meleget a bőrödön és a hely körül, ahogy oldódik a feszültség.",
-          "en": "Feel the warmth on your skin and around the place as tension eases.",
-          "ro": "Simte căldura pe piele și în jurul locului, în timp ce încordarea se domolește."
+          "hu": "Tartsd oda a két tenyeredet. Egy percig csak ezt figyeld: meleg, bizsergés, súly, bármi, ami ott érződik.",
+          "en": "Hold both palms out to it. For one minute attend only to this: warmth, tingling, weight, whatever you feel there.",
+          "ro": "Întinde spre ea amândouă palmele. Un minut urmărește doar asta: căldură, furnicături, greutate, orice simți acolo."
         },
         {
-          "hu": "Hagyd, hogy a fény szelíden bevilágítsa a menedék részleteit.",
-          "en": "Let the light gently reveal the details of the sanctuary.",
-          "ro": "Lasă lumina să dezvăluie blând detaliile refugiului."
+          "hu": "Kilégzésre engedd a meleget a csuklódig, a következő kilégzésre a könyöködig, aztán a válladig. Mindegyik helyen maradj három lélegzetig.",
+          "en": "On an out-breath let the warmth spread to your wrists, on the next to your elbows, then to your shoulders. Stay three breaths at each place.",
+          "ro": "La o expirație lasă căldura să ajungă la încheieturi, la următoarea la coate, apoi la umeri. Rămâi trei respirații în fiecare loc."
         },
         {
-          "hu": "Vidd magaddal a meleg, oltalmazó érzetet, amikor visszatérsz a jelenbe.",
-          "en": "Carry the warm, sheltering feeling with you as you return to the present.",
-          "ro": "Ia cu tine senzația caldă, ocrotitoare, când te întorci în prezent."
+          "hu": "A válladból gyűjtsd össze a mellkasod közepén, és maradj vele egy percig.",
+          "en": "From your shoulders gather it in the middle of your chest and stay with it for a minute.",
+          "ro": "Din umeri adun-o în mijlocul pieptului și rămâi cu ea un minut."
+        },
+        {
+          "hu": "Tedd a két kezed a mellkasodra, vegyél egy mély lélegzetet, nyisd ki a szemed. Írj egy szót a naplóba.",
+          "en": "Lay both hands on your chest, take a deep breath and open your eyes. Write one word in your journal.",
+          "ro": "Pune amândouă mâinile pe piept, respiră adânc o dată și deschide ochii. Scrie un cuvânt în jurnal."
         }
       ],
       "keret": {
-        "hu": "A fény és meleg itt képzeleti komfort-jelkép, nem valós tűz. A hagyomány saját belső eszköze, amit a nyugalmad és a biztonságérzeted mér.",
-        "en": "Light and warmth here are an imagined symbol of comfort, not a real fire. This is an inner tool of the tradition, measured by your calm and sense of safety.",
-        "ro": "Lumina și căldura sunt aici un simbol imaginat al tihnei, nu un foc real. E un instrument lăuntric al tradiției, măsurat după calmul și simțul tău de siguranță."
+        "hu": "Jele, hogy sikerült: a tenyered valóban melegebbnek érződik, és a vállad lejjebb van. Ha nem érzel semmit, dörzsöld össze a kezed tíz másodpercig, és onnan indulj. Ha megakad a könyöködnél, maradj ott, másnap továbbmegy. Egy hét után elég egyetlen kilégzés a tenyértől a mellkasig.",
+        "en": "A sign of success: your palms really do feel warmer and your shoulders are lower. If you feel nothing, rub your hands together for ten seconds and start from there. If it gets stuck at the elbows, stay there; it will go further the next day. After a week a single out-breath is enough from palm to chest.",
+        "ro": "Semn că ai reușit: palmele se simt cu adevărat mai calde, iar umerii sunt mai jos. Dacă nu simți nimic, freacă-ți mâinile zece secunde și pornește de acolo. Dacă se oprește la coate, rămâi acolo; a doua zi va merge mai departe. După o săptămână ajunge o singură expirație din palme până în piept."
       },
-      "etika": {
-        "hu": "Ha a gyakorlathoz valós gyertyát vagy lángot használnál, tartsd be a tűzbiztonságot: felügyelet nélkül soha, éghető anyagoktól távol, alvás előtt eloltva. A képzeleti változat teljesen elég.",
-        "en": "If you use a real candle or flame alongside this, follow fire safety: never unattended, away from anything flammable, extinguished before sleep. The imagined version is entirely sufficient.",
-        "ro": "Dacă folosești alături de asta o lumânare sau o flacără adevărată, respectă regulile de siguranță împotriva incendiilor: niciodată nesupravegheată, departe de orice e inflamabil, stinsă înainte de culcare. Varianta imaginată e pe deplin suficientă."
-      }
+      "sorszam": 7
     },
     {
-      "sorszam": 8,
       "id": "rvsp-ot-erzek-elmelyites",
       "mester": "Remote Viewing",
       "szint": "halado",
@@ -346,40 +390,50 @@
         "ro": "Adâncire prin cele cinci simțuri"
       },
       "cel": {
-        "hu": "A belső menedék élénkebbé és stabilabbá tétele azzal, hogy tudatosan mind az öt érzéket bevonod a képbe.",
-        "en": "Make the inner sanctuary more vivid and stable by consciously involving all five senses.",
-        "ro": "Să faci refugiul interior mai viu și mai stabil, implicând conștient toate cele cinci simțuri."
+        "hu": "Tíz perc alatt érzékről érzékre feltölteni a menedéket, majd együtt tartani mind az ötöt, amíg egyetlen élménnyé áll össze.",
+        "en": "To fill the sanctuary sense by sense in ten minutes, and then to hold all five together until they become one experience.",
+        "ro": "Să umpli refugiul simț cu simț, în zece minute, apoi să le ții pe toate cinci împreună, până se leagă într-o singură trăire."
       },
       "modszer": [
         {
-          "hu": "Térj vissza a menedékedbe, és először vedd sorra, mit látsz: színek, fények, formák.",
-          "en": "Return to your sanctuary and first take in what you see: colours, light, shapes.",
-          "ro": "Întoarce-te în refugiul tău și cuprinde mai întâi ce vezi: culori, lumină, forme."
+          "hu": "Akkor kezdd, amikor a menedékedbe már egy percen belül odatalálsz. 1 perc: ülj le, hunyd be a szemed, és lépj be a megszokott tárgyadon vagy kapudon át.",
+          "en": "Begin when you can already find your way to your sanctuary within a minute. 1 minute: sit down, close your eyes and enter by way of your usual object or gate.",
+          "ro": "Începe când ajungi deja în refugiu în mai puțin de un minut. 1 minut: așază-te, închide ochii și intră prin obiectul sau poarta obișnuită."
         },
         {
-          "hu": "Figyelj a hangokra, majd a szagokra és ízekre, amelyek a helyhez tartoznak.",
-          "en": "Attend to sounds, then to smells and tastes that belong to the place.",
-          "ro": "Ia aminte la sunete, apoi la mirosurile și gusturile care aparțin locului."
+          "hu": "5 perc, érzékenként egy: látvány, hang, illat, íz, tapintás. Mindegyiknél egyetlen részletet keress, és maradj annál: egy fényfolt, egy távoli hang, a nedves föld illata, a levegő sós íze, a pad érdes széle.",
+          "en": "5 minutes, one for each sense: sight, sound, smell, taste, touch. Look for a single detail each time and stay with it: a patch of light, a distant sound, the smell of wet earth, the salty taste of the air, the rough edge of the bench.",
+          "ro": "5 minute, câte unul pentru fiecare simț: văz, auz, miros, gust, pipăit. Caută de fiecare dată un singur amănunt și rămâi la el: o pată de lumină, un sunet îndepărtat, mirosul pământului ud, gustul sărat al aerului, marginea aspră a băncii."
         },
         {
-          "hu": "Végül a tapintásra: a levegő, a felületek és a hőmérséklet érzete.",
-          "en": "Finally to touch: the feel of the air, of surfaces and of temperature.",
-          "ro": "La urmă, la atingere: senzația aerului, a suprafețelor și a temperaturii."
+          "hu": "1 perc: kapcsolj össze kettőt. Hallgasd a hangot, és közben érezd a pad szélét.",
+          "en": "1 minute: join two of them. Listen to the sound while you feel the edge of the bench.",
+          "ro": "1 minut: leagă două între ele. Ascultă sunetul și simte în același timp marginea băncii."
         },
         {
-          "hu": "Engedd, hogy az érzékek együtt egyetlen élénk, összefüggő élménnyé álljanak össze.",
-          "en": "Let the senses come together into one vivid, coherent experience.",
-          "ro": "Lasă simțurile să se împreune într-o singură trăire vie și închegată."
+          "hu": "2 perc: vedd hozzájuk a többit egyenként. Ha valamelyik elúszik, térj vissza a tapintáshoz, és onnan építsd újra.",
+          "en": "2 minutes: add the others one at a time. If one of them slips away, go back to touch and build up again from there.",
+          "ro": "2 minute: adaugă-le pe celelalte, pe rând. Dacă vreunul se pierde, întoarce-te la pipăit și clădește din nou de acolo."
+        },
+        {
+          "hu": "1 perc: engedd el a részleteket, és csak legyél ott. Utána menj ki ugyanarra, amerre bejöttél, mozgasd meg az ujjaidat, és nyisd ki a szemed.",
+          "en": "1 minute: let the details go and simply be there. Then leave the way you came in, move your fingers and open your eyes.",
+          "ro": "1 minut: lasă amănuntele și doar stai acolo. Apoi ieși pe unde ai intrat, mișcă degetele și deschide ochii."
+        },
+        {
+          "hu": "Írj a naplóba érzékenként egy számot 1-től 5-ig: mennyire volt élénk.",
+          "en": "Write a number from 1 to 5 in your journal for each sense: how vivid it was.",
+          "ro": "Scrie în jurnal câte un număr de la 1 la 5 pentru fiecare simț: cât de viu a fost."
         }
       ],
       "keret": {
-        "hu": "Az érzékszervi elmélyítés a képzelet edzése; a hagyomány saját gyakorlata, amelyet az élénkség, az összeszedettség és a belső stabilitás mér, nem valóságos érzékelésként.",
-        "en": "Sensory deepening trains imagination; it is the tradition's own practice, measured by vividness, focus and inner stability, not treated as real perception.",
-        "ro": "Adâncirea senzorială antrenează imaginația; e practica proprie a tradiției, măsurată după vioiciunea imaginii, după concentrare și stabilitate lăuntrică, nu socotită drept percepție reală."
-      }
+        "hu": "Akkor sikerült, ha volt a végén néhány másodperc, amikor már nem soroltad az érzékeket, csak ott voltál. Ha egy érzék mindig 1-es marad, adj neki napközben valódi mintát: szagolj meg egy narancshéjat, fogj meg egy követ, és este ezt vidd be a helyre. Ha képet nem látsz, kezdd a hanggal vagy a tapintással, és a látványt hagyd utoljára. Hét napig végezd, és a hetedik nap számait vesd össze az elsőével.",
+        "en": "It worked if there were a few seconds at the end when you were no longer listing senses but simply there. If one sense always stays at 1, give it a real sample during the day: smell an orange peel, hold a stone, and take that into the place in the evening. If you see no picture, begin with sound or touch and leave sight for last. Do it for seven days and compare the numbers of the seventh day with those of the first.",
+        "ro": "A reușit dacă la sfârșit au fost câteva secunde în care nu mai înșirai simțurile, ci erai pur și simplu acolo. Dacă un simț rămâne mereu la 1, dă-i peste zi o mostră adevărată: miroase o coajă de portocală, ține în mână o piatră, iar seara du asta în refugiu. Dacă nu vezi nicio imagine, începe cu sunetul sau cu pipăitul și lasă văzul la urmă. Fă exercițiul șapte zile și compară numerele din a șaptea zi cu cele din prima."
+      },
+      "sorszam": 8
     },
     {
-      "sorszam": 9,
       "id": "rvsp-szereny-valos-kep",
       "mester": "Remote Viewing",
       "szint": "halado",
@@ -391,40 +445,50 @@
         "ro": "Imaginea să rămână modestă și verosimilă"
       },
       "cel": {
-        "hu": "Annak gyakorlása, hogy a belső menedék olyan legyen, amilyen valóban jólesik, ne pedig egy elérhetetlen, nagyszabású elvárás.",
-        "en": "Practice letting the inner sanctuary be what truly feels good, rather than a grand, unreachable ideal.",
-        "ro": "Să exersezi a lăsa refugiul interior să fie ceea ce îți face cu adevărat bine, nu un ideal grandios și de neatins."
+        "hu": "Addig egyszerűsíteni a menedéket, amíg csak az marad benne, amitől valóban megnyugszol.",
+        "en": "To simplify the sanctuary until only what truly calms you is left in it.",
+        "ro": "Să simplifici refugiul până rămâne în el doar ce te liniștește cu adevărat."
       },
       "modszer": [
         {
-          "hu": "Térj vissza a menedékbe, és figyeld meg, milyen léptékű hely érződik igazán megnyugtatónak.",
-          "en": "Return to the sanctuary and notice what scale of place actually feels soothing.",
-          "ro": "Întoarce-te în refugiu și observă ce mărime a locului te alină cu adevărat."
+          "hu": "Ülj le nyolc percre, hunyd be a szemed, és lépj be a menedékedbe. Adj egy számot 0 és 10 között arra, mennyire vagy most nyugodt.",
+          "en": "Sit down for eight minutes, close your eyes and enter your sanctuary. Give a number between 0 and 10 for how calm you are now.",
+          "ro": "Așază-te pentru opt minute, închide ochii și intră în refugiu. Dă un număr între 0 și 10 pentru cât de liniștit ești acum."
         },
         {
-          "hu": "Ha a kép szerény és egyszerű, fogadd el ilyennek; a nyugalom nem a nagyságtól függ.",
-          "en": "If the image is modest and simple, accept it as such; calm does not depend on grandeur.",
-          "ro": "Dacă imaginea e modestă și simplă, primește-o ca atare; calmul nu atârnă de măreție."
+          "hu": "Keresd meg a helyen a leglátványosabb dolgot, például a vízesést, a kastélyt vagy a naplementét. Képzeld el a helyet nélküle, és maradj így egy percig.",
+          "en": "Find the most spectacular thing in the place, a waterfall, a castle or a sunset for example. Imagine the place without it and stay like that for a minute.",
+          "ro": "Caută cel mai spectaculos lucru de acolo, de pildă cascada, castelul sau apusul. Închipuie-ți locul fără el și rămâi așa un minut."
         },
         {
-          "hu": "Engedd el a versengő elvárást, hogy a helynek látványosnak vagy tökéletesnek kellene lennie.",
-          "en": "Release any competing expectation that the place should be impressive or perfect.",
-          "ro": "Renunță la orice așteptare potrivnică — aceea că locul ar trebui să fie impresionant sau desăvârșit."
+          "hu": "Figyeld a válladat és a légzésedet. Ha ugyanolyan nyugodt vagy, hagyd el végleg. Ha feszültebb lettél, tedd vissza.",
+          "en": "Watch your shoulders and your breath. If you are just as calm, leave it out for good. If you have become tenser, put it back.",
+          "ro": "Urmărește-ți umerii și respirația. Dacă ești la fel de liniștit, renunță la el de tot. Dacă ai devenit mai încordat, pune-l la loc."
         },
         {
-          "hu": "Jegyezd fel, mi tette igazán nyugodttá a helyet, függetlenül a méretétől.",
-          "en": "Note what genuinely made the place calm, regardless of its size.",
-          "ro": "Notează ce anume a făcut cu adevărat locul să fie liniștit, indiferent de mărimea lui."
+          "hu": "Ismételd meg ugyanezt még három dologgal, mindegyikre egy percet szánva.",
+          "en": "Do the same with three more things, giving one minute to each.",
+          "ro": "Repetă cu încă trei lucruri, câte un minut pentru fiecare."
+        },
+        {
+          "hu": "Ami marad, lehet egészen hétköznapi: egy szék, egy ablak, reggeli fény. Ülj benne két percig, és adj új számot a nyugalmadra.",
+          "en": "What is left may be quite ordinary: a chair, a window, morning light. Sit in it for two minutes and give your calm a new number.",
+          "ro": "Ce rămâne poate fi cu totul obișnuit: un scaun, o fereastră, lumina dimineții. Stai acolo două minute și dă un nou număr liniștii tale."
+        },
+        {
+          "hu": "Nyisd ki a szemed, és írd fel azt a három dolgot, amely nélkül a hely nem működne.",
+          "en": "Open your eyes and write down the three things without which the place would not work.",
+          "ro": "Deschide ochii și scrie cele trei lucruri fără de care locul n-ar merge."
         }
       ],
       "keret": {
-        "hu": "A hagyomány úgy tartja, hogy a belső kép megmutathat valamit rólad; ezt itt nem tényként, hanem önismereti tükörként kezeljük, amelyet az őszinteséged és a nyugalmad mér.",
-        "en": "The tradition holds that the inner image may reveal something about you; here it is treated not as fact but as a mirror for self-knowledge, measured by your honesty and calm.",
-        "ro": "Tradiția susține că imaginea lăuntrică poate dezvălui ceva despre tine; aici nu o luăm ca pe un fapt, ci ca pe o oglindă pentru cunoașterea de sine, măsurată după onestitatea și calmul tău."
-      }
+        "hu": "Jól sikerült, ha kevesebb dolog van a helyen, és a második szám legalább akkora, mint az első. Ha sajnálsz elvenni egy szép részletet, csak mára tedd félre, holnap visszatérhet. Ha a hely folyton nőni és díszesedni akar, kezdd a kezeddel: min nyugszik, milyen annak a felülete? Egy hétig a három megmaradt dologgal térj vissza ide, és utána döntsd el, hiányzik-e valami.",
+        "en": "It went well if there are fewer things in the place and the second number is at least as high as the first. If you are sorry to take away a beautiful detail, set it aside just for today; it can come back tomorrow. If the place keeps wanting to grow and adorn itself, begin with your hand: what is it resting on, and what does that surface feel like? For a week return here with the three things that are left, and then decide whether anything is missing.",
+        "ro": "A mers bine dacă în refugiu sunt mai puține lucruri și al doilea număr e cel puțin cât primul. Dacă îți pare rău să scoți un amănunt frumos, pune-l deoparte doar pentru azi; mâine se poate întoarce. Dacă locul tot vrea să crească și să se împodobească, începe cu mâna: pe ce se sprijină și cum e suprafața aceea? O săptămână întoarce-te aici cu cele trei lucruri rămase, apoi hotărăște dacă lipsește ceva."
+      },
+      "sorszam": 9
     },
     {
-      "sorszam": 10,
       "id": "rvsp-napi-visszateres",
       "mester": "Remote Viewing",
       "szint": "kezdo",
@@ -436,40 +500,50 @@
         "ro": "Întoarcerea zilnică în refugiu"
       },
       "cel": {
-        "hu": "A menedék rendszeres, rövid felkeresése, hogy megbízható belső horgonnyá váljon a nyugalomhoz.",
-        "en": "Visit the sanctuary regularly and briefly, so it becomes a reliable inner anchor for calm.",
-        "ro": "Să vizitezi refugiul regulat și pe scurt, ca el să devină o ancoră lăuntrică de nădejde pentru calm."
+        "hu": "Két héten át minden nap két percre visszatérni a menedékbe, amíg az út megszokottá válik.",
+        "en": "To return to the sanctuary for two minutes every day for two weeks, until the way there becomes familiar.",
+        "ro": "Să te întorci zilnic în refugiu, câte două minute, timp de două săptămâni, până când drumul îți devine obișnuit."
       },
       "modszer": [
         {
-          "hu": "Válassz egy napi alkalmat, amikor egy-két percre felidézed a menedéket.",
-          "en": "Choose a daily moment to recall the sanctuary for a minute or two.",
-          "ro": "Alege un moment zilnic în care să-ți readuci refugiul în minte pentru un minut sau două."
+          "hu": "Kösd egy olyan dologhoz, amelyet úgyis mindennap megteszel: fogmosás után, az első kávé előtt, a villamoson ülve. Mindig ugyanahhoz.",
+          "en": "Tie it to something you do every day anyway: after brushing your teeth, before your first coffee, sitting on the tram. Always the same thing.",
+          "ro": "Leagă-l de ceva ce faci oricum în fiecare zi: după spălatul pe dinți, înainte de prima cafea, când stai în tramvai. Mereu de același lucru."
         },
         {
-          "hu": "Lépj be a már ismerős helyre, és néhány lélegzeten át csak legyél ott.",
-          "en": "Enter the now-familiar place and simply be there for a few breaths.",
-          "ro": "Intră în locul acum familiar și pur și simplu fii acolo câteva respirații."
+          "hu": "Helyezkedj el kényelmesen, és hunyd be a szemed, ha ott megteheted. Lépj be a megszokott tárgyadon vagy kapudon át, és mondd magadban: „Megérkeztem.”",
+          "en": "Make yourself comfortable and close your eyes if the place allows it. Enter by way of your usual object or gate and say to yourself: “I have arrived.”",
+          "ro": "Așază-te comod și închide ochii, dacă locul îți permite. Intră prin obiectul sau poarta obișnuită și spune-ți în gând: „Am ajuns.”"
         },
         {
-          "hu": "Figyeld meg, mennyivel gyorsabban jelenik meg a kép a gyakorlással.",
-          "en": "Notice how much faster the image appears with practice.",
-          "ro": "Observă cât de repede apare imaginea odată cu exercițiul."
+          "hu": "Számold, hány lélegzet telik el, amíg a hely egyetlen részletét tisztán látod, hallod vagy érzed.",
+          "en": "Count how many breaths pass until you clearly see, hear or feel one single detail of the place.",
+          "ro": "Numără câte respirații trec până vezi, auzi sau simți limpede un singur amănunt al locului."
         },
         {
-          "hu": "Kilépéskor vidd magaddal a nyugalom egy darabját a hétköznapokba.",
-          "en": "As you leave, carry a piece of the calm into your ordinary day.",
-          "ro": "Când pleci, du o bucată din acel calm în ziua ta obișnuită."
+          "hu": "Maradj még öt lélegzetig. Ne építs hozzá semmit, csak ülj benne.",
+          "en": "Stay for five more breaths. Do not build anything on, just sit there.",
+          "ro": "Mai rămâi cinci respirații. Nu adăuga nimic, doar stai acolo."
+        },
+        {
+          "hu": "Válaszd ki a legerősebb érzetet, például a kő melegét, és nyisd ki a szemed. Idézd fel még egyszer, amikor a következő dolgodba belekezdesz.",
+          "en": "Pick the strongest sensation, the warmth of the stone for example, and open your eyes. Recall it once more as you start on the next thing you have to do.",
+          "ro": "Alege senzația cea mai puternică, de pildă căldura pietrei, și deschide ochii. Cheam-o încă o dată când te apuci de următorul lucru."
+        },
+        {
+          "hu": "Húzz egy vonalkát a naplóba, és írd mellé a megszámolt lélegzeteket.",
+          "en": "Put a tally mark in your journal and write the number of breaths you counted beside it.",
+          "ro": "Trage o liniuță în jurnal și scrie alături câte respirații ai numărat."
         }
       ],
       "keret": {
-        "hu": "A rendszeresség a hagyomány szerint erősíti a belső horgonyt; ezt a saját tapasztalatod méri: könnyebb elérés, mélyebb nyugalom, nem külső hatás.",
-        "en": "Regularity, in the tradition's view, strengthens the inner anchor; this is measured by your own experience of easier access and deeper calm, not any outward effect.",
-        "ro": "Potrivit tradiției, regularitatea întărește ancora lăuntrică; asta se măsoară după propria ta experiență — acces mai ușor și calm mai adânc — nu după vreun efect în afară."
-      }
+        "hu": "Jó jel, ha a második héten kevesebb lélegzet kell, mint az elsőn; három már nagyon jó. Ha kimarad egy nap, másnap folytasd, pótolni nem kell. Ha a hely egyik nap nem jelenik meg, az öt lélegzet akkor is számít. Ha elalszol, tedd át reggelre, vagy ülj egyenesebben. Két hét után térj át a „Hordozható menedék néhány lélegzetben” gyakorlatra, vagy tartsd meg ezt a napi két percet.",
+        "en": "A good sign: in the second week you need fewer breaths than in the first; three is very good. If you miss a day, carry on the next; there is nothing to make up. If the place does not appear one day, the five breaths still count. If you fall asleep, move it to the morning or sit more upright. After two weeks go on to “A portable refuge in a few breaths”, or keep these two minutes a day.",
+        "ro": "Semn bun: în a doua săptămână îți trebuie mai puține respirații decât în prima; trei e foarte bine. Dacă sari o zi, continuă în următoarea, nu ai nimic de recuperat. Dacă într-o zi locul nu apare, cele cinci respirații tot se pun la socoteală. Dacă adormi, mută exercițiul dimineața sau stai mai drept. După două săptămâni treci la „Un refugiu portabil, în câteva respirații” sau păstrează aceste două minute pe zi."
+      },
+      "sorszam": 10
     },
     {
-      "sorszam": 11,
       "id": "rvsp-hordozhato-menedek",
       "mester": "Remote Viewing",
       "szint": "halado",
@@ -481,45 +555,50 @@
         "ro": "Un refugiu portabil, în câteva respirații"
       },
       "cel": {
-        "hu": "A menedék lerövidítése egy pár másodperces belső gesztussá, amelyet bárhol, feszült helyzetben is elő tudsz hívni.",
-        "en": "Condense the sanctuary into a few-second inner gesture you can invoke anywhere, even in a tense moment.",
-        "ro": "Să condensezi refugiul într-un gest lăuntric de câteva secunde, pe care îl poți chema oriunde, chiar și într-o clipă încordată."
+        "hu": "Tíz nap alatt egyetlen lélegzethez kötni a menedéked legerősebb elemét, hogy nyitott szemmel, bárhol elő tudd hívni.",
+        "en": "In ten days, tie the strongest element of your sanctuary to a single breath, so that you can call it up anywhere with your eyes open.",
+        "ro": "Să legi în zece zile elementul cel mai puternic al refugiului de o singură respirație, ca să-l poți chema oriunde, cu ochii deschiși."
       },
       "modszer": [
         {
-          "hu": "Válaszd ki a menedéked egyetlen legerősebb elemét: egy képet, hangot vagy érzetet.",
-          "en": "Choose the single strongest element of your sanctuary: an image, sound or feeling.",
-          "ro": "Alege singurul element cel mai puternic al refugiului tău: o imagine, un sunet sau o senzație."
+          "hu": "Lépj be a menedékbe, és válaszd ki azt az egy dolgot, amelynél a leggyorsabban leenged a vállad. Hang vagy tapintás gyakran erősebb, mint a kép.",
+          "en": "Enter the sanctuary and pick the one thing that makes your shoulders drop fastest. A sound or a touch is often stronger than a picture.",
+          "ro": "Intră în refugiu și alege acel singur lucru la care ți se lasă cel mai repede umerii. Un sunet sau o atingere e adesea mai puternică decât o imagine."
         },
         {
-          "hu": "Kösd össze egy lassú lélegzettel, hogy a kettő együtt idéződjön fel.",
-          "en": "Link it to one slow breath, so the two arise together.",
-          "ro": "Leagă-l de o singură respirație lentă, ca cele două să se ivească împreună."
+          "hu": "Nyitott szemmel, ülve: belégzésre idézd fel ezt az elemet.",
+          "en": "Sitting with your eyes open, call up this element on the in-breath.",
+          "ro": "Stând jos, cu ochii deschiși, cheamă elementul acesta la inspirație."
         },
         {
-          "hu": "Gyakorold nyugodt helyzetben, amíg a lélegzet önmagában előhívja a nyugalmat.",
-          "en": "Practise it while calm, until the breath alone brings the calm.",
-          "ro": "Exersează-l când ești calm, până când respirația singură aduce calmul."
+          "hu": "Hosszú kilégzésre figyeld, hol enged el a tested: váll, állkapocs, has.",
+          "en": "On a long out-breath notice where your body lets go: shoulders, jaw, belly.",
+          "ro": "La o expirație lungă urmărește unde se destinde corpul: umeri, maxilar, burtă."
         },
         {
-          "hu": "Feszült pillanatban vegyél egy ilyen lélegzetet, és engedd, hogy a horgony megjelenjen.",
-          "en": "In a tense moment, take one such breath and let the anchor appear.",
-          "ro": "Într-o clipă încordată, ia o astfel de respirație și lasă ancora să apară."
+          "hu": "Öt ilyen lélegzet egy alkalom. Naponta háromszor végezd, nyugodt pillanatban, például reggel, ebéd után és lefekvés előtt, tíz napig.",
+          "en": "Five such breaths make one round. Do it three times a day at calm moments, for example in the morning, after lunch and before bed, for ten days.",
+          "ro": "Cinci respirații de felul acesta fac o rundă. Fă-o de trei ori pe zi, în clipe liniștite, de pildă dimineața, după prânz și înainte de culcare, timp de zece zile."
+        },
+        {
+          "hu": "A tizedik napon próbáld ki enyhe feszültségben: sorban állva vagy csörgő telefonnál. Egy lélegzet, az elemmel.",
+          "en": "On the tenth day try it under mild tension: standing in a queue or with the phone ringing. One breath, with the element.",
+          "ro": "În a zecea zi încearcă la o tensiune ușoară: când stai la coadă sau sună telefonul. O respirație, cu elementul."
+        },
+        {
+          "hu": "Írd fel, hány lélegzet kellett, amíg leengedett a vállad.",
+          "en": "Note how many breaths it took for your shoulders to drop.",
+          "ro": "Notează de câte respirații a fost nevoie până ți s-au lăsat umerii."
         }
       ],
       "keret": {
-        "hu": "Ez egy gyors földelő gesztus a nyugalomért, nem menekülés a valóság elől és nem vészhelyzeti terv. A gyümölcse a gyorsabb lecsillapodás.",
-        "en": "This is a quick grounding gesture for calm, not an escape from reality or an emergency plan. Its fruit is faster settling.",
-        "ro": "E un gest rapid de împământare pentru calm, nu o fugă din realitate și nici un plan de urgență. Rodul lui e o așezare mai rapidă."
+        "hu": "Kész, ha két-három lélegzeten belül leenged a vállad. Ha nem, adj neki még öt napot, vagy válassz másik elemet. Nehéz helyzetben a sikeres próba után kezdd használni. Ha hetekig nem kellett, frissítsd fel két napig a napi három alkalommal. Feszült napon kevesebb is jó eredmény: az, hogy eszedbe jutott lélegezni.",
+        "en": "It is ready when your shoulders drop within two or three breaths. If not, give it another five days or choose a different element. Begin using it in difficult situations after a successful trial. If you have not needed it for weeks, refresh it with two days of three rounds. On a tense day less is a good result too: that you remembered to breathe.",
+        "ro": "E gata când umerii ți se lasă în două-trei respirații. Dacă nu, mai dă-i cinci zile sau alege alt element. În situații grele începe să-l folosești după o probă reușită. Dacă săptămâni întregi nu ți-a trebuit, împrospătează-l două zile cu câte trei runde. Într-o zi încordată e bun și un rezultat mai mic: că ți-ai amintit să respiri."
       },
-      "etika": {
-        "hu": "Valós veszélyben vagy sürgősségi helyzetben mindig a tényleges biztonságod és a szakszerű segítség az első; ez a gyakorlat a nyugalmat támogatja, nem helyettesíti a valós intézkedést.",
-        "en": "In real danger or an emergency, your actual safety and professional help come first; this practice supports calm, it does not replace real action.",
-        "ro": "În pericol real sau în situație de urgență, siguranța ta efectivă și ajutorul profesionist vin pe primul loc; această practică sprijină calmul, nu înlocuiește acțiunea reală."
-      }
+      "sorszam": 11
     },
     {
-      "sorszam": 12,
       "id": "rvsp-menedek-mint-horgony",
       "mester": "Remote Viewing",
       "szint": "halado",
@@ -531,40 +610,50 @@
         "ro": "Refugiul ca ancoră înaintea ședinței"
       },
       "cel": {
-        "hu": "A menedék felhasználása arra, hogy a naplózó vagy érzékelő gyakorlás előtt letisztuljon és elcsendesedjen a figyelem.",
-        "en": "Use the sanctuary to clear and quiet attention before a journaling or perceiving session.",
-        "ro": "Să folosești refugiul pentru a limpezi și a liniști atenția înaintea unei ședințe de jurnal sau de percepere."
+        "hu": "Ülés előtt két, utána három percet a menedékben tölteni, és egy tízes sorozatban megnézni, mit változtat ez a figyelmeden.",
+        "en": "To spend two minutes in the sanctuary before the session and three after it, and to see over a series of ten what this changes in your attention.",
+        "ro": "Să petreci în refugiu două minute înainte de ședință și trei după ea și să vezi, într-o serie de zece, ce schimbă asta în atenția ta."
       },
       "modszer": [
         {
-          "hu": "Mielőtt vak célpontot vagy naplózást kezdesz, lépj be röviden a menedékbe.",
-          "en": "Before a blind target or journaling, step briefly into the sanctuary.",
-          "ro": "Înaintea unei ținte oarbe sau a scrisului în jurnal, intră scurt în refugiu."
+          "hu": "Készíts ki lapot, tollat és egy bontatlan borítékot a vak pakliból; a boríték olyan helyre kerüljön, ahol nem látod. Írd fel egy szóban, mi van most benned: sietség, kíváncsiság, fáradtság.",
+          "en": "Lay out paper, a pen and an unopened envelope from the blind deck, and put the envelope where you cannot see it. Write in one word what is in you now: hurry, curiosity, tiredness.",
+          "ro": "Pregătește foaia, pixul și un plic nedesfăcut din pachetul orb; pune plicul unde nu îl vezi. Scrie într-un cuvânt ce e acum în tine: grabă, curiozitate, oboseală."
         },
         {
-          "hu": "Engedd, hogy a sietség és a várakozás lecsöndesedjen ott.",
-          "en": "Let hurry and expectation quiet down there.",
-          "ro": "Lasă graba și așteptarea să se potolească acolo."
+          "hu": "2 perc: hunyd be a szemed, és lépj be a menedékbe. Képzeld a sietséget és a várakozást egy táskának, tedd le a bejáratnál, és ülj le a szokott helyedre.",
+          "en": "2 minutes: close your eyes and enter the sanctuary. Picture your hurry and expectation as a bag, put it down at the entrance, and sit in your usual place.",
+          "ro": "2 minute: închide ochii și intră în refugiu. Închipuie-ți graba și așteptarea ca pe o geantă, las-o la intrare și așază-te la locul tău."
         },
         {
-          "hu": "Amikor a fej tiszta, lépj ki, és hozd magaddal a nyugodt figyelmet a gyakorláshoz.",
-          "en": "When the head is clear, step out and bring the calm attention to the practice.",
-          "ro": "Când mintea ți-e limpede, ieși și adu atenția calmă în practică."
+          "hu": "Nyisd ki a szemed, vedd a kezedbe a tollat, és rögtön írd fel a célszámot. Most jön a 12 perces ülés, a modul „Vak célpontos ülés — 12 perc” időzítőjével.",
+          "en": "Open your eyes, take the pen and write the target number at once. Now comes the 12-minute session, with the module’s timer “Blind-Target Session — 12 min”.",
+          "ro": "Deschide ochii, ia pixul și scrie imediat numărul țintei. Urmează ședința de 12 minute, cu cronometrul din modul, „Sesiune cu țintă oarbă — 12 min”."
         },
         {
-          "hu": "A gyakorlás után rövid visszatéréssel zárhatsz is, hogy elrendeződj.",
-          "en": "You may also close with a brief return afterwards to settle.",
-          "ro": "Poți încheia și cu o scurtă întoarcere, după aceea, ca să te așezi."
+          "hu": "Írd a lap aljára, hány név került a szélére, és egy mondatban azt, milyen volt a figyelmed. Pontozz „A leleplezés és az őszinte összevetés” szerint.",
+          "en": "At the bottom of the sheet note how many names went to the edge, and in one sentence what your attention was like. Score as in “The reveal and honest comparison”.",
+          "ro": "Scrie în josul foii câte nume au ajuns pe margine și, într-o propoziție, cum ți-a fost atenția. Notează după „Dezvăluirea și compararea cinstită”."
+        },
+        {
+          "hu": "3 perc: menj vissza a menedékbe, és tedd le ott az egész ülést, azt is, ami jól sikerült. Nyisd ki a szemed, és tedd el a lapot.",
+          "en": "3 minutes: go back to the sanctuary and put the whole session down there, including what went well. Open your eyes and put the sheet away.",
+          "ro": "3 minute: întoarce-te în refugiu și lasă acolo toată ședința, și ce a ieșit bine. Deschide ochii și pune foaia deoparte."
+        },
+        {
+          "hu": "Tíz ülésen át váltogasd: a páratlanok előtt menj a menedékbe, a párosak előtt két percig csak ülj nyitott szemmel. A végén hasonlítsd össze a két ötöst: a nevek számát és a figyelemről írt mondatokat.",
+          "en": "Alternate over ten sessions: before the odd ones go to the sanctuary, before the even ones just sit for two minutes with your eyes open. At the end compare the two sets of five: the number of names and the sentences about your attention.",
+          "ro": "Alternează timp de zece ședințe: înaintea celor impare mergi în refugiu, înaintea celor pare doar stai două minute cu ochii deschiși. La sfârșit compară cele două grupe de câte cinci: numărul de nume și propozițiile despre atenție."
         }
       ],
       "keret": {
-        "hu": "A horgony a hagyomány szerint tisztább kiindulást ad; ezt nem eredménygaranciaként, hanem a saját összeszedettséged jeleként kezeljük.",
-        "en": "The anchor, in the tradition's view, gives a clearer start; it is treated not as a guarantee of results but as a sign of your own composure.",
-        "ro": "Potrivit tradiției, ancora dă un început mai limpede; nu o luăm drept garanție a rezultatelor, ci drept semn al propriei tale stăpâniri de sine."
-      }
+        "hu": "Jó jel, ha a szem kinyitása és az első szó között nem telik el fél percnél több. Ha a menedék tárgyai bekerülnek a leírásba, állj fel egy pillanatra, mielőtt a számot felírod. Ha két perc alatt nem érsz oda, maradj a bejáratnál öt lélegzetig, és onnan kezdd az ülést. Ha a két ötös között nem látsz különbséget, neked a csendes két perc is elég, a menedéket pedig megtarthatod az ülés utánra.",
+        "en": "A good sign: no more than half a minute passes between opening your eyes and the first word. If things from the sanctuary get into the description, stand up for a moment before you write the number. If you cannot get there in two minutes, stay at the entrance for five breaths and start the session from there. If you see no difference between the two sets of five, two quiet minutes are enough for you, and you can keep the sanctuary for after the session.",
+        "ro": "Semn bun: între deschiderea ochilor și primul cuvânt nu trece mai mult de o jumătate de minut. Dacă lucruri din refugiu ajung în descriere, ridică-te o clipă înainte să scrii numărul. Dacă în două minute nu ajungi acolo, rămâi la intrare cinci respirații și începe ședința de acolo. Dacă nu vezi nicio diferență între cele două grupe, ție îți ajung și două minute de liniște, iar refugiul îl poți păstra pentru după ședință."
+      },
+      "sorszam": 12
     },
     {
-      "sorszam": 13,
       "id": "rvsp-vak-celpont-elokeszitese",
       "mester": "Remote Viewing",
       "szint": "kezdo",
@@ -576,45 +665,55 @@
         "ro": "Pregătirea unei ținte oarbe de exercițiu"
       },
       "cel": {
-        "hu": "Egy egyszerű, önirányított vak-célpont rendszer felállítása, ahol nem tudod előre, mi a célpont, és utólag ellenőrizheted magad.",
-        "en": "Set up a simple, self-directed blind-target system where you do not know the target in advance and can check yourself afterwards.",
-        "ro": "Să pui la punct un sistem simplu de ținte oarbe, condus de tine însuți, în care nu cunoști ținta dinainte și te poți verifica pe urmă."
+        "hu": "Olyan borítékos paklit készíteni, amelyből húzva tényleg nem tudod, mi a célpont, akkor sem, ha egyedül dolgozol.",
+        "en": "Make a deck of envelopes from which you can draw without really knowing the target, even if you work alone.",
+        "ro": "Să faci un pachet de plicuri din care, atunci când tragi, chiar nu știi care e ținta, nici dacă lucrezi singur."
       },
       "modszer": [
         {
-          "hu": "Kérj meg valakit, vagy előre válassz több képet, és zárj le egyet borítékba úgy, hogy ne lásd.",
-          "en": "Ask someone, or preselect several images, and seal one in an envelope without seeing it.",
-          "ro": "Roagă pe cineva, sau alege dinainte mai multe imagini, și sigilează una într-un plic fără să o vezi."
+          "hu": "Egyedül: gyűjts legalább 24, egymástól nagyon különböző képet helyekről (tengerpart, hegy, piac, gyárcsarnok, könyvtár, sivatag, híd, erdő). Egyetlen kép, amelyet magad zársz el, nem vak, mert emlékszel rá.",
+          "en": "Alone: collect at least 24 pictures of very different places (seashore, mountain, market, factory hall, library, desert, bridge, forest). A single picture you seal yourself is not blind, because you remember it.",
+          "ro": "Singur: strânge cel puțin 24 de imagini cu locuri foarte diferite (țărm, munte, piață, hală de fabrică, bibliotecă, deșert, pod, pădure). O singură imagine pe care o sigilezi tu nu e oarbă, fiindcă ți-o amintești."
         },
         {
-          "hu": "Rendelj a borítékhoz egy semleges címkét: egy véletlen számsort, amely nem árul el semmit a tartalomról.",
-          "en": "Assign the envelope a neutral label: a random string of numbers that reveals nothing about the content.",
-          "ro": "Dă plicului o etichetă neutră: un șir întâmplător de cifre, care nu trădează nimic despre conținut."
+          "hu": "Mindegyik külön, egyforma, átlátszatlan borítékba kerül. Zárd le és keverd meg őket.",
+          "en": "Each goes into its own identical envelope that you cannot see through. Seal and shuffle them.",
+          "ro": "Fiecare intră în plicul ei, identic cu celelalte și opac. Sigilează-le și amestecă-le."
         },
         {
-          "hu": "Készíts elő papírt és tollat a benyomások rögzítéséhez.",
-          "en": "Prepare paper and pen to record impressions.",
-          "ro": "Pregătește hârtie și pix pentru a nota impresiile."
+          "hu": "Csak a keverés után írj rájuk egy-egy véletlen, 8 jegyű számot. Tedd el a paklit egy hétre.",
+          "en": "Write a random 8-digit number on each only after shuffling. Put the deck away for a week.",
+          "ro": "Abia după amestecare scrie pe fiecare câte un număr aleatoriu de 8 cifre. Lasă pachetul deoparte o săptămână."
         },
         {
-          "hu": "Tedd félre a borítékot úgy, hogy csak a leírás után nyisd ki.",
-          "en": "Set the envelope aside to open only after the writing is done.",
-          "ro": "Pune plicul deoparte, ca să-l deschizi abia după ce ai terminat de scris."
+          "hu": "Társsal: ő választja és számozza a képeket, te csak a számot kapod. Ülés közben ne legyen a szobában.",
+          "en": "With a partner: they choose and number the pictures, and you receive only the number. They should not be in the room during the session.",
+          "ro": "Cu un partener: el alege și numerotează imaginile, iar tu primești doar numărul. În timpul ședinței să nu fie în cameră."
+        },
+        {
+          "hu": "Üléskor húzz egy borítékot, másold a számát a lap tetejére, és tedd félre bontatlanul, ahol nem látod.",
+          "en": "For a session, draw an envelope, copy its number to the top of the sheet and set it aside unopened where you cannot see it.",
+          "ro": "La ședință trage un plic, copiază-i numărul sus pe foaie și pune-l deoparte nedesfăcut, unde nu îl vezi."
+        },
+        {
+          "hu": "A megnézett képek új borítékba kerülnek. Ha hat ilyen összegyűlt, keverd meg őket, számozd be újra, és mehetnek vissza a pakliba.",
+          "en": "Pictures you have looked at go into new envelopes. Once six have gathered, shuffle them, give them new numbers and return them to the deck.",
+          "ro": "Imaginile pe care le-ai văzut intră în plicuri noi. Când s-au strâns șase, amestecă-le, dă-le numere noi și pune-le înapoi în pachet."
         }
       ],
       "keret": {
-        "hu": "A vak célpont a hagyomány önellenőrző játéka: a figyelem, a képzelet és az őszinteség edzése, nem rejtett dolgok bizonyított érzékelése. Az eredményt önmagaddal szemben becsületesen méred.",
-        "en": "The blind target is the tradition's self-checking game: training of attention, imagination and honesty, not proven perception of hidden things. You score it honestly against yourself.",
-        "ro": "Ținta oarbă e jocul de auto-verificare al tradiției: antrenament al atenției, al imaginației și al onestității, nu percepție dovedită a lucrurilor ascunse. Te notezi cinstit, față de tine însuți."
+        "hu": "Próbáld ki: húzz egyet, és kérdezd meg magadtól, mi van benne. Ha nincs erős tipped, a pakli jó. Ha van, keverj újra, vagy tegyél bele tíz új képet. Ha fény felé tartva átlátszik, csúsztass a kép elé üres lapot. Húsz ülés után cseréld ki a képek felét. Részletesebben az alapmodul „A vak célpont elkészítése — társsal és egyedül” leckéje írja le. Ha kész a pakli, jöhet a „Tizenkét perces vak ülés a menedékből”.",
+        "en": "Try it: draw one and ask yourself what is inside. If you have no strong hunch, the deck is good. If you do, reshuffle or add ten new pictures. If it shows through against the light, slip a blank sheet in front of the picture. After twenty sessions, replace half the pictures. The basic module’s lesson “Making a Blind Target — with a Partner and Alone” covers this in more detail. Once the deck is ready, go on to “A twelve-minute blind session from the sanctuary”.",
+        "ro": "Încearcă: trage un plic și întreabă-te ce e în el. Dacă nu ai o bănuială puternică, pachetul e bun. Dacă ai, amestecă din nou sau adaugă zece imagini noi. Dacă se vede prin plic în lumină, pune o foaie goală în fața imaginii. După douăzeci de ședințe schimbă jumătate din imagini. Mai pe larg, în lecția „Pregătirea țintei oarbe — cu un partener și singur” din modulul de bază. Când pachetul e gata, poate urma „O ședință oarbă de douăsprezece minute din refugiu”."
       },
       "etika": {
-        "hu": "Csak önirányított, semleges gyakorlócélpontokat használj. Ne célozz beazonosítható élő személyeket a beleegyezésük nélkül, és ne használd eltűnt emberek, nyereség vagy szerencsejáték céljára.",
-        "en": "Use only self-directed, neutral practice targets. Do not target identifiable living people without consent, and do not use this to find missing persons or for profit or gambling.",
-        "ro": "Folosește numai ținte de exercițiu neutre, alese de tine. Nu lua drept țintă oameni vii identificabili fără consimțământul lor și nu folosi asta pentru a găsi persoane dispărute, pentru câștig sau pentru pariuri."
-      }
+        "hu": "Helyek és tárgyak legyenek a pakliban, felismerhető élő emberek ne.",
+        "en": "Keep to places and objects in the deck, not recognisable living people.",
+        "ro": "În pachet să fie locuri și obiecte, nu oameni în viață care pot fi recunoscuți."
+      },
+      "sorszam": 13
     },
     {
-      "sorszam": 14,
       "id": "rvsp-semleges-cimke",
       "mester": "Remote Viewing",
       "szint": "kezdo",
@@ -626,40 +725,50 @@
         "ro": "Deschiderea cu o etichetă de referință neutră"
       },
       "cel": {
-        "hu": "A gyakorlás kezdése egy tartalom nélküli címkével, amely csak arra szolgál, hogy a figyelmet a rejtett célpontra irányítsa.",
-        "en": "Begin the session with a content-free tag whose only role is to point attention at the hidden target.",
-        "ro": "Să începi ședința cu o etichetă golită de conținut, al cărei singur rol e să îndrepte atenția spre ținta ascunsă."
+        "hu": "Úgy elindítani egy vak ülést a boríték számával, hogy a számról semmi ne jusson eszedbe, és az első benyomásnak maradjon hely.",
+        "en": "To start a blind session from the number on the envelope in such a way that the number reminds you of nothing and leaves room for the first impression.",
+        "ro": "Să pornești o ședință oarbă de la numărul de pe plic în așa fel încât numărul să nu-ți amintească de nimic și să rămână loc pentru prima impresie."
       },
       "modszer": [
         {
-          "hu": "Írd a lap tetejére a boríték semleges számsorát.",
-          "en": "Write the envelope's neutral number string at the top of the page.",
-          "ro": "Scrie în capul paginii șirul neutru de cifre al plicului."
+          "hu": "Két perc szárazedzés, boríték nélkül: sorsolj a telefonoddal öt nyolcjegyű számot, és másold le őket. Figyeld meg, melyik emlékeztet valamire, például egy évszámra vagy egy telefonszámra.",
+          "en": "Two minutes of dry practice, without an envelope: draw five random eight-digit numbers on your phone and copy them out. Notice which of them remind you of something, a year or a phone number for instance.",
+          "ro": "Două minute de exercițiu fără plic: generează la întâmplare cu telefonul cinci numere de opt cifre și copiază-le. Observă care îți amintesc de ceva, de pildă de un an sau de un număr de telefon."
         },
         {
-          "hu": "Ne próbálj jelentést olvasni a számokból; ezek csak egy címke.",
-          "en": "Do not try to read meaning into the numbers; they are only a label.",
-          "ro": "Nu încerca să citești vreun înțeles în cifre; ele sunt doar o etichetă."
+          "hu": "Amelyik emlékeztet valamire, azt olvasd fel hangosan számjegyenként: „négy, egy, nulla, hét”. Ismételd, amíg csak egy sor számjegy marad belőle.",
+          "en": "Read any number that reminds you of something aloud, digit by digit: “four, one, zero, seven”. Repeat until all that is left of it is a row of digits.",
+          "ro": "Pe cel care îți amintește de ceva citește-l cu voce tare, cifră cu cifră: „patru, unu, zero, șapte”. Repetă până rămâne din el doar un șir de cifre."
         },
         {
-          "hu": "Tartsd a figyelmed lazán a címkén, és engedd, hogy az első benyomások maguktól jöjjenek.",
-          "en": "Hold attention loosely on the tag and let first impressions arise on their own.",
-          "ro": "Ține atenția lejer pe etichetă și lasă primele impresii să se ivească de la sine."
+          "hu": "Most húzz egy borítékot a vak pakliból, másold a számát a lap tetejére, és tedd a borítékot oda, ahol nem látod. Ha a szám felidéz valamit, írd azt a lap szélére.",
+          "en": "Now draw an envelope from the blind deck, copy its number to the top of the sheet and put the envelope where you cannot see it. If the number brings something to mind, write that at the edge of the sheet.",
+          "ro": "Acum trage un plic din pachetul orb, copiază-i numărul în capul foii și pune plicul unde nu îl vezi. Dacă numărul îți trezește o amintire, scrie-o pe marginea foii."
         },
         {
-          "hu": "Ne várj el konkrét témát; maradj nyitott és üres.",
-          "en": "Do not expect a particular theme; stay open and blank.",
-          "ro": "Nu aștepta o anumită temă; rămâi deschis și gol."
+          "hu": "Pihentesd a tekinteted a számon három lassú lélegzetig. Témát ne várj, és ne kérdezd, mi van a borítékban.",
+          "en": "Let your gaze rest on the number for three slow breaths. Expect no theme, and do not ask what is in the envelope.",
+          "ro": "Lasă-ți privirea să se odihnească pe număr timp de trei respirații lente. Nu aștepta nicio temă și nu te întreba ce e în plic."
+        },
+        {
+          "hu": "Írd le még egyszer a számot, húzz utána azonnal egy vonalat, és írd mellé az első szót, ami jön.",
+          "en": "Write the number once more, draw a line right after it, and put beside it the first word that comes.",
+          "ro": "Scrie numărul încă o dată, trage imediat după el o linie și notează alături primul cuvânt care vine."
+        },
+        {
+          "hu": "Innen a „Tizenkét perces vak ülés a menedékből” szerint folytasd az ülést. Ha ma csak a nyitást gyakorlod, állj meg itt, és tedd vissza a borítékot bontatlanul a pakliba.",
+          "en": "From here go on with the session as in “A twelve-minute blind session from the sanctuary”. If you are only practising the opening today, stop here and return the envelope to the deck unopened.",
+          "ro": "Continuă de aici ședința după „O ședință oarbă de douăsprezece minute din refugiu”. Dacă azi exersezi doar deschiderea, oprește-te aici și pune plicul la loc în pachet, nedesfăcut."
         }
       ],
       "keret": {
-        "hu": "A címke a hagyomány szerint a figyelem semleges kapcsolója; nem tulajdonítunk neki erőt tényként, csak a fókuszálás eszközeként használjuk. A gyümölcs a nyitott, ítéletmentes figyelem.",
-        "en": "The tag, in the tradition, is a neutral switch for attention; we do not assert it has power as fact, only use it as a focusing device. The fruit is open, non-judging attention.",
-        "ro": "În tradiție, eticheta e un comutator neutru al atenției; nu afirmăm ca pe un fapt că ar avea putere, ci o folosim doar ca unealtă de focalizare. Rodul e o atenție deschisă, care nu judecă."
-      }
+        "hu": "Jó a nyitás, ha a szám felírása és az első szó között fél percnél nem telik el több, és a számhoz nem tapad történet. Ha a számjegyekből próbálod kitalálni a célpontot, jusson eszedbe, hogy a számot a keverés után sorsoltad, tehát semmi köze a képhez. Ha a három lélegzet után üres a fejed, az a jó kiindulás: húzd meg a vonalat. Egy hétig naponta végezd el a szárazedzést. Utána elég, ha minden ülést a szám felírásával, a három lélegzettel és a vonallal nyitsz.",
+        "en": "The opening is good if no more than half a minute passes between writing the number and the first word, and no story sticks to the number. If you try to work out the target from the digits, remember that you drew the number after shuffling, so it has nothing to do with the picture. If your head is empty after the three breaths, that is the right starting point: draw the line. Do the dry practice daily for a week. After that it is enough to open every session with writing the number, the three breaths and the line.",
+        "ro": "Deschiderea e bună dacă între scrierea numărului și primul cuvânt nu trece mai mult de o jumătate de minut și de număr nu se lipește nicio poveste. Dacă încerci să ghicești ținta din cifre, amintește-ți că ai tras numărul după amestecare, deci nu are nicio legătură cu imaginea. Dacă după cele trei respirații ai capul gol, acesta e punctul bun de pornire: trage linia. O săptămână fă zilnic exercițiul fără plic. Apoi e destul să deschizi fiecare ședință cu scrierea numărului, cele trei respirații și linia."
+      },
+      "sorszam": 14
     },
     {
-      "sorszam": 15,
       "id": "rvsp-spontan-elso-vonas",
       "mester": "Remote Viewing",
       "szint": "kezdo",
@@ -671,40 +780,50 @@
         "ro": "Prima trăsătură spontană"
       },
       "cel": {
-        "hu": "Egy gyors, gondolkodás nélküli tollvonás rögzítése a gyakorlás elején, amely oldja a fej görcsét és beindítja az érzékelést.",
-        "en": "Make a quick, thoughtless pen-stroke at the start of the session, loosening the mind and beginning the perceiving.",
-        "ro": "Să faci o trăsătură rapidă, negândită, la începutul ședinței, slăbind strânsoarea minții și pornind perceperea."
+        "hu": "Kideríteni egy gyors sorozattal, hoz-e bármilyen információt az első vonásod: természetes vagy ember alkotta dolog van-e a borítékban.",
+        "en": "Find out with a quick series whether your first stroke carries any information: is the thing in the envelope natural or man-made?",
+        "ro": "Să afli printr-o serie rapidă dacă prima ta trăsătură aduce vreo informație: în plic e ceva natural sau făcut de om?"
       },
       "modszer": [
         {
-          "hu": "A címke felírása után engedd, hogy a kezed egy gyors, spontán vonalat húzzon a lapra.",
-          "en": "After writing the tag, let your hand make a quick, spontaneous line on the page.",
-          "ro": "După ce ai scris eticheta, lasă mâna să traseze o linie rapidă, spontană, pe pagină."
+          "hu": "Készíts külön kis paklit: 10 természetes dolog képe (levél, szikla, tenger, állat) és 10 ember alkotta dologé (híd, szék, hajó, torony). Egyforma borítékok, keverés, utána számozás.",
+          "en": "Make a separate small deck: pictures of 10 natural things (leaf, rock, sea, animal) and 10 man-made ones (bridge, chair, ship, tower). Identical envelopes, shuffle, then number.",
+          "ro": "Fă un pachet mic, separat: imagini cu 10 lucruri naturale (frunză, stâncă, mare, animal) și 10 făcute de om (pod, scaun, vapor, turn). Plicuri identice, amesteci, apoi numerotezi."
         },
         {
-          "hu": "Ne tervezd meg és ne javítsd; hagyd, hogy a mozdulat magától jöjjön.",
-          "en": "Do not plan or correct it; let the movement come by itself.",
-          "ro": "Nu o plănui și nu o corecta; lasă mișcarea să vină de la sine."
+          "hu": "Húzz tízet, és rakd őket sorba magad elé. Egy sor egy boríték: írd le a számát, és húzz utána azonnal egy vonalat, egy másodperc alatt.",
+          "en": "Draw ten and lay them in a row in front of you. One line per envelope: write its number and draw a stroke right after it, within a second.",
+          "ro": "Trage zece și așază-le în șir în fața ta. Un rând pentru fiecare plic: scrie-i numărul și trage imediat după el o linie, într-o secundă."
         },
         {
-          "hu": "Figyeld meg, milyen érzet, forma vagy szó tapad a vonáshoz, és jegyezd fel röviden.",
-          "en": "Notice any feeling, shape or word that clings to the stroke, and note it briefly.",
-          "ro": "Observă orice senzație, formă sau cuvânt care se lipește de trăsătură și notează-l pe scurt."
+          "hu": "Menj végig a vonalon újra a toll hegyével, és írj mellé egy szót a mozgására: siklik, megtörik, hurkol, emelkedik.",
+          "en": "Go over the line once more with the tip of the pen and write one word for its movement: glides, breaks, loops, rises.",
+          "ro": "Mai treci o dată peste linie cu vârful pixului și scrie alături un cuvânt pentru mișcarea ei: alunecă, se frânge, face buclă, urcă."
         },
         {
-          "hu": "Lépj tovább anélkül, hogy értelmezni próbálnád.",
-          "en": "Move on without trying to interpret it.",
-          "ro": "Mergi mai departe fără să încerci să o interpretezi."
+          "hu": "Döntsd el az első érzésből: „T” (természetes) vagy „E” (ember alkotta). Egy sorra 30 másodpercnél több ne jusson.",
+          "en": "Decide by first feeling: “N” (natural) or “M” (man-made). Spend no more than 30 seconds on a line.",
+          "ro": "Hotărăște după prima simțire: „N” (natural) sau „O” (făcut de om). Nu sta mai mult de 30 de secunde la un rând."
+        },
+        {
+          "hu": "A tizedik után bontsd fel mindet, és számold össze a találatokat. Tízből öt a véletlen átlaga.",
+          "en": "After the tenth, open them all and count the hits. Five out of ten is the average for chance.",
+          "ro": "După al zecelea deschide-le pe toate și numără nimeririle. Cinci din zece e media întâmplării."
+        },
+        {
+          "hu": "Végezz három ilyen sorozatot, három külön napon. A képeket minden alkalom után új borítékba tedd, és keverd újra a teljes húszat.",
+          "en": "Do three such series on three separate days. After each one put the pictures in new envelopes and reshuffle all twenty.",
+          "ro": "Fă trei astfel de serii, în trei zile diferite. După fiecare pune imaginile în plicuri noi și amestecă din nou toate cele douăzeci."
         }
       ],
       "keret": {
-        "hu": "Ez a spontán mozdulat a hagyomány indító gesztusa a fej kikapcsolására; belső technika, amit az oldottság és a spontaneitás mér, nem rejtett igazság közvetlen jele.",
-        "en": "This spontaneous movement is the tradition's opening gesture to disengage the mind; it is an inner technique measured by looseness and spontaneity, not a direct sign of hidden truth.",
-        "ro": "Această mișcare spontană e gestul de deschidere al tradiției, menit să desprindă mintea; e o tehnică lăuntrică măsurată după dezlegare și spontaneitate, nu un semn direct al vreunui adevăr ascuns."
-      }
+        "hu": "Harminc sorból 21 vagy több találat jön ki szerencséből nagyjából 2% eséllyel; ha 15 körül végzel, a vonásod egyelőre a kezed szokását mutatja. Nézd meg azt is, van-e olyan mozgásszavad, amely majdnem mindig ugyanahhoz a fajtához került. Ha minden vonalad egyforma, előtte rázd ki a karod, és írj le tízszer egy lendületes számot. A hosszabb üléseken a vonás csak nyitó mozdulat, a leírást utána az érzékek végzik.",
+        "en": "Over thirty lines, 21 or more hits come up by luck about 2% of the time; if you end up near 15, your stroke shows the habit of your hand for now. See also whether one of your movement words almost always went with the same kind. If all your lines look the same, shake out your arm first and write a number briskly ten times. In longer sessions the stroke is only an opening gesture; the describing is then done by the senses.",
+        "ro": "La treizeci de rânduri, 21 sau mai multe nimeriri ies din noroc cam în 2% din cazuri; dacă ajungi pe la 15, trăsătura ta arată deocamdată obișnuința mâinii. Vezi și dacă vreun cuvânt de mișcare a căzut aproape mereu la același fel de lucru. Dacă toate liniile tale seamănă, scutură-ți întâi brațul și scrie de zece ori un număr, cu avânt. În ședințele mai lungi trăsătura e doar gestul de deschidere; descrierea o fac apoi simțurile."
+      },
+      "sorszam": 15
     },
     {
-      "sorszam": 16,
       "id": "rvsp-erzekelj-es-rogzits",
       "mester": "Remote Viewing",
       "szint": "kezdo",
@@ -716,40 +835,50 @@
         "ro": "Notarea impresiilor fără a le judeca"
       },
       "cel": {
-        "hu": "Az alapfegyelem gyakorlása: nyitott, elvárás nélküli figyelemmel jegyzed fel, ami megjelenik, anélkül hogy közben megítélnéd vagy átfogalmaznád.",
-        "en": "Practise the core discipline: with open, expectation-free attention, note what appears without judging or rephrasing it as you go.",
-        "ro": "Să exersezi disciplina de miez: cu o atenție deschisă, lipsită de așteptări, notează ce apare, fără să judeci și fără să reformulezi pe parcurs."
+        "hu": "Tíz percig mindent leírni vagy lerajzolni, ami megjelenik, és megszámolni, hányszor szól bele a belső bíráló.",
+        "en": "To write or draw everything that appears for ten minutes, and to count how often your inner critic interrupts.",
+        "ro": "Să scrii sau să desenezi timp de zece minute tot ce apare și să numeri de câte ori se bagă în vorbă criticul din tine."
       },
       "modszer": [
         {
-          "hu": "Indulj oldott, elvárás nélküli figyelemmel.",
-          "en": "Begin with a loose, expectation-free attention.",
-          "ro": "Începe cu o atenție lejeră, lipsită de așteptări."
+          "hu": "Ülj le lappal és tollal, és állíts be öt percet. Nyitott szemmel írd le egy-egy szóval, ami most a szobából elér hozzád: hűvös, zúgó, sárga.",
+          "en": "Sit down with paper and pen and set five minutes. With your eyes open, write down in single words whatever reaches you from the room right now: cool, humming, yellow.",
+          "ro": "Așază-te cu foaie și pix și pune cronometrul la cinci minute. Cu ochii deschiși, scrie în câte un cuvânt ce ajunge acum la tine din cameră: răcoros, bâzâitor, galben."
         },
         {
-          "hu": "Írj vagy rajzolj le minden benyomást, ahogy jön: formák, színek, textúrák, szavak.",
-          "en": "Write or draw each impression as it comes: shapes, colours, textures, words.",
-          "ro": "Scrie sau desenează fiecare impresie cum vine: forme, culori, texturi, cuvinte."
+          "hu": "Ne húzz ki semmit, ne javíts, és ne cseréld szebbre. A gyenge szó is marad.",
+          "en": "Cross nothing out, correct nothing, and do not swap a word for a prettier one. The weak word stays too.",
+          "ro": "Nu tăia nimic, nu corecta și nu schimba cuvântul cu unul mai frumos. Rămâne și cuvântul slab."
         },
         {
-          "hu": "Ne javíts, ne magyarázz, ne rangsorolj; a rögzítés a feladat, nem az értékelés.",
-          "en": "Do not correct, explain or rank; recording is the task, not evaluation.",
-          "ro": "Nu corecta, nu explica, nu ierarhiza; sarcina e consemnarea, nu evaluarea."
+          "hu": "Ha ítélet jön („ez butaság”, „ez most jó volt”), tegyél egy pontot a lap szélére, és írd a következő szót.",
+          "en": "If a judgement comes (“that is silly”, “that was a good one”), put a dot at the edge of the sheet and write the next word.",
+          "ro": "Dacă vine o judecată („asta e o prostie”, „asta a fost bună”), pune un punct pe marginea foii și scrie cuvântul următor."
         },
         {
-          "hu": "Ha elakadsz, vegyél egy lélegzetet, és engedd, hogy a következő benyomás jöjjön.",
-          "en": "If you stall, take a breath and let the next impression arrive.",
-          "ro": "Dacă te împotmolești, ia o respirație și lasă următoarea impresie să sosească."
+          "hu": "Állíts be újabb öt percet, húzz egy vak célpontot, és írd fel a számát. Folytasd ugyanazzal a mozdulattal: egy szó vagy egy apró rajz soronként, ahogy jön.",
+          "en": "Set another five minutes, draw a blind target and write its number. Go on with the same gesture: one word or one small drawing per line, as it comes.",
+          "ro": "Pune încă cinci minute, trage o țintă oarbă și scrie-i numărul. Continuă cu același gest: câte un cuvânt sau un desen mic pe rând, așa cum vine."
+        },
+        {
+          "hu": "Ha elakadsz, vegyél egyetlen lélegzetet, és írd le az elsőt, ami utána jön. Ha semmi sem jön, húzz egy vonalkát, az is bejegyzés.",
+          "en": "If you get stuck, take a single breath and write the first thing that comes after it. If nothing comes, put a dash; that is an entry too.",
+          "ro": "Dacă te blochezi, respiră o singură dată și scrie primul lucru care vine după aceea. Dacă nu vine nimic, trage o liniuță; și ea e o însemnare."
+        },
+        {
+          "hu": "Írd alá: VÉGE, és az időt. Számold meg a pontokat a két részben külön, és írd fel őket dátummal. A borítékot „A leleplezés és az őszinte összevetés” szerint értékeld.",
+          "en": "Write END and the time below. Count the dots in the two parts separately and note them with the date. Evaluate the envelope as in “The reveal and honest comparison”.",
+          "ro": "Scrie dedesubt SFÂRȘIT și ora. Numără separat punctele din cele două părți și notează-le cu dată. Evaluează plicul după „Dezvăluirea și compararea cinstită”."
         }
       ],
       "keret": {
-        "hu": "A hagyomány szerint az elemzés elrontja a nyers benyomást; ezt önfegyelmi gyakorlatként kezeljük, amit az összeszedettség és a nyitottság mér, nem a találatok bizonyítékaként.",
-        "en": "The tradition holds that analysis spoils the raw impression; this is treated as a discipline of self-restraint, measured by focus and openness, not as proof of hits.",
-        "ro": "Tradiția susține că analiza strică impresia brută; aici o luăm ca pe o disciplină a stăpânirii de sine, măsurată după concentrare și deschidere, nu ca pe o dovadă a nimeririlor."
-      }
+        "hu": "Jó jel, ha a vak részben sincs több pont, mint a szobaiban, és a lapon nincs áthúzás. Ha sok a pont, gyorsíts: ha három másodpercenként írsz egy szót, kevesebb idő marad az ítéletre. Ha az a gondolat jön, hogy az egészet csak kitalálod, az is egy pont, és írj tovább. Egy hétig végezd naponta. Utána az első öt percet elhagyhatod.",
+        "en": "A good sign: there are no more dots in the blind part than in the room part, and nothing on the sheet is crossed out. If there are many dots, speed up: with a word every three seconds there is less time left for judging. If the thought comes that you are making it all up, that is one more dot, and you write on. Do it daily for a week. After that you can leave out the first five minutes.",
+        "ro": "Semn bun: în partea oarbă nu sunt mai multe puncte decât în cea cu camera, iar pe foaie nu e nimic tăiat. Dacă sunt multe puncte, grăbește ritmul: cu un cuvânt la trei secunde rămâne mai puțin timp pentru judecată. Dacă vine gândul că inventezi totul, mai pune un punct și scrie mai departe. Fă exercițiul zilnic, o săptămână. Apoi poți renunța la primele cinci minute."
+      },
+      "sorszam": 16
     },
     {
-      "sorszam": 17,
       "id": "rvsp-ulesek-kozotti-szunet",
       "mester": "Remote Viewing",
       "szint": "kezdo",
@@ -761,45 +890,45 @@
         "ro": "O pauză între ședințe"
       },
       "cel": {
-        "hu": "A gyakorlások közötti pihenő beiktatása, hogy a figyelem felfrissüljön, és egyik ülés benyomásai ne folyjanak át a másikba.",
-        "en": "Insert a rest between sessions so attention refreshes and impressions from one do not bleed into the next.",
-        "ro": "Să strecori o odihnă între ședințe, ca atenția să se împrospăteze și impresiile dintr-una să nu se scurgă în următoarea."
+        "hu": "Úgy tagolni a napot, hogy az egyik ülés képei ne szivárogjanak át a következőbe.",
+        "en": "Space out your day so that the images of one session do not seep into the next.",
+        "ro": "Să-ți împarți ziua așa încât imaginile unei ședințe să nu se strecoare în următoarea."
       },
       "modszer": [
         {
-          "hu": "Egy ülés lezárása után tarts legalább egy rövid, néhány tíz perces szünetet.",
-          "en": "After closing a session, take at least a short break of a good many minutes.",
-          "ro": "După ce închei o ședință, ia-ți măcar o pauză scurtă, de bune câteva minute."
+          "hu": "Két ülés között legalább 30 perc teljen el. Kezdőként napi egy ülés elég, kettőnél több ne legyen.",
+          "en": "Leave at least 30 minutes between two sessions. As a beginner one session a day is enough; do not go beyond two.",
+          "ro": "Lasă cel puțin 30 de minute între două ședințe. Ca începător îți ajunge una pe zi; mai mult de două să nu faci."
         },
         {
-          "hu": "A szünetben csinálj valami mást; ne pörgesd tovább az előző célpontot.",
-          "en": "During the break do something else; do not keep churning the previous target.",
-          "ro": "În pauză fă altceva; nu tot frământa ținta dinainte."
+          "hu": "Az ülés végén írd a lapra: „VÉGE” és az idő. Tedd el a lapot oda, ahol nem látod.",
+          "en": "At the end of the session write “END” and the time on the sheet. Put the sheet where you cannot see it.",
+          "ro": "La sfârșitul ședinței scrie pe foaie „SFÂRȘIT” și ora. Pune foaia unde nu o vezi."
         },
         {
-          "hu": "Mielőtt újat kezdesz, ellenőrizd, hogy a fejed valóban letisztult-e.",
-          "en": "Before starting another, check that your head has genuinely cleared.",
-          "ro": "Înainte să începi alta, verifică dacă mintea ți s-a limpezit cu adevărat."
+          "hu": "Állj fel, moss kezet hideg vízzel, és csinálj valami kézzelfoghatót: mosogass, sétálj, egyél.",
+          "en": "Get up, wash your hands in cold water and do something hands-on: wash up, walk, eat.",
+          "ro": "Ridică-te, spală-te pe mâini cu apă rece și fă ceva cât se poate de concret: speli vase, te plimbi, mănânci."
         },
         {
-          "hu": "Csak akkor folytasd, ha frissnek és nyitottnak érzed magad.",
-          "en": "Continue only when you feel fresh and open.",
-          "ro": "Continuă numai când te simți proaspăt și deschis."
+          "hu": "Az előző célról közben ne olvass, és ne beszélj róla.",
+          "en": "Do not read or talk about the previous target in the meantime.",
+          "ro": "Între timp nu citi și nu vorbi despre ținta dinainte."
+        },
+        {
+          "hu": "A következő ülés előtt fél percig ülj csendben, és figyeld, felbukkan-e még kép az előzőből. Ha igen, írd fel egy szóval a lap szélére, és várj még tíz percet.",
+          "en": "Before the next session, sit quietly for half a minute and see whether any image from the last one still surfaces. If it does, note it in one word at the edge of the sheet and wait another ten minutes.",
+          "ro": "Înaintea ședinței următoare stai jumătate de minut în liniște și vezi dacă mai apare vreo imagine din cea dinainte. Dacă da, noteaz-o într-un cuvânt pe marginea foii și mai așteaptă zece minute."
         }
       ],
       "keret": {
-        "hu": "A ritmus és a pihenő a hagyomány gyakorlati tanácsa a tisztább figyelemhez; a gyümölcse a frissesség, nem valamiféle külső hatás.",
-        "en": "Pacing and rest are the tradition's practical advice for clearer attention; its fruit is freshness, not any outward effect.",
-        "ro": "Ritmul și odihna sunt sfatul practic al tradiției pentru o atenție mai limpede; rodul lor e prospețimea, nu vreun efect în afară."
+        "hu": "Elég volt a szünet, ha a fél perc csendben semmi nem jön az előző célból. Ha a második ülés szavai mégis az elsőt ismétlik, aznapra hagyd abba. Ha két ülés egymás után csupa kész névből áll, tarts két nap szünetet. Fáradtan vagy hat óránál kevesebb alvás után inkább csak a menedéket keresd fel öt percre.",
+        "en": "The break was long enough if nothing from the previous target comes up in that half-minute of quiet. If the words of the second session still repeat the first, stop for the day. If two sessions in a row consist of nothing but finished names, take two days off. When you are tired or have slept less than six hours, just visit the sanctuary for five minutes instead.",
+        "ro": "Pauza a fost destul de lungă dacă în jumătatea aceea de minut nu apare nimic din ținta dinainte. Dacă totuși cuvintele celei de-a doua ședințe o repetă pe prima, oprește-te în ziua aceea. Dacă două ședințe la rând sunt numai nume gata făcute, ia două zile de pauză. Când ești obosit sau ai dormit mai puțin de șase ore, intră mai bine doar în refugiu, pentru cinci minute."
       },
-      "etika": {
-        "hu": "Ne told túl a gyakorlást fáradtan vagy alváshiányosan; a pihenés és az alvás egészsége fontosabb, mint a több ülés.",
-        "en": "Do not push practice while tired or sleep-deprived; the health of rest and sleep matters more than more sessions.",
-        "ro": "Nu forța practica atunci când ești obosit sau nedormit; sănătatea odihnei și a somnului contează mai mult decât încă o ședință."
-      }
+      "sorszam": 17
     },
     {
-      "sorszam": 18,
       "id": "rvsp-erzekszervi-benyomasok",
       "mester": "Remote Viewing",
       "szint": "halado",
@@ -811,40 +940,55 @@
         "ro": "Consemnarea separată a impresiilor senzoriale"
       },
       "cel": {
-        "hu": "A célpont érzékszervi jegyeinek tudatos, elkülönített gyűjtése: textúrák, formák, színek, hőmérséklet, hangok.",
-        "en": "Consciously collect the target's sensory qualities in a separate strand: textures, shapes, colours, temperature, sounds.",
-        "ro": "Să aduni conștient calitățile senzoriale ale țintei pe un fir separat: texturi, forme, culori, temperatură, sunete."
+        "hu": "Öt napon át naponta egyetlen érzékkel dolgozni, és egy ellenőrző kép segítségével megtudni, melyik ad nálad valódi különbséget.",
+        "en": "Work with a single sense a day for five days, and use a control picture to learn which one makes a real difference for you.",
+        "ro": "Să lucrezi cinci zile cu câte un singur simț pe zi și să afli, cu ajutorul unei imagini de control, care aduce la tine o diferență reală."
       },
       "modszer": [
         {
-          "hu": "Nyiss a lapon egy külön részt kifejezetten az érzékszervi jegyeknek.",
-          "en": "Open a separate part of the page just for sensory qualities.",
-          "ro": "Deschide o parte separată a paginii doar pentru calitățile senzoriale."
+          "hu": "Oszd be az öt napot: 1. felület, 2. hőmérséklet és levegő, 3. hang, 4. szag és íz, 5. szín és fény.",
+          "en": "Plan the five days: 1. surfaces, 2. temperature and air, 3. sound, 4. smell and taste, 5. colour and light.",
+          "ro": "Împarte cele cinci zile: 1. suprafețe, 2. temperatură și aer, 3. sunet, 4. miros și gust, 5. culoare și lumină."
         },
         {
-          "hu": "Sorra vedd az érzékeket, és jegyezz fel minden nyers benyomást egyszerű szavakkal.",
-          "en": "Go through the senses and note each raw impression in simple words.",
-          "ro": "Treci prin simțuri și notează fiecare impresie brută în cuvinte simple."
+          "hu": "Húzz egy borítékot a vak pakliból, és másold le a számát. 4 percig csak a nap érzékével dolgozz, és írj legalább nyolc melléknevet, mindegyiket külön sorba.",
+          "en": "Draw an envelope from the blind deck and copy its number. Work for 4 minutes with the day’s sense only and write at least eight adjectives, each on its own line.",
+          "ro": "Trage un plic din pachetul orb și copiază-i numărul. Lucrează 4 minute doar cu simțul zilei și scrie cel puțin opt adjective, fiecare pe rândul lui."
         },
         {
-          "hu": "Kerüld a tárgyak megnevezését; maradj a jegyeknél, például kemény, sima, meleg, világos.",
-          "en": "Avoid naming objects; stay with qualities such as hard, smooth, warm, bright.",
-          "ro": "Ocolește numirea obiectelor; rămâi la calități precum tare, neted, cald, luminos."
+          "hu": "Ha más érzékből jön valami, írd a lap aljára egy szóval, és menj vissza.",
+          "en": "If something comes through another sense, put it in one word at the bottom of the page and go back.",
+          "ro": "Dacă vine ceva pe alt simț, notează-l într-un cuvânt în josul foii și întoarce-te."
         },
         {
-          "hu": "Hagyd, hogy a jegyek felhalmozódjanak, mielőtt bármit egésszé állítanál össze.",
-          "en": "Let the qualities accumulate before assembling anything into a whole.",
-          "ro": "Lasă calitățile să se adune înainte de a asambla ceva într-un întreg."
+          "hu": "Ha négy szó után elakadsz, kérdezz ellentétpárokban: érdes vagy sima, száraz vagy nyirkos, tompa vagy éles, mély vagy magas.",
+          "en": "If you run dry after four words, ask in opposites: rough or smooth, dry or damp, dull or sharp, low or high.",
+          "ro": "Dacă te oprești după patru cuvinte, întreabă în perechi de contrarii: aspru sau neted, uscat sau umed, surd sau ascuțit, grav sau acut."
+        },
+        {
+          "hu": "Vedd ki a célképet képpel lefelé, és tegyél ceruzapontot a hátára. Húzz a pakliból még egy borítékot, és azt a képet is lefelé fordítva vedd ki. Csukott szemmel keverd össze és fordítsd fel a kettőt.",
+          "en": "Take the target picture out face down and put a pencil dot on its back. Draw one more envelope from the deck and take that picture out face down too. With your eyes closed, shuffle the two and turn them face up.",
+          "ro": "Scoate imaginea-țintă cu fața în jos și fă un punct cu creionul pe spatele ei. Mai trage un plic din pachet și scoate și imaginea aceea tot cu fața în jos. Cu ochii închiși, amestecă-le pe cele două și întoarce-le cu fața în sus."
+        },
+        {
+          "hu": "Pontozd le ugyanazt a listát mindkét képhez: +, –, ?. A kép nem szagol és nem szól; itt azt döntsd el, mi volna ott valószínű.",
+          "en": "Score the same list against both pictures: +, –, ?. A picture has no smell or sound; judge what would be likely there.",
+          "ro": "Punctează aceeași listă față de ambele imagini: +, –, ?. O imagine nu miroase și nu sună; hotărăște ce ar fi probabil acolo."
+        },
+        {
+          "hu": "Csak most nézd meg, melyiken van a pont. Írd fel egymás mellé a két kép plusz jeleinek számát.",
+          "en": "Only now see which one has the dot. Write the number of pluses for the two pictures side by side.",
+          "ro": "Abia acum vezi care are punctul. Scrie una lângă alta câte plusuri au primit cele două imagini."
         }
       ],
       "keret": {
-        "hu": "Az érzékszervi rétegek külön kezelése a hagyomány módszertani fogása a tisztább benyomásért; belső technika, amit a részletgazdagság és az érzékenység mér.",
-        "en": "Keeping sensory strands separate is the tradition's method for cleaner impressions; an inner technique measured by richness of detail and sensitivity.",
-        "ro": "Ținerea firelor senzoriale separate e metoda tradiției pentru impresii mai curate; o tehnică lăuntrică măsurată după bogăția detaliului și după finețea simțirii."
-      }
+        "hu": "Az az érzéked hasznos, amelyik a célképnél rendre több pluszt kap, mint az ellenőrző képnél. Egy hét ehhez kevés: ismételd meg az öt napot háromszor, és adj össze. Ha egy érzéknél mindkét kép ugyanannyit kap, a szavaid túl általánosak; a „hideg” helyett írd azt: „hideg fém”. A legerősebb érzékeddel kezdd ezután a rendes üléseket, a leggyengébbre hagyj plusz egy percet.",
+        "en": "The useful sense is the one that regularly earns more pluses on the target than on the control picture. A week is too little for this: repeat the five days three times and add them up. If both pictures score the same for a sense, your words are too general; write “cold metal” instead of “cold”. From then on begin your regular sessions with your strongest sense and give the weakest an extra minute.",
+        "ro": "Folositor e simțul care primește în mod constant mai multe plusuri la imaginea-țintă decât la cea de control. O săptămână e prea puțin: repetă cele cinci zile de trei ori și adună. Dacă la un simț ambele imagini primesc la fel, cuvintele tale sunt prea generale; scrie „metal rece” în loc de „rece”. De aici încolo începe ședințele obișnuite cu simțul cel mai puternic și dă-i celui mai slab un minut în plus."
+      },
+      "sorszam": 18
     },
     {
-      "sorszam": 19,
       "id": "rvsp-erzelmi-tonus",
       "mester": "Remote Viewing",
       "szint": "halado",
@@ -856,45 +1000,50 @@
         "ro": "Consemnarea tonului emoțional"
       },
       "cel": {
-        "hu": "A célponthoz kapcsolódó érzelmi színezet külön feljegyzése, ami gyakran a tartalom fontos része.",
-        "en": "Separately note the emotional colouring attached to the target, often an important part of its content.",
-        "ro": "Să notezi separat colorarea emoțională lipită de țintă, deseori o parte însemnată a conținutului ei."
+        "hu": "Tíz ismeretlen helyszínfotón begyakorolni, hogy egyetlen szóval megragadd egy hely hangulatát, és elválaszd a sajátodtól.",
+        "en": "Practise on ten photographs of unknown places how to catch the mood of a place in a single word and separate it from your own.",
+        "ro": "Să exersezi pe zece fotografii cu locuri necunoscute cum prinzi într-un singur cuvânt atmosfera unui loc și cum o deosebești de starea ta."
       },
       "modszer": [
         {
-          "hu": "Nyiss egy külön részt az érzelmi benyomásoknak.",
-          "en": "Open a separate part for emotional impressions.",
-          "ro": "Deschide o parte separată pentru impresiile emoționale."
+          "hu": "Kérj meg valakit, vagy keress egy fotóalbumot: tíz valós hely képe kell, amelyeknek nem ismered a rendeltetését. A képaláírást takard le.",
+          "en": "Ask someone, or find a book of photographs: you need pictures of ten real places whose purpose you do not know. Cover the captions.",
+          "ro": "Roagă pe cineva sau caută un album de fotografii: îți trebuie imagini cu zece locuri reale a căror menire nu o cunoști. Acoperă textele de sub ele."
         },
         {
-          "hu": "Figyeld meg, milyen hangulat vagy érzés társul a célponthoz: nyugodt, feszült, emelkedett, nyomott.",
-          "en": "Notice what mood or feeling accompanies the target: calm, tense, uplifted, heavy.",
-          "ro": "Observă ce stare sau ce simțire însoțește ținta: calmă, încordată, înălțătoare, apăsătoare."
+          "hu": "Írd a lap tetejére, milyen kedved van most, egy szóval. Ez a sajátod, nem a helyeké.",
+          "en": "At the top of the page write in one word what mood you are in now. That is yours, not the places’.",
+          "ro": "Scrie sus pe foaie, într-un cuvânt, ce stare ai acum. Aceasta e a ta, nu a locurilor."
         },
         {
-          "hu": "Jegyezd fel az érzést anélkül, hogy magyaráznád, honnan ered.",
-          "en": "Note the feeling without explaining where it comes from.",
-          "ro": "Notează simțirea fără să explici de unde vine."
+          "hu": "Nézz meg egy képet 5 másodpercig, takard el, és írj egyetlen szót a hangulatára: dolgos, gyászos, ünnepi, elhagyott, játékos, fenyegető, otthonos.",
+          "en": "Look at a picture for 5 seconds, cover it, and write a single word for its mood: busy, mournful, festive, deserted, playful, threatening, homely.",
+          "ro": "Privește o imagine 5 secunde, acoper-o și scrie un singur cuvânt pentru atmosfera ei: plin de viață, funebru, festiv, părăsit, jucăuș, amenințător, primitor."
         },
         {
-          "hu": "Ha az érzés erős, vegyél egy földelő lélegzetet, mielőtt folytatod.",
-          "en": "If the feeling is strong, take a grounding breath before continuing.",
-          "ro": "Dacă simțirea e puternică, ia o respirație de împământare înainte de a continua."
+          "hu": "Írj mellé egy tippet arra, mire való a hely. A tíz kép így nagyjából 5 perc.",
+          "en": "Beside it write a guess at what the place is for. Ten pictures take about 5 minutes this way.",
+          "ro": "Scrie alături o presupunere despre menirea locului. Zece imagini durează astfel cam 5 minute."
+        },
+        {
+          "hu": "Fedd fel a képaláírásokat, és nézd meg a rendeltetést. Jelöld: a hangulatszó illett-e hozzá (+, –, ?), és a tipp jó volt-e.",
+          "en": "Uncover the captions and see what each place is for. Mark whether the mood word suited it (+, –, ?) and whether the guess was right.",
+          "ro": "Descoperă textele și vezi menirea fiecărui loc. Marchează dacă i s-a potrivit cuvântul de atmosferă (+, –, ?) și dacă presupunerea a fost bună."
+        },
+        {
+          "hu": "Karikázd be azokat a szavakat, amelyek a saját kedveddel egyeznek.",
+          "en": "Circle the words that match your own mood.",
+          "ro": "Încercuiește cuvintele care coincid cu starea ta."
         }
       ],
       "keret": {
-        "hu": "Az érzelmi tónus a hagyomány szerint a benyomás része; itt belső érzékenységi gyakorlatként kezeljük, amit a figyelmed finomsága mér, nem külső tényként.",
-        "en": "Emotional tone is, in the tradition, part of the impression; here it is treated as an inner sensitivity practice, measured by the fineness of your attention, not as external fact.",
-        "ro": "În tradiție, tonul emoțional e parte din impresie; aici îl luăm ca pe o practică de finețe lăuntrică, măsurată după subtilitatea atenției tale, nu ca pe un fapt exterior."
+        "hu": "Ha tízből háromnál több szó a saját kedvedet ismétli, ülés előtt írd fel mindig a lap tetejére, milyen kedved van. Jól haladsz, ha a hangulatszó gyakrabban illik, mint a tipp: ez a kettő két külön dolog, és a hangulat megbízhatóbb lehet. Ha mindig ugyanaz a három szó jön, írj előre húszszavas listát. Ez látható képpel végzett szókincs-edzés; vak ülésen utána a leírás végén adj egy percet a hangulatnak.",
+        "en": "If more than three of the ten words repeat your own mood, always write your mood at the top of the page before a session. You are doing well if the mood word fits more often than the guess: they are two separate things, and the mood may be the more reliable. If the same three words keep coming, write a list of twenty beforehand. This is vocabulary training with visible pictures; afterwards, in blind sessions, give the mood one minute at the end of the description.",
+        "ro": "Dacă mai mult de trei cuvinte din zece îți repetă propria stare, scrie-ți mereu starea sus pe foaie înainte de ședință. Mergi bine dacă atmosfera se potrivește mai des decât presupunerea: sunt două lucruri diferite, iar atmosfera poate fi mai de încredere. Dacă vin mereu aceleași trei cuvinte, scrie dinainte o listă cu douăzeci. Acesta e un antrenament de vocabular, cu imagini la vedere; apoi, în ședințele oarbe, dă-i atmosferei un minut la sfârșitul descrierii."
       },
-      "etika": {
-        "hu": "Ha egy benyomás erős szorongást vagy zaklatottságot kelt, állj meg és földelj; a gyakorlás sosem előbbrevaló a saját nyugalmadnál.",
-        "en": "If an impression stirs strong anxiety or distress, stop and ground; practice never comes before your own calm.",
-        "ro": "Dacă o impresie stârnește neliniște sau tulburare puternică, oprește-te și împământează-te; practica nu trece niciodată înaintea propriului tău calm."
-      }
+      "sorszam": 19
     },
     {
-      "sorszam": 20,
       "id": "rvsp-elemzo-ravetites-felismerese",
       "mester": "Remote Viewing",
       "szint": "halado",
@@ -906,85 +1055,170 @@
         "ro": "Recunoașterea presupunerilor minții analitice"
       },
       "cel": {
-        "hu": "Annak megtanulása, hogy felismerd, amikor az elméd kész magyarázatot vagy tárgyat vetít a nyers benyomásra, és félretedd azt.",
-        "en": "Learn to recognize when your mind projects a ready-made explanation or object onto a raw impression, and set it aside.",
-        "ro": "Să înveți să recunoști când mintea proiectează pe o impresie brută o explicație sau un obiect de-a gata, și să o pui deoparte."
+        "hu": "Megtanulni a beugró kész neveket néhány másodperc alatt nyers leírókra bontani, és megmérni, mennyit értek.",
+        "en": "Learn to break down names that pop up into raw descriptors within seconds, and measure what they were worth.",
+        "ro": "Să înveți să desfaci numele gata făcute care îți sar în minte în descriptori bruți, în câteva secunde, și să măsori cât au valorat."
       },
       "modszer": [
         {
-          "hu": "Amikor egy határozott tárgy neve ugrik be, jelöld meg külön a lapon mint feltételezést.",
-          "en": "When a definite object name pops up, mark it separately on the page as a guess.",
-          "ro": "Când îți sare în minte numele hotărât al unui obiect, însemnează-l separat pe pagină, ca presupunere."
+          "hu": "Szárazedzés, 5 perc, célpont nélkül. Írj húsz cédulára egy-egy főnevet: világítótorony, piac, híd, barlang, stadion, malom.",
+          "en": "Dry practice, 5 minutes, without a target. Write one noun on each of twenty slips: lighthouse, market, bridge, cave, stadium, mill.",
+          "ro": "Antrenament pe uscat, 5 minute, fără țintă. Scrie pe douăzeci de bilete câte un substantiv: far, piață, pod, peșteră, stadion, moară."
         },
         {
-          "hu": "Ne dolgozz tovább a feltételezésen; térj vissza a nyers érzékszervi jegyekhez.",
-          "en": "Do not build on the guess; return to the raw sensory qualities.",
-          "ro": "Nu clădi pe presupunere; întoarce-te la calitățile senzoriale brute."
+          "hu": "Húzz egyet, és 15 másodperc alatt írj róla három leírót úgy, hogy a név ne szerepeljen bennük. Világítótorony: magas, kerek, szeles.",
+          "en": "Draw one and in 15 seconds write three descriptors for it without using the name. Lighthouse: tall, round, windy.",
+          "ro": "Trage unul și scrie în 15 secunde trei descriptori pentru el, fără să folosești numele. Far: înalt, rotund, bătut de vânt."
         },
         {
-          "hu": "Vedd észre, hogy a feltételezés gyakran túl gyors és túl magabiztos a valódi benyomáshoz képest.",
-          "en": "Notice that a guess is often too fast and too confident compared with a genuine impression.",
-          "ro": "Observă că o presupunere e adesea prea rapidă și prea sigură pe ea, față de o impresie adevărată."
+          "hu": "Vedd a következőt. Tíz cédula után olvasd fel a hármasokat valakinek, vagy másnap magadnak, és nézd meg, hányból derül ki a név. Ha majdnem mindből, túl beszédes szavakat választasz.",
+          "en": "Take the next one. After ten slips read the sets of three to someone, or to yourself the next day, and see how many give the name away. If nearly all of them do, your words say too much.",
+          "ro": "Ia-l pe următorul. După zece bilete citește grupurile de trei cuiva sau, a doua zi, ție însuți și vezi din câte se ghicește numele. Dacă aproape din toate, alegi cuvinte prea grăitoare."
         },
         {
-          "hu": "Hagyd elúszni, és figyeld, mi marad, ha nem kapaszkodsz bele.",
-          "en": "Let it drift off and watch what remains when you do not hold on to it.",
-          "ro": "Las-o să se depărteze și privește ce rămâne când nu te agăți de ea."
+          "hu": "Most vak ülésen: ha név ugrik be, írd a lap jobb szélére, tedd mellé a percet, és tedd le a tollat egy lélegzetre.",
+          "en": "Now in a blind session: when a name pops up, write it at the right edge of the sheet, add the minute, and put the pen down for one breath.",
+          "ro": "Acum într-o ședință oarbă: când îți sare în minte un nume, scrie-l pe marginea dreaptă a foii, notează minutul și lasă pixul jos cât o respirație."
+        },
+        {
+          "hu": "Bontsd fel három leíróra, és írd ezeket a név alá, a szélre. A lap közepén folytasd azzal az érzékkel, ahol félbehagytad.",
+          "en": "Break it down into three descriptors and write them under the name, at the edge. In the middle of the page, go on with the sense where you left off.",
+          "ro": "Desfă-l în trei descriptori și scrie-i sub nume, pe margine. În mijlocul foii continuă cu simțul la care te-ai oprit."
+        },
+        {
+          "hu": "A felfedés után jelöld külön a neveket és külön a belőlük bontott leírókat: +, –, ?.",
+          "en": "After the reveal, mark the names and the descriptors taken from them separately: +, –, ?.",
+          "ro": "După dezvăluire marchează separat numele și separat descriptorii desfăcuți din ele: +, –, ?."
         }
       ],
       "keret": {
-        "hu": "A hagyomány szerint az elme kész válaszai elfedik a finomabb benyomást; ezt önmegfigyelési gyakorlatként kezeljük, amit a tisztánlátás és az őszinteség mér.",
-        "en": "The tradition holds that the mind's ready answers hide the finer impression; this is treated as a self-observation practice, measured by clarity and honesty.",
-        "ro": "Tradiția susține că răspunsurile de-a gata ale minții ascund impresia mai fină; aici o luăm ca pe o practică de auto-observare, măsurată după limpezime și onestitate."
-      }
+        "hu": "Öt ülés után hasonlítsd össze a két arányt. Gyakran a név téves, a bontott leírók közül viszont egy-kettő illik; ilyenkor érdemes bontani. Ha a leírók sem jobbak, elég kiírni a nevet és továbbmenni. Ha ugyanaz a név harmadszor is visszatér, állj fel 10–15 percre, és utána mással folytasd: mérettel vagy hanggal. Az a jó jel, ha egyre korábban, már az első szónál észreveszed, hogy név jön.",
+        "en": "After five sessions compare the two ratios. Often the name is wrong while one or two of the descriptors taken from it fit; then breaking down is worth it. If the descriptors are no better, just write the name out and move on. If the same name comes back a third time, get up for 10–15 minutes and then go on with something else: size or sound. It is a good sign if you notice earlier and earlier, at the very first word, that a name is coming.",
+        "ro": "După cinci ședințe compară cele două rapoarte. Adesea numele e greșit, dar unul-doi dintre descriptorii desfăcuți din el se potrivesc; atunci merită să-l desfaci. Dacă nici descriptorii nu sunt mai buni, ajunge să scrii numele și să mergi mai departe. Dacă același nume revine a treia oară, ridică-te pentru 10–15 minute și continuă apoi cu altceva: mărime sau sunet. E semn bun dacă observi tot mai devreme, chiar de la primul cuvânt, că vine un nume."
+      },
+      "sorszam": 20
     },
     {
-      "sorszam": 21,
+      "id": "rvsp-tizenket-perces-vak-ules",
+      "mester": "Remote Viewing",
+      "szint": "halado",
+      "sik": "szellem",
+      "elem": "Eter",
+      "cim": {
+        "hu": "Tizenkét perces vak ülés a menedékből",
+        "en": "A twelve-minute blind session from the sanctuary",
+        "ro": "O ședință oarbă de douăsprezece minute din refugiu"
+      },
+      "cel": {
+        "hu": "Egyetlen, percre beosztott gyakorlatban összefűzni a menedéket és a vak ülést: 2 perc megérkezés, 8 perc leírás, 2 perc visszatérés.",
+        "en": "Join the sanctuary and the blind session in one timed practice: 2 minutes to arrive, 8 minutes to describe, 2 minutes to return.",
+        "ro": "Să legi refugiul și ședința oarbă într-un singur exercițiu cronometrat: 2 minute de sosire, 8 minute de descriere, 2 minute de întoarcere."
+      },
+      "modszer": [
+        {
+          "hu": "Tedd magad elé a papírt, a tollat és egy bontatlan borítékot a vak pakliból. Állíts be jelzést a 2., a 10. és a 12. percre.",
+          "en": "Put paper, pen and an unopened envelope from the blind deck in front of you. Set a signal for minutes 2, 10 and 12.",
+          "ro": "Pune în fața ta hârtia, pixul și un plic nedesfăcut din pachetul orb. Setează câte un semnal la minutele 2, 10 și 12."
+        },
+        {
+          "hu": "0–2. perc. Hunyd be a szemed, lépj be a menedékbe a megszokott tárgyadon át, és vegyél ott öt lassú lélegzetet. A borítékra ne gondolj.",
+          "en": "Minutes 0–2. Close your eyes, enter the sanctuary by way of your usual object and take five slow breaths there. Do not think about the envelope.",
+          "ro": "Minutele 0–2. Închide ochii, intră în refugiu prin obiectul obișnuit și respiră acolo de cinci ori lent. Nu te gândi la plic."
+        },
+        {
+          "hu": "2–3. perc. Nyisd ki a szemed, írd le a boríték számát, és húzz utána azonnal egy vonalat. Írj mellé egy szót a mozgására.",
+          "en": "Minutes 2–3. Open your eyes, write the number of the envelope and draw a line right after it. Add one word for its movement.",
+          "ro": "Minutele 2–3. Deschide ochii, scrie numărul plicului și trage imediat după el o linie. Notează alături un cuvânt pentru mișcarea ei."
+        },
+        {
+          "hu": "3–7. perc. Soronként egy melléknév: felület, hőmérséklet, szín, hang, szag, aztán méret. A beugró nevek a lap szélére kerülnek.",
+          "en": "Minutes 3–7. One adjective per line: surface, temperature, colour, sound, smell, then size. Names that pop up go to the edge of the sheet.",
+          "ro": "Minutele 3–7. Câte un adjectiv pe rând: suprafață, temperatură, culoare, sunet, miros, apoi mărime. Numele care îți sar în minte merg pe marginea foii."
+        },
+        {
+          "hu": "7–8. perc. Egy szó a hangulatra, és egy arra, mit éreznél ott elsőként.",
+          "en": "Minutes 7–8. One word for the mood, and one for what you would feel there first.",
+          "ro": "Minutele 7–8. Un cuvânt pentru atmosferă și unul pentru ce ai simți acolo mai întâi."
+        },
+        {
+          "hu": "8–10. perc. Vázlat a leírt szavakból. Írd alá: „VÉGE” és az idő.",
+          "en": "Minutes 8–10. A sketch from the words you wrote. Write “END” and the time below it.",
+          "ro": "Minutele 8–10. O schiță din cuvintele scrise. Scrie dedesubt „SFÂRȘIT” și ora."
+        },
+        {
+          "hu": "10–12. perc. Fordítsd le a lapot, hunyd be a szemed, és térj vissza a menedékbe. Tedd le ott, amit a helyből magaddal hoztál, majd nyisd ki a szemed.",
+          "en": "Minutes 10–12. Turn the sheet over, close your eyes and return to the sanctuary. Set down there whatever you brought with you from the place, then open your eyes.",
+          "ro": "Minutele 10–12. Întoarce foaia, închide ochii și revino în refugiu. Lasă acolo ce ai adus cu tine din locul descris, apoi deschide ochii."
+        },
+        {
+          "hu": "Most bontsd fel a borítékot, és értékelj „A leleplezés és az őszinte összevetés” szerint.",
+          "en": "Now open the envelope and evaluate as in “The reveal and honest comparison”.",
+          "ro": "Acum deschide plicul și evaluează ca în „Dezvăluirea și compararea cinstită”."
+        }
+      ],
+      "keret": {
+        "hu": "Jól áll a gyakorlat, ha a jelzésekre már nem kapod fel a fejed, és a lapon legalább tíz melléknév van. Ha a menedék képei jelennek meg a leírásban (a saját fád, a saját tavad), a 2. perc végén állj fel egy pillanatra, és csak utána írd le a számot. Heti négy-öt alkalommal végezd, húsz ülésen át, és vezesd a rangsort. A menedék itt a figyelmet rendezi; hogy a leírásod illik-e a célra, azt a vak rangsor mutatja meg. Ez a rövid változat, egy szuszra: 2 perc menedék, 8 perc leírás, 2 perc zárás. A modul „Vak célpontos ülés” időzítője magára a leírásra ad 12 percet, a menedék ott azon kívül esik; az ezért ritkábban, kétnaponta jön.",
+        "en": "The practice is settled when the signals no longer startle you and there are at least ten adjectives on the sheet. If images of the sanctuary turn up in the description (your own tree, your own lake), stand up for a moment at the end of minute 2 and only then write the number. Do it four or five times a week for twenty sessions and keep track of the ranking. The sanctuary puts your attention in order here; whether your description fits the target is shown by the blind ranking. This is the short version, all in one go: 2 minutes of sanctuary, 8 of description, 2 of closing. The module’s timer for the blind target session gives 12 minutes to the description alone, with the sanctuary outside it; that is why it comes less often, every other day.",
+        "ro": "Exercițiul e așezat când semnalele nu te mai fac să tresari și pe foaie sunt cel puțin zece adjective. Dacă în descriere apar imagini din refugiu (copacul tău, lacul tău), ridică-te o clipă la sfârșitul minutului 2 și abia apoi scrie numărul. Fă-l de patru-cinci ori pe săptămână, timp de douăzeci de ședințe, și ține evidența clasamentului. Refugiul îți adună aici atenția; dacă descrierea ta se potrivește cu ținta, asta o arată clasamentul orb. Aceasta e varianta scurtă, dintr-o bucată: 2 minute de refugiu, 8 de descriere, 2 de încheiere. Cronometrul modulului pentru ședința cu țintă oarbă dă 12 minute doar descrierii, iar refugiul rămâne în afara lor; de aceea vine mai rar, o dată la două zile."
+      },
+      "sorszam": 21
+    },
+    {
       "id": "rvsp-temai-feltetelezesek-elengedese",
       "mester": "Remote Viewing",
       "szint": "halado",
       "sik": "szellem",
       "elem": "Levego",
       "cim": {
-        "hu": "Témai feltételezések elengedése",
+        "hu": "A témára vonatkozó feltevések elengedése",
         "en": "Releasing thematic assumptions",
         "ro": "Renunțarea la presupozițiile despre temă"
       },
       "cel": {
-        "hu": "Annak gyakorlása, hogy ne feltételezd előre, miről szól a célpont, mert a várakozás eltorzítja az érzékelést.",
-        "en": "Practise not assuming in advance what the target is about, since expectation distorts perception.",
-        "ro": "Să exersezi a nu presupune dinainte despre ce e ținta, fiindcă așteptarea deformează percepția."
+        "hu": "Ülés előtt papírra tenni, milyen témára számítasz, hogy észrevedd, ha a jegyzeted ezt a várakozást kezdi követni.",
+        "en": "To put on paper before the session which theme you expect, so that you notice when your notes begin to follow that expectation.",
+        "ro": "Să pui pe hârtie înainte de ședință la ce temă te aștepți, ca să observi când însemnările încep să urmeze această așteptare."
       },
       "modszer": [
         {
-          "hu": "Mielőtt kezdesz, vedd észre, ha bármilyen elvárás van benned a témáról, és tedd félre.",
-          "en": "Before starting, notice any expectation about the theme, and set it aside.",
-          "ro": "Înainte să începi, observă orice așteptare legată de temă și pune-o deoparte."
+          "hu": "Vak ülés előtt egy perc alatt írd egy cédulára azt a három témát, amelyre ma tippelnél, például: „tengerpart, templom, hegy”. Hajtsd össze, és tedd félre.",
+          "en": "Before a blind session take one minute to write on a slip the three themes you would guess today, for example: “seashore, church, mountain”. Fold it and put it aside.",
+          "ro": "Înainte de o ședință oarbă scrie într-un minut pe un bilet cele trei teme pe care ai paria azi, de pildă: „țărm, biserică, munte”. Îndoaie-l și pune-l deoparte."
         },
         {
-          "hu": "Emlékeztesd magad, hogy a célpont bármi lehet, és a meglepetés része a gyakorlásnak.",
-          "en": "Remind yourself the target could be anything, and surprise is part of the practice.",
-          "ro": "Amintește-ți că ținta poate fi orice și că surpriza e parte din practică."
+          "hu": "Mondd magadban: „Bármi lehet, olyan is, amire nem gondoltam.” Vegyél egy lassú lélegzetet, és írd fel a célszámot.",
+          "en": "Say to yourself: “It can be anything, even something I have not thought of.” Take one slow breath and write the target number.",
+          "ro": "Spune-ți în gând: „Poate fi orice, și ceva la care nu m-am gândit.” Respiră o dată lent și scrie numărul țintei."
         },
         {
-          "hu": "Ha menet közben egy téma megszilárdul a fejedben, kezeld feltételezésként, nem eredményként.",
-          "en": "If a theme hardens mid-session, treat it as a guess, not a result.",
-          "ro": "Dacă o temă se întărește în mijlocul ședinței, ia-o drept presupunere, nu drept rezultat."
+          "hu": "Tartsd meg az ülést 12 percben. Közben figyeld, mikor mutat három egymás utáni szó ugyanarra a témára, például: „sós, szeles, homokos”.",
+          "en": "Hold a 12-minute session. Meanwhile watch for the moment when three words in a row point to the same theme, for example: “salty, windy, sandy”.",
+          "ro": "Ține ședința de 12 minute. Între timp urmărește când trei cuvinte la rând arată spre aceeași temă, de pildă: „sărat, vântos, nisipos”."
         },
         {
-          "hu": "Térj vissza a nyers benyomásokhoz, és engedd, hogy azok vezessenek.",
-          "en": "Return to the raw impressions and let them lead.",
-          "ro": "Întoarce-te la impresiile brute și lasă-le pe ele să conducă."
+          "hu": "Ilyenkor írd a lap szélére: „téma: tengerpart”, és tedd le a tollat egy lélegzetre. A következő szót olyan érzékkel keresd, amelyet még nem használtál. A már leírt három szó marad.",
+          "en": "When it happens, write at the edge of the sheet: “theme: seashore”, and put the pen down for one breath. Look for the next word through a sense you have not used yet. The three words you have written stay.",
+          "ro": "Când se întâmplă, scrie pe marginea foii: „temă: țărm” și lasă pixul jos o respirație. Caută următorul cuvânt cu un simț pe care nu l-ai folosit încă. Cele trei cuvinte scrise rămân."
+        },
+        {
+          "hu": "Zárd le az ülést, végezd el a vak rangsort, és nézd meg a célképet.",
+          "en": "Close the session, do the blind ranking and look at the target picture.",
+          "ro": "Încheie ședința, fă clasamentul orb și privește imaginea-țintă."
+        },
+        {
+          "hu": "Nyisd ki a cédulát, és írj fel két választ. Rajta volt-e a cél valódi témája? Rajta volt-e az a téma, amelyet ülés közben a lap szélére írtál?",
+          "en": "Unfold the slip and write down two answers. Was the real theme of the target on it? Was the theme you wrote at the edge during the session on it?",
+          "ro": "Desfă biletul și notează două răspunsuri. Era pe el tema adevărată a țintei? Era pe el tema pe care ai scris-o pe margine în timpul ședinței?"
         }
       ],
       "keret": {
-        "hu": "A várakozás elengedése a hagyomány gyakorlati fogása a tisztább érzékeléshez; belső fegyelem, amit a nyitottságod és a rugalmasságod mér, nem a találatok bizonyítéka.",
-        "en": "Releasing expectation is the tradition's device for cleaner perception; an inner discipline measured by your openness and flexibility, not by proof of hits.",
-        "ro": "Lăsarea așteptării e unealta tradiției pentru o percepție mai curată; o disciplină lăuntrică măsurată după deschiderea și mlădierea ta, nu după dovada nimeririlor."
-      }
+        "hu": "Jó jel, ha a lap szélére írt téma egyre ritkábban szerepel a cédulán: a várakozásod kevésbé vezeti a kezedet. Ha kerülni kezded a cédulára írt szavakat, írd le őket nyugodtan, amikor jönnek, hiszen a cél az is lehet, amire számítottál. Ha mindig ugyanaz a három tipp jut eszedbe, kérj meg valakit, hogy cseréljen ki tíz képet a paklidban. Tíz ülés után számold össze, hányszor volt a valódi téma a cédulán: ennyit ér az előzetes tipped.",
+        "en": "A good sign: the theme at the edge of the sheet appears on the slip less and less often, so your expectation is guiding your hand less. If you start avoiding the words on the slip, write them down freely when they come; after all, the target may be just what you expected. If the same three guesses always occur to you, ask someone to replace ten pictures in your deck. After ten sessions count how many times the real theme was on the slip: that is what your advance guess is worth.",
+        "ro": "Semn bun: tema scrisă pe margine apare tot mai rar pe bilet, deci așteptarea îți conduce mai puțin mâna. Dacă începi să ocolești cuvintele de pe bilet, scrie-le liniștit când vin; ținta poate fi chiar lucrul la care te așteptai. Dacă îți vin mereu în minte aceleași trei bănuieli, roagă pe cineva să schimbe zece imagini în pachetul tău. După zece ședințe numără de câte ori a fost tema adevărată pe bilet: atât valorează bănuiala dinainte."
+      },
+      "sorszam": 22
     },
     {
-      "sorszam": 22,
       "id": "rvsp-leleplezes-oszinte-osszevetes",
       "mester": "Remote Viewing",
       "szint": "halado",
@@ -996,85 +1230,105 @@
         "ro": "Dezvăluirea și compararea cinstită"
       },
       "cel": {
-        "hu": "A célpont felfedése a leírás után, és a jegyzeteid becsületes, elfogulatlan összevetése a valósággal.",
-        "en": "Reveal the target after writing, and compare your notes with it honestly and without bias.",
-        "ro": "Să dezvălui ținta după ce ai scris și să-ți compari însemnările cu ea cinstit și fără părtinire."
+        "hu": "Öt perc alatt megtudni, mennyire illett a leírásod a célpontra: előbb vakon, négy kép közül, utána szavanként.",
+        "en": "Find out in five minutes how well your description fitted the target: first blind, among four pictures, then word by word.",
+        "ro": "Să afli în cinci minute cât de bine s-a potrivit descrierea ta cu ținta: întâi în orb, între patru imagini, apoi cuvânt cu cuvânt."
       },
       "modszer": [
         {
-          "hu": "Csak a leírás lezárása után nyisd ki a borítékot vagy fedd fel a célpontot.",
-          "en": "Open the envelope or reveal the target only after the writing is finished.",
-          "ro": "Deschide plicul sau dezvăluie ținta abia după ce ai terminat de scris."
+          "hu": "Számozd meg a lap leíróit, és írd alá: „VÉGE” és az idő. Ettől kezdve új szó nem kerülhet rá.",
+          "en": "Number the descriptors on the sheet and write “END” and the time below them. From now on no new word may be added.",
+          "ro": "Numerotează descriptorii de pe foaie și scrie dedesubt „SFÂRȘIT” și ora. De acum nu mai adaugi niciun cuvânt."
         },
         {
-          "hu": "Vesd össze a jegyzeteidet a célponttal, és jelöld meg, mi illett és mi nem.",
-          "en": "Compare your notes with the target and mark what matched and what did not.",
-          "ro": "Compară-ți însemnările cu ținta și marchează ce s-a potrivit și ce nu."
+          "hu": "Csúsztasd ki a célképet képpel lefelé, és tegyél a hátára egy ceruzapontot. Vegyél ki ugyanígy három másik képet a pakliból.",
+          "en": "Slide the target picture out face down and put a pencil dot on its back. Take three other pictures out of the deck the same way.",
+          "ro": "Scoate imaginea-țintă cu fața în jos și fă-i pe spate un punct cu creionul. Scoate la fel alte trei imagini din pachet."
         },
         {
-          "hu": "Légy becsületes: ne nyújtsd rá a benyomásokat a célpontra utólag.",
-          "en": "Be honest: do not stretch impressions to fit the target after the fact.",
-          "ro": "Fii cinstit: nu întinde impresiile ca să se potrivească țintei după ce ai aflat-o."
+          "hu": "Csukott szemmel keverd össze a négyet, fordítsd fel őket, és állítsd sorba a jegyzeted alapján: 1-es, amelyik a legjobban illik. Írd le a sorrendet.",
+          "en": "Shuffle the four with your eyes closed, turn them over and rank them by your notes: 1 for the best fit. Write the order down.",
+          "ro": "Amestecă-le pe toate patru cu ochii închiși, întoarce-le și pune-le în ordine după însemnări: 1 pentru cea care se potrivește cel mai bine. Notează ordinea."
         },
         {
-          "hu": "Jegyezd fel, mit tanultál, függetlenül attól, mennyi volt a találat.",
-          "en": "Note what you learned, regardless of how much matched.",
-          "ro": "Notează ce ai învățat, indiferent cât s-a potrivit."
+          "hu": "Keresd meg a pontot. Csak az első hely találat; négy képnél ez véletlenül az esetek 25%-ában jön össze.",
+          "en": "Look for the dot. Only first place is a hit; with four pictures this happens by chance 25% of the time.",
+          "ro": "Caută punctul. Doar primul loc e nimerire; la patru imagini, asta iese din întâmplare în 25% din cazuri."
+        },
+        {
+          "hu": "Most, a cél ismeretében, jelöld a leírókat: + illik, – nem illik, ? a képről nem dönthető el.",
+          "en": "Now that you know the target, mark the descriptors: + fits, – does not fit, ? cannot be decided from the picture.",
+          "ro": "Acum, cunoscând ținta, marchează descriptorii: + se potrivește, – nu se potrivește, ? nu se poate hotărî din imagine."
+        },
+        {
+          "hu": "Írj egy mondatot a legpontosabb elemről, és egyet a legnagyobb tévedésről.",
+          "en": "Write one sentence on the most accurate element and one on the biggest miss.",
+          "ro": "Scrie o propoziție despre elementul cel mai exact și una despre cea mai mare greșeală."
         }
       ],
       "keret": {
-        "hu": "A leleplezés a hagyomány önellenőrző mozzanata; nem a képességed bizonyítéka, hanem az őszinteség és a tanulás gyakorlása. A gyümölcse a tiszta önismeret, nem a teljesítmény.",
-        "en": "The reveal is the tradition's self-checking step; not proof of ability but a practice of honesty and learning. Its fruit is clear self-knowledge, not performance.",
-        "ro": "Dezvăluirea e pasul de auto-verificare al tradiției; nu o dovadă a vreunei abilități, ci o practică a onestității și a învățării. Rodul ei e o cunoaștere de sine limpede, nu performanța."
-      }
+        "hu": "Akkor volt becsületes, ha a rangsor előbb került a lapra, mint a pont keresése, és a tévedésről szóló mondat ugyanolyan konkrét, mint a másik. Ha azon kapod magad, hogy magyarázod a mínuszt („végül is lehetett benne víz”), a jel marad mínusz. Húsz ülés után összesíts: 5 első hely a véletlen átlaga, 9 vagy több kb. 4% eséllyel jön ki szerencséből. Bővebben az alapmodul „Pontozás — a vak rangsor és a három jel” leckéjében.",
+        "en": "It was honest if the ranking was on paper before you looked for the dot, and if the sentence about the miss is as specific as the other one. If you catch yourself explaining a minus away (“there could have been water, after all”), the minus stays. Add up after twenty sessions: chance averages 5 first places, and 9 or more come up by luck about 4% of the time. There is more in the basic module’s lesson “Scoring — the Blind Ranking and the Three Marks”.",
+        "ro": "A fost cinstit dacă ai scris clasamentul înainte să cauți punctul și dacă propoziția despre greșeală e la fel de concretă ca cealaltă. Dacă te prinzi că explici un minus („la urma urmei, putea fi și apă acolo”), semnul rămâne minus. Aduni după douăzeci de ședințe: întâmplarea dă în medie 5 locuri întâi, iar 9 sau mai multe ies din noroc cam în 4% din cazuri. Mai pe larg, în lecția „Notarea — clasamentul orb și cele trei semne” din modulul de bază."
+      },
+      "sorszam": 23
     },
     {
-      "sorszam": 23,
       "id": "rvsp-hosszu-tavu-naplo",
       "mester": "Remote Viewing",
       "szint": "halado",
       "sik": "szellem",
       "elem": "Ido",
       "cim": {
-        "hu": "Hosszú távú napló a belső gyümölcsökről",
-        "en": "A longitudinal journal of inner fruits",
-        "ro": "Un jurnal de lungă durată al roadelor lăuntrice"
+        "hu": "Öt szám és egy mondat — önmegfigyelő napló",
+        "en": "Five numbers and one sentence — a self-observation journal",
+        "ro": "Cinci numere și o propoziție — jurnal de autoobservare"
       },
       "cel": {
-        "hu": "A gyakorlások nyomon követése az idő során, hogy lásd a belső változást: fókusz, nyugalom, képzelet, érzékenység, őszinteség.",
-        "en": "Track sessions over time to see inner change: focus, calm, imagination, sensitivity, honesty.",
-        "ro": "Să urmărești ședințele de-a lungul timpului, ca să vezi schimbarea lăuntrică: concentrare, calm, imaginație, finețe a simțirii, onestitate."
+        "hu": "Minden gyakorlás után két percben, öt számmal és egy mondattal feljegyezni, milyen voltál közben, és havonta megnézni, merre változol.",
+        "en": "To note after every practice, in two minutes, with five numbers and one sentence, how you were during it, and to see once a month which way you are changing.",
+        "ro": "Să notezi după fiecare exersare, în două minute, cu cinci numere și o propoziție, cum ai fost între timp și să vezi o dată pe lună în ce direcție te schimbi."
       },
       "modszer": [
         {
-          "hu": "Vezess folyamatos naplót, amelyben minden ülés dátumát és rövid tapasztalatát rögzíted.",
-          "en": "Keep an ongoing journal recording each session's date and a brief note on the experience.",
-          "ro": "Ține un jurnal continuu, în care să consemnezi data fiecărei ședințe și o notă scurtă despre trăire."
+          "hu": "Nyiss külön füzetet, amelyben nincs találat és rangsor. Rajzolj bele öt oszlopot: figyelem, nyugalom, képzelet, érzékenység, őszinteség.",
+          "en": "Start a separate notebook with no hits and no rankings in it. Draw five columns: attention, calm, imagination, sensitivity, honesty.",
+          "ro": "Începe un caiet separat, fără nimeriri și clasamente. Trage cinci coloane: atenție, liniște, imaginație, sensibilitate, sinceritate."
         },
         {
-          "hu": "Jegyezd fel, mennyire voltál összeszedett, nyugodt és nyitott, nem csak a találatokat.",
-          "en": "Note how focused, calm and open you were, not just the matches.",
-          "ro": "Notează cât de concentrat, de calm și de deschis ai fost, nu doar potrivirile."
+          "hu": "Ülés vagy menedék-gyakorlat után adj 1–5 pontot. 5 a figyelem, ha legfeljebb egyszer kalandoztál el. 5 a nyugalom, ha végig laza maradt a vállad. 5 a képzelet, ha a menedék egy percen belül megjelent.",
+          "en": "After a session or a sanctuary practice give 1–5 points. Attention is 5 if you wandered off once at most. Calm is 5 if your shoulders stayed loose throughout. Imagination is 5 if the sanctuary appeared within a minute.",
+          "ro": "După o ședință sau un exercițiu în refugiu dă 1–5 puncte. Atenția e 5 dacă ți-a fugit gândul cel mult o dată. Liniștea e 5 dacă umerii au rămas relaxați tot timpul. Imaginația e 5 dacă refugiul a apărut în mai puțin de un minut."
         },
         {
-          "hu": "Időnként lapozz vissza, és figyeld a belső változás irányát.",
-          "en": "Periodically look back and observe the direction of inner change.",
-          "ro": "Din când în când privește înapoi și observă direcția schimbării lăuntrice."
+          "hu": "5 az érzékenység, ha finom különbséget is le tudtál írni, például a hűvös és a hideg között. 5 az őszinteség, ha a tévedésedet ugyanolyan pontosan írtad le, mint a találatodat. Ami aznap nem szerepelt, üresen marad.",
+          "en": "Sensitivity is 5 if you could put even a fine difference into words, between cool and cold for example. Honesty is 5 if you described your miss as precisely as your hit. Whatever did not come up that day stays blank.",
+          "ro": "Sensibilitatea e 5 dacă ai putut descrie și o diferență fină, de pildă între răcoros și rece. Sinceritatea e 5 dacă ți-ai descris greșeala la fel de exact ca nimerirea. Ce nu a intrat în discuție în ziua aceea rămâne gol."
         },
         {
-          "hu": "Engedd, hogy a napló a fejlődés tükre legyen, ne pedig önostorozás eszköze.",
-          "en": "Let the journal be a mirror of growth, not a tool for self-criticism.",
-          "ro": "Lasă jurnalul să fie o oglindă a creșterii, nu o unealtă de auto-critică."
+          "hu": "Írj mellé egyetlen mondatot arról, mi történt: „Kétszer kalandoztam el, mindkétszer észrevettem.”",
+          "en": "Add a single sentence about what happened: “I wandered off twice and noticed both times.”",
+          "ro": "Scrie alături o singură propoziție despre ce s-a întâmplat: „Mi-a fugit gândul de două ori, de fiecare dată am observat.”"
+        },
+        {
+          "hu": "A hónap végén szánj rá tizenöt percet. Olvasd el egyben a mondatokat, és számold ki oszloponként az átlagot.",
+          "en": "At the end of the month give it fifteen minutes. Read the sentences in one go and work out the average of each column.",
+          "ro": "La sfârșitul lunii rezervă-ți cincisprezece minute. Citește propozițiile una după alta și calculează media fiecărei coloane."
+        },
+        {
+          "hu": "Írj a hónap alá két mondatot: mi erősödött, és melyik egy dologra figyelsz a következő hónapban.",
+          "en": "Below the month write two sentences: what has grown stronger, and which one thing you will attend to next month.",
+          "ro": "Scrie sub luna încheiată două propoziții: ce s-a întărit și la ce singur lucru vei fi atent luna viitoare."
         }
       ],
       "keret": {
-        "hu": "A hagyomány a belső gyümölcsökkel méri a haladást; ez a napló ezt szolgálja, és nem valamiféle bizonyított képességet, hanem a saját fejlődésedet tükrözi.",
-        "en": "The tradition measures progress by inner fruits; this journal serves that, reflecting your own development rather than any proven ability.",
-        "ro": "Tradiția măsoară înaintarea după roadele lăuntrice; jurnalul acesta slujește tocmai asta, oglindind dezvoltarea ta, nu vreo abilitate dovedită."
-      }
+        "hu": "Akkor hasznos a napló, ha a hónap végén olyasmit olvasol benne, amire már nem emlékeztél. Ha minden számod 3-as vagy 4-es, keresd ki a legszétszórtabb alkalmadat, az legyen az 1-es, és ahhoz mérj. Ha kimaradt egy hét, hagyd üresen, és folytasd. Ha egy oszlop romlik, nézd meg, mennyit aludtál, és mennyi dolgod volt azokon a heteken. A találatokat vezesd a másik naplóban, és a kettőt havonta egyszer tedd egymás mellé.",
+        "en": "The journal is useful if at the end of the month you read something in it that you had forgotten. If all your numbers are 3s and 4s, find your most scattered session, let that be the 1, and measure against it. If you missed a week, leave it blank and carry on. If a column gets worse, look at how much you slept and how much you had to do in those weeks. Keep your hits in the other journal, and lay the two side by side once a month.",
+        "ro": "Jurnalul e util dacă la sfârșitul lunii citești în el ceva ce uitaseși. Dacă toate numerele sunt 3 sau 4, caută ședința în care ai fost cel mai împrăștiat, dă-i 1 și măsoară față de ea. Dacă ai sărit o săptămână, las-o goală și continuă. Dacă o coloană scade, uită-te cât ai dormit și cât ai avut de lucru în săptămânile acelea. Nimeririle ține-le în celălalt jurnal și pune-le pe cele două alături o dată pe lună."
+      },
+      "sorszam": 24
     },
     {
-      "sorszam": 24,
       "id": "rvsp-vegyes-erzesek-egyben",
       "mester": "Remote Viewing",
       "szint": "mester",
@@ -1086,45 +1340,50 @@
         "ro": "Ținerea simțirilor amestecate fără a forța o rezolvare"
       },
       "cel": {
-        "hu": "Annak gyakorlása, hogy egyszerre jelenlévő, akár egymástól eltérő érzéseket úgy figyelj meg, hogy nem kell feloldanod vagy választanod közöttük.",
-        "en": "Practise observing simultaneous, even differing feelings without needing to resolve or choose between them.",
-        "ro": "Să exersezi observarea simțirilor simultane, chiar și potrivnice, fără nevoia de a le rezolva sau de a alege între ele."
+        "hu": "Két ellentétes hangulatot egyszerre a lapon tartani, mindkettőt megmérni, és nem dönteni közöttük a felfedésig.",
+        "en": "Keep two opposite moods on the page at once, measure both, and not decide between them until the reveal.",
+        "ro": "Să ții pe foaie în același timp două stări opuse, să le măsori pe amândouă și să nu alegi între ele până la dezvăluire."
       },
       "modszer": [
         {
-          "hu": "Amikor egy benyomáshoz egyszerre több, eltérő árnyalatú érzés társul, jegyezd fel valamennyit.",
-          "en": "When several feelings of different shades accompany one impression at once, note all of them.",
-          "ro": "Când o singură impresie e însoțită deodată de mai multe simțiri de nuanțe diferite, notează-le pe toate."
+          "hu": "Tarts vak ülést a „Tizenkét perces vak ülés a menedékből” szerint. Amikor két ellentétes hangulat jön (ünnepélyes és nyomasztó, vidám és elhagyott), állj meg a leírással.",
+          "en": "Hold a blind session as in “A twelve-minute blind session from the sanctuary”. When two opposite moods come (solemn and oppressive, cheerful and deserted), pause the description.",
+          "ro": "Ține ședința din practica „O ședință oarbă de douăsprezece minute din refugiu”. Când apar două stări opuse (solemn și apăsător, vesel și părăsit), oprește descrierea."
         },
         {
-          "hu": "Ne próbáld eldönteni, melyik az igaz; engedd, hogy együtt legyenek jelen.",
-          "en": "Do not try to decide which is true; let them be present together.",
-          "ro": "Nu încerca să hotărăști care e adevărată; lasă-le să fie prezente împreună."
+          "hu": "Húzz két oszlopot, írd a tetejükre a két szót, és adj mindkettőnek erősséget 1–5-ig.",
+          "en": "Draw two columns, write the two words at the top and give each a strength from 1 to 5.",
+          "ro": "Trage două coloane, scrie sus cele două cuvinte și dă-i fiecăruia o tărie de la 1 la 5."
         },
         {
-          "hu": "Figyeld meg, hogy a különböző érzések megférhetnek egymás mellett anélkül, hogy egységbe kellene rendezned őket.",
-          "en": "Notice that different feelings can sit side by side without your having to organize them into one.",
-          "ro": "Observă că simțiri diferite pot sta alături fără să fii nevoit să le strângi într-una singură."
+          "hu": "Egy percig figyeld őket felváltva, 10 másodpercenként váltva. Annyi a dolgod, hogy megnézed, melyik hol van.",
+          "en": "For one minute attend to them in turn, switching every 10 seconds. All you do is see where each of them is.",
+          "ro": "Timp de un minut urmărește-le pe rând, schimbând la fiecare 10 secunde. Nu ai altceva de făcut decât să vezi unde e fiecare."
         },
         {
-          "hu": "Maradj a megfigyelő helyzetében, és engedd, hogy a kép a maga összetettségében megmutatkozzon.",
-          "en": "Stay in the observer's seat and let the picture show itself in its full complexity.",
-          "ro": "Rămâi pe scaunul observatorului și lasă tabloul să se arate în toată complexitatea lui."
+          "hu": "Írd az oszlopok alá, mihez kötődnek a térben: bent vagy kint, fent vagy lent, közel vagy távol.",
+          "en": "Below each column write what it is tied to in space: inside or outside, above or below, near or far.",
+          "ro": "Sub fiecare coloană scrie de ce se leagă în spațiu: înăuntru sau afară, sus sau jos, aproape sau departe."
+        },
+        {
+          "hu": "Adj nekik új erősséget, és folytasd az ülést. Közös nevezőt ne keress.",
+          "en": "Give them a new strength and go on with the session. Do not look for a common denominator.",
+          "ro": "Dă-le o nouă tărie și continuă ședința. Nu căuta un numitor comun."
+        },
+        {
+          "hu": "A felfedés után nézd meg, volt-e a helynek két arca. Emlékhelynél, régi kórháznál, üres vidámparknál ez gyakori.",
+          "en": "After the reveal, see whether the place had two faces. This is common with memorials, old hospitals and empty amusement parks.",
+          "ro": "După dezvăluire vezi dacă locul avea două fețe. La monumente comemorative, spitale vechi sau parcuri de distracții goale se întâmplă des."
         }
       ],
       "keret": {
-        "hu": "A hagyomány szerint a vegyes érzelmi tónus valós része lehet a benyomásnak; itt érzelmi érettségi gyakorlatként kezeljük, amit a belső tágasság és tolerancia mér.",
-        "en": "The tradition holds mixed emotional tone can be a genuine part of an impression; here it is treated as a practice of emotional maturity, measured by inner spaciousness and tolerance.",
-        "ro": "Tradiția susține că un ton emoțional amestecat poate fi o parte adevărată a impresiei; aici îl luăm ca pe o practică a maturității emoționale, măsurată după lărgimea lăuntrică și după îngăduință."
+        "hu": "Jól csináltad, ha a perc végén mindkét szó áll a lapon, és egyiket sem magyaráztad a másikkal. Ha az egyik eltűnik figyelés közben, írd le az utolsó erősségét, és engedd el. Ha túl erős lesz valamelyik, zárd le az ülést, és töltsd a maradék időt a menedékben. Öt ilyen ülés után lapozz vissza, és írd le, melyik érzésedet szoktad utoljára vagy kisebb számmal felírni: valószínűleg azt hallgatod el máskor is.",
+        "en": "You did it well if both words are still on the page at the end of the minute and you have not explained one by the other. If one vanishes while you watch, note its last strength and let it go. If one grows too strong, close the session and spend the remaining time in the sanctuary. After five such sessions look back and write down which feeling you tend to record last or with a smaller number: that is probably the one you pass over at other times too.",
+        "ro": "Ai lucrat bine dacă la sfârșitul minutului ambele cuvinte sunt pe foaie și nu l-ai explicat pe unul prin celălalt. Dacă unul dispare în timp ce îl urmărești, notează-i ultima tărie și lasă-l să plece. Dacă vreunul devine prea puternic, încheie ședința și petrece restul timpului în refugiu. După cinci astfel de ședințe răsfoiește înapoi și scrie ce simțire notezi de obicei ultima sau cu un număr mai mic: probabil pe aceea o treci sub tăcere și altă dată."
       },
-      "etika": {
-        "hu": "Ha a megtartott érzések közül valamelyik túl erőssé vagy nyomasztóvá válik, állj meg és földelj; ez a gyakorlat nem terápia, tartós zaklatottság esetén fordulj szakemberhez, és nem krízisben lévőknek szól.",
-        "en": "If any of the held feelings becomes too strong or oppressive, stop and ground; this practice is not therapy, for lasting distress seek a professional, and it is not for people in crisis.",
-        "ro": "Dacă vreuna dintre simțirile ținute devine prea puternică sau apăsătoare, oprește-te și împământează-te; această practică nu e terapie, pentru tulburare persistentă caută un profesionist, și nu e pentru oameni aflați în criză."
-      }
+      "sorszam": 25
     },
     {
-      "sorszam": 25,
       "id": "rvsp-benyomas-vs-vagy-felelem",
       "mester": "Remote Viewing",
       "szint": "mester",
@@ -1136,45 +1395,45 @@
         "ro": "Deosebirea impresiei adevărate de dorință și de frică"
       },
       "cel": {
-        "hu": "A finom megkülönböztetés fejlesztése aközött, ami nyers benyomásként érkezik, és amit a saját vágyad vagy félelmed színez.",
-        "en": "Develop the fine discernment between what arrives as raw impression and what your own wish or fear is colouring.",
-        "ro": "Să-ți dezvolți discernământul fin între ce sosește ca impresie brută și ce colorează propria ta dorință sau frică."
+        "hu": "Tíz ülésen át megjelölni, melyik leíród mögött gyanítasz vágyat vagy félelmet, és számokkal ellenőrizni, jól sejtetted-e.",
+        "en": "Over ten sessions, mark the descriptors behind which you suspect a wish or a fear, and check with numbers whether you suspected rightly.",
+        "ro": "Să marchezi pe parcursul a zece ședințe descriptorii în spatele cărora bănuiești o dorință sau o frică și să verifici cu numere dacă ai bănuit bine."
       },
       "modszer": [
         {
-          "hu": "Nézz vissza a jegyzeteidre, és keresd, hol lehetett a benyomás mögött vágy vagy félelem.",
-          "en": "Look back over your notes and find where a wish or fear may have sat behind an impression.",
-          "ro": "Privește-ți însemnările înapoi și caută unde s-ar putea să fi stat o dorință sau o frică în spatele unei impresii."
+          "hu": "Vak ülésen, írás közben tegyél jelet a leíró mellé: semmit, ha semleges; „V”-t, ha szeretnéd, hogy így legyen; „F”-et, ha tartasz tőle. Egy másodpercnél tovább ne gondolkodj rajta.",
+          "en": "In a blind session, mark each descriptor as you write: nothing if it is neutral; “W” if you wish it were so; “F” if you fear it. Do not think about it for longer than a second.",
+          "ro": "Într-o ședință oarbă, în timp ce scrii, pune un semn lângă descriptor: nimic dacă e neutru; „D” dacă ți-ai dori să fie așa; „F” dacă te temi de el. Nu te gândi mai mult de o secundă."
         },
         {
-          "hu": "Figyeld a jelet: a vágy vagy félelem gyakran ragaszkodóbb és érzelmileg töltöttebb.",
-          "en": "Watch for the sign: wish or fear is often more clinging and more emotionally charged.",
-          "ro": "Fii atent la semn: dorința sau frica sunt adesea mai lipicioase și mai încărcate emoțional."
+          "hu": "Ne húzz ki és ne cserélj le semmit a jel miatt.",
+          "en": "Do not cross out or replace anything because of the mark.",
+          "ro": "Nu tăia și nu înlocui nimic din cauza semnului."
         },
         {
-          "hu": "Jelöld meg ezeket, és tanuld meg felismerni a mintázatukat a jövőbeli ülésekben.",
-          "en": "Mark these and learn to recognize their pattern in future sessions.",
-          "ro": "Marchează-le și învață să le recunoști tiparul în ședințele viitoare."
+          "hu": "A felfedés után értékelj „A leleplezés és az őszinte összevetés” szerint: vak rangsor, majd +, –, ?.",
+          "en": "After the reveal evaluate as in “The reveal and honest comparison”: blind ranking, then +, –, ?.",
+          "ro": "După dezvăluire evaluează ca în „Dezvăluirea și compararea cinstită”: clasament orb, apoi +, –, ?."
         },
         {
-          "hu": "Térj vissza a földeléshez, hogy a nyugodt állapot csökkentse a torzítást.",
-          "en": "Return to grounding, so a calm state reduces the distortion.",
-          "ro": "Întoarce-te la împământare, ca o stare calmă să micșoreze deformarea."
+          "hu": "Tíz ülés után számolj két arányt, plusz / (plusz + mínusz): egyet a jelöletlen, egyet a „V” vagy „F” jelű leírókra.",
+          "en": "After ten sessions work out two ratios, plus / (plus + minus): one for the unmarked descriptors, one for those marked “W” or “F”.",
+          "ro": "După zece ședințe calculează două rapoarte, plus / (plus + minus): unul pentru descriptorii nemarcați, unul pentru cei cu „D” sau „F”."
+        },
+        {
+          "hu": "Írj listát arról a két-három testi jelről, amely nálad a vágyat vagy a félelmet kíséri. Gyakori például a szorítás a gyomorban, a sietség, a magyarázkodás.",
+          "en": "List the two or three bodily signs that go with wish or fear in your case. Common ones are a tight stomach, haste, and explaining things to yourself.",
+          "ro": "Fă o listă cu cele două-trei semne din corp care însoțesc la tine dorința sau frica. Dese sunt, de pildă, strânsoarea în stomac, graba, explicațiile pe care ți le dai singur."
         }
       ],
       "keret": {
-        "hu": "Ez a hagyomány érett önvizsgálata; nem tévedhetetlen érzékelést ígér, hanem az őszinteség és az önismeret finomítását, amit a belső tisztaság mér.",
-        "en": "This is the tradition's mature self-examination; it promises not infallible perception but a refining of honesty and self-knowledge, measured by inner clarity.",
-        "ro": "Aceasta e cercetarea de sine matură a tradiției; nu făgăduiește o percepție fără greș, ci o rafinare a onestității și a cunoașterii de sine, măsurată după limpezimea lăuntrică."
+        "hu": "Ha a jelölt leírók aránya legalább 15–20 százalékponttal gyengébb, jól ismered fel őket. Ha nincs különbség, a jeleid egyelőre a hangulatodat mutatják; tarts még tíz ülést, és csak a testi jelekre figyelj. Húsznál kevesebb jelölt leíróból ne számolj arányt. Ha szinte mindent megjelölsz, ülés előtt maradj két percet a menedékben. A módszer a naplódra való; életbeli döntéshez más forrás kell.",
+        "en": "If the ratio for the marked descriptors is at least 15–20 percentage points weaker, you recognise them well. If there is no difference, your marks reflect your mood for now; hold ten more sessions and watch only the bodily signs. Do not work out a ratio from fewer than twenty marked descriptors. If you mark almost everything, spend two minutes in the sanctuary before the session. The method is meant for your journal; decisions in life need other sources.",
+        "ro": "Dacă raportul descriptorilor marcați e cu cel puțin 15–20 de puncte procentuale mai slab, îi recunoști bine. Dacă nu e nicio diferență, semnele tale arată deocamdată dispoziția; mai ține zece ședințe și urmărește doar semnele din corp. Nu calcula raportul din mai puțin de douăzeci de descriptori marcați. Dacă marchezi aproape tot, stai două minute în refugiu înainte de ședință. Metoda e pentru jurnalul tău; hotărârile din viață cer alte surse."
       },
-      "etika": {
-        "hu": "Ne építs valós élet-döntéseket egyetlen benyomásra, és ne használd a gyakorlást mások megítélésére vagy befolyásolására. Fontos döntésekhez keress megbízható, valós forrásokat és szakértőt.",
-        "en": "Do not build real-life decisions on a single impression, and do not use the practice to judge or influence others. For important decisions seek reliable real sources and professional advice.",
-        "ro": "Nu clădi hotărâri din viața reală pe o singură impresie și nu folosi practica pentru a-i judeca sau a-i influența pe alții. Pentru hotărâri importante, caută surse reale de încredere și sfat profesionist."
-      }
+      "sorszam": 26
     },
     {
-      "sorszam": 26,
       "id": "rvsp-katasztrofa-gondolatok-megnevezese",
       "mester": "Remote Viewing",
       "szint": "halado",
@@ -1186,45 +1445,55 @@
         "ro": "Numirea gândurilor catastrofice și întoarcerea în prezent"
       },
       "cel": {
-        "hu": "Egy csendes szokás arra, hogy a végítélet-forgatókönyveket gondolatként ismerd fel, és ne engedd, hogy elragadják a figyelmedet.",
-        "en": "A quiet habit for recognizing doom scenarios as thoughts and not letting them carry your attention away.",
-        "ro": "Un obicei liniștit prin care recunoști scenariile de dezastru drept gânduri și nu le lași să-ți ducă atenția cu ele."
+        "hu": "Az ijesztő jövőképet gondolatként kezelni: kimondani, egy sorban feljegyezni, és visszatérni ahhoz, amit éppen csinálsz.",
+        "en": "To treat a frightening picture of the future as a thought: name it, note it in one line, and return to what you are doing.",
+        "ro": "Să tratezi imaginea înfricoșătoare a viitorului ca pe un gând: o numești, o notezi într-un rând și te întorci la ce făceai."
       },
       "modszer": [
         {
-          "hu": "Amikor egy katasztrofikus jövőkép megjelenik, mondd magadban: ez egy gondolat, nem esemény.",
-          "en": "When a catastrophic picture of the future appears, say inwardly: this is a thought, not an event.",
-          "ro": "Când apare o imagine catastrofică a viitorului, spune-ți în gând: acesta e un gând, nu un eveniment."
+          "hu": "Készíts egy füzetben három oszlopot: dátum, a gondolat egy mondatban, mi lett belőle.",
+          "en": "In a notebook make three columns: date, the thought in one sentence, what came of it.",
+          "ro": "Fă într-un caiet trei coloane: data, gândul într-o propoziție, ce s-a ales de el."
         },
         {
-          "hu": "Ne vitatkozz vele és ne is táplald; csak nyugtázd, hogy jelen van.",
-          "en": "Do not argue with it or feed it; simply acknowledge it is present.",
-          "ro": "Nu te certa cu el și nu-l hrăni; doar recunoaște că e prezent."
+          "hu": "Amikor megjelenik egy katasztrofális kép, mondd magadban: „Ez egy gondolat, nem esemény.”",
+          "en": "When a catastrophic picture appears, say to yourself: “This is a thought, not an event.”",
+          "ro": "Când apare o imagine catastrofică, spune-ți în gând: „Acesta e un gând, nu un eveniment.”"
         },
         {
-          "hu": "Vidd vissza a figyelmed egy jelenbeli érzethez: a lélegzethez, a talajhoz, a kezedhez.",
-          "en": "Bring attention back to a present sensation: the breath, the ground, your hands.",
-          "ro": "Adu atenția înapoi la o senzație din prezent: respirația, pământul de sub tine, mâinile tale."
+          "hu": "Írd fel dátummal, egyetlen pontos mondatban: mi, hol, meddig. A „baj lesz” helyett például: „Márciusig elveszítem a munkámat.”",
+          "en": "Write it down with the date in one exact sentence: what, where, by when. Instead of “something bad will happen”, for example: “I will lose my job by March.”",
+          "ro": "Scrie-l cu dată, într-o singură propoziție exactă: ce, unde, până când. În loc de „o să fie rău”, de pildă: „Până în martie îmi pierd slujba.”"
         },
         {
-          "hu": "Ha kell, ismételd, valahányszor a gondolat visszatér, türelmesen.",
-          "en": "Repeat as needed, patiently, each time the thought returns.",
-          "ro": "Repetă cât e nevoie, cu răbdare, de fiecare dată când gândul se întoarce."
+          "hu": "Csukd be a füzetet. Ne vitatkozz a gondolattal, és ne keress hozzá híreket.",
+          "en": "Close the notebook. Do not argue with the thought, and do not look for news to go with it.",
+          "ro": "Închide caietul. Nu te certa cu gândul și nu căuta știri despre el."
+        },
+        {
+          "hu": "Kövess végig három lélegzetet, aztán érezd a kezed azon, amihez éppen ér, és folytasd, amit csináltál.",
+          "en": "Follow three breaths from start to finish, then feel your hands on whatever they are touching, and go on with what you were doing.",
+          "ro": "Urmărește trei respirații de la început până la capăt, apoi simte-ți mâinile pe ce ating chiar acum și continuă ce făceai."
+        },
+        {
+          "hu": "Ha ugyanaz a gondolat visszajön, ne írj új sort. Húzz egy vonalkát a régi mellé, mondd ki újra a mondatot, és vedd a három lélegzetet.",
+          "en": "If the same thought comes back, do not write a new line. Put a tally mark beside the old one, say the sentence again and take the three breaths.",
+          "ro": "Dacă același gând revine, nu scrie un rând nou. Trage o liniuță lângă cel vechi, spune din nou propoziția și respiră de trei ori."
+        },
+        {
+          "hu": "A hónap végén töltsd ki a harmadik oszlopot: bekövetkezett, nem következett be, még nem dőlt el.",
+          "en": "At the end of the month fill in the third column: it happened, it did not happen, not decided yet.",
+          "ro": "La sfârșitul lunii completează a treia coloană: s-a întâmplat, nu s-a întâmplat, încă nu se știe."
         }
       ],
       "keret": {
-        "hu": "Ez nyugtató, jelenléti szokás, nem jövőbelátás és nem a valós gondok tagadása; a hagyomány sötét forgatókönyveit itt gondolatokként kezeljük, nem tényként. A gyümölcse a nyugalom.",
-        "en": "This is a calming present-moment habit, not foresight and not denial of real concerns; the tradition's dark scenarios are treated here as thoughts, not fact. Its fruit is calm.",
-        "ro": "E un obicei de liniștire ancorat în clipa de față, nu prevedere și nici negare a grijilor reale; scenariile sumbre ale tradiției sunt luate aici drept gânduri, nu drept fapte. Rodul lui e calmul."
+        "hu": "Jó jel, ha a feljegyzés után egy-két perccel már azzal foglalkozol, amit előtte csináltál. Ha az írás felkavar, elég a dátum és két szó. Ha a sor mögött valódi teendő van, írd át teendővé („kedden felhívom a bankot”), és tedd a naptáradba. Három hónap után számold össze, hány sor következett be. Ha egy gondolat a nap nagy részét elviszi, mondd el valakinek, akiben megbízol.",
+        "en": "A good sign: a minute or two after noting it you are busy again with what you were doing before. If writing upsets you, the date and two words are enough. If there is a real task behind the line, rewrite it as one (“call the bank on Tuesday”) and put it in your calendar. After three months count how many of the lines came true. If a thought takes up most of your day, tell someone you trust.",
+        "ro": "Semn bun: la un minut-două după însemnare te ocupi iar de ce făceai înainte. Dacă scrisul te tulbură, ajung data și două cuvinte. Dacă în spatele rândului e ceva de făcut cu adevărat, scrie-l ca sarcină („marți sun la bancă”) și trece-l în calendar. După trei luni numără câte rânduri s-au împlinit. Dacă un gând îți ocupă cea mai mare parte a zilei, spune-i cuiva în care ai încredere."
       },
-      "etika": {
-        "hu": "Tartós, nyomasztó katasztrófagondolatok vagy kilátástalanság esetén fordulj szakemberhez; ez a gyakorlat nem terápia és nem helyettesíti a segítséget, és nem krízisben lévőknek szól.",
-        "en": "For persistent, oppressive catastrophic thoughts or hopelessness, seek a professional; this practice is not therapy and does not replace help, and is not for people in crisis.",
-        "ro": "Pentru gânduri catastrofice stăruitoare și apăsătoare sau pentru deznădejde, caută un profesionist; această practică nu e terapie și nu înlocuiește ajutorul, și nu e pentru oameni aflați în criză."
-      }
+      "sorszam": 27
     },
     {
-      "sorszam": 27,
       "id": "rvsp-halas-figyelem",
       "mester": "Remote Viewing",
       "szint": "halado",
@@ -1236,37 +1505,48 @@
         "ro": "Atenție recunoscătoare față de ce e simplu și important"
       },
       "cel": {
-        "hu": "Egy rövid reflexió, amely a félelem helyett a valóban értékes, egyszerű dolgok megbecsülésére irányítja a figyelmet.",
-        "en": "A short reflection that turns attention, instead of toward fear, to appreciation of what is simple and truly valuable.",
-        "ro": "O reflecție scurtă care întoarce atenția, în loc de frică, spre prețuirea a ceea ce e simplu și cu adevărat de valoare."
+        "hu": "Este egy csendes percben felidézni három egyszerű dolgot, ami ma jó volt, és mindegyiknél elidőzni egy kicsit.",
+        "en": "In a quiet minute in the evening, to recall three simple things that were good today and to linger a little with each.",
+        "ro": "Să-ți amintești seara, într-un minut de liniște, trei lucruri simple care au fost bune azi și să zăbovești puțin la fiecare."
       },
       "modszer": [
         {
-          "hu": "Ülj el egy percre csendben, és idézz fel három egyszerű dolgot, ami most jó az életedben.",
-          "en": "Sit quietly for a minute and recall three simple things that are good in your life now.",
-          "ro": "Stai liniștit un minut și adu-ți aminte trei lucruri simple care sunt bune în viața ta acum."
+          "hu": "Este, lefekvés előtt ülj le, és tedd félre a telefont. Öt percnél többre nem lesz szükséged.",
+          "en": "Sit down in the evening before bed and put your phone away. You will not need more than five minutes.",
+          "ro": "Seara, înainte de culcare, așază-te și pune telefonul deoparte. Nu-ți trebuie mai mult de cinci minute."
         },
         {
-          "hu": "Ne nagy vagy látványos dolgokat keress, hanem a hétköznapi, megtartó jelenlévőket.",
-          "en": "Look not for grand or dramatic things but for the everyday, sustaining ones.",
-          "ro": "Nu căuta lucruri mărețe sau dramatice, ci pe cele de fiecare zi, care te susțin."
+          "hu": "Egy percig csendben keress három jó dolgot a mai napból: meleg leves, valaki előreengedett, száraz maradt a cipőd. Minél kisebb, annál jobb.",
+          "en": "For one quiet minute look for three good things from today: warm soup, someone let you go first, your shoes stayed dry. The smaller, the better.",
+          "ro": "Un minut, în liniște, caută trei lucruri bune din ziua de azi: o supă caldă, cineva te-a lăsat să treci primul, pantofii ți-au rămas uscați. Cu cât mai mic, cu atât mai bine."
         },
         {
-          "hu": "Időzz el egyenként mindegyiknél, és engedd, hogy a megbecsülés érzete kibontakozzon.",
-          "en": "Dwell on each in turn and let a feeling of appreciation unfold.",
-          "ro": "Zăbovește pe fiecare pe rând și lasă un sentiment de prețuire să se desfășoare."
+          "hu": "Vedd sorra őket, és maradj mindegyiknél három lassú lélegzetig. Idézz fel belőle egy érzéki részletet: a gőz illatát, a hangot, a meleget.",
+          "en": "Take them one by one and stay with each for three slow breaths. Recall one sensory detail of it: the smell of the steam, the voice, the warmth.",
+          "ro": "Ia-le pe rând și rămâi la fiecare trei respirații lente. Amintește-ți câte un amănunt al simțurilor: mirosul aburului, vocea, căldura."
         },
         {
-          "hu": "Zárásként vidd magaddal ezt a nyugodt megbecsülést a napodba.",
-          "en": "To close, carry this calm appreciation into your day.",
-          "ro": "Pentru a încheia, du această prețuire calmă în ziua ta."
+          "hu": "Mindegyiknél nevezd meg magadban, ki vagy mi kellett hozzá: „Ehhez valaki korán kelt, és megfőzte.”",
+          "en": "With each one name to yourself who or what it took: “Someone got up early and cooked this.”",
+          "ro": "La fiecare numește în gând cine sau ce a fost nevoie: „Pentru asta cineva s-a trezit devreme și a gătit.”"
+        },
+        {
+          "hu": "Írd fel a hármat egy-egy sorban, dátummal.",
+          "en": "Write the three down, one line each, with the date.",
+          "ro": "Scrie-le pe toate trei, câte un rând, cu dată."
+        },
+        {
+          "hu": "Ha ma valami megijesztett vagy felkavart, írd fel negyedik sornak, és olvasd el újra a fölötte álló hármat.",
+          "en": "If something frightened or upset you today, write it as a fourth line and read the three above it again.",
+          "ro": "Dacă azi te-a speriat sau te-a tulburat ceva, scrie-l pe al patrulea rând și mai citește o dată cele trei de deasupra."
         }
       ],
       "keret": {
-        "hu": "Ez a megbecsülés gyakorlata a nyugalomért, nem valamilyen jövendő katasztrófa mérlegelése; a hagyomány fenyegető keretét itt szándékosan csendes hálára cseréljük. A gyümölcse a belső egyensúly.",
-        "en": "This is a practice of appreciation for calm, not a weighing of some coming catastrophe; the tradition's threatening frame is deliberately replaced here with quiet gratitude. Its fruit is inner balance.",
-        "ro": "E o practică a prețuirii, pentru calm, nu o cântărire a vreunei catastrofe ce ar veni; cadrul amenințător al tradiției e înlocuit aici, în chip deliberat, cu o recunoștință liniștită. Rodul ei e echilibrul lăuntric."
-      }
+        "hu": "Jó jel, ha napközben is észreveszel valamit, amiről tudod, hogy este felkerül a listára. Hét napig ne ismételj: minden este három új dolog jöjjön. Ha nehéz napod volt, és semmi nem jut eszedbe, menj végig a napon óráról órára, és állj meg az első pillanatnál, amely nem volt rossz. A hetedik este olvasd végig a huszonegy sort, és válassz ki egyet, amelyért holnap tehetsz valamit: megköszönheted, vagy megismételheted.",
+        "en": "A good sign: during the day you notice something and know it will be on the list tonight. For seven days do not repeat: three new things every evening. If you had a hard day and nothing occurs to you, go through the day hour by hour and stop at the first moment that was not bad. On the seventh evening read all twenty-one lines and choose one you can do something about tomorrow: say thank you for it, or do it again.",
+        "ro": "Semn bun: observi peste zi ceva despre care știi că diseară ajunge pe listă. Șapte zile nu repeta: în fiecare seară trei lucruri noi. Dacă ai avut o zi grea și nu-ți vine nimic în minte, parcurge ziua oră cu oră și oprește-te la prima clipă care nu a fost rea. În a șaptea seară citește toate cele douăzeci și unu de rânduri și alege unul pentru care poți face ceva mâine: poți mulțumi pentru el sau îl poți repeta."
+      },
+      "sorszam": 28
     }
   ]
 }

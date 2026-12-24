@@ -1,16 +1,16 @@
 {
   "formatVersion": 1,
   "id": "rv.basics",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "nevek": {
     "hu": "Távérzékelés — az intuíció négylépéses iskolája",
     "en": "Remote Viewing — a Four-Stage School of Intuition",
     "ro": "Remote Viewing — o școală în patru etape a intuiției"
   },
   "description": {
-    "hu": "Egy strukturált észlelési gyakorlat: vak célpontról — előbb egy gyors első jel, majd az öt érzék, a dimenziók és egy egyszerű vázlat — csendes, elemzés nélküli benyomásokat rögzítesz, aztán őszintén összeveted a válasszal. A hangsúly a figyelem és az intuíció edzésén van, hosszú távon becsületesen pontozva. Szigorú kerettel: önmagadra irányuló belső gyakorlat, nem jóslás, nem döntéshozó eszköz, és nem helyettesíti a szakmai ellátást.",
-    "en": "A structured perception practice: from a blind target — first a quick opening mark, then the five senses, the dimensions and a simple sketch — you record quiet, non-analytic impressions, then compare them honestly with the answer. The emphasis is on training attention and intuition, scored honestly over time. With a strict frame: it is an inner practice directed at yourself, not divination, not a decision-tool, and no substitute for professional care.",
-    "ro": "O practică structurată de percepție: de la o țintă oarbă — mai întâi un semn rapid de deschidere, apoi cele cinci simțuri, dimensiunile și o schiță simplă — notezi impresiile liniștite, non-analitice, apoi le compari cu onestitate cu răspunsul. Accentul cade pe antrenarea atenției și a intuiției, evaluate onest de-a lungul timpului. Cu un cadru strict: este o practică interioară îndreptată spre tine însuți, nu divinație, nu un instrument de decizie și nu un substitut pentru îngrijirea profesională."
+    "hu": "Strukturált észlelési gyakorlat négy lépésben: egy vak célpontról előbb egy gyors első jelet húzol, aztán az öt érzék szavait, a dimenziókat és egy egyszerű vázlatot rögzítesz, elemzés nélkül. Utána őszintén összeveted a képpel, és hosszú sorozatokon pontozod magad. A figyelmedet és az intuíciódat edzed vele. Jósláshoz, fogadáshoz, döntéshez nem való.",
+    "en": "A structured perception practice in four steps: from a blind target you first draw a quick opening mark, then record the words of the five senses, the dimensions and a simple sketch, without analysing. Afterwards you compare it honestly with the picture and score yourself over long series. It trains your attention and your intuition. It is not for fortune-telling, betting or making decisions.",
+    "ro": "O practică structurată de percepție în patru pași: pentru o țintă oarbă tragi întâi un semn rapid de deschidere, apoi notezi cuvintele celor cinci simțuri, dimensiunile și o schiță simplă, fără să analizezi. După aceea compari sincer cu imaginea și te notezi pe serii lungi. Îți antrenezi cu ea atenția și intuiția. Nu e pentru ghicit viitorul, pariuri sau decizii."
   },
   "audioBase": "https://raw.githubusercontent.com/leonardnagy/magus-modules/main/rv.basics/audio",
   "items": [
@@ -23,9 +23,23 @@
         "ro": "Introducere — Ce este și ce nu este"
       },
       "text": {
-        "hu": "A **távérzékelés** egy huszadik századi eredetű, lépésekre bontott észlelési gyakorlat. A magja egyszerű: kapsz egy **vak célpontot** — mondjuk egy lezárt borítékban lévő fényképet, amelyet nem láttál —, és mielőtt bármit tudnál róla, egy rögzített sorrendben leírod a felmerülő nyers benyomásokat: egy gyors első jelet, érzékleti szavakat, méret- és mozgás-benyomásokat, végül egy egyszerű vázlatot. Csak utána nézed meg a képet, és **őszintén összeveted** vele, amit lejegyeztél.\n\n**A becsületes keret — előre kimondva:**\n\n— Ez a modul a gyakorlatot **a hagyomány saját belső iskolájaként** tanítja: megtanulod érzékelni a lezárt borítékban rejlő, sosem látott célpontot, ahogy a színei, formái és felületei maguktól a lapra emelkednek, mielőtt a szemed valaha rájuk esne. * A hagyomány szerint a távolság nem akadály: a figyelmed eléri a célpontot ott is, ahol a testi érzékek elnémulnak. * A gyakorlat gyümölcseit *önmagadon* méred — nyugodtabb figyelem, tisztább megérzések, és egy hosszú távon vezetett, becsületes találati arány. Semmilyen rendkívüli állítást **nem tekintünk bizonyított ténynek**, és semmilyen eredményt **nem ígérünk**.\n\n— A hagyomány sokféle magyarázó történetet fűz hozzá; ezeket **modellként** mutatjuk be, nem a világ leírásaként. A gyakorlat értékét nem a magyarázat dönti el, hanem az, amit a naplód hosszú távon mutat.\n\n**Amit ez a modul tudatosan nem tanít:** nyereményjátékot, tőzsdét vagy bármiféle „pszi-pénzt”; eltűnt emberek vagy áldozatok felkutatását; dátumhoz kötött jóslatokat vagy félelemből fakadó felhalmozást; és **nevesített más ember** engedély nélküli „megnézését”. A gyakorlat itt **önmagadra irányul**, semleges, vak célpontokon — ez a Bardon-i etika egyenes következménye: a szabad akaratot tiszteletben tartjuk.[FINE]* A csillaggal jelölt kijelentés a hagyomány saját, rendkívüli állítása — a belső gyümölcsök szerint mérd, ne bizonyított tényként.",
-        "en": "**Remote viewing** is a step-by-step perception practice with twentieth-century roots. Its kernel is simple: you are given a **blind target** — say a photograph in a sealed envelope you have not seen — and before you know anything about it you write down the raw impressions that arise, in a fixed order: a quick opening mark, sensory words, impressions of size and motion, and finally a simple sketch. Only afterwards do you look at the picture and **compare honestly** with what you noted.\n\n**The honest frame — spoken up front:**\n\n— This module teaches the practice as **the tradition's own inner school**: you learn to sense the sealed, unseen target as its colours, forms and textures rise onto the page of their own accord, before your eyes ever meet it. * In the tradition's telling distance is no barrier: your attention reaches the target even where the bodily senses fall silent. * You measure the practice's fruits *on yourself* — a calmer attention, clearer hunches, and an honest hit-rate kept over the long run. No extraordinary claim is **treated as proven fact**, and no outcome is **promised**.\n\n— The tradition attaches various explanatory stories to it; we present these as **models**, not as descriptions of the world. The worth of the practice is decided not by the explanation but by what your journal shows over time.\n\n**What this module deliberately does not teach:** lotteries, trading or any kind of 'psi-money'; the locating of missing people or victims; date-bound prophecy or fear-driven stockpiling; and the uninvited 'viewing' of a **named other person**. The practice here is **directed at yourself**, on neutral, blind targets — a direct consequence of Bardon's ethics: free will is honoured.[FINE]* A statement marked with an asterisk is the tradition's own extraordinary claim — measure it by its inner fruits, not as a proven fact.",
-        "ro": "**Remote viewing** este o practică de percepție pas cu pas, cu rădăcini în secolul XX. Miezul ei e simplu: ți se dă o **țintă oarbă** — de pildă o fotografie într-un plic sigilat pe care nu l-ai văzut — și, înainte să știi ceva despre ea, notezi impresiile brute care apar, într-o ordine fixă: un semn rapid de deschidere, cuvinte senzoriale, impresii de mărime și mișcare și, în cele din urmă, o schiță simplă. Abia după aceea te uiți la imagine și **compari cu onestitate** cu ce ai notat.\n\n**Cadrul onest — spus din start:**\n\n— Acest modul predă practica drept **școala interioară proprie a tradiției**: înveți să simți ținta sigilată, nevăzută, pe măsură ce culorile, formele și texturile ei se ridică pe pagină de la sine, înainte ca ochii tăi să o întâlnească vreodată. * În spusele tradiției, distanța nu e o barieră: atenția ta ajunge la țintă chiar și acolo unde simțurile trupești tac. * Măsori roadele practicii *pe tine însuți* — o atenție mai calmă, intuiții mai clare și o rată onestă de nimeriri ținută pe termen lung. Nicio pretenție extraordinară nu e **tratată ca fapt dovedit**, și niciun rezultat nu e **promis**.\n\n— Tradiția leagă de ea felurite povești explicative; noi le prezentăm ca **modele**, nu ca descrieri ale lumii. Valoarea practicii e hotărâtă nu de explicație, ci de ceea ce arată jurnalul tău de-a lungul timpului.\n\n**Ce acest modul nu predă în mod deliberat:** loterii, tranzacții sau orice fel de «psi-bani»; localizarea persoanelor dispărute sau a victimelor; profeții legate de date ori stocare din frică; și «vizionarea» nepoftită a unei **persoane numite**. Practica de aici e **îndreptată spre tine însuți**, pe ținte neutre, oarbe — o consecință directă a eticii lui Bardon: liberul arbitru e onorat.\n[FINE]* Afirmațiile marcate cu asterisc sunt pretențiile extraordinare proprii tradiției — măsoară-le după roadele lor lăuntrice, nu ca pe fapte dovedite."
+        "hu": "A **távérzékelés** egy huszadik századi eredetű, lépésekre bontott észlelési gyakorlat. A magja egyszerű: kapsz egy **vak célpontot** — mondjuk egy lezárt borítékban lévő fényképet, amelyet nem láttál —, és mielőtt bármit tudnál róla, egy rögzített sorrendben leírod a felmerülő nyers benyomásokat: egy gyors első jelet, érzékleti szavakat, méret- és mozgás-benyomásokat, végül egy egyszerű vázlatot. Csak utána nézed meg a képet, és **őszintén összeveted** vele, amit lejegyeztél.\n\n**Mire számíthatsz?**\n\n— **Amit a hagyomány mond.** Megtanulod érzékelni a lezárt borítékban rejlő, sosem látott célpontot: a színei, formái és felületei maguktól a lapra emelkednek, mielőtt a szemed valaha rájuk esne. * A távolság közben nem akadály, a figyelmed ott is eléri a célpontot, ahol a testi érzékek elnémulnak. *\n\n— **Amit a naplódban látni fogsz.** Két dolog gyűlik benne: ülésenként egy mondat a figyelmedről, és a találati arányod, a tévesztésekkel együtt. Három-négy ülésből még semmi sem derül ki. Húsz után már látod, hol állsz a véletlenhez képest, és azt is, melyik érzéked a legmegbízhatóbb.\n\n**Mire nem használjuk:** szerencsejátékra, tőzsdére, eltűnt emberek keresésére és jóslásra. Nevesített embert csak a beleegyezésével veszel célba. Mindkettőről az „Etika, megkülönböztetés, biztonság” lecke szól.[FINE]* A csillaggal jelölt kijelentés a hagyomány saját, rendkívüli állítása — a saját tapasztalatod szerint mérd, ne bizonyított tényként.",
+        "en": "**Remote viewing** is a step-by-step perception practice with twentieth-century roots. Its kernel is simple: you are given a **blind target** — say a photograph in a sealed envelope you have not seen — and before you know anything about it you write down the raw impressions that arise, in a fixed order: a quick opening mark, sensory words, impressions of size and motion, and finally a simple sketch. Only afterwards do you look at the picture and **compare honestly** with what you noted.\n\n**What can you expect?**\n\n— **What the tradition says.** You learn to sense the sealed, unseen target: its colours, forms and textures rise onto the page of their own accord, before your eyes ever meet them. * Distance is no barrier; your attention reaches the target even where the bodily senses fall silent. *\n\n— **What you will see in your journal.** Two things gather in it: one sentence per session about your attention, and your hit rate, misses included. Three or four sessions tell you nothing yet. After twenty you can see where you stand compared with chance, and which of your senses is the most reliable.\n\n**What we do not use it for:** gambling, trading, searching for missing people, or prediction. You target a named person only with their consent. The lesson “Ethics, Discernment, Safety” covers both.[FINE]* A statement marked with an asterisk is the tradition's own extraordinary claim — measure it by your own experience, not as a proven fact.",
+        "ro": "**Remote viewing** este o practică de percepție pas cu pas, cu rădăcini în secolul XX. Miezul ei e simplu: ți se dă o **țintă oarbă** — de pildă o fotografie într-un plic sigilat pe care nu l-ai văzut — și, înainte să știi ceva despre ea, notezi impresiile brute care apar, într-o ordine fixă: un semn rapid de deschidere, cuvinte senzoriale, impresii de mărime și mișcare și, în cele din urmă, o schiță simplă. Abia după aceea te uiți la imagine și **compari cu onestitate** cu ce ai notat.\n\n**La ce te poți aștepta?**\n\n— **Ce spune tradiția.** Înveți să simți ținta sigilată, nevăzută: culorile, formele și texturile ei se ridică pe pagină de la sine, înainte ca ochii tăi să le întâlnească vreodată. * Distanța nu e o barieră; atenția ta ajunge la țintă chiar și acolo unde simțurile trupești tac. *\n\n— **Ce vei vedea în jurnal.** În el se adună două lucruri: câte o propoziție despre atenția ta la fiecare ședință și rata de nimeriri, cu tot cu ratări. Din trei-patru ședințe încă nu reiese nimic. După douăzeci vezi unde te afli față de întâmplare și care dintre simțurile tale e cel mai de încredere.\n\n**La ce nu o folosim:** la jocuri de noroc, la bursă, la căutarea unor oameni dispăruți și la preziceri. O persoană anume o iei drept țintă doar cu acordul ei. Despre amândouă vorbește lecția „Etică, discernământ, siguranță”.[FINE]* Afirmațiile marcate cu asterisc sunt pretențiile extraordinare proprii tradiției — măsoară-le după propria ta experiență, nu ca pe fapte dovedite."
+      }
+    },
+    {
+      "id": "rvb-md-history",
+      "kind": "markdown",
+      "nevek": {
+        "hu": "Honnan jön a módszer — rövid történet",
+        "en": "Where the Method Comes From — a Short History",
+        "ro": "De unde vine metoda — o scurtă istorie"
+      },
+      "text": {
+        "hu": "A „távérzékelés” (angolul *remote viewing*) név 1971 decemberéből való. Ingo Swann New York-i művész javasolta, amikor az Amerikai Pszichikus Kutatótársaság kísérleteiben vett részt. A következő évben két fizikus, Harold Puthoff és Russell Targ kezdett vele és másokkal kísérletezni a kaliforniai Stanfordi Kutatóintézetben, az SRI-ban.\n\nAz első próbákban egy munkatárs elutazott egy sorsolással kiválasztott helyszínre, a résztvevő pedig a laborban leírta, mit érzékel. A leírásokat ezután bírálók rendelték a helyszínekhez, úgy, hogy nem tudták, melyik melyikhez tartozik. Swanntól jött az ötlet, hogy kiküldött ember helyett elég legyen egy földrajzi koordináta. Ebből nőtt ki a koordinátás távérzékelés, angol rövidítéssel **CRV**.\n\nA nyolcvanas évek elején Swann hat szakaszra bontott, tanítható eljárást dolgozott ki az SRI-nál. 1983–84-ben katonákat képzett ki rá, 1986-ban pedig belső kézikönyv készült belőle. A kézikönyv ma szabadon olvasható; ha a távérzékelés-modulok római számmal jelölt szakaszokról beszélnek, ennek a számozását követik.\n\nAz amerikai hadseregnek a hetvenes évek végétől saját egysége volt a marylandi Fort Meade-ben. A program többször kapott új fedőnevet, az utolsó a Star Gate volt. 1995-ben a CIA külső értékelést rendelt. Jessica Utts statisztikus szerint a laborkísérletek eredménye jobb volt a véletlennél, és ez valódi képességre utal. Ray Hyman pszichológus sem tartotta véletlennek a számokat, de a következtetést elhamarkodottnak ítélte: független bírálókat és független megismétlést hiányolt. Az értékelés szerint a program hírszerzési hasznot nem hozott, ezért még abban az évben lezárták.\n\n**Amit a protokoll ebből tanult**\n\n— **Vakság.** Két korai bíráló, David Marks és Richard Kammann megmutatta, hogy az első jegyzőkönyvekben árulkodó nyomok maradtak, például dátumok és utalások az előző célpontra. Ezekből a bíráló kitalálhatta a párosítást. Azóta alapszabály, hogy a jegyzetben és a szobában semmi ne utaljon a célra.\n\n— **Sorsolt célpont.** Ha a célt ember választja, a szokásai is belekerülnek. A sorsolásnak nincsenek szokásai.\n\n— **Független bírálat.** Aki tudja, mi volt a cél, mindenben hasonlóságot lát. Ezért a leírást olyan képek közé kell állítani, amelyek közül a bíráló nem tudja, melyik az igazi.\n\nOtthon ugyanezt a hármat építed fel: borítékpakli, sorsolt szám, vak rangsor.",
+        "en": "The name “remote viewing” dates from December 1971. It was suggested by Ingo Swann, a New York artist, while he was taking part in experiments at the American Society for Psychical Research. The following year two physicists, Harold Puthoff and Russell Targ, began working with him and others at Stanford Research Institute (SRI) in California.\n\nIn the first trials a colleague travelled to a site chosen by lot while the participant stayed in the laboratory and described what they perceived. Judges then matched the descriptions to the sites without knowing which belonged to which. It was Swann's idea that a geographic coordinate might do instead of a person on the spot. That grew into coordinate remote viewing, or **CRV**.\n\nIn the early 1980s, at SRI, Swann worked out a procedure in six stages that could be taught. He trained army personnel in it in 1983–84, and in 1986 it was written up in an internal manual. The manual is now free to read; whenever the remote viewing modules mention stages with Roman numerals, they follow its numbering.\n\nFrom the late 1970s the US Army had a unit of its own at Fort Meade, Maryland. The programme changed its code name several times; the last was Star Gate. In 1995 the CIA commissioned an outside evaluation. The statistician Jessica Utts found that the laboratory results were better than chance and pointed to a real ability. The psychologist Ray Hyman did not think the numbers were chance either, but he called the conclusion premature: he missed independent judges and independent replication. The evaluation found no intelligence value in the programme, and it was closed the same year.\n\n**What the protocol learned from this**\n\n— **Blindness.** Two early critics, David Marks and Richard Kammann, showed that telltale traces had been left in the first transcripts, such as dates and references to the previous target. A judge could work out the pairing from them. Since then the basic rule has been that nothing in the notes or in the room may point to the target.\n\n— **A target drawn by lot.** When a person picks the target, their habits come along with it. A random draw has no habits.\n\n— **Independent judging.** Anyone who knows the target sees a likeness in everything. So the description has to be set beside several pictures, and the judge must not know which is the real one.\n\nAt home you build the same three things: a deck of envelopes, a random number, a blind ranking.",
+        "ro": "Numele de „remote viewing” datează din decembrie 1971. L-a propus Ingo Swann, un artist din New York, pe când participa la experimentele Societății Americane de Cercetări Psihice. În anul următor doi fizicieni, Harold Puthoff și Russell Targ, au început să lucreze cu el și cu alții la Stanford Research Institute (SRI), în California.\n\nÎn primele probe un colaborator mergea într-un loc ales prin tragere la sorți, iar participantul rămânea în laborator și descria ce percepe. Apoi niște evaluatori potriveau descrierile cu locurile, fără să știe care cu care se leagă. Ideea că în locul omului trimis pe teren ar putea ajunge o coordonată geografică i-a aparținut lui Swann. De aici s-a născut remote viewing-ul cu coordonate, prescurtat **CRV**.\n\nLa începutul anilor ’80, la SRI, Swann a pus la punct un procedeu în șase etape, care putea fi predat. În 1983–84 a instruit militari, iar în 1986 procedeul a fost consemnat într-un manual intern. Manualul poate fi citit azi liber; când modulele de remote viewing vorbesc despre etape notate cu cifre romane, urmează numerotarea lui.\n\nDe la sfârșitul anilor ’70 armata americană a avut o unitate proprie la Fort Meade, în Maryland. Programul și-a schimbat de mai multe ori numele de cod; ultimul a fost Star Gate. În 1995 CIA a comandat o evaluare externă. Statisticiana Jessica Utts a găsit că rezultatele de laborator depășesc întâmplarea și indică o capacitate reală. Nici psihologul Ray Hyman nu a pus cifrele pe seama întâmplării, dar a socotit concluzia pripită: lipseau evaluatorii independenți și repetarea independentă. Evaluarea nu a găsit niciun folos pentru serviciile de informații, iar programul a fost închis în același an.\n\n**Ce a învățat protocolul de aici**\n\n— **Orbirea.** Doi critici timpurii, David Marks și Richard Kammann, au arătat că în primele transcrieri rămăseseră urme grăitoare, de pildă date și trimiteri la ținta dinainte. Din ele evaluatorul putea ghici perechea. De atunci regula de bază e că nimic din însemnări și nimic din cameră nu trimite la țintă.\n\n— **Ținta trasă la sorți.** Când un om alege ținta, vin cu ea și obiceiurile lui. Tragerea la sorți nu are obiceiuri.\n\n— **Evaluarea independentă.** Cine știe ținta vede asemănări peste tot. De aceea descrierea trebuie pusă lângă mai multe imagini, iar cel care evaluează nu știe care e cea adevărată.\n\nAcasă construiești aceleași trei lucruri: un pachet de plicuri, un număr tras la sorți, un clasament orb."
       }
     },
     {
@@ -37,9 +51,37 @@
         "ro": "Modelul — Atenție, impresie brută, suprapunere analitică"
       },
       "text": {
-        "hu": "Ahhoz, hogy értsd, mit csinálsz, ismerd meg a hagyomány munkamodelljét — *mint modellt,* nem mint bizonyított tényt.\n\n**A központi megkülönböztetés.** A gyakorlat egyetlen érzékeny határvonalon áll: a **nyers benyomás** és az **elemző máz** között. A nyers benyomás egy pillanatszerű, szavakká még alig formált érzet — hűvös, sima, ívelt, magas. A hagyomány szerint ez a nyers érzet maga a célpont érintése: a távoli hely valódi tulajdonsága, amely a testi szemek megkerülésével ér el hozzád. * Az elemző máz az, amikor az elméd túl korán **nevet ad** ennek: „ja, ez egy híd”. A hagyomány ezt a nevesítő reflexet **elemző máznak** (angolul AOL, *analytical overlay*) hívja, és a gyakorlat egészének kulcsfogalma.\n\n**Miért probléma a korai név?** Mert amint az elme kimond egy nevet, elkezdi *kitölteni a hiányokat* abból, amit már ismer — és ilyenkor nem a célpontot írod le többé, hanem a saját emlékeidet és elvárásaidat. A gyakorlat trükkje éppen az, hogy **a nevet nem hitelesnek, hanem jelzésnek** tekinted: ha határozott „tudás” villan be, az nem bizonyíték, hanem piros zászló — épp azt jelzi, hogy elhagytad a nyers adatot.\n\n**A megoldás egyetlen mozdulat.** Amikor észreveszed a nevet, nem harcolsz vele és nem is szégyelled: **megjelölöd** (leírod a lap szélére), és **elengeded** — egy apró fizikai mozdulattal, például a toll rövid felemelésével és letételével jelezve magadnak, hogy visszatérsz a nyers érzethez. A tapasztalt gyakorlók egyetlen ülés alatt **többször is** megjelölnek ilyen mázat; aki azt hiszi, egyet sem produkált, az valószínűleg csak nem vette észre őket. A megjelölés nem kudarc — ez maga a készség.\n\n**Amit valójában edzel.** Két dolgot: a **csendes, elemzés nélküli figyelmet**, amely megenged egy benyomást anélkül, hogy azonnal magyarázná; és az **őszinte önkalibrálást** — azt a szokást, hogy a találatot és a tévesztést *ugyanúgy* rögzíted, és hagyod, hogy a hosszú távú arány beszéljen. Ahogy ez a figyelem letisztul, a lezárt célpont egyre elevenebben nyílik meg előtted, és a távoli hely képe magától áll össze a lapon. * Ez a modul valódi haszna, függetlenül attól, hogy a hagyomány magyarázó történetei mennyire állják meg a helyüket.[FINE]* A csillaggal jelölt kijelentés a hagyomány saját, rendkívüli állítása — a belső gyümölcsök szerint mérd, ne bizonyított tényként.",
-        "en": "To understand what you are doing, meet the tradition's working model — *as a model,* not as proven fact.\n\n**The central distinction.** The practice stands on a single delicate line: between the **raw impression** and the **analytic overlay**. The raw impression is a momentary sensation barely formed into words — cool, smooth, curved, tall. In the tradition's telling this raw sensation is the touch of the target itself: a real property of the distant place, reaching you past the bodily eyes. * The analytic overlay is when your mind gives it a **name** too early: 'ah, that is a bridge'. The tradition calls this naming reflex the **analytic overlay** (often abbreviated AOL, *analytical overlay*), and it is the key concept of the whole practice.\n\n**Why is the early name a problem?** Because the moment the mind speaks a name, it begins to *fill the gaps* from what it already knows — and then you are no longer describing the target but your own memories and expectations. The trick of the practice is precisely to treat the name **not as authoritative but as a signal**: if a firm sense of 'knowing' flashes up, that is not proof but a red flag — it marks exactly the point where you left the raw data.\n\n**The remedy is a single movement.** When you notice the name, you neither fight it nor feel ashamed of it: you **mark it** (write it in the margin) and **release it** — with a small physical gesture, for example briefly lifting and setting down the pen, to signal to yourself that you are returning to the raw sensation. Experienced practitioners mark such overlay **several times** in one session; whoever believes they produced none has most likely just failed to notice them. Marking is not a failure — it is the skill itself.\n\n**What you are actually training.** Two things: a **quiet, non-analytic attention** that allows an impression without instantly explaining it; and **honest self-calibration** — the habit of recording hit and miss *alike*, and letting the long-run ratio speak. As this attention clears, the sealed target opens ever more vividly before you, and the image of the distant place assembles itself on the page of its own accord. * This is the module's real benefit, independent of how well the tradition's explanatory stories hold up.[FINE]* A statement marked with an asterisk is the tradition's own extraordinary claim — measure it by its inner fruits, not as a proven fact.",
-        "ro": "Ca să înțelegi ce faci, întâlnește modelul de lucru al tradiției — *ca model,* nu ca fapt dovedit.\n\n**Distincția centrală.** Practica stă pe o singură linie delicată: între **impresia brută** și **suprapunerea analitică**. Impresia brută e o senzație de moment abia formată în cuvinte — rece, neted, curbat, înalt. În spusele tradiției, această senzație brută e atingerea țintei înseși: o proprietate reală a locului îndepărtat, care ajunge la tine dincolo de ochii trupești. * Suprapunerea analitică e când mintea îi dă un **nume** prea devreme: «a, e un pod». Tradiția numește acest reflex de numire **suprapunere analitică** (adesea prescurtată AOL, *analytical overlay*), și e conceptul-cheie al întregii practici.\n\n**De ce e numele prematur o problemă?** Pentru că în clipa în care mintea rostește un nume, începe să *umple golurile* din ce știe deja — și atunci nu mai descrii ținta, ci propriile amintiri și așteptări. Șmecheria practicii e tocmai să tratezi numele **nu ca pe o autoritate, ci ca pe un semnal**: dacă izbucnește un sentiment ferm de «știu», asta nu e dovadă, ci un steag roșu — marchează exact punctul în care ai părăsit datele brute.\n\n**Remediul e o singură mișcare.** Când observi numele, nici nu te lupți cu el, nici nu ți-e rușine de el: îl **marchezi** (îl scrii pe margine) și îl **eliberezi** — cu un mic gest fizic, de pildă ridicând și așezând scurt stiloul, ca să-ți semnalezi că te întorci la senzația brută. Practicanții experimentați marchează astfel de suprapuneri **de mai multe ori** într-o sesiune; cine crede că n-a produs niciuna cel mai probabil pur și simplu nu le-a observat. Marcarea nu e un eșec — e însăși priceperea.\n\n**Ce antrenezi de fapt.** Două lucruri: o **atenție liniștită, non-analitică**, care lasă o impresie să apară fără a o explica pe loc; și **auto-calibrarea onestă** — obiceiul de a înregistra reușita și ratarea *deopotrivă*, și de a lăsa raportul pe termen lung să vorbească. Pe măsură ce această atenție se limpezește, ținta sigilată se deschide tot mai viu înaintea ta, iar imaginea locului îndepărtat se adună pe pagină de la sine. * Acesta e adevăratul folos al modulului, independent de cât de bine se susțin poveștile explicative ale tradiției.\n[FINE]* Afirmațiile marcate cu asterisc sunt pretențiile extraordinare proprii tradiției — măsoară-le după roadele lor lăuntrice, nu ca pe fapte dovedite."
+        "hu": "Ülés közben egyetlen különbségre figyelsz: mi az, amit **érzékelsz**, és mi az, amit már **megneveztél**.\n\n**A nyers benyomás** egy villanás, alig megformált szó: hűvös, sima, ívelt, magas. A hagyomány szerint ez maga a célpont érintése, a távoli hely valódi tulajdonsága, amely a szemed megkerülésével ér el hozzád. *\n\n**Az elemző máz** az, amikor az elméd túl korán nevet ad neki: „ja, ez egy híd”. A módszer angol rövidítése rá az AOL (*analytical overlay*), ezzel gyakran fogsz találkozni.\n\n**Mi a baj a korai névvel?** Kitölti a hiányzó részeket. Amint kimondtad, hogy híd, a következő szavaid már a hidakról szóló emlékeidből jönnek.\n\n**Ugyanaz az ülés kétszer.** Kitalált példa: a borítékban egy játszótéri hinta képe van.\n\n— *Megragadt a név:* „ívelt, fémes, magas, híd, acél, kocsik, folyó, forgalom”.\n— *Elengedte a nevet:* „ívelt, fémes, magas”, a lap szélén: híd, aztán „lengő, nyikorgó, meleg, könnyű”.\n\nAz első három szó mindkettőben jó. Az első ülésben utána már az emlékezet beszél, a másodikban a benyomás.\n\n**A megoldás egyetlen mozdulat.** Írd a nevet a lap szélére, tedd le a tollat egy lélegzetre, vedd fel, és folytasd egy melléknévvel. A gyakorlottak is többször megteszik egy ülés alatt. Ha a lapod szélén egyetlen név sincs, az többnyire annyit jelent, hogy nem vetted észre őket.\n\n**Miről ismered fel a mázat?**\n\n— Főnév, ráadásul magabiztos: „ez nyilván egy…”.\n— Egy tulajdonság helyett egész jelenet jön.\n— Utána minden szavad gyanúsan jól illik egymáshoz.\n\n**Mit edzel ezzel?** Két dolgot. Az egyik a csendes figyelem, amely kibírja, hogy még nem tudja, mit lát. A hagyomány szerint ahogy ez letisztul, a célpont egyre elevenebben nyílik meg előtted, és a távoli hely képe magától áll össze a lapon. * A másik az őszinte számolás: a tévesztést ugyanúgy felírod, mint a találatot, és hagyod, hogy a hosszú sorozat beszéljen.\n\n**Próbáld ki most, három perc alatt.** Csukott szemmel nyúlj egy fiókba, és fogj meg valamit. Fél percig csak mellékneveket mondj: hideg, sima, lapos, éles szélű. Figyeld meg, mikor ugrik be a neve, és mit tesz a többi szavaddal. Ismételd meg három tárggyal. Ülés közben ugyanezt a pillanatot fogod elkapni.\n\n**Hova tovább?** A mellékneveket a „Szókészlet” lecke adja a kezedbe, az ülés menetét pedig „A négy lépés”.[FINE]* A csillaggal jelölt kijelentés a hagyomány saját, rendkívüli állítása — a saját tapasztalatod szerint mérd, ne bizonyított tényként.",
+        "en": "During a session you watch for a single difference: what you **perceive**, and what you have already **named**.\n\n**The raw impression** is a flash, a word barely formed: cool, smooth, curved, tall. According to the tradition this is the touch of the target itself, a real property of the distant place that reaches you by going around your eyes. *\n\n**The analytic overlay** is when your mind gives it a name too early: “ah, that is a bridge”. The method abbreviates it as AOL (*analytical overlay*), and you will meet it often.\n\n**What is wrong with the early name?** It fills in the missing parts. Once you have said bridge, your next words already come from your memories of bridges.\n\n**The same session twice.** An invented example: the envelope holds a picture of a playground swing.\n\n— *Stuck on the name:* “curved, metallic, tall, bridge, steel, cars, river, traffic”.\n— *Let the name go:* “curved, metallic, tall”, in the margin: bridge, then “swaying, creaking, warm, light”.\n\nThe first three words are good in both. After that, memory does the talking in the first session and the impression in the second.\n\n**The remedy is a single movement.** Write the name in the margin, put the pen down for one breath, pick it up, and carry on with an adjective. Experienced viewers do this several times in a session too. If there is not a single name in your margin, it usually means that you did not notice them.\n\n**How do you recognize overlay?**\n\n— It is a noun, and a confident one: “this is obviously a…”.\n— A whole scene arrives in place of one quality.\n— From then on all your words fit together suspiciously well.\n\n**What are you training with this?** Two things. One is a quiet attention that can bear not yet knowing what it sees. According to the tradition, as this clears, the target opens before you more and more vividly, and the image of the distant place comes together on the page of its own accord. * The other is honest counting: you write down the miss just as you do the hit, and let the long series speak.\n\n**Try it now, in three minutes.** With your eyes closed, reach into a drawer and take hold of something. For half a minute say only adjectives: cold, smooth, flat, sharp-edged. Notice when its name pops up, and what it does to your other words. Repeat with three objects. During a session you will be catching the very same moment.\n\n**Where next?** The lesson “Word Stock” puts the adjectives into your hands, and “The Four Steps” gives you the order of the session.[FINE]* A statement marked with an asterisk is the tradition's own extraordinary claim — measure it by your own experience, not as a proven fact.",
+        "ro": "În timpul ședinței urmărești o singură deosebire: ce **percepi** și ce ai **numit** deja.\n\n**Impresia brută** e o licărire, un cuvânt abia format: răcoros, neted, curbat, înalt. Potrivit tradiției, aceasta e atingerea țintei înseși, o însușire reală a locului îndepărtat, care ajunge la tine ocolindu-ți ochii. *\n\n**Suprapunerea analitică** e atunci când mintea îi dă prea devreme un nume: „a, e un pod”. Metoda o prescurtează AOL (*analytical overlay*), iar prescurtarea o vei întâlni des.\n\n**Ce e rău în numele venit prea devreme?** Umple părțile care lipsesc. Odată ce ai spus pod, următoarele cuvinte vin deja din amintirile tale despre poduri.\n\n**Aceeași ședință de două ori.** Un exemplu inventat: în plic e poza unui leagăn dintr-un loc de joacă.\n\n— *A rămas la nume:* „curbat, metalic, înalt, pod, oțel, mașini, râu, trafic”.\n— *A dat drumul numelui:* „curbat, metalic, înalt”, pe margine: pod, apoi „legănat, scârțâit, cald, ușor”.\n\nPrimele trei cuvinte sunt bune în amândouă. După ele, în prima ședință vorbește memoria, în a doua impresia.\n\n**Soluția e o singură mișcare.** Scrie numele pe marginea foii, lasă stiloul jos cât o respirație, ia-l din nou și continuă cu un adjectiv. Și cei cu experiență fac asta de mai multe ori într-o ședință. Dacă pe marginea foii tale nu e niciun nume, de obicei înseamnă că nu le-ai observat.\n\n**După ce recunoști suprapunerea?**\n\n— E un substantiv, și încă unul sigur pe el: „asta e în mod evident un…”.\n— În locul unei însușiri vine o scenă întreagă.\n— De atunci încolo toate cuvintele tale se potrivesc suspect de bine între ele.\n\n**Ce antrenezi cu asta?** Două lucruri. Unul e atenția liniștită, care suportă să nu știe încă ce vede. Potrivit tradiției, pe măsură ce ea se limpezește, ținta se deschide tot mai viu înaintea ta, iar imaginea locului îndepărtat se adună singură pe foaie. * Celălalt e numărătoarea sinceră: notezi ratarea la fel ca reușita și lași seria lungă să vorbească.\n\n**Încearcă acum, în trei minute.** Cu ochii închiși, bagă mâna într-un sertar și apucă ceva. Timp de jumătate de minut spune numai adjective: rece, neted, plat, cu muchii ascuțite. Observă când îți sare în minte numele lui și ce le face celorlalte cuvinte. Repetă cu trei obiecte. În ședință vei prinde exact același moment.\n\n**Unde mergi mai departe?** Adjectivele ți le dă lecția „Vocabular”, iar mersul ședinței, „Cei patru pași”.[FINE]* Afirmațiile marcate cu asterisc sunt pretențiile extraordinare proprii tradiției — măsoară-le după propria ta experiență, nu ca pe fapte dovedite."
+      }
+    },
+    {
+      "id": "rvb-md-target",
+      "kind": "markdown",
+      "nevek": {
+        "hu": "A vak célpont elkészítése — társsal és egyedül",
+        "en": "Making a Blind Target — with a Partner and Alone",
+        "ro": "Pregătirea țintei oarbe — cu un partener și singur"
+      },
+      "text": {
+        "hu": "Vak az a célpont, amelyet nem ismersz, és nem te választottál ki az ülésre. Ezen áll az egész gyakorlat. Ha tudod, mi van a borítékban, vagy csak három dolog lehet benne, akkor a tippedet írod le.\n\n**Társsal**\n\n1. A társad kiválaszt legalább hat, egymástól nagyon különböző fényképet hétköznapi helyekről, tárgyakról, épületekről. Azt sem mondja meg, milyen fajták.\n\n2. Mindegyiket külön, egyforma, átlátszatlan borítékba teszi, lezárja és megkeveri őket. Csak ezután ír rájuk egy-egy sorsolt nyolcjegyű számot, telefonos véletlenszámmal vagy tízoldalú kockával.\n\n3. Te húzol egyet a számok közül. Így ő sem tudja, melyik képről szól az ülés. Ezt hívják **kettős vakságnak**: aki a közeledben van, az sem ismeri a célt.\n\n4. Ha csak egy képet készít, akkor ő tudja, mi az. Ilyenkor csak a számot adja át, az ülés alatt nincs a szobában, és a felfedésig nem beszél a célról. Egy mosoly vagy egy „biztos?” is elárul valamit.\n\n**Egyedül**\n\n1. Gyűjts legalább 24 fényképet, egymástól nagyon különbözőket: tengerpart, hegy, sivatag, erdő, barlang, piac, gyárcsarnok, könyvtár, híd, hajó, sportpálya, régi templom. Minél jobban eltérnek, annál többet mond majd a pontozás.\n\n2. Mindegyik kerüljön külön, egyforma, átlátszatlan borítékba. A kép elé tegyél egy üres lapot, hogy fény felé tartva se látsszon át.\n\n3. Zárd le őket, és keverd meg alaposan. Véletlen nyolcjegyű számot csak ezután írj rájuk; ha előbb számozol, megjegyezheted, melyik melyik.\n\n4. Tedd el a paklit egy hétre.\n\n5. Üléskor húzz egyet, másold a számát a lap tetejére, a borítékot pedig tedd félre bontatlanul, ahol nem látod.\n\n**Ellenőrző kérdés.** Meg tudnád most mondani, mi van a borítékban? Ha igen, vagy ha három erős tipped van, keverj újra, és húzz másikat. Egyetlen kép, amelyet magad tettél borítékba, sosem vak, akármilyen régen volt.\n\n**Mire való a szám?** A számmal jelölöd ki, melyik célpontról szól az ülés. A módszer kezdetén földrajzi szélességet és hosszúságot adtak meg. Az viszont árulkodhat: aki ismeri a térképet, sejti, hogy a koordináta tengerre vagy sivatagra esik. Később ezért tértek át a semmitmondó számokra. A sorsolt számból nem lehet kitalálni semmit, és éppen ez a dolga.\n\n**Használat után.** A megnézett képet tedd új, számozatlan borítékba. Ha hat ilyen összegyűlt, keverd össze őket, és csak utána számozd meg. Húsz ülés után cseréld ki a pakli felét; a legjobb, ha az új képeket más válogatja.\n\nA többi távérzékelés-modul is így készített célponttal dolgozik.",
+        "en": "A target is blind when you do not know it and did not choose it for the session yourself. The whole practice rests on this. If you know what is in the envelope, or if it can only be one of three things, what you write down is your guess.\n\n**With a partner**\n\n1. Your partner picks at least six photographs, very different from one another, of everyday places, objects and buildings. They do not even tell you what kinds they are.\n\n2. They put each one in its own identical, opaque envelope, seal them and shuffle them. Only then do they write a random eight-digit number on each, using a phone's random number generator or a ten-sided die.\n\n3. You draw one of the numbers. That way your partner does not know which picture the session is about either. This is called **double blind**: nobody near you knows the target.\n\n4. If your partner prepares only one picture, they do know what it is. In that case they hand you just the number, stay out of the room during the session, and say nothing about the target until the reveal. Even a smile or an “are you sure?” gives something away.\n\n**Alone**\n\n1. Collect at least 24 photographs that are very different from one another: a seashore, a mountain, a desert, a forest, a cave, a market, a factory hall, a library, a bridge, a ship, a sports field, an old church. The more they differ, the more your scoring will tell you.\n\n2. Put each one in its own identical, opaque envelope. Slip a blank sheet in front of the picture so that nothing shows even against the light.\n\n3. Seal them and shuffle them well. Only then write random eight-digit numbers on them; if you number them first, you may remember which is which.\n\n4. Put the deck away for a week.\n\n5. For a session, draw one, copy its number to the top of your page, and set the envelope aside unopened, out of sight.\n\n**A test question.** Could you say right now what is in the envelope? If so, or if you have three strong guesses, shuffle again and draw another. A single picture you put into an envelope yourself is never blind, however long ago it was.\n\n**What is the number for?** It settles which target the session is about. In the method's early days a latitude and longitude were given. That can give things away: anyone who knows the map will suspect that the coordinate falls in a sea or a desert. This is why meaningless numbers were adopted later. Nothing can be worked out from a random number, and that is exactly its job.\n\n**After use.** Put the picture you have seen into a new envelope without a number. When you have six of these, shuffle them and only then number them. After twenty sessions replace half of the deck; it is best if someone else picks the new pictures.\n\nThe other remote viewing modules work with targets prepared in this way too.",
+        "ro": "O țintă e oarbă când nu o cunoști și nu tu ai ales-o pentru sesiune. Pe asta se sprijină toată practica. Dacă știi ce e în plic sau dacă pot fi acolo doar trei lucruri, ceea ce scrii e presupunerea ta.\n\n**Cu un partener**\n\n1. Partenerul tău alege cel puțin șase fotografii foarte diferite între ele, cu locuri, obiecte și clădiri obișnuite. Nu îți spune nici măcar de ce fel sunt.\n\n2. O pune pe fiecare într-un plic separat, la fel cu celelalte și opac, le sigilează și le amestecă. Abia apoi scrie pe fiecare un număr de opt cifre tras la sorți, cu generatorul de numere al telefonului sau cu un zar cu zece fețe.\n\n3. Tu tragi unul dintre numere. Astfel nici el nu știe despre ce imagine e sesiunea. Asta se numește **dublu-orb**: nimeni din preajma ta nu cunoaște ținta.\n\n4. Dacă pregătește o singură imagine, el știe ce e. Atunci îți dă doar numărul, nu stă în cameră în timpul sesiunii și nu vorbește despre țintă până la dezvăluire. Chiar și un zâmbet sau un „ești sigur?” trădează ceva.\n\n**Singur**\n\n1. Strânge cel puțin 24 de fotografii foarte diferite între ele: un țărm de mare, un munte, un deșert, o pădure, o peșteră, o piață, o hală de fabrică, o bibliotecă, un pod, o corabie, un teren de sport, o biserică veche. Cu cât se deosebesc mai mult, cu atât notarea îți va spune mai multe.\n\n2. Pune-o pe fiecare într-un plic separat, la fel cu celelalte și opac. Așază o foaie goală în fața imaginii, ca să nu se vadă nimic nici în lumină.\n\n3. Sigilează-le și amestecă-le bine. Abia după aceea scrie pe ele numere aleatoare de opt cifre; dacă le numerotezi înainte, s-ar putea să ții minte care e care.\n\n4. Pune pachetul deoparte o săptămână.\n\n5. La sesiune trage un plic, copiază-i numărul în capul foii și lasă-l nedeschis, undeva unde nu îl vezi.\n\n**Întrebarea de control.** Ai putea spune acum ce e în plic? Dacă da, sau dacă ai trei bănuieli puternice, amestecă din nou și trage altul. O singură imagine pusă în plic de tine nu e niciodată oarbă, oricât timp ar fi trecut.\n\n**La ce folosește numărul?** Prin el stabilești despre ce țintă e sesiunea. La începuturile metodei se dădeau latitudinea și longitudinea. Acestea pot însă trăda ceva: cine cunoaște harta bănuiește că punctul cade în mare sau în deșert. De aceea s-a trecut mai târziu la numere care nu spun nimic. Dintr-un număr tras la sorți nu se poate deduce nimic, și tocmai asta îi e treaba.\n\n**După folosire.** Pune imaginea văzută într-un plic nou, fără număr. Când ai strâns șase, amestecă-le și abia apoi numerotează-le. După douăzeci de sesiuni schimbă jumătate din pachet; cel mai bine e ca imaginile noi să le aleagă altcineva.\n\nȘi celelalte module de remote viewing lucrează cu ținte pregătite așa."
+      }
+    },
+    {
+      "id": "rvb-md-words",
+      "kind": "markdown",
+      "nevek": {
+        "hu": "Szókészlet — szavak az öt érzékhez és a mérethez",
+        "en": "Word Stock — Words for the Five Senses and for Size",
+        "ro": "Vocabular — cuvinte pentru cele cinci simțuri și pentru mărime"
+      },
+      "text": {
+        "hu": "Ülés közben gyorsan kell a szó. Ezt a listát az ülés előtt olvasd át egyszer, lassan, kategóriánként, aztán tedd el. Ülés közben ne nézd: a szemed onnan választana, és nem a benyomásból.\n\n— **Szín és fény:** fehér, fekete, szürke, vöröses, sárgás, kékes, zöldes, barnás, fakó, élénk, csillogó, árnyékos\n\n— **Felület:** érdes, sima, szemcsés, olajos, bolyhos, repedezett, nyirkos, rideg, selymes, szúrós, ragacsos, poros\n\n— **Hőmérséklet:** forró, perzselő, meleg, langyos, hűvös, hideg, jeges, dermesztő, fülledt, átfűtött\n\n— **Hang:** csendes, zúgó, csobogó, kopogó, visszhangos, tompa, éles, zsibongó, susogó, csengő, ütemes, távoli\n\n— **Szag:** füstös, sós, földes, dohos, virágos, olajos, friss, állott, fás, vegyszeres\n\n— **Íz:** sós, édes, savanyú, keserű, kesernyés, fémes, csípős, fűszeres, krétás, zsíros\n\n— **Méret és alak:** magas, alacsony, széles, keskeny, ívelt, szögletes, kerek, lapos, meredek, üreges, tömör, hosszúkás\n\n— **Mozgás:** mozdulatlan, áramló, emelkedő, zuhanó, forgó, hullámzó, rezgő, lüktető, lassú, szétszóródó\n\n— **Összhatás:** nyugodt, tágas, nyomasztó, ünnepélyes, barátságos, barátságtalan, elhagyatott, nyüzsgő, feszült, otthonos\n\n**Tíz szó, amely már név**\n\nHa a bal oldali szó jön, írd a lap szélére mázként, és kérdezd meg magadtól: milyen? A jegyzetbe a jobb oldali szavak valók.\n\n— híd → hosszú, ívelt, átnyúló\n— torony → magas, keskeny, függőleges\n— tó → vizes, lapos, csillogó\n— templom → magas, visszhangos, ünnepélyes\n— erdő → zöldes, sűrű, susogó\n— hegy → meredek, tömör, magasodó\n— gép → fémes, zúgó, ütemes\n— piac → zsibongó, tarka, fűszeres\n— hajó → üreges, ringó, sós\n— barlang → hűvös, üreges, nyirkos\n\n**Így lesz a tiéd.** Naponta egy kategória, öt perc. Olvasd fel hangosan, takard le, írd le fejből, majd keress a lakásban három dolgot, amelyre illik valamelyik szó. Egy kategória akkor van kész, ha fél perc alatt nyolc szót leírsz belőle gondolkodás nélkül. A saját szavaidat írd hozzá: azok jönnek majd a leggyorsabban.",
+        "en": "In a session the word has to come fast. Read this list through once before you begin, slowly, one category at a time, then put it away. Do not look at it while you work: your eye would pick from the list, and the impression would have no say.\n\n— **Colour and light:** white, black, grey, reddish, yellowish, bluish, greenish, brownish, faded, vivid, glittering, shadowy\n\n— **Surface:** rough, smooth, grainy, oily, fuzzy, cracked, clammy, brittle, silky, prickly, sticky, dusty\n\n— **Temperature:** hot, scorching, warm, lukewarm, cool, cold, icy, freezing, muggy, heated\n\n— **Sound:** quiet, humming, splashing, tapping, echoing, muffled, sharp, buzzing, rustling, ringing, rhythmic, distant\n\n— **Smell:** smoky, salty, earthy, musty, flowery, oily, fresh, stale, woody, chemical\n\n— **Taste:** salty, sweet, sour, bitter, tart, metallic, hot, spicy, chalky, greasy\n\n— **Size and shape:** tall, low, wide, narrow, curved, angular, round, flat, steep, hollow, solid, elongated\n\n— **Motion:** still, flowing, rising, falling, turning, rippling, vibrating, pulsing, slow, scattering\n\n— **Overall effect:** calm, spacious, oppressive, solemn, friendly, unfriendly, deserted, bustling, tense, homely\n\n**Ten words that are already names**\n\nIf the word on the left comes, write it in the margin as overlay and ask yourself: what is it like? The words on the right belong in your notes.\n\n— bridge → long, curved, spanning\n— tower → tall, narrow, upright\n— lake → watery, flat, glittering\n— church → tall, echoing, solemn\n— forest → greenish, dense, rustling\n— mountain → steep, solid, towering\n— machine → metallic, humming, rhythmic\n— market → buzzing, colourful, spicy\n— ship → hollow, rocking, salty\n— cave → cool, hollow, clammy\n\n**How to make it yours.** One category a day, five minutes. Read it aloud, cover it, write it down from memory, then find three things at home that one of the words fits. A category is ready when you can write eight words from it in half a minute without thinking. Add words of your own: they will be the first to come.",
+        "ro": "În sesiune cuvântul trebuie să vină repede. Citește lista o dată înainte să începi, încet, pe rând, categorie cu categorie, apoi pune-o deoparte. Nu te uita la ea în timp ce lucrezi: ochiul ar alege din listă, iar impresia n-ar mai avea niciun cuvânt de spus.\n\n— **Culoare și lumină:** alb, negru, cenușiu, roșcat, gălbui, albăstrui, verzui, maroniu, șters, viu, sclipitor, umbrit\n\n— **Suprafață:** aspru, neted, granulos, uleios, pufos, crăpat, jilav, casant, mătăsos, țepos, lipicios, prăfuit\n\n— **Temperatură:** fierbinte, arzător, cald, călduț, răcoros, rece, înghețat, geros, înăbușitor, încălzit\n\n— **Sunet:** liniștit, zumzăitor, clipocitor, ciocănit, cu ecou, înfundat, ascuțit, gălăgios, foșnitor, răsunător, ritmic, îndepărtat\n\n— **Miros:** afumat, sărat, de pământ, mucegăit, floral, uleios, proaspăt, stătut, lemnos, chimic\n\n— **Gust:** sărat, dulce, acru, amar, amărui, metalic, iute, condimentat, cretos, gras\n\n— **Mărime și formă:** înalt, scund, lat, îngust, arcuit, colțuros, rotund, plat, abrupt, scobit, masiv, alungit\n\n— **Mișcare:** nemișcat, curgător, ascendent, căzător, rotitor, unduitor, vibrant, pulsatoriu, lent, risipit\n\n— **Efect de ansamblu:** calm, spațios, apăsător, solemn, prietenos, neprietenos, părăsit, forfotitor, încordat, familiar\n\n**Zece cuvinte care sunt deja nume**\n\nDacă îți vine cuvântul din stânga, scrie-l pe margine ca suprapunere și întreabă-te: cum e? În însemnări intră cuvintele din dreapta.\n\n— pod → lung, arcuit, întins peste ceva\n— turn → înalt, îngust, vertical\n— lac → apos, plat, sclipitor\n— biserică → înalt, cu ecou, solemn\n— pădure → verzui, des, foșnitor\n— munte → abrupt, masiv, semeț\n— mașinărie → metalic, zumzăitor, ritmic\n— piață → gălăgios, pestriț, condimentat\n— corabie → scobit, legănat, sărat\n— peșteră → răcoros, scobit, jilav\n\n**Cum ți le însușești.** O categorie pe zi, cinci minute. Citește-o cu voce tare, acoper-o, scrie-o din memorie, apoi caută prin casă trei lucruri cărora li se potrivește vreun cuvânt. O categorie e gata când poți scrie din ea opt cuvinte în jumătate de minut, fără să te gândești. Adaugă și cuvintele tale: ele vor veni cel mai repede."
       }
     },
     {
@@ -47,13 +89,27 @@
       "kind": "markdown",
       "nevek": {
         "hu": "A négy lépés — a strukturált észlelés menete",
-        "en": "The Four Stages — the Order of Structured Perception",
-        "ro": "Cele patru etape — ordinea percepției structurate"
+        "en": "The Four Steps — the Order of Structured Perception",
+        "ro": "Cei patru pași — ordinea percepției structurate"
       },
       "text": {
-        "hu": "A gyakorlat ereje a **sorrendben** van. Mindig ugyanígy haladsz, mert a rögzített rend nem hagy időt az elemző elmének, hogy átvegye az irányítást. A rögzített renden át a vak célpont maga vezeti a kezed: a formái, hangjai és mozgása sorra a papírra íródnak, jóval azelőtt, hogy az elméd felfogná, mit lát. * Egy lap, egy toll, csendes szoba — és haladsz.\n\n**Nulladik: a cím.** A lap tetejére írj egy semleges azonosítót (például egy négyjegyű számot), amely a vak célpontodhoz tartozik. Ez nem varázslat: egy horgony a figyelemnek, semmi több.\n\n**Első lépés — a nyitó jel.** Rögtön a cím után, gondolkodás nélkül húzz egy **gyors, laza vonalat** a papíron — egyetlen mozdulat, a vállból, egy-két másodperc alatt. Nem rajz, nem jelentés: csak egy első, reflexszerű nyom, amely megnyitja az ülést. Ne akard szépnek vagy értelmesnek — épp a nem-gondolkodás a lényeg.\n\n**Második lépés — az öt érzék.** Most rövid, gyors **melléknevekkel** írd le, ami felmerül: színek, felületek, hőmérsékletek, hangok, ízek/szagok. *Melléknevek, ne főnevek* — a főnév már név, tehát elemző máz. Így: hűvös, sima, sötét, nyirkos, magas. Ha megjelenik egy név, jelöld meg a lap szélén, tedd le a tollat egy pillanatra, és folytasd. Kevés, de tiszta szó többet ér, mint egy hosszú lista.\n\n**Harmadik lépés — a dimenziók.** Most a **kiterjedést és a mozgást** rögzíted: nagy vagy kicsi, széles vagy keskeny, nyílt vagy zárt tér, kint vagy bent — és van-e mozgás: áramló, emelkedő, forgó, mozdulatlan. Ide tartozik egy rövid **érzelmi benyomás** is: milyen érzés lenne ott lenni? Nyugalmas, nyomasztó, tágas? Ez a benyomás is adat.\n\n**Negyedik lépés — a vázlat.** Végül egy **egyszerű, jelszerű rajz**: néhány alapforma, amely a fenti szavakat képpé fordítja — egy lejtő, egy vízszintes sík, egy szögletes tömb, egy hullámvonal. Nyilakkal jelölheted a mozgás irányát. A végén tegyél egy jelet a **legfontosabbnak érzett** elemre. Gyakran a rajz kirajzolja a távoli hely valódi vonalait, mielőtt tudatosan felismernéd őket. * Ne magyarázd meg a rajzot — ha már „tudod, mit rajzoltál”, az megint elemző máz.\n\n**És akkor — csak akkor — nézd meg a képet.** Az összevetés a következő lecke tárgya: nem a látványos egyezést keresed, hanem az egyes **leíró elemek** találatát és tévesztését, becsületesen.[FINE]* A csillaggal jelölt kijelentés a hagyomány saját, rendkívüli állítása — a belső gyümölcsök szerint mérd, ne bizonyított tényként.",
-        "en": "The power of the practice is in the **order**. You always proceed the same way, because the fixed sequence leaves the analytic mind no time to take over. Through this fixed order the blind target itself guides your hand: its shapes, sounds and motion write themselves onto the paper long before your mind grasps what it sees. * One sheet, one pen, a quiet room — and you go.\n\n**Step zero: the heading.** At the top of the sheet write a neutral identifier (for instance a four-digit number) belonging to your blind target. This is no magic: an anchor for attention, nothing more.\n\n**Step one — the opening mark.** Immediately after the heading, without thinking, draw a **quick, loose stroke** on the paper — a single movement from the shoulder, in a second or two. Not a drawing, not a meaning: just a first, reflexive trace that opens the session. Do not try to make it pretty or sensible — the not-thinking is the point.\n\n**Step two — the five senses.** Now, in short, quick **adjectives**, write what arises: colours, surfaces, temperatures, sounds, tastes/smells. *Adjectives, not nouns* — a noun is already a name, hence analytic overlay. Like this: cool, smooth, dark, damp, tall. If a name appears, mark it in the margin, set the pen down for a moment, and continue. A few clean words are worth more than a long list.\n\n**Step three — the dimensions.** Now you record **extent and motion**: large or small, wide or narrow, open or enclosed space, outside or inside — and whether there is motion: flowing, rising, turning, still. This includes a brief **emotional impression**: what would it feel like to be there? Calm, oppressive, spacious? That impression is data too.\n\n**Step four — the sketch.** Finally a **simple, sign-like drawing**: a few basic shapes that translate the words above into a picture — a slope, a horizontal plane, an angular block, a wavy line. You may mark the direction of motion with arrows. At the end, place a mark on the element that feels **most important**. Often the sketch traces the true lines of the distant place before you consciously recognise them. * Do not explain the drawing — if you already 'know what you drew', that is analytic overlay again.\n\n**And then — only then — look at the picture.** The comparison is the subject of the next lesson: you are not looking for a spectacular match but for the hit and miss of the individual **descriptive elements**, honestly.[FINE]* A statement marked with an asterisk is the tradition's own extraordinary claim — measure it by its inner fruits, not as a proven fact.",
-        "ro": "Puterea practicii stă în **ordine**. Procedezi mereu la fel, pentru că secvența fixă nu lasă minții analitice timp să preia controlul. Prin această ordine fixă, ținta oarbă însăși îți ghidează mâna: formele, sunetele și mișcarea ei se scriu pe hârtie cu mult înainte ca mintea ta să cuprindă ce vede. * O foaie, un stilou, o cameră liniștită — și pornești.\n\n**Pasul zero: antetul.** În capul foii scrie un identificator neutru (de pildă un număr din patru cifre) care aparține țintei tale oarbe. Nu e magie: o ancoră pentru atenție, nimic mai mult.\n\n**Pasul unu — semnul de deschidere.** Imediat după antet, fără să gândești, trage pe hârtie o **trăsătură rapidă, liberă** — o singură mișcare din umăr, într-o secundă sau două. Nu un desen, nu un înțeles: doar o primă urmă reflexă care deschide sesiunea. Nu încerca s-o faci frumoasă sau cu sens — ne-gândirea e esența.\n\n**Pasul doi — cele cinci simțuri.** Acum, în **adjective** scurte, rapide, scrie ce apare: culori, suprafețe, temperaturi, sunete, gusturi/mirosuri. *Adjective, nu substantive* — un substantiv e deja un nume, deci o suprapunere analitică. Așa: rece, neted, întunecat, umed, înalt. Dacă apare un nume, marchează-l pe margine, lasă stiloul jos o clipă și continuă. Câteva cuvinte curate valorează mai mult decât o listă lungă.\n\n**Pasul trei — dimensiunile.** Acum notezi **întinderea și mișcarea**: mare sau mic, lat sau îngust, spațiu deschis sau închis, afară sau înăuntru — și dacă există mișcare: curgătoare, urcătoare, rotitoare, nemișcată. Asta include o scurtă **impresie emoțională**: cum ar fi să fii acolo? Calm, apăsător, spațios? Impresia aceea e tot o informație.\n\n**Pasul patru — schița.** În final un **desen simplu, ca un semn**: câteva forme de bază care traduc cuvintele de mai sus într-o imagine — o pantă, un plan orizontal, un bloc unghiular, o linie ondulată. Poți marca direcția mișcării cu săgeți. La final, pune un semn pe elementul care ți se pare **cel mai important**. Adesea schița trasează liniile adevărate ale locului îndepărtat înainte să le recunoști conștient. * Nu explica desenul — dacă deja «știi ce ai desenat», e din nou suprapunere analitică.\n\n**Și abia atunci — numai atunci — privește imaginea.** Comparația e subiectul lecției următoare: nu cauți o potrivire spectaculoasă, ci nimerirea și ratarea elementelor **descriptive** individuale, cu onestitate.[FINE]* Afirmațiile marcate cu asterisc sunt pretențiile extraordinare proprii tradiției — măsoară-le după roadele lor lăuntrice, nu ca pe fapte dovedite."
+        "hu": "A gyakorlat ereje a **sorrendben** van. Mindig ugyanígy haladsz, mert a rögzített rend nem hagy időt az elemző elmének, hogy átvegye az irányítást. A rögzített renden át a vak célpont maga vezeti a kezed: a formái, hangjai és mozgása sorra a papírra íródnak, jóval azelőtt, hogy az elméd felfogná, mit lát. * Néhány üres lap, egy toll, csendes szoba és egy vak célpont kell hozzá. A szemed végig nyitva van.\n\n**Fejléc.** A lap tetejére írd fel a dátumot, az időt és a célpont nyolcjegyű számát.\n\n**1. A nyitó jel és a megfejtése, fél perc.** A szám után azonnal, gondolkodás nélkül húzz egy gyors, laza vonalat. Egy-két másodperc az egész. Ez az *ideogram*. Utána a toll hegyével lassan menj végig rajta, és írj mellé két dolgot:\n\n— **A:** hogyan mozog, és milyen érzetű. Emelkedik, hullámzik, vízszintesen fut, megtörik; kemény, puha, folyékony, levegős.\n\n— **B:** az első szó, amely magától jön az alapjellegre: víz, szárazföld, hegy, építmény, élőlény, mozgás. Ha három másodpercen belül nem jön, maradjon üresen.\n\nPélda: hullámzó vonal, A: „fel-le, lágy”, B: „víz”. Ha a vonal több külön részből áll, mindegyiket külön fejtsd meg. Ha úgy érzed, hogy rajzoltad, írd le újra a számot, és húzz egy másikat. Összesen legfeljebb három jelet húzz.\n\n**2. Az öt érzék, 4 perc.** Rövid, gyors **melléknevek**, egyenként 1–3 másodperc: színek, felületek, hőmérséklet, hangok, szagok, ízek. A főnév már név, tehát elemző máz (a haladó modul és a gyakorlatok *rávetítésnek* hívják). Ha megjelenik egy, írd a lap szélére, tedd le a tollat egy lélegzetnyi időre, és folytasd. Kevés, de tiszta szó többet ér, mint egy hosszú lista.\n\n**3. A dimenziók, 3 perc.** Nagy vagy kicsi, széles vagy keskeny, nyílt vagy zárt, kint vagy bent. Van-e mozgás: áramló, emelkedő, forgó? Végül egy szó arról, milyen lenne ott lenni: nyugalmas, nyomasztó, tágas. Ez a benyomás is adat.\n\n**4. A vázlat, 3 perc.** A szavaidat rajzold le egyszerű jelekkel. Lejtő vagy csúcs a hegy, derékszög az ember alkotta dolog, hullámvonal a víz, vízszintes a sík, kör a kerek tárgy, nyitott hurok az élőlény, nyíl a mozgás iránya. Ami lent érződött, lentre kerüljön, ami nagy volt, legyen nagy. A **legfontosabbnak érzett** elemhez tegyél egy X-et. Gyakran a rajz kirajzolja a távoli hely valódi vonalait, mielőtt tudatosan felismernéd őket. * Ha „tudod, mit rajzoltál”, az máz: írd a lap szélére.\n\n**Zárás.** Írd a lap aljára: VÉGE, és az időt. Ezután semmit nem teszel hozzá.\n\n**Hol tartasz a nagy protokollban?** Ez a négy lépés az alapiskola saját felosztása. A hatszakaszos protokollban az 1. lépés az I. szakasz; a 2. lépés és a méretek a II.; a mozgás, az összhatás és a vázlat a III. szakasz.\n\nA kép megnézésének és az összevetésnek a menetét a következő lecke adja: „Pontozás — a vak rangsor és a három jel”. Olvasd el, mielőtt az első borítékot kibontod.[FINE]* A csillaggal jelölt kijelentés a hagyomány saját, rendkívüli állítása — a saját tapasztalatod szerint mérd, ne bizonyított tényként.",
+        "en": "The strength of the practice is in its **order**. You always proceed the same way, because a fixed sequence leaves the analysing mind no time to take over. Through this fixed order the blind target itself guides your hand: its shapes, sounds and motion write themselves onto the paper one after another, long before your mind grasps what it sees. * You need a few blank sheets, a pen, a quiet room and a blind target. Your eyes stay open throughout.\n\n**Heading.** At the top of the page write the date, the time and the target's eight-digit number.\n\n**1. The opening mark and its decoding, half a minute.** Right after the number, without thinking, draw one quick, loose line. It takes a second or two. This is the *ideogram*. Then trace it slowly with the tip of your pen and write two things beside it:\n\n— **A:** how it moves and how it feels. It rises, ripples, runs level, breaks; it is hard, soft, liquid, airy.\n\n— **B:** the first word that comes by itself for its basic nature: water, land, mountain, structure, living being, motion. If nothing comes within three seconds, leave it blank.\n\nAn example: a wavy line, A: “up and down, soft”, B: “water”. If the line has several separate parts, decode each of them. If you feel that you drew it on purpose, write the number again and make another. Make no more than three marks in all.\n\n**2. The five senses, 4 minutes.** Short, quick **adjectives**, 1–3 seconds each: colours, surfaces, temperature, sounds, smells, tastes. A noun is already a name, which makes it analytic overlay. If one appears, write it in the margin, put the pen down for the length of a breath, and carry on. A few clean words are worth more than a long list.\n\n**3. The dimensions, 3 minutes.** Large or small, wide or narrow, open or enclosed, outside or inside. Is anything moving: flowing, rising, turning? Finally, one word for what it would be like to be there: restful, oppressive, spacious. That impression is data too.\n\n**4. The sketch, 3 minutes.** Draw your words with simple signs. A slope or peak is a mountain, a right angle something man-made, a wavy line water, a horizontal line level ground, a circle a round object, an open loop a living being, an arrow the direction of motion. What felt low goes low on the page; what was large, draw large. Put an X on the element that feels **most important**. Often the sketch traces the true lines of the distant place before you consciously recognise them. * If you “know what you have drawn”, that is overlay: write it in the margin.\n\n**Closing.** At the bottom of the page write END and the time. After that you add nothing.\n\n**Where are you in the full protocol?** These four steps are this basic school's own division. In the six-stage protocol, step 1 is Stage I; step 2 and the sizes belong to Stage II; motion, overall effect and the sketch are Stage III.\n\nHow to look at the picture and compare is the subject of the next lesson, “Scoring — the Blind Ranking and the Three Marks”. Read it before you open your first envelope.[FINE]* A statement marked with an asterisk is the tradition's own extraordinary claim — measure it by your own experience, not as a proven fact.",
+        "ro": "Puterea practicii stă în **ordine**. Mergi mereu la fel, pentru că o succesiune fixă nu-i lasă minții analitice timp să preia controlul. Prin această ordine fixă, ținta oarbă însăși îți călăuzește mâna: formele, sunetele și mișcarea ei se scriu pe hârtie una după alta, cu mult înainte ca mintea ta să priceapă ce vede. * Ai nevoie de câteva foi goale, un stilou, o cameră liniștită și o țintă oarbă. Ții ochii deschiși tot timpul.\n\n**Antetul.** În capul foii scrie data, ora și numărul de opt cifre al țintei.\n\n**1. Semnul de deschidere și descifrarea lui, jumătate de minut.** Imediat după număr, fără să te gândești, trage o linie rapidă și liberă. Durează o secundă sau două. Aceasta e *ideograma*. Apoi mergi încet pe ea cu vârful stiloului și scrie alături două lucruri:\n\n— **A:** cum se mișcă și ce senzație dă. Urcă, unduiește, merge drept, se frânge; e tare, moale, lichidă, aerată.\n\n— **B:** primul cuvânt care vine de la sine pentru firea ei de bază: apă, uscat, munte, construcție, ființă vie, mișcare. Dacă nu vine nimic în trei secunde, lasă locul gol.\n\nUn exemplu: linie unduită, A: „sus-jos, moale”, B: „apă”. Dacă linia are mai multe părți separate, descifrează-le pe fiecare. Dacă simți că ai desenat-o dinadins, scrie din nou numărul și trage alta. Trage cel mult trei semne în total.\n\n**2. Cele cinci simțuri, 4 minute.** **Adjective** scurte și rapide, câte 1–3 secunde fiecare: culori, suprafețe, temperatură, sunete, mirosuri, gusturi. Substantivul e deja un nume, deci suprapunere analitică. Dacă apare unul, scrie-l pe margine, lasă stiloul jos cât o respirație și continuă. Câteva cuvinte curate valorează mai mult decât o listă lungă.\n\n**3. Dimensiunile, 3 minute.** Mare sau mic, lat sau îngust, deschis sau închis, afară sau înăuntru. Se mișcă ceva: curge, urcă, se rotește? La urmă, un cuvânt despre cum ar fi să fii acolo: odihnitor, apăsător, spațios. Și impresia aceasta e o informație.\n\n**4. Schița, 3 minute.** Desenează-ți cuvintele cu semne simple. Panta sau vârful e un munte, unghiul drept e ceva făcut de om, linia unduită e apă, orizontala e loc drept, cercul e un obiect rotund, bucla deschisă e o ființă vie, săgeata arată direcția mișcării. Ce s-a simțit jos vine jos pe foaie, ce a fost mare se desenează mare. Pune un X la elementul care ți se pare **cel mai important**. Adesea schița trasează liniile adevărate ale locului îndepărtat înainte să le recunoști conștient. * Dacă „știi ce ai desenat”, e suprapunere: scrie-o pe margine.\n\n**Închiderea.** Scrie în josul foii SFÂRȘIT și ora. După aceea nu mai adaugi nimic.\n\n**Unde te afli în protocolul mare?** Acești patru pași sunt împărțirea proprie a acestei școli de bază. În protocolul în șase etape, pasul 1 este etapa I; pasul 2 și mărimile țin de etapa a II-a; mișcarea, efectul de ansamblu și schița sunt etapa a III-a.\n\nCum privești imaginea și cum compari afli din lecția următoare, „Notarea — clasamentul orb și cele trei semne”. Citește-o înainte să deschizi primul plic.[FINE]* Afirmațiile marcate cu asterisc sunt pretențiile extraordinare proprii tradiției — măsoară-le după propria ta experiență, nu ca pe fapte dovedite."
+      }
+    },
+    {
+      "id": "rvb-md-scoring",
+      "kind": "markdown",
+      "nevek": {
+        "hu": "Pontozás — a vak rangsor és a három jel",
+        "en": "Scoring — the Blind Ranking and the Three Marks",
+        "ro": "Notarea — clasamentul orb și cele trei semne"
+      },
+      "text": {
+        "hu": "A „hűvös, sima, világos” szinte bármely képre illik. Ha csak kipipálod, ami stimmel, mindig elégedett leszel, és semmit nem tudsz meg. Ezért két dolgot csinálsz, ebben a sorrendben: előbb vakon rangsorolsz, utána jelölöd a leírókat.\n\n**1. Vak rangsor, 5 perc, a cél ismerete nélkül**\n\n1. A lezárt lapon számozd meg a leíróidat. Innentől nem írsz hozzájuk.\n\n2. Csúsztasd ki a célképet a borítékból képpel lefelé, úgy, hogy ne lásd, és tegyél a hátoldalára egy apró ceruzapontot.\n\n3. Húzz a pakliból három másik borítékot, és azokat a képeket is képpel lefelé vedd ki.\n\n4. Csukott szemmel keverd össze a négyet, aztán fordítsd fel őket.\n\n5. A jegyzeted alapján állítsd sorba: 1. illik a legjobban, 4. a legkevésbé. Írd le a sorrendet, és csak ezután keresd meg a pontot.\n\nTalálat csak az első hely. Négy képnél a véletlen **25%**. Ha társad van, ő teszi eléd a négy képet, és kimegy, amíg rangsorolsz.\n\n**2. A leírók jelölése, 3 perc, a cél ismeretében**\n\n— **+** illik a képre\n— **–** nem illik\n— **?** a képről nem dönthető el, például egy szag\n\nAz arány: plusz osztva a plusz és a mínusz összegével. A kérdőjeleket külön számold. Példa: 12 plusz, 6 mínusz, 5 kérdőjel; 12 / 18, vagyis 67%. Ebből azt látod, melyik érzéked ad használható szavakat. Azt, hogy a célpontot írtad-e le, a rangsor mutatja meg. Néha mérd össze ugyanazt a jegyzetet egy találomra húzott másik képpel: ha arra is ugyanannyi plusz jár, túl általános szavakat használsz.\n\n**Mennyi az elég?** Az ülések számát előre írd le, például húszat. Minden ülés bekerül, a rosszul sikerült is, és a sorozat közben nem összesítesz.\n\n— 20 ülésnél a véletlen átlaga 5 első hely. Kilenc vagy több kb. 4% eséllyel jön ki puszta szerencséből.\n\n— 40 ülésnél a véletlen átlaga 10. Tizenhat vagy több kb. 2,6% eséllyel.\n\nHa a sorozatod a véletlen körül marad, az is teljes értékű eredmény. Új sorozatot új, előre leírt számmal kezdj.\n\n**A naplóba:** a cél helye a rangsorban; a pluszok, mínuszok és kérdőjelek száma; a legpontosabb elem; a leginkább téves elem. És külön egy mondat arról, milyen volt a figyelmed. Ez a másik mérce, erről az „Etika, megkülönböztetés, biztonság” lecke beszél.",
+        "en": "“Cool, smooth, bright” fits almost any picture. If you only tick what matches, you will always be satisfied and never learn anything. So you do two things, in this order: first you rank blind, then you mark your descriptors.\n\n**1. Blind ranking, 5 minutes, without knowing the target**\n\n1. Number the descriptors on your closed page. From here on you add nothing to them.\n\n2. Slide the target picture out of its envelope face down, without seeing it, and put a tiny pencil dot on its back.\n\n3. Draw three more envelopes from the deck and take those pictures out face down as well.\n\n4. Close your eyes, shuffle the four, then turn them over.\n\n5. Put them in order by your notes: 1 fits best, 4 fits least. Write the order down, and only then look for the dot.\n\nOnly first place counts as a hit. With four pictures, chance is **25%**. If you have a partner, they lay out the four pictures and leave the room while you rank them.\n\n**2. Marking the descriptors, 3 minutes, once you know the target**\n\n— **+** fits the picture\n— **–** does not fit\n— **?** cannot be decided from the picture, a smell for instance\n\nThe ratio is pluses divided by pluses and minuses together. Count the question marks separately. An example: 12 pluses, 6 minuses, 5 question marks; 12 / 18, or 67%. This shows which of your senses gives you usable words. Whether you described the target at all is shown by the ranking. Now and then, compare the same notes with another picture drawn at random: if it earns just as many pluses, your words are too general.\n\n**How much is enough?** Write down the number of sessions in advance, twenty for example. Every session goes in, the bad ones too, and you do not add anything up along the way.\n\n— In 20 sessions chance gives 5 first places on average. Nine or more come from luck alone about 4% of the time.\n\n— In 40 sessions chance gives 10. Sixteen or more come about 2.6% of the time.\n\nIf your series stays around chance, that is a full result as well. Start a new series with a new number, written down in advance.\n\n**In your journal:** the target's place in the ranking; the number of pluses, minuses and question marks; the most accurate element; the most mistaken one. And separately, one sentence on what your attention was like. That is the other measure, described in the lesson “Ethics, Discernment, Safety”.",
+        "ro": "„Rece, neted, luminos” se potrivește aproape oricărei imagini. Dacă doar bifezi ce se potrivește, vei fi mereu mulțumit și nu vei afla nimic. De aceea faci două lucruri, în ordinea aceasta: întâi clasezi orb, apoi îți marchezi descriptorii.\n\n**1. Clasamentul orb, 5 minute, fără să cunoști ținta**\n\n1. Numerotează descriptorii de pe foaia închisă. De aici încolo nu le mai adaugi nimic.\n\n2. Scoate imaginea-țintă din plic cu fața în jos, fără s-o vezi, și fă-i pe spate un punct mic cu creionul.\n\n3. Trage din pachet alte trei plicuri și scoate și acele imagini tot cu fața în jos.\n\n4. Cu ochii închiși, amestecă-le pe toate patru, apoi întoarce-le.\n\n5. Așază-le în ordine după însemnările tale: 1 se potrivește cel mai bine, 4 cel mai puțin. Notează ordinea și abia apoi caută punctul.\n\nDoar primul loc e nimerire. La patru imagini, întâmplarea dă **25%**. Dacă ai un partener, el îți pune în față cele patru imagini și iese din cameră cât le clasezi.\n\n**2. Marcarea descriptorilor, 3 minute, după ce cunoști ținta**\n\n— **+** se potrivește cu imaginea\n— **–** nu se potrivește\n— **?** nu se poate hotărî din imagine, de pildă un miros\n\nRaportul este numărul de plusuri împărțit la plusuri și minusuri împreună. Semnele de întrebare le numeri separat. Un exemplu: 12 plusuri, 6 minusuri, 5 semne de întrebare; 12 / 18, adică 67%. De aici vezi care simț îți dă cuvinte folositoare. Dacă ai descris într-adevăr ținta, asta o arată clasamentul. Din când în când compară aceleași însemnări cu o altă imagine, trasă la întâmplare: dacă primește la fel de multe plusuri, cuvintele tale sunt prea generale.\n\n**Cât e destul?** Scrie dinainte numărul sesiunilor, de pildă douăzeci. Intră fiecare sesiune, și cele nereușite, iar pe parcurs nu faci niciun total.\n\n— La 20 de sesiuni întâmplarea dă în medie 5 locuri întâi. Nouă sau mai multe ies din pur noroc în circa 4% din cazuri.\n\n— La 40 de sesiuni dă 10. Șaisprezece sau mai multe ies în circa 2,6% din cazuri.\n\nDacă seria ta rămâne în jurul întâmplării, și acela e un rezultat întreg. O serie nouă o începi cu un număr nou, scris dinainte.\n\n**În jurnal:** locul țintei în clasament; numărul de plusuri, minusuri și semne de întrebare; elementul cel mai exact; elementul cel mai greșit. Și, separat, o propoziție despre cum ți-a fost atenția. Aceasta e cealaltă măsură, despre care vorbește lecția „Etică, discernământ, siguranță”."
       }
     },
     {
@@ -104,55 +160,63 @@
       "kind": "timer",
       "nevek": {
         "hu": "A négylépéses ülés — 12 perc",
-        "en": "The Four-Stage Session — 12 min",
-        "ro": "Sesiunea în patru etape — 12 min"
+        "en": "The Four-Step Session — 12 min",
+        "ro": "Sesiunea în patru pași — 12 min"
       },
       "timer": {
         "durationSeconds": 720,
         "instructions": {
-          "hu": "Vak célponttal dolgozol (egy nem látott kép egy lezárt borítékban vagy egy megjelölt, még meg nem nyitott véletlen kép). Írd fel a semleges azonosítót, majd haladj a négy lépésen: nyitó jel → öt érzék (melléknevek) → dimenziók és mozgás és érzelmi benyomás → egyszerű vázlat, a legfontosabb elem megjelölésével. Ha bármikor felvillan egy név, jelöld a lap szélén, tedd le a tollat egy pillanatra, és térj vissza a nyers érzethez. Csak az ülés végén nézd meg a képet.",
-          "en": "You work with a blind target (an unseen picture in a sealed envelope, or a marked, not-yet-opened random image). Write the neutral identifier, then move through the four stages: opening mark → five senses (adjectives) → dimensions and motion and emotional impression → a simple sketch, marking the most important element. If a name flashes up at any point, mark it in the margin, set the pen down for a moment, and return to the raw sensation. Look at the picture only at the end of the session.",
-          "ro": "Lucrezi cu o țintă oarbă (o imagine nevăzută într-un plic sigilat, sau o imagine aleatoare marcată, încă nedeschisă). Scrie identificatorul neutru, apoi treci prin cele patru etape: semnul de deschidere → cele cinci simțuri (adjective) → dimensiuni și mișcare și impresie emoțională → o schiță simplă, marcând elementul cel mai important. Dacă în orice moment apare un nume, marchează-l pe margine, lasă stiloul jos o clipă și revino la senzația brută. Privește imaginea doar la finalul sesiunii."
+          "hu": "Készíts elő egy vak célpontot: a kevert pakliból húzott, bontatlan borítékot, vagy a társadtól kapott számot. Írd a lap tetejére a dátumot, az időt és a számot. Az első jelzésre húzz egy gyors, laza vonalat, aztán fejtsd meg: A, hogyan mozog és milyen érzetű; B, az első szó az alapjellegére, vagy üres hely. Utána melléknevek az öt érzékhez, egyenként 1–3 másodperc. Majd a dimenziók, a mozgás és egy szó az összhatásra. Végül egyszerű vázlat, X a legfontosabb elemen. Ha név villan be, írd a lap szélére, tedd le a tollat egy lélegzetre, és folytasd. A végén írd oda, hogy VÉGE, és az időt. A borítékot csak az időzítő után bontod ki, a „Pontozás” lecke szerint.",
+          "en": "Prepare a blind target: an unopened envelope drawn from the shuffled deck, or a number given to you by a partner. At the top of the page write the date, the time and the number. At the first signal draw one quick, loose line, then decode it: A, how it moves and how it feels; B, the first word for its basic nature, or a blank. Then adjectives for the five senses, 1–3 seconds each. Then the dimensions, any motion and one word for the overall effect. Finally a simple sketch with an X on the most important element. If a name flashes in, write it in the margin, put the pen down for a breath, and carry on. At the end write END and the time. Open the envelope only after the timer, following the lesson “Scoring”.",
+          "ro": "Pregătește o țintă oarbă: un plic nedeschis tras din pachetul amestecat sau un număr primit de la partener. În capul foii scrie data, ora și numărul. La primul semnal trage o linie rapidă și liberă, apoi descifreaz-o: A, cum se mișcă și ce senzație dă; B, primul cuvânt pentru firea ei de bază, sau loc gol. Urmează adjective pentru cele cinci simțuri, câte 1–3 secunde. Apoi dimensiunile, mișcarea și un cuvânt pentru efectul de ansamblu. La sfârșit o schiță simplă, cu un X pe elementul cel mai important. Dacă îți sare în minte un nume, scrie-l pe margine, lasă stiloul jos cât o respirație și continuă. La final scrie SFÂRȘIT și ora. Plicul îl deschizi abia după cronometru, după lecția „Notarea”."
         },
         "intervals": [
           {
+            "atSecond": 20,
+            "label": {
+              "hu": "Nyitó jel — egy gyors, laza vonal",
+              "en": "Opening mark — one quick, loose line",
+              "ro": "Semnul de deschidere — o linie rapidă, liberă"
+            }
+          },
+          {
+            "atSecond": 30,
+            "label": {
+              "hu": "A jel megfejtése — A: mozgás és érzet, B: alapjelleg",
+              "en": "Decode the mark — A: motion and feel, B: basic nature",
+              "ro": "Descifrează semnul — A: mișcare și senzație, B: firea de bază"
+            }
+          },
+          {
             "atSecond": 60,
             "label": {
-              "hu": "Nyitó jel — gyors, laza vonal",
-              "en": "Opening mark — a quick, loose stroke",
-              "ro": "Semnul de deschidere — o trăsătură rapidă, liberă"
+              "hu": "Öt érzék — melléknevek, 1–3 másodpercenként",
+              "en": "Five senses — adjectives, one every 1–3 seconds",
+              "ro": "Cele cinci simțuri — adjective, la 1–3 secunde"
             }
           },
           {
-            "atSecond": 180,
+            "atSecond": 300,
             "label": {
-              "hu": "Öt érzék — melléknevek, ne nevek",
-              "en": "Five senses — adjectives, not names",
-              "ro": "Cele cinci simțuri — adjective, nu nume"
+              "hu": "Dimenziók, mozgás, összhatás",
+              "en": "Dimensions, motion, overall effect",
+              "ro": "Dimensiuni, mișcare, efect de ansamblu"
             }
           },
           {
-            "atSecond": 400,
+            "atSecond": 480,
             "label": {
-              "hu": "Dimenziók — méret, mozgás, érzelmi benyomás",
-              "en": "Dimensions — size, motion, emotional impression",
-              "ro": "Dimensiuni — mărime, mișcare, impresie emoțională"
+              "hu": "Vázlat — egyszerű jelek, X a fő elemen",
+              "en": "Sketch — simple signs, X on the main element",
+              "ro": "Schița — semne simple, X pe elementul principal"
             }
           },
           {
-            "atSecond": 560,
+            "atSecond": 660,
             "label": {
-              "hu": "Vázlat — egyszerű formák, jelöld a fő elemet",
-              "en": "Sketch — simple shapes, mark the main element",
-              "ro": "Schița — forme simple, marchează elementul principal"
-            }
-          },
-          {
-            "atSecond": 690,
-            "label": {
-              "hu": "Zárás — tedd le a lapot, most nézd meg a képet",
-              "en": "Close — set the page down, now look at the picture",
-              "ro": "Închidere — lasă foaia jos, acum privește imaginea"
+              "hu": "Zárás — írd oda: VÉGE, és az időt",
+              "en": "Closing — write END and the time",
+              "ro": "Închidere — scrie SFÂRȘIT și ora"
             }
           }
         ]
@@ -162,14 +226,14 @@
       "id": "rvb-md-ethics",
       "kind": "markdown",
       "nevek": {
-        "hu": "Kerítések — etika, megkülönböztetés, biztonság",
-        "en": "Fences — Ethics, Discernment, Safety",
-        "ro": "Garduri — Etică, Discernământ, Siguranță"
+        "hu": "Etika, megkülönböztetés, biztonság",
+        "en": "Ethics, Discernment, Safety",
+        "ro": "Etică, discernământ, siguranță"
       },
       "text": {
-        "hu": "Egy figyelem-gyakorlatnak is vannak kőkemény határai. Ezek nem díszek: nélkülük a gyakorlat könnyen csúszik önámításba vagy kárba.\n\n**Önmagadra irányul, semleges célpontokon.** A célpont mindig egy semleges, vak kép — tájkép, tárgy, épület —, nem pedig egy **nevesített, élő ember** magánélete. Más embert az engedélye nélkül „megnézni” a szabad akarat megsértése; a Bardon-i etika ezt egyértelműen tiltja. Ha valakiről akarsz „megtudni” valamit, a helyes út a nyílt, beleegyezésen alapuló beszélgetés — nem a távérzékelés.\n\n**Nem döntéshozó eszköz.** A gyakorlat nem ad megbízható választ valós kérdésekre, és tudatosan **nem** használjuk erre. Konkrétan elutasítjuk: a nyereményjátékot, a tőzsdét és minden „pszi-pénzt”; eltűnt emberek, holttestek vagy bűncselekmény-áldozatok felkutatását és bármiféle „koordináta” továbbítását hatóságoknak vagy családoknak; a dátumhoz kötött katasztrófa-jóslatokat, a félelemből fakadó felhalmozást és a „ne bízz a szomszédban” hangulatkeltést. Aki a megérzéseire valós, súlyos döntést épít, kárt okozhat magának és másoknak.\n\n**Az őszinte pontozás a lelke.** A gyakorlat egyetlen becsületes mértéke a **hosszú távú találati arány**, amelyben a tévesztést *ugyanolyan gondosan* rögzíted, mint a találatot. Egyetlen látványos egyezés semmit sem bizonyít — a véletlen is termel egyezéseket. Ha valaha azt veszed észre, hogy csak a találatokat jegyzed fel, állj meg: az önámítás itt kezdődik.\n\n**Sérülékeny helyzetek és egészség — a legszigorúbb határ.** Ez a gyakorlat felnőtteknek szól, nyugodt állapotban; nem gyerekeknek és nem krízisben lévőknek. Ha a gyakorlás közben szorongás, rossz alvás vagy tolakodó gondolatok erősödnek, **hagyd abba**. És egy dolgot élesen ki kell mondani: ha valaha **parancsoló hangokat** hallasz, vagy azt érzed, hogy ártanál magadnak vagy másnak, az **nem „pszichikus élmény”, hanem orvosi vészhelyzet** — fordulj azonnal szakemberhez vagy a sürgősségi ellátáshoz. Semmilyen itt leírt gyakorlat nem diagnózis és nem terápia, és **soha nem helyettesíti az orvosi vagy pszichológiai ellátást** — betegség esetén az első lépés mindig a szakember. A gyakorlat halogatásra sosem ok.",
-        "en": "Even an attention practice has iron boundaries. These are not ornaments: without them the practice slips easily into self-deception or harm.\n\n**Directed at yourself, on neutral targets.** The target is always a neutral, blind image — a landscape, an object, a building — and never the private life of a **named, living person**. To 'view' another person without their consent is a violation of free will; Bardon's ethics forbid it plainly. If you want to 'learn' something about someone, the right path is an open, consented conversation — not remote viewing.\n\n**Not a decision-tool.** The practice gives no reliable answer to real questions, and we deliberately do **not** use it for that. We specifically decline: lotteries, trading and any 'psi-money'; the locating of missing people, bodies or crime victims and the passing of any 'coordinates' to authorities or families; date-bound disaster prophecy, fear-driven stockpiling, and 'do not trust your neighbour' scaremongering. Whoever builds a real, weighty decision on their hunches may harm themselves and others.\n\n**Honest scoring is its soul.** The one honest measure of the practice is the **long-run hit-rate**, in which you record the miss *as carefully as* the hit. A single spectacular match proves nothing — chance produces matches too. If you ever notice that you record only the hits, stop: self-deception begins right there.\n\n**Vulnerable situations and health — the strictest boundary.** This practice is for adults in a calm state; not for children and not for people in crisis. If anxiety, poor sleep or intrusive thoughts strengthen during practice, **stop**. And one thing must be said sharply: if you ever hear **commanding voices**, or feel that you might harm yourself or another, that is **not a 'psychic experience' but a medical emergency** — turn at once to a professional or emergency services. No practice described here is a diagnosis or a therapy, and it **never replaces medical or psychological care** — in illness the first step is always the professional. The practice is never a reason to delay it.",
-        "ro": "Chiar și o practică a atenției are granițe de fier. Nu sunt ornamente: fără ele practica alunecă ușor în autoamăgire sau vătămare.\n\n**Îndreptată spre tine, pe ținte neutre.** Ținta e întotdeauna o imagine neutră, oarbă — un peisaj, un obiect, o clădire — și niciodată viața privată a unei **persoane numite, în viață**. A «vedea» o altă persoană fără consimțământul ei e o încălcare a liberului arbitru; etica lui Bardon o interzice limpede. Dacă vrei să «afli» ceva despre cineva, calea corectă e o conversație deschisă, cu consimțământ — nu remote viewing-ul.\n\n**Nu e un instrument de decizie.** Practica nu dă răspunsuri de încredere la întrebări reale, și în mod deliberat **nu** o folosim pentru asta. Refuzăm anume: loterii, tranzacții și orice «psi-bani»; localizarea persoanelor dispărute, a cadavrelor sau a victimelor infracțiunilor și transmiterea oricăror «coordonate» autorităților sau familiilor; profeții de dezastre cu dată, stocarea din frică și sperietorile de tip «nu te încrede în vecinul tău». Cine își clădește o decizie reală, grea pe bănuielile sale poate să se vatăme pe sine și pe alții.\n\n**Notarea onestă e sufletul ei.** Singura măsură onestă a practicii e **rata de nimeriri pe termen lung**, în care notezi ratarea *la fel de atent ca* nimerirea. O singură potrivire spectaculoasă nu dovedește nimic — și întâmplarea produce potriviri. Dacă vreodată observi că notezi doar nimeririle, oprește-te: autoamăgirea începe exact acolo.\n\n**Situații vulnerabile și sănătate — cea mai strictă graniță.** Această practică e pentru adulți într-o stare calmă; nu pentru copii și nu pentru oameni în criză. Dacă anxietatea, somnul prost sau gândurile intruzive se intensifică în timpul practicii, **oprește-te**. Și un lucru trebuie spus tăios: dacă vreodată auzi **voci care poruncesc**, sau simți că ai putea să te vatămi pe tine sau pe altcineva, asta **nu e o «experiență psihică», ci o urgență medicală** — apelează de îndată la un profesionist sau la serviciile de urgență. Nicio practică descrisă aici nu e un diagnostic sau o terapie, și **nu înlocuiește niciodată îngrijirea medicală sau psihologică** — în boală primul pas e întotdeauna profesionistul. Practica nu e niciodată un motiv să o amâni."
+        "hu": "**Mire használod.** Semleges, vak képekre: tájra, tárgyra, épületre. Nevesített, élő embert a beleegyezése nélkül nem nézel meg. Ha valakiről tudni szeretnél valamit, kérdezd meg tőle.\n\n**Mire nem.** A benyomás gyakran téved, ezért nem építesz rá döntést: sem pénzügyit, sem egészségügyit. Fogadáshoz, tőzsdéhez nem használod, és nem küldesz tippet senkinek eltűnt emberről vagy jövőbeli eseményről. Egy téves nyom valódi embereket vihet félre.\n\n**Két külön mérce.** A gyakorlatnak két eredménye van, és mindkettőt másképp olvasod le.\n\n1. **A figyelmed:** mennyire voltál jelen, nyugodt és őszinte. Minden ülés után egy mondatban írod le, például: „Kétszer kalandoztam el, mindkétszer észrevettem.” Egy hónap mondatait egyben elolvasva látszik a változás.\n\n2. **Kalibráció:** a vak rangsor első helyeinek aránya a 25%-hoz mérve, asszociatív próbánál a találatok aránya az 50%-hoz mérve, mindig előre rögzített hosszúságú sorozaton.\n\nAz egyik nem helyettesíti a másikat. Lehetsz hónapról hónapra nyugodtabb úgy, hogy a rangsorod a véletlen körül marad; és egy jól sikerült sorozat sem mondja meg, figyelmesebb lettél-e.\n\n**Az őszinte pontozás a lelke.** A tévesztést *ugyanolyan gondosan* rögzíted, mint a találatot. Egyetlen látványos egyezés semmit nem bizonyít, mert a véletlen is termel egyezéseket. Ha azt veszed észre, hogy csak a jól sikerült üléseket írod fel, állj meg, és pótold a többit: az önámítás itt kezdődik.\n\n**Mikor hagyd ki.** Fáradtan vagy felzaklatva ne ülj le; másnap is ott lesz a pakli. Ha a gyakorlás tartósan nyugtalanít vagy rontja az alvásodat, hagyd abba, és beszélj róla orvossal.",
+        "en": "**What you use it for.** Neutral, blind pictures: a landscape, an object, a building. You do not view a named, living person without their consent. If you want to know something about someone, ask them.\n\n**What you do not use it for.** Impressions are often wrong, so you build no decision on them, financial or medical. You do not use them for betting or trading, and you send no one tips about a missing person or a future event. A false lead can send real people the wrong way.\n\n**Two separate measures.** The practice has two results, and you read each of them differently.\n\n1. **Your attention:** how present, calm and honest you were. You put it in one sentence after every session, for example: “I drifted off twice and noticed it both times.” Read a month of these sentences together and the change shows.\n\n2. **Calibration:** the share of first places in the blind ranking measured against 25%, or in associative trials the share of hits measured against 50%, always over a series whose length was fixed in advance.\n\nOne does not replace the other. You can grow calmer month by month while your ranking stays around chance; and a good series does not tell you whether you have become more attentive.\n\n**Honest scoring is the heart of it.** You record a miss *just as carefully* as a hit. A single spectacular match proves nothing, because chance produces matches too. If you notice that you are only writing up the sessions that went well, stop and add the rest: that is where self-deception begins.\n\n**When to skip it.** Do not sit down when you are tired or upset; the deck will still be there tomorrow. If the practice leaves you uneasy for long or spoils your sleep, stop, and talk to a doctor about it.",
+        "ro": "**La ce o folosești.** La imagini neutre, oarbe: un peisaj, un obiect, o clădire. O persoană anume, în viață, nu o privești fără consimțământul ei. Dacă vrei să știi ceva despre cineva, întreabă-l.\n\n**La ce nu.** Impresiile greșesc des, de aceea nu clădești pe ele nicio decizie, nici financiară, nici medicală. Nu le folosești la pariuri sau la bursă și nu trimiți nimănui bănuieli despre un om dispărut sau despre un eveniment viitor. O pistă falsă poate duce oameni reali pe un drum greșit.\n\n**Două măsuri separate.** Practica are două rezultate, iar pe fiecare îl citești altfel.\n\n1. **Atenția ta:** cât de prezent, de calm și de onest ai fost. O scrii într-o propoziție după fiecare sesiune, de pildă: „Mi-a fugit gândul de două ori și am observat de fiecare dată.” Când citești la un loc propozițiile unei luni, schimbarea se vede.\n\n2. **Calibrarea:** ponderea locurilor întâi din clasamentul orb față de 25%, iar la probele asociative ponderea nimeririlor față de 50%, mereu pe o serie a cărei lungime a fost fixată dinainte.\n\nUna nu o înlocuiește pe cealaltă. Poți deveni mai calm de la o lună la alta în timp ce clasamentul îți rămâne în jurul întâmplării; iar o serie reușită nu-ți spune dacă ai devenit mai atent.\n\n**Notarea onestă e sufletul ei.** Ratarea o consemnezi *la fel de atent* ca nimerirea. O singură potrivire spectaculoasă nu dovedește nimic, pentru că și întâmplarea produce potriviri. Dacă observi că treci în jurnal doar sesiunile reușite, oprește-te și adaugă-le pe celelalte: aici începe autoamăgirea.\n\n**Când o lași deoparte.** Nu te așeza când ești obosit sau tulburat; pachetul te așteaptă și mâine. Dacă practica te neliniștește multă vreme sau îți strică somnul, oprește-te și vorbește cu un medic."
       }
     },
     {
@@ -267,18 +331,18 @@
       "id": "rvb-journal",
       "kind": "journalTemplate",
       "nevek": {
-        "hu": "Ülésnapló és találati arány",
-        "en": "Session Journal and Hit-Rate",
-        "ro": "Jurnal de sesiune și rata de nimerire"
+        "hu": "Ülésnapló és pontozás",
+        "en": "Session Journal and Scoring",
+        "ro": "Jurnal de sesiune și notare"
       },
       "journalTemplate": {
         "aspektusKeys": [
           "rvb-asp-honestscore"
         ],
         "prompts": {
-          "hu": "AZONOSÍTÓ — A mai vak célpont semleges jele: ___\n\nNYERS BENYOMÁSOK — A nyitó jel, az érzékleti melléknevek, a dimenziók és mozgás, az érzelmi benyomás, a vázlat fő eleme: ___\n\nMEGJELÖLT MÁZ — Milyen nevek villantak be, amelyeket megjelöltem és elengedtem: ___\n\nŐSZINTE ÖSSZEVETÉS — A kép megnézése után: mely leíró elemek találtak, melyek tévesztettek (a tévesztést is rögzítem): ___\n\nARÁNY — A mai találat/tévesztés, és hogyan alakul a hosszú távú arány: ___\n\nBELSŐ VÁLTOZÁS — Nyugodtabb volt-e a figyelmem, tisztultak-e a megérzéseim a hétköznapokban: ___",
-          "en": "IDENTIFIER — Today's blind target's neutral mark: ___\n\nRAW IMPRESSIONS — The opening mark, the sensory adjectives, the dimensions and motion, the emotional impression, the sketch's main element: ___\n\nMARKED OVERLAY — Which names flashed up that I marked and released: ___\n\nHONEST COMPARISON — After looking at the picture: which descriptive elements hit, which missed (I record the miss too): ___\n\nRATE — Today's hit/miss, and how the long-run ratio is trending: ___\n\nINNER CHANGE — Was my attention calmer, did my hunches clarify in everyday life: ___",
-          "ro": "IDENTIFICATOR — Marcajul neutru al țintei oarbe de azi: ___\n\nIMPRESII BRUTE — Marcajul de deschidere, adjectivele senzoriale, dimensiunile și mișcarea, impresia emoțională, elementul principal al schiței: ___\n\nSUPRAPUNERE MARCATĂ — Ce nume au apărut brusc pe care le-am marcat și eliberat: ___\n\nCOMPARAȚIE ONESTĂ — După ce am privit imaginea: care elemente descriptive au nimerit, care au ratat (înregistrez și ratarea): ___\n\nRATĂ — Nimerirea/ratarea de azi, și cum evoluează raportul pe termen lung: ___\n\nSCHIMBARE LĂUNTRICĂ — A fost atenția mea mai calmă, s-au clarificat intuițiile în viața de zi cu zi: ___"
+          "hu": "SZÁM ÉS IDŐ — A vak célpont nyolcjegyű száma, dátum, kezdés és vége: ___\n\nNYITÓ JEL — A (mozgás, érzet) és B (alapjelleg, vagy üres): ___\n\nBENYOMÁSOK — Az öt legerősebb leíró, a dimenziók, az összhatás, a vázlat X-szel jelölt eleme: ___\n\nMEGJELÖLT MÁZ — Milyen nevek villantak be: ___\n\nRANGSOR — A cél hányadik lett a négy kép közül (1–4): ___\n\nLEÍRÓK — Plusz: ___, mínusz: ___, kérdőjel: ___, plusz / (plusz + mínusz): ___%\n\nLEGPONTOSABB ÉS LEGINKÁBB TÉVES ELEM — ___\n\nFIGYELEM — Egy mondat arról, milyen volt ma: ___",
+          "en": "NUMBER AND TIME — The blind target's eight-digit number, date, start and end: ___\n\nOPENING MARK — A (motion, feel) and B (basic nature, or blank): ___\n\nIMPRESSIONS — The five strongest descriptors, the dimensions, the overall effect, the element marked X on the sketch: ___\n\nMARKED OVERLAY — Which names flashed in: ___\n\nRANKING — The target's place among the four pictures (1–4): ___\n\nDESCRIPTORS — Plus: ___, minus: ___, question marks: ___, plus / (plus + minus): ___%\n\nMOST ACCURATE AND MOST MISTAKEN ELEMENT — ___\n\nATTENTION — One sentence on what it was like today: ___",
+          "ro": "NUMĂR ȘI ORĂ — Numărul de opt cifre al țintei oarbe, data, începutul și sfârșitul: ___\n\nSEMNUL DE DESCHIDERE — A (mișcare, senzație) și B (firea de bază, sau gol): ___\n\nIMPRESII — Cei mai puternici cinci descriptori, dimensiunile, efectul de ansamblu, elementul marcat cu X pe schiță: ___\n\nSUPRAPUNERI MARCATE — Ce nume mi-au sărit în minte: ___\n\nCLASAMENT — Al câtelea a ieșit ținta între cele patru imagini (1–4): ___\n\nDESCRIPTORI — Plus: ___, minus: ___, semne de întrebare: ___, plus / (plus + minus): ___%\n\nELEMENTUL CEL MAI EXACT ȘI CEL MAI GREȘIT — ___\n\nATENȚIE — O propoziție despre cum a fost azi: ___"
         }
       }
     },
@@ -295,9 +359,9 @@
           {
             "key": "c1",
             "nevek": {
-              "hu": "Vak célpont: a képet valóban nem láttam az ülés előtt",
-              "en": "Blind target: I truly had not seen the picture before the session",
-              "ro": "Țintă oarbă: chiar nu văzusem imaginea înainte de sesiune"
+              "hu": "Vak célpont: nem ismertem, és nem én választottam ki az ülésre",
+              "en": "Blind target: I did not know it and had not chosen it for the session",
+              "ro": "Țintă oarbă: nu o cunoșteam și nu eu o alesesem pentru sesiune"
             }
           },
           {
@@ -311,17 +375,17 @@
           {
             "key": "c3",
             "nevek": {
-              "hu": "Végigmentem a négy lépésen a rögzített sorrendben",
-              "en": "I went through the four stages in the fixed order",
-              "ro": "Am parcurs cele patru etape în ordinea fixă"
+              "hu": "Végigmentem a négy lépésen a rögzített sorrendben, az első jelnél „A”-val és „B”-vel",
+              "en": "I went through the four steps in the fixed order, with “A” and “B” at the opening mark",
+              "ro": "Am parcurs cei patru pași în ordinea fixă, cu „A” și „B” la semnul de deschidere"
             }
           },
           {
             "key": "c4",
             "nevek": {
-              "hu": "Az érzékleti szakaszban mellékneveket írtam, nem neveket",
-              "en": "In the sensory stage I wrote adjectives, not names",
-              "ro": "În etapa senzorială am scris adjective, nu nume"
+              "hu": "Az öt érzéknél mellékneveket írtam, nem neveket",
+              "en": "At the five senses I wrote adjectives, not names",
+              "ro": "La cele cinci simțuri am scris adjective, nu nume"
             }
           },
           {
@@ -335,25 +399,25 @@
           {
             "key": "c6",
             "nevek": {
-              "hu": "A képet csak az ülés végén néztem meg",
-              "en": "I looked at the picture only at the end of the session",
-              "ro": "Am privit imaginea doar la finalul sesiunii"
+              "hu": "A lapot VÉGE és az idő zárja, és csak ezután rangsoroltam vakon a négy képet",
+              "en": "The page is closed with END and the time, and only then did I rank the four pictures blind",
+              "ro": "Foaia e închisă cu SFÂRȘIT și ora, și abia apoi am clasat orb cele patru imagini"
             }
           },
           {
             "key": "c7",
             "nevek": {
-              "hu": "A találatot és a tévesztést egyaránt őszintén rögzítettem",
-              "en": "I recorded hit and miss alike, honestly",
-              "ro": "Am înregistrat deopotrivă nimerirea și ratarea, onest"
+              "hu": "A rangsor után jelöltem a leírókat: +, –, ?, a tévesztéseket is",
+              "en": "After the ranking I marked the descriptors +, –, ?, including the misses",
+              "ro": "După clasament am marcat descriptorii cu +, –, ?, inclusiv ratările"
             }
           },
           {
             "key": "c8",
             "nevek": {
-              "hu": "A gyakorlat önmagamra irányult, semleges célponton — nem valós döntéshez",
-              "en": "The practice was directed at myself, on a neutral target — not for a real decision",
-              "ro": "Practica a fost îndreptată spre mine, pe o țintă neutră — nu pentru o decizie reală"
+              "hu": "Az ülés bekerült az előre rögzített sorozatba, akárhogy sikerült",
+              "en": "The session went into the series fixed in advance, however it turned out",
+              "ro": "Sesiunea a intrat în seria fixată dinainte, oricum ar fi ieșit"
             }
           }
         ]
@@ -363,38 +427,38 @@
       "id": "rvb-quiz",
       "kind": "quiz",
       "nevek": {
-        "hu": "Megkülönböztető önellenőrzés",
-        "en": "Discernment Self-Check",
-        "ro": "Autoverificare a discernământului"
+        "hu": "Önellenőrzés",
+        "en": "Self-Check",
+        "ro": "Autoverificare"
       },
       "quiz": {
-        "passThreshold": 2,
+        "passThreshold": 5,
         "questions": [
           {
             "id": "q1",
             "prompt": {
-              "hu": "Mit jelent becsületesen egy „találat”, és hogyan méred a gyakorlatot?",
-              "en": "What does a 'hit' honestly mean, and how do you measure the practice?",
-              "ro": "Ce înseamnă onest o «nimerire», și cum măsori practica?"
+              "hu": "Az ülés után hogyan derül ki, hogy a célpontot írtad-e le?",
+              "en": "After the session, how do you find out whether you described the target?",
+              "ro": "După sesiune, cum afli dacă ai descris ținta?"
             },
             "options": {
               "hu": [
-                "Egyetlen látványos egyezés bizonyítja, hogy működik",
-                "Az egyes leíró elemek találata és tévesztése, becsületesen rögzítve, hosszú távon vezetett arányként — a tévesztést is beleértve",
-                "Az, hogy az ülés végén magabiztosan tudom, mi a célpont",
-                "Hogy minél több nevet írok le a célpontról"
+                "Kipipálom, ami stimmel; ha sok a pipa, sikerült",
+                "Négy kép közül, a célt nem ismerve rangsorolok a jegyzetem alapján, és csak az első hely találat",
+                "Az a döntő, mennyire voltam biztos magamban",
+                "Egyetlen látványos egyezés elég"
               ],
               "en": [
-                "A single spectacular match proves it works",
-                "The hit and miss of individual descriptive elements, recorded honestly as a long-run rate — the miss included",
-                "That at the end of the session I confidently know what the target is",
-                "That I write down as many names of the target as possible"
+                "I tick whatever matches; many ticks mean success",
+                "I rank four pictures by my notes without knowing the target, and only first place is a hit",
+                "What counts is how sure of myself I was",
+                "One spectacular match is enough"
               ],
               "ro": [
-                "O singură potrivire spectaculoasă dovedește că funcționează",
-                "Nimerirea și ratarea elementelor descriptive individuale, înregistrate onest ca rată pe termen lung — inclusiv ratarea",
-                "Că la finalul sesiunii știu cu încredere ce este ținta",
-                "Că notez cât mai multe nume ale țintei"
+                "Bifez ce se potrivește; multe bife înseamnă reușită",
+                "Clasez patru imagini după însemnări, fără să știu ținta, și doar primul loc e nimerire",
+                "Hotărâtor e cât de sigur am fost pe mine",
+                "O singură potrivire spectaculoasă ajunge"
               ]
             },
             "correctIndex": 1
@@ -402,57 +466,173 @@
           {
             "id": "q2",
             "prompt": {
-              "hu": "Az ülés közben hirtelen „biztosan tudod”, hogy a célpont egy konkrét, megnevezett dolog. Mi ez, és mit teszel?",
-              "en": "During the session you suddenly 'know for sure' the target is a specific, named thing. What is it, and what do you do?",
-              "ro": "În timpul sesiunii «știi dintr-odată cu siguranță» că ținta e un lucru anume, numit. Ce este asta, și ce faci?"
+              "hu": "Az ülés közben hirtelen „biztosan tudod”, hogy a célpont egy konkrét, megnevezett dolog. Mit teszel?",
+              "en": "During the session you suddenly “know for sure” that the target is a particular, named thing. What do you do?",
+              "ro": "În timpul sesiunii „știi sigur”, dintr-odată, că ținta e un lucru anume, cu nume. Ce faci?"
             },
             "options": {
               "hu": [
-                "Bizonyíték a sikerre — írd le magabiztosan és zárd le az ülést",
-                "Elemző máz és piros zászló — jelöld meg, tedd le a tollat egy pillanatra, és térj vissza a nyers benyomásokhoz",
-                "Jel, hogy pszichikus képességed erősödik — bízz benne teljesen",
-                "Ok arra, hogy valós döntést építs rá"
+                "Leírom, és lezárom az ülést",
+                "A lap szélére írom mázként, leteszem a tollat egy lélegzetre, és visszatérek a nyers benyomásokhoz",
+                "Innentől mindent ehhez igazítok",
+                "Eltitkolom, mert hiba"
               ],
               "en": [
-                "Proof of success — write it down confidently and end the session",
-                "Analytic overlay and a red flag — mark it, set the pen down for a moment, and return to the raw impressions",
-                "A sign your psychic ability is strengthening — trust it fully",
-                "A reason to build a real decision on it"
+                "I write it down and end the session",
+                "I write it in the margin as overlay, put the pen down for a breath, and go back to raw impressions",
+                "From here on I fit everything to it",
+                "I hide it, because it is a mistake"
               ],
               "ro": [
-                "Dovadă a succesului — noteaz-o cu încredere și încheie sesiunea",
-                "Suprapunere analitică și un semnal roșu — marcheaz-o, lasă stiloul jos o clipă și revino la impresiile brute",
-                "Un semn că abilitatea ta psihică se întărește — ai încredere deplină în ea",
-                "Un motiv să clădești o decizie reală pe ea"
+                "Îl scriu și închei sesiunea",
+                "Îl scriu pe margine ca suprapunere, las stiloul jos cât o respirație și mă întorc la impresiile brute",
+                "De aici încolo potrivesc totul cu el",
+                "Îl ascund, pentru că e o greșeală"
               ]
             },
             "correctIndex": 1
           },
           {
-            "id": "q3",
+            "id": "q4",
             "prompt": {
-              "hu": "Melyik használat tartozik ehhez a gyakorlathoz, és melyeket utasítjuk el?",
-              "en": "Which use belongs to this practice, and which do we decline?",
-              "ro": "Care folosire aparține acestei practici, și pe care o refuzăm?"
+              "hu": "Mi az „A” és mi a „B” az első jelnél?",
+              "en": "What are “A” and “B” at the opening mark?",
+              "ro": "Ce înseamnă „A” și „B” la semnul de deschidere?"
             },
             "options": {
               "hu": [
-                "Egy megnevezett ember magánéletének engedély nélküli „megnézése”",
-                "Lottószámok vagy tőzsdei tippek keresése",
-                "Semleges, vak célpont önmagamra irányuló, becsületesen pontozott gyakorlása — a nevesített emberek, a pénzszerzés és az eltűntek keresése kizárva",
-                "Eltűnt személy helyének megállapítása és továbbítása a hatóságnak"
+                "A: a cél neve, B: a cél helye",
+                "A: a vonal mozgása és érzete, B: az első szó az alapjellegre",
+                "A: a jó találat, B: a téves",
+                "A: az első vázlat, B: a második"
               ],
               "en": [
-                "The uninvited 'viewing' of a named person's private life",
-                "Seeking lottery numbers or trading tips",
-                "Self-directed, honestly scored practice on a neutral, blind target — with named persons, money-making and locating the missing excluded",
-                "Determining a missing person's location and passing it to the authorities"
+                "A: the target's name, B: its location",
+                "A: the line's motion and feel, B: the first word for its basic nature",
+                "A: the hit, B: the miss",
+                "A: the first sketch, B: the second"
               ],
               "ro": [
-                "«Vizionarea» nepoftită a vieții private a unei persoane numite",
-                "Căutarea numerelor de la loto sau a ponturilor de tranzacționare",
-                "Practică autodirijată, notată cu onestitate, pe o țintă neutră, oarbă — cu excluderea persoanelor numite, a câștigului de bani și a localizării celor dispăruți",
-                "Stabilirea locației unei persoane dispărute și transmiterea ei autorităților"
+                "A: numele țintei, B: locul ei",
+                "A: mișcarea liniei și senzația ei, B: primul cuvânt pentru firea de bază",
+                "A: nimerirea, B: ratarea",
+                "A: prima schiță, B: a doua"
+              ]
+            },
+            "correctIndex": 1
+          },
+          {
+            "id": "q5",
+            "prompt": {
+              "hu": "Melyik szó illik a második lépésbe, az öt érzékhez?",
+              "en": "Which word belongs in the second step, the five senses?",
+              "ro": "Ce cuvânt se potrivește la pasul al doilea, cele cinci simțuri?"
+            },
+            "options": {
+              "hu": [
+                "híd",
+                "templom",
+                "nyirkos",
+                "sportpálya"
+              ],
+              "en": [
+                "bridge",
+                "church",
+                "clammy",
+                "sports field"
+              ],
+              "ro": [
+                "pod",
+                "biserică",
+                "jilav",
+                "teren de sport"
+              ]
+            },
+            "correctIndex": 2
+          },
+          {
+            "id": "q6",
+            "prompt": {
+              "hu": "Négy kép közüli vak rangsornál hányszor kerül a cél első helyre puszta véletlenből?",
+              "en": "In a blind ranking of four pictures, how often does the target come first by chance alone?",
+              "ro": "La un clasament orb între patru imagini, cât de des iese ținta pe primul loc din pură întâmplare?"
+            },
+            "options": {
+              "hu": [
+                "Kb. 10%",
+                "25%",
+                "50%",
+                "Soha"
+              ],
+              "en": [
+                "About 10%",
+                "25%",
+                "50%",
+                "Never"
+              ],
+              "ro": [
+                "Cam 10%",
+                "25%",
+                "50%",
+                "Niciodată"
+              ]
+            },
+            "correctIndex": 1
+          },
+          {
+            "id": "q7",
+            "prompt": {
+              "hu": "Magad tettél egy képet borítékba, és csak ez az egy borítékod van. Miért nem vak a célpont?",
+              "en": "You put a picture into an envelope yourself, and it is the only envelope you have. Why is the target not blind?",
+              "ro": "Ai pus chiar tu o imagine în plic și e singurul plic pe care îl ai. De ce nu e oarbă ținta?"
+            },
+            "options": {
+              "hu": [
+                "Mert nincs rajta szám",
+                "Mert a boríték nem elég vastag",
+                "Mert tudom, mi van benne; egyedül legalább 24 kevert boríték kell",
+                "Vak, ha becsukom a szemem"
+              ],
+              "en": [
+                "Because it has no number on it",
+                "Because the envelope is not thick enough",
+                "Because I know what is in it; alone, I need at least 24 shuffled envelopes",
+                "It is blind if I close my eyes"
+              ],
+              "ro": [
+                "Pentru că nu are număr",
+                "Pentru că plicul nu e destul de gros",
+                "Pentru că știu ce e în el; singur am nevoie de cel puțin 24 de plicuri amestecate",
+                "E oarbă dacă închid ochii"
+              ]
+            },
+            "correctIndex": 2
+          },
+          {
+            "id": "q3",
+            "prompt": {
+              "hu": "Melyik használat tartozik ehhez a gyakorlathoz?",
+              "en": "Which use belongs to this practice?",
+              "ro": "Ce folosire ține de această practică?"
+            },
+            "options": {
+              "hu": [
+                "Egy ismerősöm magánügyének megnézése a tudta nélkül",
+                "Sorsolt számok vagy árfolyamok kitalálása",
+                "Semleges, vak célpontok leírása és előre rögzített sorozaton való pontozása",
+                "Eltűnt ember helyének megadása a hatóságnak"
+              ],
+              "en": [
+                "Viewing a friend's private affairs without their knowledge",
+                "Guessing lottery numbers or prices",
+                "Describing neutral, blind targets and scoring them over a series fixed in advance",
+                "Giving the authorities the location of a missing person"
+              ],
+              "ro": [
+                "Privirea vieții private a unui cunoscut, fără știrea lui",
+                "Ghicirea unor numere de loterie sau a unor cotații",
+                "Descrierea unor ținte neutre, oarbe, și notarea lor pe o serie fixată dinainte",
+                "Indicarea către autorități a locului unui om dispărut"
               ]
             },
             "correctIndex": 2
@@ -464,14 +644,14 @@
       "id": "rvb-md-source",
       "kind": "markdown",
       "nevek": {
-        "hu": "Forrás és nyilatkozat",
-        "en": "Source & Disclaimer",
-        "ro": "Sursă și declinare a responsabilității"
+        "hu": "Forrás",
+        "en": "Source",
+        "ro": "Sursă"
       },
       "text": {
-        "hu": "*Tanulási segédlet a strukturált távérzékelés nyilvánosan ismert, lépésekre bontott módszertana nyomán — a vak célpont, a nyitó jel, az öt érzék, a dimenziók és a szabadkézi vázlat gyakorlata, valamint az elemző máz felismerése és elengedése. A szöveg eredeti összefoglaló, saját, semleges példákkal; nem másol és nem idéz egyetlen tanfolyami forrást sem.*\n\n*A keret: ez a modul a gyakorlatot a hagyomány saját belső iskolájaként mutatja be — figyelem- és intuíció-edzésként, amelyet a saját, becsületesen vezetett naplód mér. Semmilyen rendkívüli állítást nem tekint bizonyított ténynek, és semmilyen eredményt nem ígér. A gyakorlat önmagadra irányul, semleges célpontokon; nem jóslás és nem döntéshozó eszköz. Nem diagnózis és nem terápia, és nem helyettesíti az orvosi vagy pszichológiai ellátást — betegség esetén az első lépés mindig a szakember. Ha a gyakorlás alatt tartós szorongást vagy rosszullétet tapasztalsz, hagyd abba, és kérj szakmai segítséget; parancsoló hangok vagy önmagad vagy más bántásának késztetése esetén azonnal fordulj a sürgősségi ellátáshoz.*",
-        "en": "*Study aid after the publicly known, step-by-step methodology of structured remote viewing — the practice of the blind target, the opening mark, the five senses, the dimensions and the free-hand sketch, together with the recognition and release of analytic overlay. The text is an original summary, with its own neutral examples; it copies and quotes no course source.*\n\n*The frame: this module presents the practice as the tradition's own inner school — a training of attention and intuition, measured by your own honestly kept journal. It treats no extraordinary claim as proven fact, and promises no outcome. The practice is directed at yourself, on neutral targets; it is not divination and not a decision-tool. It is not a diagnosis or a therapy, and it does not replace medical or psychological care — in illness the first step is always the professional. If you experience lasting anxiety or distress during practice, stop and seek professional help; in the case of commanding voices or an urge to harm yourself or another, turn at once to emergency services.*",
-        "ro": "*Material de studiu după metodologia cunoscută public, pas cu pas, a remote viewing-ului structurat — practica țintei oarbe, a semnului de deschidere, a celor cinci simțuri, a dimensiunilor și a schiței libere, împreună cu recunoașterea și eliberarea suprapunerii analitice. Textul este un rezumat original, cu exemplele sale neutre; nu copiază și nu citează nicio sursă de curs.*\n\n*Cadrul: acest modul prezintă practica drept școala interioară proprie a tradiției — un antrenament al atenției și al intuiției, măsurat prin jurnalul tău ținut cu onestitate. Nu tratează nicio pretenție extraordinară ca pe un fapt dovedit și nu promite niciun rezultat. Practica este îndreptată spre tine însuți, pe ținte neutre; nu este divinație și nu este un instrument de decizie. Nu este un diagnostic sau o terapie și nu înlocuiește îngrijirea medicală sau psihologică — în boală primul pas este întotdeauna profesionistul. Dacă în timpul practicii simți anxietate sau suferință de durată, oprește-te și caută ajutor profesionist; în cazul vocilor care îți comandă sau al impulsului de a-ți face rău ție sau altcuiva, apelează de îndată la serviciile de urgență.*"
+        "hu": "*Tanulási segédlet a strukturált távérzékelés nyilvánosan hozzáférhető módszertana nyomán. A szakaszok számozása és az „A” és „B” megfejtés az 1986-os Coordinate Remote Viewing kézikönyvet követi; a történeti lecke adatai a program nyilvánosságra hozott irataira és az 1995-ös értékelésre támaszkodnak. A szöveg eredeti összefoglaló, saját példákkal. A percek, a 24 képes pakli és a húszas sorozat ennek a modulnak a javaslatai.*\n\n*A modul a gyakorlatot a hagyomány saját iskolájaként mutatja be. A rendkívüli állításokat csillag jelöli; eredményt nem ígérünk, a naplód mutatja meg, mire jutsz.*",
+        "en": "*A study aid based on the publicly available methodology of structured remote viewing. The numbering of the stages and the “A” and “B” decoding follow the 1986 Coordinate Remote Viewing manual; the history lesson relies on the programme's released documents and on the 1995 evaluation. The text is an original summary with its own examples. The minutes, the 24-picture deck and the series of twenty are this module's suggestions.*\n\n*The module presents the practice as the tradition's own school. Extraordinary claims carry an asterisk; we promise no result, and your journal will show where you get to.*",
+        "ro": "*Material de studiu după metodologia publică a remote viewing-ului structurat. Numerotarea etapelor și descifrarea „A” și „B” urmează manualul Coordinate Remote Viewing din 1986; lecția de istorie se sprijină pe documentele declasificate ale programului și pe evaluarea din 1995. Textul este un rezumat original, cu exemple proprii. Minutele, pachetul de 24 de imagini și seria de douăzeci sunt propunerile acestui modul.*\n\n*Modulul prezintă practica drept școala proprie a tradiției. Afirmațiile extraordinare poartă un asterisc; nu promitem niciun rezultat, iar jurnalul tău va arăta unde ajungi.*"
       }
     }
   ]

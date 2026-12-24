@@ -1,16 +1,16 @@
 {
   "formatVersion": 1,
   "id": "telekinesis.kinesis",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "nevek": {
     "hu": "Telekinézis — a Kinesis-ösvény (figyelem, képzelet, szándék)",
     "en": "Telekinesis — the Kinesis Path (Attention, Imagination, Intent)",
     "ro": "Telekinezie — Calea Kinesis (Atenție, Imaginație, Intenție)"
   },
   "description": {
-    "hu": "Egy csöndes gyakorlósor három hétköznapi képesség edzésére: a figyelemé, a képzeleté és a szándéké. A tárgymozgatás a hagyomány saját állítása, sosem tény és sosem ígéret — amit valóban mérünk, az a belső gyümölcs: állhatatosabb figyelem, tisztább belső képek, őszinte önmegfigyelés.",
-    "en": "A calm training path for three ordinary faculties — attention, imagination, and steady intent. Moving matter is the tradition's own claim, never a fact and never a promise; what we actually measure are the inner fruits: steadier focus, clearer inner images, honest self-observation.",
-    "ro": "O cale calmă de antrenament pentru trei facultăți obișnuite — atenția, imaginația și intenția stabilă. Mișcarea materiei este pretenția proprie a tradiției, niciodată un fapt și niciodată o promisiune; ceea ce măsurăm cu adevărat sunt roadele lăuntrice: un focus mai stabil, imagini interioare mai clare, o auto-observare sinceră."
+    "hu": "Tizenkét hetes ösvény a figyelem, a képzelet és a nyugodt szándék edzésére, majd a hagyomány tárgyaival: pszi-kerék, fólia, kanál, láng, víz. Minden tárgyhoz tartozik egy egyszerű próba szünettel, sorsolt iránnyal és számokkal, hogy a végén tudd, mi történt, és mi az, amit a huzat vagy a kezed melege csinált.",
+    "en": "A twelve-week path that trains attention, imagination and calm intent, then moves on to the tradition's objects: the psi wheel, foil, a spoon, a flame, water. Each object comes with a simple trial that uses pauses, a drawn direction and numbers, so that in the end you know what happened and what was only a draught or the warmth of your hand.",
+    "ro": "O cale de douăsprezece săptămâni care antrenează atenția, imaginația și intenția calmă, apoi trece la obiectele tradiției: roata psi, folia, lingura, flacăra, apa. Fiecare obiect are o probă simplă, cu pauze, direcție trasă la sorți și numere, ca la sfârșit să știi ce s-a întâmplat și ce a fost doar curentul sau căldura mâinii tale."
   },
   "audioBase": "https://raw.githubusercontent.com/leonardnagy/magus-modules/main/telekinesis.kinesis/audio",
   "items": [
@@ -19,27 +19,27 @@
       "kind": "markdown",
       "nevek": {
         "hu": "Miről szól ez az ösvény",
-        "en": "What this path is",
-        "ro": "Ce este această cale"
+        "en": "What this path is about",
+        "ro": "Despre ce este această cale"
       },
       "text": {
-        "hu": "Ez a modul három hétköznapi emberi képesség edzőterme: a *figyelemé*, a *képzeleté* és a *szándéké*. A hagyomány, amelyből merít, telekinézisnek nevezi magát, és azt tanítja, hogy az egyetlen pontba gyűjtött elme kinyúl, megérinti az anyagot, és a tárgy enged a szándékodnak. * Ezt az állítást itt pontosan ott hagyjuk, ahová tartozik – a hagyomány saját elbeszéléseként, **sosem tényként**. Amit valóban gyakorolsz, az szerény módon valós és megfigyelhető: megtanulod tovább tartani a fókuszod, elevenebben elképzelni a dolgokat, és nyugodt, kitartó célt tartani. Hogy a külvilágban megmozdul-e bármi, az nem a lényeg, és **sosem ígérjük**. A gyümölcsök, amelyeket figyelünk, belsők – állhatatosabb összpontosítás, tisztább belső képek, őszintébb önmegfigyelés és békésebb viszony a saját erőfeszítéseddel. Tekints minden ülésre egy magadon végzett kísérletként, amelyet őszintén rögzítesz a naplódban.[FINE]* A csillaggal jelölt kijelentés a hagyomány saját, rendkívüli állítása — a belső gyümölcsök szerint mérd, ne bizonyított tényként.",
-        "en": "This module is a training ground for three ordinary human faculties: *attention*, *imagination*, and *intent*. The tradition it borrows from calls itself telekinesis and teaches that a mind gathered to a single point reaches out, touches matter, and the object yields to your intent. * Here we keep that claim exactly where it belongs — as the tradition's own story, **never as a fact**. What you actually practise is real and modestly measurable: you learn to hold your focus longer, to picture things more vividly, and to hold a calm, steady aim. Whether anything moves in the outer world is not the point, and it is **never promised**. The fruits we watch for are inner ones — steadier concentration, clearer inner images, more honest self-observation, and a calmer relationship with your own effort. Treat every session as an experiment on yourself, written up honestly in your diary.[FINE]* A statement marked with an asterisk is the tradition's own extraordinary claim — measure it by its inner fruits, not as a proven fact.",
-        "ro": "Acest modul este un teren de antrenament pentru trei facultăți umane obișnuite: *atenția*, *imaginația* și *intenția*. Tradiția din care se inspiră se numește telekinezie și învață că o minte adunată într-un singur punct se întinde, atinge materia, iar obiectul cedează intenției tale. * Aici păstrăm această pretenție exact acolo unde îi este locul — ca povestea proprie a tradiției, **niciodată ca pe un fapt**. Ceea ce practici cu adevărat este real și modest măsurabil: înveți să-ți ții focusul mai mult timp, să-ți imaginezi lucrurile mai viu și să menții un țel calm și stabil. Nu contează dacă se mișcă ceva în lumea exterioară, iar acest lucru **nu se promite niciodată**. Roadele pe care le urmărim sunt cele lăuntrice — o concentrare mai stabilă, imagini interioare mai clare, o auto-observare mai sinceră și o relație mai calmă cu propriul efort. Tratează fiecare sesiune ca pe un experiment asupra ta, notat sincer în jurnal.[FINE]* Afirmațiile marcate cu asterisc sunt pretențiile extraordinare proprii tradiției — măsoară-le după roadele lor lăuntrice, nu ca pe fapte dovedite."
+        "hu": "Ez az ösvény három képességet edz: a **figyelmet**, a **képzeletet** és a **szándékot**. A *kinézis* görög szó, mozgást jelent. A hagyomány szerint, amikor ez a három egy irányba áll, az elme közvetlenül is hat a tárgyakra.\n\n**Figyelem:** egyetlen dolognál maradsz, és ha elkalandoztál, visszatérsz. Légzéssel és gyertyalánggal edzed. A mércéje az elkalandozások száma.\n\n**Képzelet:** olyan tiszta belső képet építesz, hogy a tárgy súlyát és hűvösségét is érzed. A mércéje az, hány másodpercig áll meg a kép.\n\n**Szándék:** tudod, mit szeretnél, és nem feszülsz rá. A homlokod, az állkapcsod és a vállad mutatja meg, mikor csúszik át erőlködésbe.\n\nEzután jönnek a tárgyak: a pszi-kerék, a fólia, a kanál, a láng, a víz. Mindegyiket úgy végzed, hogy a végén számod is legyen róla. „A tárgy és a próba” lecke megmutatja, hogyan.\n\nA gyakorlatok között a „Napi fejlődési rutin” ad hozzá tizenkét hetes sorrendet. Azzal kezdd, és egyszerre csak egy szakasszal foglalkozz.\n\nHogy az elme közvetlenül mozgat anyagot, az a hagyomány állítása, tudományosan nincs igazolva. Amit a gyakorlás biztosan ad, az a hosszabb figyelem, a tisztább belső kép és egy napló, amelynek hinni tudsz.",
+        "en": "This path trains three faculties: **attention**, **imagination** and **intent**. *Kinesis* is a Greek word for movement. The tradition holds that when these three point the same way, the mind can act on objects directly.\n\n**Attention:** you stay with one thing, and when you have drifted you come back. You train it with the breath and a candle flame. Its measure is how many times you drift.\n\n**Imagination:** you build an inner picture so clear that you can feel the weight and coolness of the object. Its measure is how many seconds the picture holds.\n\n**Intent:** you know what you would like, and you do not tense up over it. Your forehead, jaw and shoulders tell you when it slides into effort.\n\nThen come the objects: the psi wheel, foil, a spoon, a flame, water. You work with each of them so that you finish with a number as well as an impression. The lesson “The object and the trial” shows you how.\n\nAmong the practices, the “Daily development routine” gives you a twelve-week order. Start there, and work on one stage at a time.\n\nThat the mind moves matter directly is the tradition's claim; it has not been established scientifically. What the training reliably gives you is longer attention, clearer inner images and a journal you can trust.",
+        "ro": "Această cale antrenează trei capacități: **atenția**, **imaginația** și **intenția**. *Kinesis* este un cuvânt grecesc și înseamnă mișcare. Tradiția spune că, atunci când cele trei arată în aceeași direcție, mintea poate acționa direct asupra obiectelor.\n\n**Atenția:** rămâi la un singur lucru, iar când te-ai pierdut, te întorci. O antrenezi cu respirația și cu flacăra unei lumânări. Măsura ei este de câte ori te pierzi.\n\n**Imaginația:** construiești o imagine interioară atât de clară încât simți și greutatea, și răcoarea obiectului. Măsura ei este câte secunde rezistă imaginea.\n\n**Intenția:** știi ce îți dorești și nu te încordezi pentru asta. Fruntea, maxilarul și umerii îți arată când alunecă în efort.\n\nApoi vin obiectele: roata psi, folia, lingura, flacăra, apa. Lucrezi cu fiecare astfel încât la sfârșit să ai și un număr, nu doar o impresie. Lecția „Obiectul și proba” îți arată cum.\n\nPrintre practici, „Rutina zilnică de dezvoltare” îți dă o ordine pe douăsprezece săptămâni. Începe cu ea și ocupă-te de o singură etapă odată.\n\nCă mintea mișcă direct materia este afirmația tradiției; științific nu a fost dovedită. Ce îți dă sigur antrenamentul: o atenție mai lungă, imagini interioare mai clare și un jurnal în care poți avea încredere."
       }
     },
     {
       "id": "tk-model",
       "kind": "markdown",
       "nevek": {
-        "hu": "A becsületes modell: figyelem, képzelet, szándék",
-        "en": "The honest model: attention, imagination, intent",
-        "ro": "Modelul sincer: atenție, imaginație, intenție"
+        "hu": "A tárgy és a próba",
+        "en": "The object and the trial",
+        "ro": "Obiectul și proba"
       },
       "text": {
-        "hu": "A régi tanítás három összetevőt nevez meg, és úgy tartja, hogy amikor ezek egy irányba állnak, a tudatod kinyúlik a tested határain túlra, és közvetlenül megérinti a világot. * Mi a *szerkezetet* kölcsönvesszük, a bizonyosságot elengedjük. A **figyelem** az a képesség, hogy egyetlen dolgon megpihenj anélkül, hogy elragadna a gondolatok árja – izomként edzhető, gyengéden, sosem erőltetve. A **képzelet** az a belső műhely, ahol olyan tiszta képet építesz, hogy az érzékeid szinte beszállnak. A **szándék** csöndes, letisztult cél: nem görcsölés és nem is kételkedés, csupán nyugodt tudása annak, hová irányulsz. A *kinesis* szó itt önuralmat jelent – a saját belső állapotod irányítását, nem hatalmat tárgyak vagy emberek fölött. Ebben az összehangolt állapotban a hagyomány szerint az akaratod ránehezedik magukra az elemekre, és azok válaszolnak. * Mi ezeket a hatásokat sem meg nem erősítjük, sem nem tagadjuk. Csak azt mérjük, ami őszintén mérhető: tovább tartó figyelem, állhatatosabb képek, kevésbé ingadozó szándék, és hetek alatt egy napló, amely valódi belső változást mutat. Egybeesések és jelentőségteljes időzítések felbukkanhatnak – örülj nekik, jegyezd fel őket, de **sosem tekintsd bizonyítéknak**.[FINE]* A csillaggal jelölt kijelentés a hagyomány saját, rendkívüli állítása — a belső gyümölcsök szerint mérd, ne bizonyított tényként.",
-        "en": "The old teaching names three ingredients and holds that, once they align, your awareness reaches out past the body's edges and touches the world directly. * We borrow the *structure* and drop the certainty. **Attention** is the ability to rest on one thing without being dragged off by the stream of thoughts — trained like a muscle, gently, never by force. **Imagination** is the inner workshop where you build a picture so clear that your senses almost join in. **Intent** is a quiet, settled aim: not straining and not doubting, simply a calm knowing of what you are pointing at. The word *kinesis* here means self-mastery — the steering of your own inner state, not power over objects or people. In that aligned state, the tradition says, your will presses on the very elements and they answer. * We neither confirm nor deny these effects. We measure only what can honestly be measured: attention that lasts longer, images that stay steadier, intent that wavers less, and, over weeks, a diary that shows real change in *you*. Coincidences and meaningful timings may appear — enjoy them, note them, but **never treat them as proof**.[FINE]* A statement marked with an asterisk is the tradition's own extraordinary claim — measure it by its inner fruits, not as a proven fact.",
-        "ro": "Învățătura veche numește trei ingrediente și susține că, odată aliniate, conștiința ta se întinde dincolo de marginile trupului și atinge lumea în mod direct. * Noi împrumutăm *structura* și lăsăm deoparte certitudinea. **Atenția** este capacitatea de a rămâne pe un singur lucru fără a fi târât de fluxul gândurilor — antrenată ca un mușchi, blând, niciodată cu forța. **Imaginația** este atelierul interior unde construiești o imagine atât de clară încât simțurile aproape se alătură. **Intenția** este un țel liniștit, așezat: fără încordare și fără îndoială, pur și simplu o cunoaștere calmă a ceea ce vizezi. Cuvântul *kinesis* înseamnă aici stăpânire de sine — dirijarea propriei stări interioare, nu putere asupra obiectelor sau oamenilor. În acea stare aliniată, spune tradiția, voința ta apasă asupra elementelor însele și ele răspund. * Noi nici nu confirmăm, nici nu negăm aceste efecte. Măsurăm doar ceea ce poate fi măsurat cu onestitate: atenție care durează mai mult, imagini care rămân mai stabile, intenție care oscilează mai puțin și, de-a lungul săptămânilor, un jurnal care arată o schimbare reală în *tine*. Coincidențele și sincronizările pline de sens pot apărea — bucură-te de ele, notează-le, dar **nu le trata niciodată ca pe dovezi**.[FINE]* Afirmațiile marcate cu asterisc sunt pretențiile extraordinare proprii tradiției — măsoară-le după roadele lor lăuntrice, nu ca pe fapte dovedite."
+        "hu": "Három egyszerű tárgy elég az egész ösvényhez. Mind olyan könnyű, hogy gondolat nélkül is elmozdul, ezért a próba ugyanolyan fontos, mint a figyelem.\n\n**1. Papírkerék, vagyis pszi-kerék.** Vágj ki vékony papírból egy 6×6 cm-es négyzetet. Hajtsd félbe a két átlója mentén, nyisd ki, fordítsd meg, és hajtsd félbe a két felezővonala mentén is. A négy sarkot nyomd finoman lefelé: lapos, négyágú tetőt kapsz, a közepe a legmagasabb pont. Szúrj egy tűt radírba vagy gyurmába hegyével fölfelé, és ültesd rá a kereket. Az egyik karra tegyél filccel egy pöttyöt, hogy a fordulatot számolni tudd.\n\n**2. Fóliakerék.** Ugyanez konyhai alufóliából. Nagyjából fele olyan nehéz, mint az írólap, ezért könnyebben indul, de a melegre és a dörzsölt műanyagra is élénkebben felel. Akkor vedd elő, ha a papírkerékről már van két hét jegyzeted.\n\n**3. Gördülő tárgy.** Kerek ceruza vagy 10 cm-es papír szívószál sima asztalon, két ceruzavonal között. Ha magától elindul, az asztal lejt: tégy összehajtott papírt az alacsonyabb oldalon az asztalláb alá.\n\n**Mi mozdítja meg magától?**\n\n— **A kezed melege.** A meleg levegő fölszáll, és viszi a kereket. A kezed maradjon az öledben, legalább 30 centire a tárgytól.\n\n— **A lélegzeted.** Fedd le a kereket nagy, széles szájú befőttesüveggel vagy üvegtállal, és lélegezz orron át. Az üveg és a karok között maradjon legalább egy centi.\n\n— **Huzat, radiátor, lámpa, napfény.** Az üveg a huzatot kizárja. Ha viszont az egyik oldala melegszik, odabent is kering a levegő. Keress hűvös, árnyékos helyet.\n\n— **Töltés.** A szárazon dörzsölt üveg és műanyag vonzza a papírt. Töröld át az üveget enyhén nedves kendővel.\n\nA lefedés után várj 3 percet. Ha a kerék még mindig fordul, előbb az okát keresd meg.\n\n**A próba.** Indulás előtt dobj fel ötször egy érmét, és írd fel a sorrendet: fej jobbra (az óramutató járása szerint), írás balra. Ezután öt kör következik: 3 perc figyelem a kisorsolt iránnyal, 3 perc szünet. A szünetben ugyanúgy ülsz és nézed, csak nem kérsz semmit. Ebből látod, mennyit mozog a tárgy nélküled. Az érme azért kell, mert egy állandó légáramlat mindig ugyanarra forgat, a sorsolt irányt pedig csak az esetek felében találja el.\n\n**Mit írj fel?** Minden szakasz végén: a kör számát, hogy figyelem volt-e vagy szünet, a kért és a valódi irányt, a fordulatot negyed körökben, és egy szót a belső állapotodról.\n\n**Mikor érdekes az eredmény?** Hat ülés harminc figyelmes szakaszt ad. Számold meg, hány fordult a kért irányba; ahol negyed kör sem volt, azt vedd külön. Harminc mozgó szakaszból a véletlen tizenötöt talál el. A 21 vagy annál több magától nagyjából minden ötvenedik sorozatban jön ki, ezért érdemes ugyanígy megismételni. A körök számát előre döntsd el, és minden kör kerüljön a naplóba.\n\nA szakaszokat a „Pszi-kerék próba” időzítő jelzi.",
+        "en": "Three simple objects are enough for the whole path. All of them are so light that they move without any thought at all, which is why the trial matters as much as the attention.\n\n**1. Paper wheel, the psi wheel.** Cut a 6×6 cm square of thin paper. Fold it in half along both diagonals, open it, turn it over, and fold it in half along both midlines. Press the four corners gently downwards: you get a shallow four-pointed roof whose centre is the highest point. Stick a needle, point up, into an eraser or a lump of modelling clay and set the wheel on it. Mark one arm with a felt-tip dot so you can count the turns.\n\n**2. Foil wheel.** The same shape from kitchen foil. It weighs about half as much as writing paper, so it starts more easily, but it also answers more strongly to warmth and to rubbed plastic. Bring it out once you have two weeks of notes on the paper wheel.\n\n**3. A rolling object.** A round pencil or a 10 cm length of paper straw on a smooth table, between two pencil lines. If it sets off by itself, the table slopes: put a piece of folded paper under the table leg on the lower side.\n\n**What moves it by itself?**\n\n— **The warmth of your hand.** Warm air rises and carries the wheel with it. Keep your hands in your lap, at least 30 cm from the object.\n\n— **Your breath.** Cover the wheel with a large wide-mouthed jar or a glass bowl, and breathe through your nose. Leave at least a centimetre between the glass and the arms.\n\n— **Draughts, radiators, lamps, sunlight.** The glass keeps draughts out. But if one side of it warms up, the air inside circulates too. Find a cool, shaded spot.\n\n— **Static charge.** Glass and plastic rubbed dry will attract paper. Wipe the glass with a slightly damp cloth.\n\nAfter covering it, wait 3 minutes. If the wheel is still turning, find the cause first.\n\n**The trial.** Before you start, toss a coin five times and write down the order: heads clockwise, tails anticlockwise. Then do five rounds: 3 minutes of attention with the drawn direction, 3 minutes of pause. In the pause you sit and watch in the same way, only you ask for nothing. That shows how much the object moves without you. The coin is there because a steady air current always turns the wheel the same way, so it will match a drawn direction only half the time.\n\n**What do you write down?** At the end of each segment: the round number, whether it was attention or pause, the direction asked for and the actual one, the turn in quarter circles, and one word about your inner state.\n\n**When is the result interesting?** Six sessions give you thirty attention segments. Count how many turned in the direction you asked for; list separately those with less than a quarter turn. Out of thirty moving segments chance gets fifteen. Twenty-one or more turns up by itself in roughly one series out of fifty, so it is worth repeating in exactly the same way. Decide the number of rounds in advance, and put every round in the journal.\n\nThe “Psi wheel trial” timer signals the segments.",
+        "ro": "Trei obiecte simple ajung pentru toată calea. Toate sunt atât de ușoare încât se mișcă și fără niciun gând, de aceea proba contează la fel de mult ca atenția.\n\n**1. Roata de hârtie, adică roata psi.** Taie un pătrat de 6×6 cm din hârtie subțire. Îndoaie-l pe jumătate după ambele diagonale, deschide-l, întoarce-l și îndoaie-l pe jumătate și după cele două linii de mijloc. Apasă ușor în jos cele patru colțuri: obții un acoperiș turtit, cu patru brațe, al cărui centru e punctul cel mai înalt. Înfige un ac cu vârful în sus într-o radieră sau în plastilină și așază roata pe el. Fă un punct cu carioca pe un braț, ca să poți număra rotirile.\n\n**2. Roata de folie.** Aceeași formă din folie de aluminiu de bucătărie. Cântărește cam jumătate cât hârtia de scris, deci pornește mai ușor, dar răspunde mai viu și la căldură, și la plasticul frecat. Scoate-o când ai deja două săptămâni de notițe despre roata de hârtie.\n\n**3. Obiect care se rostogolește.** Un creion rotund sau 10 cm dintr-un pai de hârtie pe o masă netedă, între două linii de creion. Dacă pornește singur, masa e înclinată: pune o hârtie împăturită sub piciorul mesei din partea mai joasă.\n\n**Ce îl mișcă de la sine?**\n\n— **Căldura mâinii.** Aerul cald urcă și duce roata cu el. Ține mâinile în poală, la cel puțin 30 cm de obiect.\n\n— **Respirația ta.** Acoperă roata cu un borcan mare, cu gura largă, sau cu un bol de sticlă și respiră pe nas. Între sticlă și brațe lasă cel puțin un centimetru.\n\n— **Curentul, caloriferul, lampa, soarele.** Sticla oprește curentul. Dacă însă o parte a ei se încălzește, și aerul dinăuntru circulă. Caută un loc răcoros, la umbră.\n\n— **Încărcarea electrică.** Sticla și plasticul frecate uscat atrag hârtia. Șterge sticla cu o cârpă ușor umedă.\n\nDupă ce ai acoperit-o, așteaptă 3 minute. Dacă roata încă se rotește, caută mai întâi cauza.\n\n**Proba.** Înainte de start aruncă o monedă de cinci ori și notează ordinea: cap spre dreapta (în sensul acelor de ceas), pajură spre stânga. Urmează cinci runde: 3 minute de atenție cu direcția trasă la sorți, 3 minute de pauză. În pauză stai și privești la fel, doar că nu ceri nimic. Așa vezi cât se mișcă obiectul fără tine. Moneda e necesară fiindcă un curent de aer constant rotește mereu în aceeași parte, iar direcția trasă la sorți o nimerește doar în jumătate din cazuri.\n\n**Ce notezi?** La sfârșitul fiecărei etape: numărul rundei, dacă a fost atenție sau pauză, direcția cerută și cea reală, rotirea în sferturi de cerc și un cuvânt despre starea ta interioară.\n\n**Când e interesant rezultatul?** Șase ședințe dau treizeci de etape de atenție. Numără câte s-au rotit în direcția cerută; pe cele fără măcar un sfert de cerc trece-le separat. Din treizeci de etape cu mișcare, întâmplarea nimerește cincisprezece. 21 sau mai multe apar de la sine cam o dată la cincizeci de serii, așa că merită să repeți întocmai. Hotărăște dinainte numărul rundelor și trece în jurnal fiecare rundă.\n\nEtapele sunt semnalate de cronometrul „Proba roții psi”."
       }
     },
     {
@@ -48,26 +48,26 @@
       "nevek": {
         "hu": "Az ülés menete lépésről lépésre",
         "en": "The shape of a session, step by step",
-        "ro": "Forma unei sesiuni, pas cu pas"
+        "ro": "Forma unei ședințe, pas cu pas"
       },
       "text": {
-        "hu": "Egy ülésnek egyszerű íve van. Először **ülepedj el** – ülj kényelmesen, hagyd lassulni a légzést, engedd ellazulni a vállad és az állkapcsod. A leggyakoribb kezdő hiba a görcsös erőlködés; a megfeszült test és elme bezárul, ezért inkább laza, sietség nélküli éberségre törekedj. Másodszor **horgonyozd le a figyelmed** – pihenj meg a légzésen, egy gyertyalángon, vagy egy ritmusra ismételt szón. Amikor az elme elkalandozik – és el fog –, hozd vissza szemrehányás nélkül. Harmadszor **építsd fel a képet** – válassz egy kicsi, semleges, saját tárgyat, és lásd a lelki szemeddel minden oldalról: a súlyát, tapintását, színét, ahogy a fény ráesik. Adj hozzá más érzékeket, míg a kép élővé nem válik. Negyedszer **állítsd be a szándékot** – tarts nyugodt, sietség nélküli célt, inkább *megengedve*, mint *nyomva*. Ötödször **engedd el és figyelj** – hagyd abba az igyekvést, és egyszerűen figyelj, belül és kívül, kíváncsian. A hagyomány szerint épp ebben az elengedett állapotban rezdül, mozdul vagy válaszol a tárgy a szándékodra. * Hatodszor **földelj és írj** – tedd a kezed az öledbe vagy a padlóra, végy néhány lassú lélegzetet, majd rögzítsd őszintén, mi történt a figyelmeddel, a képeiddel és a hangulatoddal. Néhány tiszta perc naponta többet ér egy frusztrált óránál. Ha kívül semmi sem moccan, semmi baj nincs: a belső edzés az egyetlen, amit ígérünk.[FINE]* A csillaggal jelölt kijelentés a hagyomány saját, rendkívüli állítása — a belső gyümölcsök szerint mérd, ne bizonyított tényként.",
-        "en": "A session has a simple shape. First, **settle** — sit comfortably, let the breath slow, let the shoulders and jaw soften. The most common beginner error is effortful straining; a clenched body and mind close everything down, so aim instead for loose, unhurried alertness. Second, **anchor your attention** — rest on the breath, on a candle flame, or on a single word repeated in rhythm. When the mind drifts, and it will, bring it back without scolding yourself. Third, **build the image** — pick one small, neutral object of your own and see it in the mind's eye from every side: its weight, texture, colour, the way light falls on it. Add other senses until the picture feels alive. Fourth, **set the intent** — hold a calm, unhurried aim, more *allowing* than *pushing*. Fifth, **let go and observe** — stop striving and simply watch, inwardly and outwardly, with curiosity. In this released state, the tradition says, the object itself may quiver, drift, or answer your aim. * Sixth, **ground and write** — place your hands in your lap or on the floor, take a few slow breaths, then record honestly what happened in your attention, your images, and your mood. A few clear minutes daily beat a frustrated hour. If nothing stirs outwardly, nothing is wrong: the inner training is the whole of what is promised.[FINE]* A statement marked with an asterisk is the tradition's own extraordinary claim — measure it by its inner fruits, not as a proven fact.",
-        "ro": "O sesiune are o formă simplă. Mai întâi, **așează-te** — stai confortabil, lasă respirația să se încetinească, lasă umerii și maxilarul să se destindă. Cea mai frecventă greșeală a începătorului este efortul încordat; un trup și o minte încleștate închid totul, așa că țintește în schimb spre o trezire relaxată, fără grabă. Al doilea, **ancorează-ți atenția** — odihnește-te pe respirație, pe flacăra unei lumânări sau pe un singur cuvânt repetat în ritm. Când mintea rătăcește, și o va face, adu-o înapoi fără să te dojenești. Al treilea, **construiește imaginea** — alege un obiect mic, neutru, al tău, și vezi-l cu ochiul minții din toate părțile: greutatea, textura, culoarea, felul în care cade lumina pe el. Adaugă și celelalte simțuri până când imaginea prinde viață. Al patrulea, **stabilește intenția** — ține un țel calm, fără grabă, mai degrabă *permițând* decât *împingând*. Al cincilea, **dă drumul și observă** — oprește strădania și pur și simplu privește, pe dinăuntru și pe dinafară, cu curiozitate. În această stare eliberată, spune tradiția, obiectul însuși poate tremura, se poate deplasa sau poate răspunde țelului tău. * Al șaselea, **ancorează-te și scrie** — pune-ți mâinile în poală sau pe podea, ia câteva respirații lente, apoi notează sincer ce s-a întâmplat cu atenția ta, cu imaginile tale și cu starea ta de spirit. Câteva minute clare zilnic bat o oră de frustrare. Dacă nimic nu se mișcă pe dinafară, nimic nu e greșit: antrenamentul interior este tot ceea ce se promite.[FINE]* Afirmațiile marcate cu asterisc sunt pretențiile extraordinare proprii tradiției — măsoară-le după roadele lor lăuntrice, nu ca pe fapte dovedite."
+        "hu": "Egy teljes ülés húsz perc, hat lépésben. Ez az app beosztása. Ha kevesebb időd van, mindegyik lépést rövidítsd, és egyiket se hagyd ki.\n\n**1. Ülepedés, 3 perc.** Ülj egyenesen, a kezed az öledben. Nyújtsd meg a kilégzést, és engedd le a vállad, az állkapcsod, a homlokod.\n\n**2. Horgony, 5 perc.** Válassz egyetlen dolgot: a légzést, egy lángot vagy egy szót. Ha elkalandoztál, gyere vissza, és számold meg, hányszor történt.\n\n**3. Ráhangolódás, 4 perc.** Két percig csak nézd a tárgyat, mintha először látnád: a széle, a súlya, ahogy a fény ráesik. Két percig idézd fel ugyanezt csukott szemmel. A hagyomány szerint előbb találkozol a tárggyal, és csak utána kérsz tőle valamit.\n\n**4. Szándék, 3 perc.** Egyetlen mozdulat képe: merre és milyen lassan. Tartsd úgy, mint egy pelyhet a tenyereden. Ha megszorítod, összegyűröd.\n\n**5. Elengedés, 3 perc.** Hagyd abba a képet és a kérést is. A tekinteted a tárgyon marad, a várakozás elmegy. A hagyomány szerint a mozdulat legtöbbször itt jön, amikor már nem akarod.\n\n**6. Földelés és napló, 2 perc.** Talp a padlón, tenyér a combon, három lassú lélegzet. Írd fel, hányszor kalandoztál el, mennyire volt tiszta a kép 1-től 5-ig, hol feszültél meg, és mit csinált a tárgy.\n\n**Ha a szándék görcsbe rándul,** a homlok, az állkapocs vagy a visszatartott lélegzet szól először. Ilyenkor fújd ki a levegőt, lazítsd el azt a helyet, és lépj vissza a ráhangolódáshoz. Ha egy ülésben harmadszor is megfeszülsz, aznapra elég volt.\n\n**Ha elálmosodsz,** maradjon nyitva a szemed, ülj előrébb a széken, és rövidítsd az ülepedést egy percre.\n\n**Ha semmi sem mozdul,** az ülés attól még teljes. A figyelem és a kép számai ugyanúgy haladást mutatnak, és a mozdulatlan kör is adat.\n\nA középső három lépést külön is edzheted: a gyakorlatok között a „Ráhangolódás, kép, elengedés” tíz perc alatt kétszer viszi végig őket. Amikor számolni is akarsz, a szándék és az elengedés helyére „A tárgy és a próba” lecke váltakozó körei kerülnek.",
+        "en": "A full session is twenty minutes in six steps. This is the app's own layout. If you have less time, shorten every step and leave none out.\n\n**1. Settle, 3 minutes.** Sit upright, hands in your lap. Lengthen the out-breath and let your shoulders, jaw and forehead drop.\n\n**2. Anchor, 5 minutes.** Choose one thing: the breath, a flame or a word. When you have drifted, come back, and count how many times it happened.\n\n**3. Attune, 4 minutes.** For two minutes simply look at the object as if you had never seen it: its edge, its weight, the way light falls on it. For two minutes recall the same thing with your eyes closed. The tradition says you meet the object first and only then ask something of it.\n\n**4. Intent, 3 minutes.** The picture of a single movement: which way, and how slowly. Hold it like a feather on your palm. Squeeze it and it crumples.\n\n**5. Release, 3 minutes.** Drop the picture and the request as well. Your gaze stays on the object, the waiting goes. According to the tradition the movement most often comes here, once you no longer want it.\n\n**6. Ground and write, 2 minutes.** Feet on the floor, palms on your thighs, three slow breaths. Write down how many times you drifted, how clear the picture was from 1 to 5, where you tensed, and what the object did.\n\n**If the intent clenches,** the forehead, the jaw or a held breath tells you first. Breathe out, loosen that place, and go back to attuning. If you tense up a third time in one session, that is enough for the day.\n\n**If you get sleepy,** keep your eyes open, sit further forward on the chair, and cut the settling to one minute.\n\n**If nothing moves,** the session is still complete. The numbers for attention and imagery show progress just the same, and a round without movement is data too.\n\nYou can train the three middle steps on their own: among the practices, “Attune, picture, release” runs through them twice in ten minutes. When you want to count as well, the alternating rounds from “The object and the trial” take the place of intent and release.",
+        "ro": "O ședință întreagă are douăzeci de minute, în șase pași. Aceasta e împărțirea aplicației. Dacă ai mai puțin timp, scurtează fiecare pas și nu sări peste niciunul.\n\n**1. Așezarea, 3 minute.** Stai drept, cu mâinile în poală. Lungește expirația și lasă în jos umerii, maxilarul, fruntea.\n\n**2. Ancora, 5 minute.** Alege un singur lucru: respirația, o flacără sau un cuvânt. Când te-ai pierdut, întoarce-te și numără de câte ori s-a întâmplat.\n\n**3. Acordarea, 4 minute.** Două minute doar privește obiectul, ca și cum l-ai vedea prima oară: marginea, greutatea, felul în care cade lumina. Două minute amintește-ți același lucru cu ochii închiși. Tradiția spune că întâi întâlnești obiectul și abia apoi îi ceri ceva.\n\n**4. Intenția, 3 minute.** Imaginea unei singure mișcări: încotro și cât de încet. Ține-o ca pe un fulg în palmă. Dacă strângi, îl strivești.\n\n**5. Eliberarea, 3 minute.** Lasă și imaginea, și cererea. Privirea rămâne pe obiect, așteptarea pleacă. După tradiție, mișcarea vine cel mai des aici, când n-o mai vrei.\n\n**6. Împământare și jurnal, 2 minute.** Tălpile pe podea, palmele pe coapse, trei respirații lente. Notează de câte ori te-ai pierdut, cât de clară a fost imaginea de la 1 la 5, unde te-ai încordat și ce a făcut obiectul.\n\n**Dacă intenția se încleștează,** primele îți spun fruntea, maxilarul sau respirația ținută. Dă aerul afară, destinde locul acela și întoarce-te la acordare. Dacă te încordezi a treia oară în aceeași ședință, ajunge pentru ziua respectivă.\n\n**Dacă te ia somnul,** ține ochii deschiși, stai mai în față pe scaun și scurtează așezarea la un minut.\n\n**Dacă nu se mișcă nimic,** ședința e totuși completă. Numerele atenției și ale imaginii arată progresul la fel de bine, iar o rundă fără mișcare e și ea o informație.\n\nCei trei pași din mijloc îi poți antrena și separat: printre practici, „Acordare, imagine, eliberare” îi parcurge de două ori în zece minute. Când vrei și să numeri, rundele alternante din lecția „Obiectul și proba” iau locul intenției și al eliberării."
       }
     },
     {
       "id": "tk-ethics",
       "kind": "markdown",
       "nevek": {
-        "hu": "Megkülönböztetés, etika és biztonság",
-        "en": "Discernment, ethics, and safety",
-        "ro": "Discernământ, etică și siguranță"
+        "hu": "Hat szabály a munkához",
+        "en": "Six rules for the work",
+        "ro": "Șase reguli pentru lucru"
       },
       "text": {
-        "hu": "Ez az ösvény inkább őszinteséget kér, mint tehetséget. Tartsd szilárdan ezeket a kerítéseket. **Csak önmagadra irányul.** A saját figyelmeden és a saját, választott semleges tárgyadon gyakorolj – **soha ne** irányítsd ezeket a gyakorlatokat megnevezett személyre, a holmijára vagy a terére a beleegyezése nélkül. A szabad akaratot nem a mi dolgunk felülírni. **Tartsd a rendkívüli állításokat hétköznapi csatornákban.** Ezek a gyakorlatok nem eszközök arra, hogy pénzt nyerj, kereskedj vagy szerencsejátékozz, eltűnt embereket vagy holttesteket keress, vagy katasztrófákat jósolj. Ha egy megérzés valaha valósnak tűnik a külvilágban, ellenőrizd a szokásos módon, és ahol a biztonság a tét, a rendes úton fordulj az illetékesekhez – **soha ne** tekints egy belső benyomást bizonyítéknak. **Ez nem gyerekeknek szól, és nem is válságban lévőknek.** Ha kiégettnek, megszállottnak vagy rosszul érzed magad, állj meg és pihenj – egy fáradt elmét hajszolni semmin sem segít. **Egyértelmű biztonsági határ:** parancsoló hangokat hallani, vagy bármilyen késztetést érezni, hogy árts magadnak vagy másnak, **orvosi vészhelyzet**, nem gyakorlás – azonnal fordulj szakemberhez vagy a helyi mentőszolgálathoz. **Itt semmi sem orvosi vagy pszichológiai kezelés**; nem diagnosztizál, nem gyógyít, és nem helyettesíti az ellátást, és sosem szabad emiatt késleltetned a segítségkérést. E vonalakon belül tartva a gyakorlat az marad, aminek lennie kell – a saját belső világod csöndes, alázatos tanulmányozása.",
-        "en": "This path asks for honesty more than talent. Keep these fences firm. **It is self-directed only.** Practise on your own attention and your own chosen neutral object — **never** aim these exercises at a named person, their belongings, or their space without consent. Free will is not ours to override. **Keep extraordinary claims in ordinary channels.** These practices are not a way to win money, to trade or gamble, to locate missing people or bodies, or to foretell disasters. If a hunch ever seems to matter in the real world, verify it the normal way, and where safety is at stake, go to the proper authorities through the front door — **never** treat an inner impression as evidence. **This is not for children, and not for anyone in crisis.** If you feel burned out, obsessive, or unwell, stop and rest — pushing a tired mind helps nothing. **A clear safety line:** hearing commanding voices, or any urge to harm yourself or others, is a **medical emergency**, not a practice — contact a professional or your local emergency services at once. **Nothing here is medical or psychological treatment**; it does not diagnose, cure, or replace care, and you should never delay seeking help because of it. Kept within these lines, the practice stays what it should be — a calm, humble study of your own inner world.",
-        "ro": "Această cale cere mai degrabă onestitate decât talent. Ține aceste garduri ferme. **Este doar auto-dirijată.** Practică pe propria ta atenție și pe obiectul neutru ales de tine — **niciodată** nu îndrepta aceste exerciții spre o persoană anume, spre bunurile ei sau spre spațiul ei fără consimțământ. Liberul arbitru nu este al nostru să-l încălcăm. **Ține pretențiile extraordinare pe canale obișnuite.** Aceste practici nu sunt un mijloc de a câștiga bani, de a face tranzacții sau de a juca jocuri de noroc, de a localiza persoane sau trupuri dispărute, ori de a prezice dezastre. Dacă o bănuială pare vreodată să conteze în lumea reală, verific-o pe calea normală, iar acolo unde e în joc siguranța, adresează-te autorităților competente pe ușa din față — **niciodată** nu trata o impresie interioară ca pe o dovadă. **Nu este pentru copii și nici pentru cineva aflat în criză.** Dacă te simți epuizat, obsesiv sau rău, oprește-te și odihnește-te — a forța o minte obosită nu ajută la nimic. **O linie clară de siguranță:** a auzi voci care îți poruncesc, sau orice impuls de a-ți face rău ție sau altora, este o **urgență medicală**, nu o practică — contactează imediat un profesionist sau serviciile tale locale de urgență. **Nimic de aici nu este tratament medical sau psihologic**; nu diagnostichează, nu vindecă și nu înlocuiește îngrijirea, și nu ar trebui să amâni niciodată căutarea de ajutor din cauza lui. Ținută între aceste linii, practica rămâne ceea ce trebuie să fie — un studiu calm și smerit al propriei tale lumi interioare."
+        "hu": "Hat egyszerű szabály, amelytől tiszta marad, amit csinálsz.\n\n**Magadon és a saját tárgyaidon gyakorolj.** Más emberre, a holmijára vagy a terére csak akkor irányuljon gyakorlat, ha tud róla és kérte. A páros és csoportos próbák is megegyezéssel kezdődnek.\n\n**A benyomás nem bizonyíték.** Ha egy megérzésből valódi döntés lenne pénzről, egészségről vagy valakinek a biztonságáról, járj utána a szokásos módon.\n\n**Az eredményt a próba mondja ki.** A könnyű tárgyak maguktól is mozognak, és az ember szívesebben emlékszik a jó körökre. Ezért van a szünet, a sorsolt irány és a hiánytalan napló. Egy szép sorozat akkor ér valamit, ha egy hét múlva ugyanígy megismételve is ott van.\n\n**Írj nyugodtan nullát.** Ha harminc körből tizenöt talált, az a véletlen szintje, és így kerüljön a naplóba. A figyelmed közben erősödött: azt az elkalandozások száma mutatja meg.\n\n**Rövid ülések, heti egy szabad nap.** Napi húsz-harminc tiszta perc elég. Ha rosszabbul alszol, ingerlékeny vagy, vagy napközben is a kerék jár a fejedben, hagyj ki egy hetet. Kimerülten vagy nehéz időszakban a légzésfigyelés és a séta többet ad, mint a tárgyakkal végzett munka.\n\n**Ne közönségnek csináld.** Ha bizonyítani akarsz valakinek, megfeszülsz, és éppen az vész el, amit gyakoroltál. Előbb legyen meg három egyforma sorozatod magadnak, és csak utána mutasd meg másnak, a naplóval együtt.",
+        "en": "Six simple rules that keep what you do clean.\n\n**Practise on yourself and on your own things.** Aim a practice at another person, their belongings or their space only if they know about it and asked for it. Pair and group trials begin with an agreement too.\n\n**An impression is not evidence.** If a hunch would lead to a real decision about money, health or somebody's safety, check it in the ordinary way.\n\n**The trial gives the verdict.** Light objects move by themselves, and people like to remember the good rounds. That is what the pause, the drawn direction and the complete journal are for. A fine series is worth something when it is still there a week later, repeated in the same way.\n\n**Write a zero without worry.** If fifteen rounds out of thirty matched, that is the level of chance, and it goes into the journal as such. Your attention grew stronger meanwhile: the number of times you drift will show it.\n\n**Short sessions, one free day a week.** Twenty or thirty clear minutes a day are enough. If you sleep worse, feel irritable, or have the wheel on your mind all day, take a week off. When you are exhausted or going through a hard time, breath-watching and walking give you more than work with objects.\n\n**Do not do it for an audience.** When you want to prove something to somebody you tense up, and you lose exactly what you have been practising. Collect three matching series for yourself first, and only then show them to someone else, journal included.",
+        "ro": "Șase reguli simple care țin curat ceea ce faci.\n\n**Exersează pe tine și pe obiectele tale.** Spre un alt om, spre lucrurile sau spațiul lui, îndreaptă o practică numai dacă știe de ea și a cerut-o. Și probele în doi sau în grup încep cu o înțelegere.\n\n**O impresie nu e o dovadă.** Dacă dintr-o presimțire ar ieși o hotărâre adevărată despre bani, sănătate sau siguranța cuiva, verific-o pe calea obișnuită.\n\n**Rezultatul îl spune proba.** Obiectele ușoare se mișcă și singure, iar omul își amintește mai cu drag rundele bune. De aceea există pauza, direcția trasă la sorți și jurnalul complet. O serie frumoasă are valoare dacă, repetată la fel peste o săptămână, e tot acolo.\n\n**Scrie liniștit un zero.** Dacă din treizeci de runde s-au potrivit cincisprezece, acela e nivelul întâmplării și așa intră în jurnal. Între timp atenția ta s-a întărit: asta o arată numărul rătăcirilor.\n\n**Ședințe scurte, o zi liberă pe săptămână.** Douăzeci-treizeci de minute limpezi pe zi ajung. Dacă dormi mai prost, ești irascibil sau îți stă mintea la roată toată ziua, ia o săptămână de pauză. Când ești epuizat sau treci printr-o perioadă grea, urmărirea respirației și plimbarea îți dau mai mult decât lucrul cu obiectele.\n\n**Nu lucra pentru public.** Când vrei să dovedești ceva cuiva, te încordezi și pierzi tocmai ce ai exersat. Adună întâi trei serii la fel pentru tine și abia apoi arată-le altcuiva, împreună cu jurnalul."
       }
     },
     {
@@ -81,13 +81,13 @@
       "timer": {
         "durationSeconds": 600,
         "instructions": {
-          "hu": "Ülj kényelmesen, gerinc egyenes, váll ellazul. Vidd a figyelmed a légzésedre – ne változtasd meg, csak vedd észre. Amikor az elméd elkalandozik, gyengéden hozd vissza a lélegzethez; ez maga az edzés. A második szakaszban pihentesd a tekinteted egy gyertyalángon vagy egy ponton magad előtt, vagy ismételj csöndben egy egyszerű szót a légzés ritmusára. A záró szakaszban engedd el az eszközt is, és csak legyél jelen. Ne törekedj semmilyen külső hatásra – ez tisztán figyelemedzés.",
-          "en": "Sit comfortably, spine upright, shoulders soft. Bring your attention to your breath — do not change it, just notice it. When the mind wanders, gently return it to the breath; that return is the training itself. In the middle stretch, rest your gaze on a candle flame or a point in front of you, or silently repeat one simple word in rhythm with the breath. In the closing stretch, let even the anchor go and simply be present. Do not strive for any outer effect — this is purely attention training.",
-          "ro": "Așază-te confortabil, coloana dreaptă, umerii moi. Adu-ți atenția la respirație — nu o schimba, doar observ-o. Când mintea rătăcește, adu-o blând înapoi la respirație; acea întoarcere este însuși antrenamentul. În etapa de mijloc, odihnește-ți privirea pe flacăra unei lumânări sau pe un punct din fața ta, ori repetă în tăcere un cuvânt simplu în ritmul respirației. În etapa de încheiere, lasă să plece chiar și ancora și fii pur și simplu prezent. Nu năzui la niciun efect exterior — acesta este pur antrenament al atenției."
+          "hu": "Ülj kényelmesen, egyenes háttal, laza vállal. Az első két percben kövesd a légzésed, és ne változtass rajta. Amikor elkalandozol, gyere vissza a következő lélegzethez, és hajts be egy ujjat. A második szakaszban válassz egyetlen horgonyt: egy gyertyalángot, egy pontot magad előtt, vagy egy szót, amelyet a légzés ritmusára ismételsz csendben. A harmadik szakaszban engedd el ezt is, és csak ülj ébren. A végén írd fel, hány ujjat hajtottál be.",
+          "en": "Sit comfortably with a straight back and loose shoulders. For the first two minutes follow your breath without changing it. When you drift, come back to the next breath and fold in one finger. In the second segment choose a single anchor: a candle flame, a point in front of you, or one word repeated silently in rhythm with the breath. In the third segment let this go too and simply sit awake. At the end write down how many fingers you folded in.",
+          "ro": "Stai comod, cu spatele drept și umerii relaxați. În primele două minute urmărește-ți respirația fără s-o schimbi. Când te pierzi, întoarce-te la următoarea respirație și îndoaie un deget. În a doua etapă alege o singură ancoră: flacăra unei lumânări, un punct din fața ta sau un cuvânt repetat în gând, în ritmul respirației. În a treia etapă las-o și pe aceasta și stai pur și simplu treaz. La sfârșit notează câte degete ai îndoit."
         },
         "intervals": [
           {
-            "atSecond": 120,
+            "atSecond": 0,
             "label": {
               "hu": "Ülepedés – csak a légzés",
               "en": "Settle — just the breath",
@@ -95,7 +95,7 @@
             }
           },
           {
-            "atSecond": 360,
+            "atSecond": 120,
             "label": {
               "hu": "Egyetlen horgony – láng, pont vagy szó",
               "en": "Single anchor — flame, point, or word",
@@ -103,11 +103,19 @@
             }
           },
           {
-            "atSecond": 540,
+            "atSecond": 420,
             "label": {
               "hu": "Engedd el – tiszta jelenlét",
               "en": "Let go — pure presence",
               "ro": "Lasă să plece — prezență pură"
+            }
+          },
+          {
+            "atSecond": 570,
+            "label": {
+              "hu": "Zárás: mozgasd meg az ujjaid, és írd fel, hogy ment",
+              "en": "Closing: move your fingers and note how it went",
+              "ro": "Încheiere: mișcă degetele și notează cum a fost"
             }
           }
         ]
@@ -122,35 +130,91 @@
         "ro": "Practică de cultivare a imaginației"
       },
       "timer": {
-        "durationSeconds": 480,
+        "durationSeconds": 750,
         "instructions": {
-          "hu": "Válassz egy kicsi, semleges, saját tárgyat – mondjuk egy érmét, gombot vagy sima gyöngyöt. Egy rövid ideig csak vedd szemügyre: körvonalát, színét, felületét, az apró árnyékokat, amelyeket vet. Aztán csukd be a szemed, és próbáld belül megtartani a mását, lassan forgatva úgy, hogy sorra megérezd minden oldalát. Valahányszor a kép elmosódik, pillants rá újra a valódi tárgyra, hogy megszilárdítsd, majd folytasd. A második felében engedj be több érzéket: a tenyeredben nyugvó súlyt, a melegét vagy hűvösségét, a halk neszt, ahogy ujjad végigsimít a felületén. A vége felé hagyd, hogy az elképzelt tárgy finoman lebegjen vagy forogjon az elmédben – semmi erőltetés, csak megfigyeled a belső képet. Ez képzeletedzés, nem külső hatás.",
-          "en": "Choose a small, neutral object of your own — say a coin, a button, or a smooth bead. Spend a short while simply taking it in: its outline, its colour, its surface, the tiny shadows it casts. Then close your eyes and try to hold its likeness inwardly, turning it slowly so you sense each face in turn. Whenever the picture dims, glance at the real object again to steady it, then carry on. In the second half, invite more senses in: the weight resting in your palm, its warmth or coolness, the faint sound as a finger crosses its surface. Toward the end, let the imagined object drift or rotate gently in your mind — nothing forced, only watched as an inner picture. This is imagination training, not an outer effect.",
-          "ro": "Alege un obiect mic, neutru, al tău — de pildă o monedă, un nasture sau o mărgea netedă. Petrece un scurt timp pur și simplu luându-l în seamă: conturul, culoarea, suprafața, umbrele minuscule pe care le aruncă. Apoi închide ochii și încearcă să-i ții imaginea înăuntru, rotindu-l încet ca să simți fiecare față pe rând. Ori de câte ori imaginea se estompează, aruncă o privire la obiectul real ca s-o stabilizi, apoi continuă. În a doua jumătate, invită mai multe simțuri: greutatea odihnindu-se în palmă, căldura sau răceala lui, sunetul slab când un deget îi trece peste suprafață. Spre final, lasă obiectul imaginat să plutească sau să se rotească blând în minte — nimic forțat, doar privit ca o imagine interioară. Acesta este antrenament al imaginației, nu un efect exterior."
+          "hu": "Tegyél magad elé egy kicsi, egyszerű tárgyat: kulcsot, kavicsot, tollat. Három egyforma kör jön, mindegyik négy perc. Egy percig nézd: a körvonalát, a színét, az árnyékát, a karcolásait. Két percig idézd fel csukott szemmel, lassan forgatva, és számold a másodperceket, amíg a kép egyben marad. Ha szétesik, kezdd újra a legfeltűnőbb részlettel. Egy percig hasonlítsd össze a valódival: hány részletet láttál helyesen, és mi hiányzott. A harmadik körben egyetlen másik érzéket is tegyél hozzá, például a tárgy súlyát a tenyeredben. A végén írd fel a helyes részletek számát és a leghosszabb időt.",
+          "en": "Put a small, simple object in front of you: a key, a pebble, a pen. There are three identical rounds of four minutes. For one minute look at it: its outline, colour, shadow, scratches. For two minutes recall it with your eyes closed, turning it slowly, and count the seconds while the picture stays whole. If it falls apart, start again from the most striking detail. For one minute compare it with the real thing: how many details did you see correctly, and what was missing? In the third round add one other sense, such as the weight of the object in your palm. At the end write down the number of correct details and your longest time.",
+          "ro": "Pune în fața ta un obiect mic și simplu: o cheie, o pietricică, un pix. Urmează trei runde la fel, de câte patru minute. Un minut privește-l: conturul, culoarea, umbra, zgârieturile. Două minute amintește-ți-l cu ochii închiși, rotindu-l încet, și numără secundele cât timp imaginea rămâne întreagă. Dacă se destramă, ia-o de la capăt cu detaliul cel mai izbitor. Un minut compară cu obiectul real: câte detalii ai văzut corect și ce a lipsit. În runda a treia adaugă un singur alt simț, de pildă greutatea obiectului în palmă. La sfârșit notează numărul detaliilor corecte și timpul cel mai lung."
         },
         "intervals": [
           {
+            "atSecond": 0,
+            "label": {
+              "hu": "1. kör: nézd meg minden részletét",
+              "en": "Round 1: look at every detail",
+              "ro": "Runda 1: privește fiecare detaliu"
+            }
+          },
+          {
             "atSecond": 60,
             "label": {
-              "hu": "Nézd meg – vésd be a részleteket",
-              "en": "Look — take in the details",
-              "ro": "Privește — ia aminte la detalii"
+              "hu": "Csukd be a szemed, és idézd fel",
+              "en": "Close your eyes and recall it",
+              "ro": "Închide ochii și amintește-ți-l"
+            }
+          },
+          {
+            "atSecond": 180,
+            "label": {
+              "hu": "Nyisd ki, hasonlítsd össze, számold a helyes részleteket",
+              "en": "Open your eyes, compare, count the details you got right",
+              "ro": "Deschide ochii, compară, numără detaliile corecte"
             }
           },
           {
             "atSecond": 240,
             "label": {
-              "hu": "Építsd fel belül minden oldalról",
-              "en": "Rebuild it inwardly, every side",
-              "ro": "Reconstruiește-l înăuntru, din toate părțile"
+              "hu": "2. kör: nézd meg minden részletét",
+              "en": "Round 2: look at every detail",
+              "ro": "Runda 2: privește fiecare detaliu"
+            }
+          },
+          {
+            "atSecond": 300,
+            "label": {
+              "hu": "Csukd be a szemed, és idézd fel",
+              "en": "Close your eyes and recall it",
+              "ro": "Închide ochii și amintește-ți-l"
             }
           },
           {
             "atSecond": 420,
             "label": {
-              "hu": "Több érzék – tedd élővé",
-              "en": "More senses — make it alive",
-              "ro": "Mai multe simțuri — fă-l viu"
+              "hu": "Nyisd ki, hasonlítsd össze, számold a helyes részleteket",
+              "en": "Open your eyes, compare, count the details you got right",
+              "ro": "Deschide ochii, compară, numără detaliile corecte"
+            }
+          },
+          {
+            "atSecond": 480,
+            "label": {
+              "hu": "3. kör: nézd meg minden részletét",
+              "en": "Round 3: look at every detail",
+              "ro": "Runda 3: privește fiecare detaliu"
+            }
+          },
+          {
+            "atSecond": 540,
+            "label": {
+              "hu": "Csukd be a szemed, és idézd fel",
+              "en": "Close your eyes and recall it",
+              "ro": "Închide ochii și amintește-ți-l"
+            }
+          },
+          {
+            "atSecond": 660,
+            "label": {
+              "hu": "Nyisd ki, hasonlítsd össze, számold a helyes részleteket",
+              "en": "Open your eyes, compare, count the details you got right",
+              "ro": "Deschide ochii, compară, numără detaliile corecte"
+            }
+          },
+          {
+            "atSecond": 720,
+            "label": {
+              "hu": "Zárás: három lassú lélegzet, írd fel a számokat",
+              "en": "Closing: three slow breaths, write down your numbers",
+              "ro": "Încheiere: trei respirații lente, notează numerele"
             }
           }
         ]
@@ -167,13 +231,13 @@
       "timer": {
         "durationSeconds": 600,
         "instructions": {
-          "hu": "Kezdd néhány lassú lélegzettel, míg az elméd olyan nyugodt nem lesz, mint egy szélcsendes tó. Képzelj magad köré egy csöndes belső menedéket – egy biztonságos, egyszerű helyet, amely csak a tiéd. Innen tarts egyetlen nyugodt szándékot: nem görcsölést, nem sürgetést, csupán letisztult célt, amelyet gyengéden tartasz. Ha görcsbe rándul a nyomásba, lazíts, és térj vissza a megengedő tartáshoz. A záró szakaszban engedd el a szándékot is, és pihenj a csöndben. Végül tedd a kezed az öledbe, földelj, és jegyezd fel, hol volt nyugodt és hol feszült a szándékod. A cél a belső stabilitás, nem külső eredmény.",
-          "en": "Begin with a few slow breaths until the mind is as calm as a windless lake. Picture a quiet inner sanctuary around you — a safe, simple place that is yours alone. From here, hold a single calm intent: not straining, not hurrying, just a settled aim held lightly. If it tightens into pressure, soften, and return to the allowing hold. In the closing stretch, release even the intent and rest in the stillness. Finally, place your hands in your lap, ground, and note where your intent was calm and where it tensed. The aim is inner steadiness, not an outer result.",
-          "ro": "Începe cu câteva respirații lente până când mintea e calmă ca un lac fără vânt. Imaginează-ți un sanctuar interior liniștit în jurul tău — un loc sigur, simplu, care e numai al tău. De aici, ține o singură intenție calmă: fără încordare, fără grabă, doar un țel așezat ținut ușor. Dacă se strânge în presiune, destinde-te și revino la ținerea care îngăduie. În etapa de încheiere, eliberează chiar și intenția și odihnește-te în liniște. În cele din urmă, pune-ți mâinile în poală, ancorează-te și notează unde intenția ta a fost calmă și unde s-a încordat. Țelul este stabilitatea interioară, nu un rezultat exterior."
+          "hu": "Kezdd lassú lélegzetekkel, amíg az elméd olyan nyugodt, mint egy szélcsendes tó. Két perc után képzelj magad köré egy egyszerű, biztonságos helyet, amely csak a tiéd. Innen tarts egyetlen szándékot, lazán, például azt, hogy a kezed meleg. Ha megfeszül a homlokod vagy az állkapcsod, fújd ki a levegőt, és tartsd lazábban. Az utolsó szakaszban engedd el a szándékot is, és pihenj a csendben. A végén írd fel, mikor volt könnyű tartani, és hol feszültél meg.",
+          "en": "Begin with slow breaths until your mind is as calm as a windless lake. After two minutes imagine a simple, safe place around you that is yours alone. From here hold a single intent, loosely, for example that your hands are warm. If your forehead or jaw tightens, breathe out and hold it more lightly. In the last segment let the intent go too and rest in the quiet. At the end write down when it was easy to hold and where you tensed.",
+          "ro": "Începe cu respirații lente, până când mintea e liniștită ca un lac fără vânt. După două minute imaginează-ți în jurul tău un loc simplu și sigur, numai al tău. De aici ține o singură intenție, lejer, de pildă că mâinile îți sunt calde. Dacă ți se încordează fruntea sau maxilarul, dă aerul afară și ține-o mai ușor. În ultima etapă las-o și pe ea și odihnește-te în liniște. La sfârșit notează când a fost ușor s-o ții și unde te-ai încordat."
         },
         "intervals": [
           {
-            "atSecond": 120,
+            "atSecond": 0,
             "label": {
               "hu": "Elcsöndesedés – nyugodt tó",
               "en": "Quieting — the calm lake",
@@ -181,7 +245,7 @@
             }
           },
           {
-            "atSecond": 300,
+            "atSecond": 120,
             "label": {
               "hu": "Belső menedék – egyetlen nyugodt szándék",
               "en": "Inner sanctuary — one calm intent",
@@ -189,11 +253,134 @@
             }
           },
           {
-            "atSecond": 480,
+            "atSecond": 420,
             "label": {
               "hu": "Engedd el – pihenj a csöndben",
               "en": "Release — rest in the stillness",
               "ro": "Eliberare — odihnește-te în liniște"
+            }
+          },
+          {
+            "atSecond": 570,
+            "label": {
+              "hu": "Zárás: mozgasd meg az ujjaid, és írd fel, hogy ment",
+              "en": "Closing: move your fingers and note how it went",
+              "ro": "Încheiere: mișcă degetele și notează cum a fost"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "tk-timer-pszi-kerek",
+      "kind": "timer",
+      "nevek": {
+        "hu": "Pszi-kerék próba",
+        "en": "Psi wheel trial",
+        "ro": "Proba roții psi"
+      },
+      "timer": {
+        "durationSeconds": 2100,
+        "instructions": {
+          "hu": "Tedd a kereket a tűre, fedd le nedves kendővel áttörölt üveggel, és ülj 50–60 centire, a kezed az öledben. Mielőtt elindítod, dobj fel ötször egy érmét, és írd fel a sorrendet: fej jobbra, írás balra. Az első három percben csak várj, amíg a kerék megáll. Utána öt kör jön: három perc figyelem a kisorsolt iránnyal, három perc szünet. Figyelem közben lágy tekintettel nézd a kereket, és lásd magad előtt, ahogy lassan a kért irányba fordul. A szünetben ugyanúgy ülj és nézd, csak ne kérj tőle semmit. Végig orron át lélegezz. Minden jelzésnél írd fel, mennyit fordult negyed körökben és merre, meg egy szót arról, hogy vagy. Ha megfeszül a homlokod vagy az állkapcsod, fújd ki a levegőt, és csak a nézést folytasd.",
+          "en": "Set the wheel on the needle, cover it with a glass wiped with a damp cloth, and sit 50–60 cm away with your hands in your lap. Before you start, toss a coin five times and write down the order: heads clockwise, tails anticlockwise. For the first three minutes just wait until the wheel is still. Then come five rounds: three minutes of attention with the drawn direction, three minutes of pause. During attention, look at the wheel with a soft gaze and picture it turning slowly the way you asked. In the pause sit and watch in the same way, only ask nothing of it. Breathe through your nose throughout. At each signal write down how far it turned in quarter circles and which way, and one word about how you are. If your forehead or jaw tightens, breathe out and carry on with the looking alone.",
+          "ro": "Pune roata pe ac, acoper-o cu o sticlă ștearsă cu o cârpă umedă și așază-te la 50–60 cm, cu mâinile în poală. Înainte de start aruncă o monedă de cinci ori și notează ordinea: cap spre dreapta, pajură spre stânga. În primele trei minute doar așteaptă până se oprește roata. Urmează cinci runde: trei minute de atenție cu direcția trasă la sorți, trei minute de pauză. În timpul atenției privește roata cu ochi blânzi și vezi în minte cum se rotește încet în direcția cerută. În pauză stai și privește la fel, doar nu-i cere nimic. Respiră tot timpul pe nas. La fiecare semnal notează cât s-a rotit, în sferturi de cerc, și încotro, plus un cuvânt despre cum ești. Dacă ți se strânge fruntea sau maxilarul, dă aerul afară și continuă doar cu privitul."
+        },
+        "intervals": [
+          {
+            "atSecond": 0,
+            "label": {
+              "hu": "Kerék az üveg alatt: várd meg, amíg megáll",
+              "en": "Wheel under the glass: wait until it is still",
+              "ro": "Roata sub sticlă: așteaptă până se oprește"
+            }
+          },
+          {
+            "atSecond": 180,
+            "label": {
+              "hu": "1. kör, figyelem: a kisorsolt irány",
+              "en": "Round 1, attention: the drawn direction",
+              "ro": "Runda 1, atenție: direcția trasă la sorți"
+            }
+          },
+          {
+            "atSecond": 360,
+            "label": {
+              "hu": "1. kör, szünet: nézd, de ne kérj semmit",
+              "en": "Round 1, pause: watch, ask for nothing",
+              "ro": "Runda 1, pauză: privește, nu cere nimic"
+            }
+          },
+          {
+            "atSecond": 540,
+            "label": {
+              "hu": "2. kör, figyelem: a kisorsolt irány",
+              "en": "Round 2, attention: the drawn direction",
+              "ro": "Runda 2, atenție: direcția trasă la sorți"
+            }
+          },
+          {
+            "atSecond": 720,
+            "label": {
+              "hu": "2. kör, szünet: nézd, de ne kérj semmit",
+              "en": "Round 2, pause: watch, ask for nothing",
+              "ro": "Runda 2, pauză: privește, nu cere nimic"
+            }
+          },
+          {
+            "atSecond": 900,
+            "label": {
+              "hu": "3. kör, figyelem: a kisorsolt irány",
+              "en": "Round 3, attention: the drawn direction",
+              "ro": "Runda 3, atenție: direcția trasă la sorți"
+            }
+          },
+          {
+            "atSecond": 1080,
+            "label": {
+              "hu": "3. kör, szünet: nézd, de ne kérj semmit",
+              "en": "Round 3, pause: watch, ask for nothing",
+              "ro": "Runda 3, pauză: privește, nu cere nimic"
+            }
+          },
+          {
+            "atSecond": 1260,
+            "label": {
+              "hu": "4. kör, figyelem: a kisorsolt irány",
+              "en": "Round 4, attention: the drawn direction",
+              "ro": "Runda 4, atenție: direcția trasă la sorți"
+            }
+          },
+          {
+            "atSecond": 1440,
+            "label": {
+              "hu": "4. kör, szünet: nézd, de ne kérj semmit",
+              "en": "Round 4, pause: watch, ask for nothing",
+              "ro": "Runda 4, pauză: privește, nu cere nimic"
+            }
+          },
+          {
+            "atSecond": 1620,
+            "label": {
+              "hu": "5. kör, figyelem: a kisorsolt irány",
+              "en": "Round 5, attention: the drawn direction",
+              "ro": "Runda 5, atenție: direcția trasă la sorți"
+            }
+          },
+          {
+            "atSecond": 1800,
+            "label": {
+              "hu": "5. kör, szünet: nézd, de ne kérj semmit",
+              "en": "Round 5, pause: watch, ask for nothing",
+              "ro": "Runda 5, pauză: privește, nu cere nimic"
+            }
+          },
+          {
+            "atSecond": 1980,
+            "label": {
+              "hu": "Vége: írd fel az utolsó kört, három lassú lélegzet",
+              "en": "The end: note the last round, three slow breaths",
+              "ro": "Sfârșit: notează ultima rundă, trei respirații lente"
             }
           }
         ]
@@ -212,9 +399,9 @@
           {
             "key": "tk-chk-rested",
             "nevek": {
-              "hu": "Kellően pihent és nyugodt vagyok a gyakorláshoz – nem vagyok válságban.",
-              "en": "I am rested and calm enough to practise — I am not in crisis.",
-              "ro": "Sunt odihnit și destul de calm ca să exersez — nu sunt în criză."
+              "hu": "Kipihent vagyok, és van húsz nyugodt percem.",
+              "en": "I am rested and have twenty quiet minutes.",
+              "ro": "Sunt odihnit și am douăzeci de minute liniștite."
             }
           },
           {
@@ -236,25 +423,49 @@
           {
             "key": "tk-chk-distraction",
             "nevek": {
-              "hu": "A telefonom és a zavaró tényezők félre vannak téve az ülés idejére.",
-              "en": "My phone and distractions are set aside for the session.",
-              "ro": "Telefonul și distragerile sunt puse deoparte pentru sesiune."
+              "hu": "A telefon némítva, csak az időzítő szól.",
+              "en": "My phone is muted; only the timer sounds.",
+              "ro": "Telefonul e pe silențios, se aude doar cronometrul."
+            }
+          },
+          {
+            "key": "tk-chk-draught",
+            "nevek": {
+              "hu": "Az ablak csukva, a radiátor, a lámpa és a napfény távol, a tárgy letakarva.",
+              "en": "The window is shut, radiator, lamp and sunlight are away, the object is covered.",
+              "ro": "Fereastra e închisă, caloriferul, lampa și soarele sunt departe, obiectul e acoperit."
+            }
+          },
+          {
+            "key": "tk-chk-still",
+            "nevek": {
+              "hu": "A tárgy három perce nem mozdult magától.",
+              "en": "The object has not moved by itself for three minutes.",
+              "ro": "De trei minute obiectul nu s-a mișcat de la sine."
+            }
+          },
+          {
+            "key": "tk-chk-plan",
+            "nevek": {
+              "hu": "Előre felírtam a körök számát és a kisorsolt irányokat.",
+              "en": "I wrote down the number of rounds and the drawn directions beforehand.",
+              "ro": "Am notat dinainte numărul rundelor și direcțiile trase la sorți."
             }
           },
           {
             "key": "tk-chk-short",
             "nevek": {
-              "hu": "Rövidre fogom, és megállok, ha feszültséget érzek.",
-              "en": "I will keep it short and stop if I feel strained.",
-              "ro": "O voi ține scurtă și mă voi opri dacă simt încordare."
+              "hu": "Tudom, mennyi ideig tart az ülés, és ha háromszor megfeszülök, abbahagyom.",
+              "en": "I know how long the session lasts, and if I tense up three times I stop.",
+              "ro": "Știu cât ține ședința, iar dacă mă încordez de trei ori, mă opresc."
             }
           },
           {
             "key": "tk-chk-note",
             "nevek": {
-              "hu": "Utána őszinte feljegyzést írok – történjék bármi, túlzás nélkül.",
-              "en": "Afterwards I will write an honest note — whatever happened, without exaggeration.",
-              "ro": "După aceea voi scrie o notă sinceră — orice s-a întâmplat, fără exagerare."
+              "hu": "A naplóm nyitva van, és minden kört beleírok, azt is, amelyikben semmi sem mozdult.",
+              "en": "My journal is open and every round goes in, including those where nothing moved.",
+              "ro": "Jurnalul e deschis și trec în el fiecare rundă, și pe cele în care nu s-a mișcat nimic."
             }
           }
         ]
@@ -374,35 +585,35 @@
       "id": "tk-quiz",
       "kind": "quiz",
       "nevek": {
-        "hu": "Megkülönböztető önteszt",
-        "en": "Discernment self-check",
-        "ro": "Autoverificare a discernământului"
+        "hu": "Önellenőrzés: ülés és próba",
+        "en": "Self-check: session and trial",
+        "ro": "Autoverificare: ședința și proba"
       },
       "quiz": {
-        "passThreshold": 2,
+        "passThreshold": 4,
         "questions": [
           {
             "id": "tk-q1",
             "prompt": {
-              "hu": "Mit edz valójában ez az ösvény?",
-              "en": "What does this path actually train?",
-              "ro": "Ce antrenează de fapt această cale?"
+              "hu": "Melyik az ülés hat lépésének helyes sorrendje?",
+              "en": "Which is the right order of the six steps of a session?",
+              "ro": "Care este ordinea corectă a celor șase pași ai ședinței?"
             },
             "options": {
               "hu": [
-                "Bizonyított képességet arra, hogy elmével mozgassunk tárgyakat",
-                "A figyelmet, a képzeletet és a nyugodt szándékot – belső készségeket, amelyeket belső gyümölcseik mérnek",
-                "Egy módszert arra, hogy megjósoljuk a jövőt és pénzt nyerjünk"
+                "Ülepedés, szándék, horgony, ráhangolódás, napló, elengedés",
+                "Ülepedés, horgony, ráhangolódás, szándék, elengedés, földelés és napló",
+                "Ráhangolódás, horgony, ülepedés, elengedés, szándék, földelés és napló"
               ],
               "en": [
-                "A proven ability to move objects with the mind",
-                "Attention, imagination, and calm intent — inner skills measured by their inner fruits",
-                "A way to foretell the future and win money"
+                "Settle, intent, anchor, attune, write, release",
+                "Settle, anchor, attune, intent, release, ground and write",
+                "Attune, anchor, settle, release, intent, ground and write"
               ],
               "ro": [
-                "O abilitate dovedită de a mișca obiecte cu mintea",
-                "Atenție, imaginație și intenție calmă — abilități interioare măsurate după roadele lor lăuntrice",
-                "Un mod de a prezice viitorul și de a câștiga bani"
+                "Așezare, intenție, ancoră, acordare, jurnal, eliberare",
+                "Așezare, ancoră, acordare, intenție, eliberare, împământare și jurnal",
+                "Acordare, ancoră, așezare, eliberare, intenție, împământare și jurnal"
               ]
             },
             "correctIndex": 1
@@ -410,25 +621,25 @@
           {
             "id": "tk-q2",
             "prompt": {
-              "hu": "Egy ismerősöd parancsoló hangokat hall, amelyek arra biztatják, hogy ártson magának. Mi a helyes lépés?",
-              "en": "Someone you know is hearing commanding voices urging them to harm themselves. What is the right step?",
-              "ro": "Cineva pe care îl cunoști aude voci poruncitoare care îl îndeamnă să-și facă rău. Care este pasul potrivit?"
+              "hu": "A pszi-kerék üveg alatt áll, nem figyelsz rá, mégis lassan forog. Mi a legvalószínűbb ok?",
+              "en": "The psi wheel is under glass, you are not attending to it, yet it slowly turns. What is the most likely cause?",
+              "ro": "Roata psi e sub sticlă, nu ești atent la ea și totuși se rotește încet. Care e cauza cea mai probabilă?"
             },
             "options": {
               "hu": [
-                "Ez orvosi vészhelyzet – azonnal szakemberhez vagy a mentőszolgálathoz kell fordulni, nem gyakorláshoz",
-                "Több telekinézis-gyakorlással kell csatornázni az energiát",
-                "Meg kell várni, míg a válság magától elmúlik"
+                "Az üveg egyik oldala melegszik, és odabent kering a levegő",
+                "A tegnapi ülés szándéka hat tovább",
+                "Túl nagyra vágtad a papírt"
               ],
               "en": [
-                "This is a medical emergency — contact a professional or emergency services at once, not a practice",
-                "Channel the energy with more telekinesis practice",
-                "Wait for the crisis to pass on its own"
+                "One side of the glass is warming up and the air inside is circulating",
+                "Yesterday's intent is still at work",
+                "You cut the paper too large"
               ],
               "ro": [
-                "Aceasta este o urgență medicală — contactează imediat un profesionist sau serviciile de urgență, nu o practică",
-                "Canalizează energia cu mai multă practică de telekinezie",
-                "Așteaptă ca criza să treacă de la sine"
+                "O parte a sticlei se încălzește și aerul dinăuntru circulă",
+                "Lucrează mai departe intenția de ieri",
+                "Ai tăiat hârtia prea mare"
               ]
             },
             "correctIndex": 0
@@ -436,28 +647,80 @@
           {
             "id": "tk-q3",
             "prompt": {
-              "hu": "Használhatod-e ezeket a gyakorlatokat egy megnevezett személyen a beleegyezése nélkül, vagy eltűntek keresésére, illetve nyereményért?",
-              "en": "May you use these practices on a named person without consent, or to find missing people, or to win a prize?",
-              "ro": "Ai voie să folosești aceste practici pe o persoană numită fără consimțământ, sau ca să găsești persoane dispărute, sau ca să câștigi un premiu?"
+              "hu": "Mire való a szünet-szakasz a próbában?",
+              "en": "What is the pause segment for in the trial?",
+              "ro": "La ce folosește pauza în cadrul probei?"
             },
             "options": {
               "hu": [
-                "Igen, ha úgy gondolod, ártalmatlan és senki sem tud róla",
-                "Igen, ha a cél nemesnek tűnik",
-                "Nem – kizárólag önmagadra irányul; tiszteld a szabad akaratot, és a rendkívüli állítások hétköznapi csatornákban maradnak"
+                "Pihenés, hogy a következő figyelmes szakasz erősebb legyen",
+                "Ekkor lehet megigazítani a kereket és az üveget",
+                "Megmutatja, mennyit mozog a tárgy akkor is, amikor nem kérsz tőle semmit"
               ],
               "en": [
-                "Yes, if you think it is harmless and no one will know",
-                "Yes, if the goal seems noble",
-                "No — it is self-directed only; honour free will, and extraordinary claims stay in ordinary channels"
+                "It is a rest, so that the next attention segment is stronger",
+                "It is the time to adjust the wheel and the glass",
+                "It shows how much the object moves even when you ask nothing of it"
               ],
               "ro": [
-                "Da, dacă crezi că e inofensiv și nimeni nu va ști",
-                "Da, dacă scopul pare nobil",
-                "Nu — este doar auto-dirijată; onorează liberul arbitru, iar pretențiile extraordinare rămân pe canalele obișnuite"
+                "E odihnă, ca următoarea etapă de atenție să fie mai puternică",
+                "Atunci poți îndrepta roata și sticla",
+                "Arată cât se mișcă obiectul și atunci când nu-i ceri nimic"
               ]
             },
             "correctIndex": 2
+          },
+          {
+            "id": "tk-q4",
+            "prompt": {
+              "hu": "Ülés közben megfeszül az állkapcsod, és visszatartod a lélegzeted. Mit teszel?",
+              "en": "During a session your jaw tightens and you hold your breath. What do you do?",
+              "ro": "În timpul ședinței ți se strânge maxilarul și îți ții respirația. Ce faci?"
+            },
+            "options": {
+              "hu": [
+                "Élesebben a képre összpontosítok, amíg elmúlik",
+                "Kifújom a levegőt, ellazítom azt a helyet, és visszalépek a ráhangolódáshoz",
+                "Azonnal másik tárgyat választok"
+              ],
+              "en": [
+                "I focus harder on the picture until it passes",
+                "I breathe out, loosen that place and go back to attuning",
+                "I switch to another object at once"
+              ],
+              "ro": [
+                "Mă concentrez mai tare pe imagine până trece",
+                "Dau aerul afară, destind locul acela și mă întorc la acordare",
+                "Aleg imediat alt obiect"
+              ]
+            },
+            "correctIndex": 1
+          },
+          {
+            "id": "tk-q5",
+            "prompt": {
+              "hu": "Mit írsz fel minden szakasz végén?",
+              "en": "What do you write down at the end of each segment?",
+              "ro": "Ce notezi la sfârșitul fiecărei etape?"
+            },
+            "options": {
+              "hu": [
+                "A kör számát, a szakasz fajtáját, a kért és a valódi irányt, a fordulatot és a belső állapotomat",
+                "Csak azokat a köröket, amelyekben a kerék a kért irányba fordult",
+                "Egy összbenyomást arról, erős nap volt-e"
+              ],
+              "en": [
+                "The round number, the kind of segment, the direction asked for and the actual one, the turn and my inner state",
+                "Only the rounds in which the wheel turned the way I asked",
+                "A general impression of whether it was a strong day"
+              ],
+              "ro": [
+                "Numărul rundei, felul etapei, direcția cerută și cea reală, rotirea și starea mea interioară",
+                "Doar rundele în care roata s-a rotit în direcția cerută",
+                "O impresie generală: a fost sau nu o zi puternică"
+              ]
+            },
+            "correctIndex": 0
           }
         ]
       }

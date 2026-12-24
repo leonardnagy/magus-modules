@@ -1,16 +1,16 @@
 {
   "formatVersion": 1,
   "id": "rv.sanctuary",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "nevek": {
     "hu": "A távérzékelő napló — vak célpontok és a belső menedék",
     "en": "The Remote-Viewing Journal — Blind Targets and the Inner Sanctuary",
     "ro": "Jurnalul de remote-viewing — Ținte oarbe și Sanctuarul interior"
   },
   "description": {
-    "hu": "A távérzékelés hagyományának becsületes, megkülönböztetés-központú tanulmánya — de csak a védhető magja: a strukturált érzékelés, a figyelem és az intuíció edzése, a vak célpontos naplózás és az őszinte önértékelés, valamint egy jóindulatú belső menedék felépítése. A hagyomány saját modelljeként mutatjuk be, amelyet a belső gyümölcsei mérnek, nem tényként, és semmilyen eredményt nem ígérünk. A forrás félelemkeltő, végítélet-jósló, felhalmozó és bizalmatlanságra uszító részeit elhagytuk; helyükön nyugodt földelés és médiahigiénia áll.",
-    "en": "An honest, discernment-centred study of the remote-viewing tradition — but only its defensible core: structured perception, the training of attention and intuition, blind-target journaling and honest self-scoring, and the building of a benign inner sanctuary. It is presented as the tradition's own model, measured by its inner fruits, never asserted as fact, and it promises no result. The source's fear-mongering, doomsday-prophecy, stockpiling and distrust-your-neighbours material is left out; in its place stand calm grounding and media hygiene.",
-    "ro": "Un studiu onest, centrat pe discernământ, al tradiției de remote-viewing — dar numai nucleul ei apărat: percepția structurată, antrenarea atenției și a intuiției, jurnalul cu ținte oarbe și auto-evaluarea onestă, și construirea unui sanctuar interior benign. Este prezentat ca modelul propriu al tradiției, măsurat după roadele lui lăuntrice, niciodată afirmat ca fapt, și nu promite niciun rezultat. Materialul sursei care stârnește frica — profețiile apocaliptice, stocarea de provizii și neîncrederea în vecini — este lăsat deoparte; în locul lui stau împământarea calmă și igiena media."
+    "hu": "Két eszköz egy modulban. A vak célpontos napló a figyelmedet és az őszinteségedet edzi: ismeretlen, lezárt képet írsz le, aztán pontozol. A belső menedék nyugodt hely a képzeletedben: innen indulsz az ülésbe, és ide térsz vissza utána. Kéthetes tervvel, rövid időzítőkkel és naplóval.",
+    "en": "Two tools in one module. The blind target journal trains your attention and honesty: you describe an unknown, sealed picture and then score yourself. The inner sanctuary is a calm place in your imagination: you set out from it into the session and return to it afterwards. With a two-week plan, short timers and a journal.",
+    "ro": "Două instrumente într-un modul. Jurnalul cu ținte oarbe îți antrenează atenția și onestitatea: descrii o imagine necunoscută, sigilată, apoi te notezi. Sanctuarul interior e un loc calm în imaginația ta: de aici pornești în sesiune și aici te întorci după ea. Cu un plan de două săptămâni, cronometre scurte și un jurnal."
   },
   "audioBase": "https://raw.githubusercontent.com/leonardnagy/magus-modules/main/rv.sanctuary/audio",
   "items": [
@@ -18,42 +18,42 @@
       "id": "rvs-md-intro",
       "kind": "markdown",
       "nevek": {
-        "hu": "Bevezető — mit tartunk meg, és mit hagyunk el",
-        "en": "Introduction — What We Keep and What We Leave Out",
-        "ro": "Introducere — Ce păstrăm și ce lăsăm deoparte"
+        "hu": "Bevezető — két eszköz, egy ív",
+        "en": "Introduction — Two Tools, One Arc",
+        "ro": "Introducere — două instrumente, un singur arc"
       },
       "text": {
-        "hu": "Álljunk meg, mielőtt belekezdünk, mert ez a modul egy forrást **megrostál**. Az eredeti anyag egy fizetős tanfolyam a távérzékelésről, amely két nagyon különböző dolgot kevert össze: egyfelől egy **becsületes, edzhető belső gyakorlatot** — a figyelem, az érzékelés és az intuíció fegyelmezett művelését —, másfelől egy **félelemre épített világvége-elbeszélést** felhalmozásról, elköltözésről, a szomszédok iránti bizalmatlanságról és pontos katasztrófa-jóslatokról.\n\nEbből a modulból **csak a védhető mag** marad:\n\n— a **strukturált érzékelés** és a vak célpontos naplózás módszere,\n— a figyelem és az intuíció türelmes edzése,\n— az **őszinte önértékelés** — a találatok és tévedések becsületes mérlegelése,\n— és egy **jóindulatú belső menedék** felépítése: egy nyugodt, biztonságos benső hely, ahová bármikor visszavonulhatsz.\n\nAmit **tudatosan elhagyunk**: minden végítélet- és dátumjóslatot, a félelemből fakadó felhalmozást, a menekülési-elköltözési tervezgetést, a bizalmatlanság hangvételét, valamint minden olyan alkalmazást, amely mások megkárosítására, megtévesztésére vagy haszonszerzésre irányul. Ahol a forrás félelmet kelt, ott helyette **nyugodt földelés** és **médiahigiénia** áll.\n\nEz a hagyomány saját modellje szerinti belső gyakorlat — nem ténymegállapítás, és nem ígéret. A mércéje ugyanaz, mint a napló minden más útjáé: a **belső gyümölcs** — az élesebb figyelem, a türelem, az őszinteség és a belső nyugalom.",
-        "en": "Let us pause before we begin, for this module **sifts** a source. The original material is a paid course on remote viewing that mixed two very different things: on one side an **honest, trainable inner practice** — the disciplined cultivation of attention, perception and intuition — and on the other a **fear-built end-of-the-world narrative** about stockpiling, relocation, distrust of neighbours and precise disaster prophecies.\n\nFrom this module **only the defensible core** remains:\n\n— the method of **structured perception** and blind-target journaling,\n— the patient training of attention and intuition,\n— **honest self-scoring** — the fair weighing of hits and misses,\n— and the building of a **benign inner sanctuary**: a calm, safe inner place you may withdraw to at any time.\n\nWhat we **deliberately leave out**: all doomsday and date prophecy, fear-driven stockpiling, escape-and-relocation planning, the tone of distrust, and every application aimed at harming, deceiving or profiting from others. Where the source stokes fear, in its place stand **calm grounding** and **media hygiene**.\n\nThis is an inner practice according to the tradition's own model — not a statement of fact, and not a promise. Its measure is the same as that of every other path in the diary: the **inner fruit** — sharper attention, patience, honesty and inner calm.",
-        "ro": "Să ne oprim o clipă înainte de a începe, căci acest modul **cerne** o sursă. Materialul original este un curs plătit de remote viewing care amesteca două lucruri foarte diferite: pe de o parte o **practică interioară onestă, antrenabilă** — cultivarea disciplinată a atenției, percepției și intuiției — și pe de altă parte o **narațiune a sfârșitului lumii construită pe frică** despre stocuri de provizii, relocare, neîncredere în vecini și profeții precise de dezastre.\n\nDin acest modul rămâne **doar nucleul apărat**:\n\n— metoda **percepției structurate** și a jurnalului cu ținte oarbe,\n— antrenarea răbdătoare a atenției și a intuiției,\n— **auto-evaluarea onestă** — cântărirea dreaptă a reușitelor și a ratărilor,\n— și construirea unui **sanctuar interior benign**: un loc interior calm și sigur în care te poți retrage oricând.\n\nCe **lăsăm deliberat deoparte**: toată profeția apocaliptică și pe date, stocarea de provizii din frică, planurile de fugă și relocare, tonul de neîncredere, și orice aplicație menită să rănească, să înșele sau să profite de pe urma altora. Unde sursa stârnește frica, în locul ei stau **împământarea calmă** și **igiena media**.\n\nAceasta este o practică interioară după modelul propriu al tradiției — nu o afirmație de fapt, și nu o promisiune. Măsura ei este aceeași ca a oricărui alt drum din jurnal: **rodul lăuntric** — atenție mai ascuțită, răbdare, onestitate și calm interior."
+        "hu": "Ez a modul két eszközt ad a kezedbe.\n\n**A vak célpontos napló.** Leírsz egy lezárt, számodra ismeretlen képet, aztán megnézed, és pontozod magad. Ez méréses gyakorlat: megmutatja, mikor figyelsz, és mikor egészíti ki az elméd azt, ami nincs ott.\n\n**A belső menedék.** Nyugodt hely a képzeletedben, amelyet te építesz fel, és ahová bármikor visszatérhetsz. Ez képzeleti gyakorlat: nincs benne célpont, találat vagy pontszám. Akkor jó, ha lecsendesít.\n\n**Miért egy modulban?** Mert egy ívet adnak ki. A menedékből indulsz, így nyugodtan és üres lappal ülsz le. Megtartod a vak ülést. Utána visszatérsz a menedékbe, és leteszed, ami az ülésből rajtad maradt, akár jól sikerült, akár nem. Így a pontszám sem ragad rád egész napra.\n\n**Kéthetes terv**\n\n— **1–4. nap:** a menedék felépítése, naponta 10 perc, lehetőleg ugyanabban az órában. A negyedik nap végére egy percen belül oda kell találnod.\n\n— **5–14. nap:** kétnaponta egy vak ülés, 12 perc. Előtte 2 perc menedék, utána 3 perc. A két perc arra elég, hogy belépj és leülj benne; ne építs hozzá semmi újat.\n\n— **A közbeeső napokon** 5 perc földelés, vagy szünet.\n\nKét hét alatt így öt vak ülésed lesz. Ehhez legalább 24 képes, kevert borítékpakli kell, vagy egy társ, aki lezárt képet és számot ad. Készítsd el néhány nappal a kezdés előtt, így egy hetet pihen, mire az első vak ülés sorra kerül.\n\n**Két hét után** olvasd át az öt lapot egyben. Nézd meg, a cél hányszor lett első a négy kép között, és mi volt közös azokban az ülésekben, amelyekben a legtisztább szavak jöttek. Öt ülésből még nem derül ki, jobb vagy-e a véletlennél; ehhez legalább húsz kell. Az viszont már látszik, mikor és milyen állapotban érdemes leülnöd.",
+        "en": "This module puts two tools in your hands.\n\n**The blind target journal.** You describe a sealed picture you do not know, then look at it and score yourself. This is a practice with a measure: it shows when you are attending and when your mind is filling in what is not there.\n\n**The inner sanctuary.** A calm place in your imagination that you build yourself and can return to at any time. This is an exercise of the imagination: it has no target, no hit and no score. It is good if it quiets you.\n\n**Why in one module?** Because together they make one arc. You set out from the sanctuary, so you sit down calm and with a blank page. You hold the blind session. Then you return to the sanctuary and put down whatever the session left on you, whether it went well or not. That way the score does not cling to you all day.\n\n**A two-week plan**\n\n— **Days 1–4:** building the sanctuary, 10 minutes a day, at the same hour if possible. By the end of the fourth day you should find your way there within a minute.\n\n— **Days 5–14:** a blind session every other day, 12 minutes. Before it 2 minutes of sanctuary, after it 3. Two minutes are enough to step in and sit down there; do not build anything new.\n\n— **On the days in between** 5 minutes of grounding, or a rest.\n\nIn two weeks this gives you five blind sessions. For these you need a shuffled deck of at least 24 pictures in envelopes, or a partner who gives you a sealed picture and a number. Make the deck a few days before you begin, so that it has rested for a week by the first blind session.\n\n**After two weeks** read the five pages through together. See how often the target came first among the four pictures, and what the sessions with the clearest words had in common. Five sessions cannot tell you whether you do better than chance; for that you need at least twenty. But they already show when, and in what state, it is worth sitting down.",
+        "ro": "Acest modul îți pune în mână două instrumente.\n\n**Jurnalul cu ținte oarbe.** Descrii o imagine sigilată, necunoscută ție, apoi o privești și te notezi. E o practică cu măsurătoare: îți arată când ești atent și când mintea ta completează ce nu e acolo.\n\n**Sanctuarul interior.** Un loc calm în imaginația ta, pe care îl clădești tu și în care te poți întoarce oricând. E un exercițiu de imaginație: nu are țintă, nimerire sau punctaj. E bun dacă te liniștește.\n\n**De ce într-un singur modul?** Pentru că împreună formează un arc. Pornești din sanctuar, așa că te așezi liniștit și cu foaia goală. Ții sesiunea oarbă. Apoi te întorci în sanctuar și lași jos ce a rămas pe tine din sesiune, fie că a mers bine, fie că nu. Astfel nici punctajul nu se lipește de tine toată ziua.\n\n**Un plan de două săptămâni**\n\n— **Zilele 1–4:** clădirea sanctuarului, 10 minute pe zi, pe cât se poate la aceeași oră. Până la sfârșitul zilei a patra ar trebui să ajungi acolo într-un minut.\n\n— **Zilele 5–14:** o dată la două zile o sesiune oarbă, 12 minute. Înainte 2 minute de sanctuar, după ea 3. Două minute ajung ca să intri și să te așezi acolo; nu mai construi nimic nou.\n\n— **În zilele dintre ele** 5 minute de ancorare sau pauză.\n\nÎn două săptămâni ai astfel cinci sesiuni oarbe. Pentru ele îți trebuie un pachet amestecat de cel puțin 24 de imagini în plicuri sau un partener care îți dă o imagine sigilată și un număr. Pregătește pachetul cu câteva zile înainte să începi, ca să se fi odihnit o săptămână până la prima sesiune oarbă.\n\n**După două săptămâni** recitește cele cinci foi la un loc. Vezi de câte ori a ieșit ținta prima între cele patru imagini și ce au avut în comun sesiunile cu cele mai limpezi cuvinte. Din cinci sesiuni nu reiese încă dacă ești mai bun decât întâmplarea; pentru asta îți trebuie cel puțin douăzeci. Se vede însă deja când și în ce stare merită să te așezi."
       }
     },
     {
       "id": "rvs-md-frame",
       "kind": "markdown",
       "nevek": {
-        "hu": "Az őszinte keret — a hagyomány modellje",
-        "en": "The Honest Frame — the Tradition's Model",
-        "ro": "Cadrul onest — Modelul tradiției"
+        "hu": "A hagyomány modellje, és amit valóban edzel",
+        "en": "The Tradition's Model, and What You Really Train",
+        "ro": "Modelul tradiției și ce antrenezi cu adevărat"
       },
       "text": {
-        "hu": "A távérzékelés a saját elbeszélése szerint egy **strukturált eljárás**, amellyel a gyakorló egy előre nem ismert — vak — célpontról próbál benyomásokat rögzíteni, egy semleges hivatkozási jel (egy kód vagy számsor) alapján, anélkül hogy tudná, mi az. Ebben a fegyelmezett, csendes figyelemben a gyakorlott elme túlnyúlik a szoba falain és bármekkora távolságon, és a rejtett célpont megnyílik előtte — a színei, a textúrái, egy soha nem látott hely hangulata és jelenléte árad be a tudatba. *\n\nFontos, hogy ezt pontosan a helyén kezeljük: ez a **hagyomány saját modellje**, nem bizonyított tény, és ez a modul sehol nem állítja, hogy a távérzékelés bizonyítottan működik. Nem ígér semmilyen eredményt.\n\nMi az, ami **valóban** és becsületesen edződik közben? Ezt tartjuk meg:\n\n— **A figyelem.** Percekig csendben, ítélet nélkül jelen lenni és rögzíteni: ez önmagában értékes koncentrációs gyakorlat, Bardon és Thot figyelem-munkájának rokona.\n\n— **Az érzékelés finomítása.** Megtanulsz különbséget tenni a **nyers benyomás** (egy szín, egy textúra, egy hőérzet) és az elme azonnali **magyarázata** között.\n\n— **A kalibráció.** A vak protokoll és az őszinte önértékelés miatt idővel visszajelzést kapsz: hol vagy pontos, hol téveszt az elméd. Ez a **megkülönböztetés iskolája**.\n\nÉppen a legkomolyabb gyakorlók ragaszkodnak a **vak** célponthoz és a szigorú önértékeléshez — mert tudják, milyen könnyen tölti ki az elme a hézagokat azzal, amit *látni akar*. Ez a beépített szerénység a módszer legbecsületesebb vonása, és ezt visszük tovább.[FINE]* A csillaggal jelölt kijelentés a hagyomány saját, rendkívüli állítása — a belső gyümölcsök szerint mérd, ne bizonyított tényként.",
-        "en": "Remote viewing, by its own account, is a **structured procedure** by which a practitioner tries to record impressions of a target they do not know in advance — a blind target — working from a neutral reference marker (a code or string of numbers), without knowing what it is. In this disciplined, quiet attention the trained mind reaches out beyond the walls of the room and across any distance, and the hidden target opens to it — its colours, its textures, the very mood and presence of a place it was never shown pour into awareness. *\n\nIt matters that we place this exactly: this is the **tradition's own model**, not a proven fact, and nowhere does this module assert that remote viewing demonstrably works. It promises no result whatever.\n\nWhat, then, is **genuinely** and honestly trained along the way? This is what we keep:\n\n— **Attention.** To be present and record for minutes, in silence and without judgment: this is a valuable concentration exercise in itself, kin to the attention work of Bardon and Thoth.\n\n— **The refining of perception.** You learn to tell the **raw impression** (a colour, a texture, a sense of warmth) from the mind's instant **explanation** of it.\n\n— **Calibration.** Because of the blind protocol and honest self-scoring, over time you receive feedback: where you are accurate, where your mind misleads you. This is the **school of discernment**.\n\nIt is precisely the most serious practitioners who insist on the **blind** target and on strict self-scoring — because they know how easily the mind fills the gaps with what it *wants* to see. This built-in humility is the method's most honest feature, and it is what we carry forward.[FINE]* A statement marked with an asterisk is the tradition's own extraordinary claim — measure it by its inner fruits, not as a proven fact.",
-        "ro": "Remote viewing, după propria sa relatare, este o **procedură structurată** prin care un practician încearcă să înregistreze impresii despre o țintă pe care nu o cunoaște dinainte — o țintă oarbă — lucrând de pe un marcaj de referință neutru (un cod sau un șir de numere), fără să știe ce este. În această atenție disciplinată și liniștită, mintea antrenată se întinde dincolo de pereții camerei și peste orice distanță, iar ținta ascunsă i se deschide — culorile ei, texturile ei, însăși starea și prezența unui loc pe care nu l-a văzut niciodată se revarsă în conștiință. *\n\nContează să așezăm asta exact: acesta este **modelul propriu al tradiției**, nu un fapt dovedit, și nicăieri acest modul nu afirmă că remote viewing-ul funcționează în mod demonstrabil. Nu promite absolut niciun rezultat.\n\nCe se antrenează, așadar, **cu adevărat** și onest pe parcurs? Iată ce păstrăm:\n\n— **Atenția.** Să fii prezent și să înregistrezi minute în șir, în tăcere și fără judecată: acesta este un exercițiu valoros de concentrare în sine, înrudit cu munca pe atenție a lui Bardon și a lui Thoth.\n\n— **Rafinarea percepției.** Înveți să deosebești **impresia brută** (o culoare, o textură, o senzație de căldură) de **explicația** instantanee pe care mintea o dă.\n\n— **Calibrarea.** Datorită protocolului orb și auto-evaluării oneste, în timp primești feedback: unde ești precis, unde te induce mintea în eroare. Aceasta este **școala discernământului**.\n\nTocmai practicanții cei mai serioși insistă pe ținta **oarbă** și pe auto-evaluarea strictă — pentru că știu cât de ușor umple mintea golurile cu ceea ce *vrea* să vadă. Această umilință încorporată este cea mai onestă trăsătură a metodei, și pe ea o ducem mai departe.\n[FINE]* Afirmațiile marcate cu asterisc sunt pretențiile extraordinare proprii tradiției — măsoară-le după roadele lor lăuntrice, nu ca pe fapte dovedite."
+        "hu": "Kapsz egy lezárt borítékot, rajta egy számmal, és le kell írnod, mi van benne. Mire jó ez?\n\n**Amit a hagyomány mond.** Csendes, fegyelmezett figyelemben a gyakorlott elme túlnyúlik a szoba falain, bármekkora távolságon, és a rejtett célpont megnyílik előtte: a színei, a felületei, egy soha nem látott hely hangulata és jelenléte árad be a tudatba. * A szám ilyenkor csak fogódzó. Azt jelöli, melyik célpontról van szó, és semmit sem árul el róla.\n\n**Ami akkor is edződik, ha nem találod el a képet**\n\n— *A figyelmed.* Tizenkét percig egyetlen dolognál maradsz, telefon és beszéd nélkül.\n— *A szétválasztás.* Külön látod a benyomást és azt, amit az elméd hozzátesz. Kitalált példa: „hideg, sima, csillog” a benyomás, „jég” a magyarázat. A képen egy fém mosogató van. A három szó jó volt, a magyarázat nem.\n— *A kalibrációd.* Megtudod, mennyit érnek a megérzéseid. Húsz ülés után megszámolod, hányszor került a célpont az első helyre a négy kép között. Puszta véletlenből ez átlagosan öt.\n\n**Miért kell vaknak lennie a célpontnak?** Az elme szívesen kitölti a hézagokat azzal, amit látni akar. Ha tudod vagy sejted, mi van a borítékban, a saját tudásodat írod le, és a lapod semmit sem mond a figyelmedről. Ezért ragaszkodnak hozzá a legkomolyabb gyakorlók is.\n\n**Hol használod máskor?** Például egy beszélgetésben. „Háromszor az órájára nézett”: ez benyomás. „Untatom”: ez magyarázat. Ha a kettőt külön tartod, rá tudsz kérdezni, mielőtt megsértődnél.\n\n**Próbáld ki ma.** Írj le öt mondatot arról, hogyan telt a napod, és húzd alá azt, ami magyarázat. Aztán írd át az egyiket puszta benyomásra: mit láttál, mit hallottál?\n\n**Hova tovább?** „A vak ülés és lépései” lecke végigvezet a tizenkét percen. Ha előbb a nyugodt kiindulóhelyet építenéd fel, kezdd „A belső menedék” leckével.[FINE]* A csillaggal jelölt kijelentés a hagyomány saját, rendkívüli állítása — a saját tapasztalatod szerint mérd, ne bizonyított tényként.",
+        "en": "You are given a sealed envelope with a number on it, and you have to describe what is inside. What is this good for?\n\n**What the tradition says.** In quiet, disciplined attention the trained mind reaches out beyond the walls of the room, across any distance, and the hidden target opens to it: its colours, its textures, the mood and presence of a place never seen pour into awareness. * The number is only a handle here. It marks which target is meant and gives nothing away about it.\n\n**What you train even when you do not hit the picture**\n\n— *Your attention.* For twelve minutes you stay with a single thing, without phone or talk.\n— *Telling apart.* You see the impression separately from what your mind adds to it. An invented example: “cold, smooth, shiny” is the impression, “ice” is the explanation. The picture shows a metal sink. The three words were good, the explanation was not.\n— *Your calibration.* You find out what your hunches are worth. After twenty sessions you count how often the target came first among the four pictures. By pure chance that is five times on average.\n\n**Why must the target be blind?** The mind gladly fills the gaps with what it wants to see. If you know or suspect what is in the envelope, you describe your own knowledge, and your page says nothing about your attention. This is why the most serious practitioners insist on it too.\n\n**Where else can you use this?** In a conversation, for example. “She looked at her watch three times”: that is an impression. “I am boring her”: that is an explanation. If you keep the two apart, you can ask before you feel hurt.\n\n**Try it today.** Write five sentences about how your day went, and underline whatever is explanation. Then rewrite one of them as a bare impression: what did you see, what did you hear?\n\n**Where next?** The lesson “The Blind Session and Its Steps” takes you through the twelve minutes. If you would rather build the calm starting place first, begin with the lesson “The Inner Sanctuary”.[FINE]* A statement marked with an asterisk is the tradition's own extraordinary claim — measure it by your own experience, not as a proven fact.",
+        "ro": "Primești un plic sigilat, cu un număr pe el, și trebuie să descrii ce e înăuntru. La ce e bun asta?\n\n**Ce spune tradiția.** Într-o atenție liniștită și disciplinată, mintea antrenată se întinde dincolo de pereții camerei, peste orice distanță, iar ținta ascunsă i se deschide: culorile ei, suprafețele ei, atmosfera și prezența unui loc nevăzut niciodată se revarsă în conștiință. * Numărul e aici doar un punct de sprijin. Arată despre care țintă e vorba și nu dezvăluie nimic despre ea.\n\n**Ce se antrenează chiar și când nu nimerești imaginea**\n\n— *Atenția.* Douăsprezece minute rămâi la un singur lucru, fără telefon și fără vorbă.\n— *Deosebirea.* Vezi separat impresia și ce îi adaugă mintea ta. Un exemplu inventat: „rece, neted, lucios” e impresia, „gheață” e explicația. În imagine e o chiuvetă de metal. Cele trei cuvinte au fost bune, explicația nu.\n— *Calibrarea.* Afli cât valorează presimțirile tale. După douăzeci de ședințe numeri de câte ori a ajuns ținta pe primul loc între cele patru imagini. Din pură întâmplare, asta înseamnă în medie de cinci ori.\n\n**De ce trebuie să fie oarbă ținta?** Mintea umple bucuroasă golurile cu ceea ce vrea să vadă. Dacă știi sau bănuiești ce e în plic, îți descrii propriile cunoștințe, iar foaia ta nu spune nimic despre atenția ta. De aceea țin la ea și cei mai serioși practicanți.\n\n**Unde mai folosești asta?** Într-o discuție, de exemplu. „S-a uitat de trei ori la ceas”: asta e o impresie. „Îl plictisesc”: asta e o explicație. Dacă le ții separate, poți întreba înainte să te superi.\n\n**Încearcă azi.** Scrie cinci propoziții despre cum ți-a trecut ziua și subliniază ce e explicație. Apoi rescrie una dintre ele ca simplă impresie: ce ai văzut, ce ai auzit?\n\n**Unde mergi mai departe?** Lecția „Sesiunea oarbă și pașii ei” te conduce prin cele douăsprezece minute. Dacă vrei să-ți construiești întâi locul liniștit de pornire, începe cu lecția „Sanctuarul interior”.[FINE]* Afirmațiile marcate cu asterisc sunt pretențiile extraordinare proprii tradiției — măsoară-le după propria ta experiență, nu ca pe fapte dovedite."
       }
     },
     {
       "id": "rvs-md-method",
       "kind": "markdown",
       "nevek": {
-        "hu": "A módszer és lépései",
-        "en": "The Method and Its Steps",
-        "ro": "Metoda și pașii ei"
+        "hu": "A vak ülés és lépései",
+        "en": "The Blind Session and Its Steps",
+        "ro": "Sesiunea oarbă și pașii ei"
       },
       "text": {
-        "hu": "A vak célpontos ülés menete egyszerű, de a fegyelme teszi értékessé. Íme a lépések, saját szavainkkal:\n\n— **A jel.** Kapsz vagy magadnak adsz egy **semleges hivatkozást** — egy kódot vagy számsort —, amely egy előre eldöntött, de számodra ismeretlen célponthoz tartozik. A cél, hogy az elméd **ne tudjon** tippelni; így a benyomásokat nem a várakozás írja.\n\n— **Az üres lap.** Csendben, nyugodtan indulsz, minden előzetes kép nélkül. Nem találgatsz, nem elemzel — csak jelen vagy.\n\n— **A spontán jel (ideogram).** Hagyod, hogy a kezed egy gyors, ösztönös vonalat vessen a papírra — és a hagyomány szerint ez az első vonal már magán viseli a távoli célpont lenyomatát: a formája a kézen át árad ki, mielőtt az elme megnevezhetné. *\n\n— **A nyers benyomások gyűjtése.** Kategóriánként rögzíted, ami feltűnik: színek, textúrák, hőérzetek, formák és méretek, hangok, mozgás, majd az **esztétikai és érzelmi lenyomat** — nyugodt, feszült, tág, nyomasztó. Egy-egy szó elég. Nem magyarázol.\n\n— **A magyarázat elkülönítése.** Amint az elméd rávágja, hogy ez egy híd vagy ez egy tó — az már **értelmezés**, nem érzékelés. Ezt a hagyomány külön jelöli (a régi szaknyelvben analitikus rávetítésnek hívják), és **félreteszi**, mert ez a leggyakoribb hibaforrás.\n\n— **Zárás és lelepleződés.** Lezárod az ülést, és csak **utána** nézed meg, mi volt a célpont.\n\n— **Az őszinte önértékelés.** Végigmész a jegyzeteden, és becsületesen jelölöd: mi illett, mi nem, mi volt puszta magyarázat. A tévedés éppolyan értékes adat, mint a találat — ez tanít meg a saját elméd szűrőire.\n\nA módszer szíve nem a csoda, hanem ez az utolsó lépés: a **becsületes mérleg**. Enélkül csak önáltatás; ezzel a figyelem és a megkülönböztetés komoly edzése.[FINE]* A csillaggal jelölt kijelentés a hagyomány saját, rendkívüli állítása — a belső gyümölcsök szerint mérd, ne bizonyított tényként.",
-        "en": "A blind-target session is simple in shape, but its discipline is what makes it worth doing. Here are the steps, in our own words:\n\n— **The marker.** You are given, or give yourself, a **neutral reference** — a code or string of numbers — belonging to a target decided in advance but unknown to you. The point is that your mind **cannot** guess; that way the impressions are not written by expectation.\n\n— **The blank page.** You begin quietly, calmly, with no prior image. You do not guess and do not analyse — you are simply present.\n\n— **The spontaneous mark (ideogram).** You let your hand throw a quick, instinctive stroke onto the paper — and in the tradition this first mark already carries the signature of the distant target: its form flows out through the hand before the mind can name it. *\n\n— **Gathering raw impressions.** Category by category you record what stands out: colours, textures, senses of temperature, shapes and sizes, sounds, movement, and then the **aesthetic and emotional imprint** — calm, tense, wide, oppressive. A single word is enough. You do not explain.\n\n— **Setting the explanation apart.** The moment your mind snaps that this is a bridge or this is a lake — that is already **interpretation**, not perception. The tradition marks this separately (in the old jargon it is called analytic overlay) and **sets it aside**, because it is the commonest source of error.\n\n— **Closing and reveal.** You close the session, and only **afterwards** look at what the target was.\n\n— **Honest self-scoring.** You go through your notes and mark, honestly: what fit, what did not, what was mere explanation. A miss is data as valuable as a hit — it is what teaches you your own mind's filters.\n\nThe heart of the method is not the miracle but this last step: the **honest reckoning**. Without it, this is only self-deception; with it, it is a serious training of attention and discernment.[FINE]* A statement marked with an asterisk is the tradition's own extraordinary claim — measure it by its inner fruits, not as a proven fact.",
-        "ro": "O sesiune cu țintă oarbă este simplă ca formă, dar disciplina ei este ceea ce o face să merite. Iată pașii, în cuvintele noastre:\n\n— **Marcajul.** Ți se dă, sau îți dai tu însuți, o **referință neutră** — un cod sau un șir de numere — aparținând unei ținte stabilite dinainte, dar necunoscute ție. Ideea este că mintea ta **nu poate** ghici; astfel impresiile nu sunt scrise de așteptare.\n\n— **Pagina goală.** Începi liniștit, calm, fără nicio imagine prealabilă. Nu ghicești și nu analizezi — ești pur și simplu prezent.\n\n— **Semnul spontan (ideogramul).** Lași mâna să arunce pe hârtie o linie rapidă, instinctivă — iar în tradiție acest prim semn poartă deja semnătura țintei îndepărtate: forma ei curge prin mână înainte ca mintea să o poată numi. *\n\n— **Strângerea impresiilor brute.** Categorie cu categorie notezi ce iese în evidență: culori, texturi, senzații de temperatură, forme și mărimi, sunete, mișcare, și apoi **amprenta estetică și emoțională** — calm, tensionat, larg, apăsător. Un singur cuvânt e de ajuns. Nu explici.\n\n— **Separarea explicației.** În clipa în care mintea ta trântește că asta e un pod sau asta e un lac — asta e deja **interpretare**, nu percepție. Tradiția marchează asta separat (în jargonul vechi se numește analytic overlay) și o **pune deoparte**, pentru că este cea mai obișnuită sursă de eroare.\n\n— **Închiderea și dezvăluirea.** Închizi sesiunea, și abia **după aceea** te uiți la ce a fost ținta.\n\n— **Auto-evaluarea onestă.** Treci prin notițe și marchezi, onest: ce s-a potrivit, ce nu, ce a fost doar explicație. O ratare este o informație la fel de valoroasă ca o reușită — ea te învață filtrele propriei tale minți.\n\nInima metodei nu este miracolul, ci acest ultim pas: **socoteala onestă**. Fără ea, asta e doar auto-amăgire; cu ea, este un antrenament serios al atenției și al discernământului.\n[FINE]* Afirmațiile marcate cu asterisc sunt pretențiile extraordinare proprii tradiției — măsoară-le după roadele lor lăuntrice, nu ca pe fapte dovedite."
+        "hu": "A vak célpontos ülés 12 perc, és mindig ugyanabban a sorrendben halad.\n\n— **A célpont.** Olyan kép, amelyet nem ismersz, és nem te választottál ki az ülésre. A társad zárja borítékba, és csak egy nyolcjegyű számot ad; vagy te húzol egyet a saját, legalább 24 képes pakliból, amelyet lezárás után kevertél meg és számoztál be. Az elkészítés módját az alapmodul „A vak célpont elkészítése” leckéje írja le. Ha tudod, mi van a borítékban, az elméd a tudásodat írja le.\n\n— **Az üres lap.** Két perc a menedékben, aztán a lap tetejére kerül a szám, a dátum és az idő.\n\n— **A spontán jel (ideogram).** Hagyod, hogy a kezed egy gyors, ösztönös vonalat vessen a papírra — és a hagyomány szerint ez az első vonal már magán viseli a távoli célpont lenyomatát: a formája a kézen át árad ki, mielőtt az elme megnevezhetné. * Írd mellé, hogyan mozog és milyen érzetű, majd az első szót az alapjellegére: víz, hegy, építmény. Ha nem jön szó, hagyd üresen.\n\n— **A nyers benyomások.** Soronként egy melléknév: szín, felület, hőmérséklet, hang, szag. Négy percig járod végig az érzékeket.\n\n— **Forma, méret, mozgás, összhatás.** Magas vagy alacsony, nyitott vagy zárt, áll vagy mozog. Végül egy szó arról, milyen volna ott lenni.\n\n— **A magyarázat a lap szélére kerül.** Ha az elméd rávágja, hogy „híd”, az már név. Írd a szélére, tedd le a tollat egy lélegzetre, és kérdezd meg: milyen? Hosszú, ívelt, átnyúló: ezek mehetnek a jegyzetbe.\n\n— **Vázlat és zárás.** Két-három perc egyszerű rajz, aztán: VÉGE, és az idő.\n\n— **Felfedés és pontozás.** Négy kép között vakon rangsorolod, melyik illik a legjobban a jegyzetedhez; a találat az első hely, a véletlen szintje 25%. Utána jelölöd a leírókat: + illik, – nem illik, ? nem dönthető el.\n\n— **Vissza a menedékbe, 3 perc.** Itt leteszed az ülést, a jó eredményt is.\n\nJól haladsz, ha ülésről ülésre több nevet veszel észre és teszel a lap szélére. Ez a legkorábbi jele annak, hogy a benyomást és a magyarázatot kezded külön látni.[FINE]* A csillaggal jelölt kijelentés a hagyomány saját, rendkívüli állítása — a saját tapasztalatod szerint mérd, ne bizonyított tényként.",
+        "en": "The blind target session takes 12 minutes and always goes in the same order.\n\n— **The target.** A picture you do not know and did not choose for the session. Your partner seals it in an envelope and gives you only an eight-digit number; or you draw one from your own deck of at least 24 pictures, which you shuffled and numbered after sealing. The basic module's lesson “Making a Blind Target” describes how to prepare it. If you know what is in the envelope, your mind describes what you know.\n\n— **The blank page.** Two minutes in the sanctuary, then the number, the date and the time go at the top of the page.\n\n— **The spontaneous mark (ideogram).** You let your hand throw a quick, instinctive stroke onto the paper — and in the tradition this first mark already carries the signature of the distant target: its form flows out through the hand before the mind can name it. * Beside it write how it moves and how it feels, then the first word for its basic nature: water, mountain, structure. If no word comes, leave it blank.\n\n— **The raw impressions.** One adjective to a line: colour, surface, temperature, sound, smell. You go through the senses for four minutes.\n\n— **Shape, size, motion, overall effect.** Tall or low, open or enclosed, still or moving. Finally one word for what it would be like to be there.\n\n— **The explanation goes in the margin.** If your mind snaps out “bridge”, that is already a name. Write it in the margin, put the pen down for a breath, and ask: what is it like? Long, curved, spanning: these can go into your notes.\n\n— **Sketch and closing.** Two or three minutes of simple drawing, then END and the time.\n\n— **Reveal and scoring.** You rank four pictures blind by how well they fit your notes; only first place is a hit, and chance is 25%. Then you mark the descriptors: + fits, – does not fit, ? cannot be decided.\n\n— **Back to the sanctuary, 3 minutes.** Here you put the session down, a good result included.\n\nYou are making progress if from session to session you notice more names and move them to the margin. That is the earliest sign that you are beginning to see impression and explanation apart.[FINE]* A statement marked with an asterisk is the tradition's own extraordinary claim — measure it by your own experience, not as a proven fact.",
+        "ro": "Sesiunea cu țintă oarbă durează 12 minute și merge mereu în aceeași ordine.\n\n— **Ținta.** O imagine pe care nu o cunoști și pe care nu tu ai ales-o pentru sesiune. Partenerul o sigilează într-un plic și îți dă doar un număr de opt cifre; sau tragi una din propriul pachet de cel puțin 24 de imagini, amestecat și numerotat după sigilare. Cum se pregătește descrie lecția „Pregătirea țintei oarbe” din modulul de bază. Dacă știi ce e în plic, mintea ta descrie ce știe.\n\n— **Foaia goală.** Două minute în sanctuar, apoi în capul foii vin numărul, data și ora.\n\n— **Semnul spontan (ideograma).** Lași mâna să arunce pe hârtie o linie rapidă, instinctivă — iar în tradiție acest prim semn poartă deja semnătura țintei îndepărtate: forma ei curge prin mână înainte ca mintea să o poată numi. * Scrie alături cum se mișcă și ce senzație dă, apoi primul cuvânt pentru firea ei de bază: apă, munte, construcție. Dacă nu vine niciun cuvânt, lasă locul gol.\n\n— **Impresiile brute.** Câte un adjectiv pe rând: culoare, suprafață, temperatură, sunet, miros. Treci prin simțuri timp de patru minute.\n\n— **Formă, mărime, mișcare, efect de ansamblu.** Înalt sau scund, deschis sau închis, stă sau se mișcă. La sfârșit un cuvânt despre cum ar fi să fii acolo.\n\n— **Explicația merge pe margine.** Dacă mintea ta aruncă „pod”, acela e deja un nume. Scrie-l pe margine, lasă stiloul jos cât o respirație și întreabă: cum e? Lung, arcuit, întins peste ceva: acestea pot intra în însemnări.\n\n— **Schiță și încheiere.** Două-trei minute de desen simplu, apoi SFÂRȘIT și ora.\n\n— **Dezvăluire și notare.** Clasezi orb patru imagini după cât se potrivesc cu însemnările tale; nimerire e doar primul loc, iar întâmplarea dă 25%. Apoi marchezi descriptorii: + se potrivește, – nu se potrivește, ? nu se poate hotărî.\n\n— **Înapoi în sanctuar, 3 minute.** Aici lași jos sesiunea, inclusiv rezultatul bun.\n\nMergi bine dacă de la o sesiune la alta observi mai multe nume și le treci pe margine. E cel mai timpuriu semn că începi să vezi separat impresia și explicația.[FINE]* Afirmațiile marcate cu asterisc sunt pretențiile extraordinare proprii tradiției — măsoară-le după propria ta experiență, nu ca pe fapte dovedite."
       }
     },
     {
@@ -65,23 +65,23 @@
         "ro": "Sanctuarul interior"
       },
       "text": {
-        "hu": "A forrás sokat beszél egy menedékről, de ott ez fizikai helyet jelentett — elköltözést, felhalmozást, a világtól való elzárkózást. Ezt a részt **elhagyjuk**. Amit megtartunk, az a szó **belső** értelme: egy nyugodt, biztonságos hely a képzeletedben, ahová bármikor visszavonulhatsz, hogy elcsendesedj és földelődj.\n\nEz nem menekülés a valóság elől, és nem állítás semmilyen külső világról. Egyszerű, jól ismert **belső eszköz**: a képzelet és a testi elnyugvás összekapcsolása, amely segít a figyelmet összeszedni és az idegrendszert lenyugtatni — rokona a nyugodt légzésnek és a vezetett képzeletnek.\n\n**Hogyan építsd fel:**\n\n— **Válaszd vagy hagyd megjelenni a helyet.** Lehet valós emlék (egy csendes part, egy erdőszél, egy szoba) vagy tisztán képzelt. A lényeg, hogy **benned** biztonságos és nyugodt legyen.\n\n— **Töltsd meg érzékekkel.** Mit látsz, mit hallasz, milyen a levegő hőmérséklete, milyen illat, milyen a talaj a lábad alatt? Minél elevenebb, annál inkább megtart.\n\n— **Tedd állandóvá.** Ha többször visszatérsz ugyanoda, a hely megszilárdul, és egyre gyorsabban elér a nyugalom, ahogy belépsz.\n\n— **Használd földelésként.** Feszült perc, elárasztó hír vagy nyugtalan gondolatok közepette néhány lélegzetvételnyi visszatérés ide gyakran elég, hogy a figyelmed újra a jelenben legyen.\n\nA belső menedék így nem a világvégére készít fel, hanem a **mai naphoz** ad nyugodt középpontot — és ez a legbecsületesebb, legvédhetőbb formája annak, amit a forrás félreértett.",
-        "en": "The source speaks much of a sanctuary, but there it meant a physical place — relocation, stockpiling, sealing oneself off from the world. That part we **leave out**. What we keep is the word's **inner** meaning: a calm, safe place in your imagination that you may withdraw to at any time, to grow quiet and to ground yourself.\n\nThis is no flight from reality, and no claim about any outer world. It is a simple, well-known **inner tool**: the joining of imagination and bodily settling that helps gather attention and calm the nervous system — kin to quiet breathing and guided imagery.\n\n**How to build it:**\n\n— **Choose or let the place arise.** It may be a real memory (a quiet shore, the edge of a wood, a room) or purely imagined. What matters is that it is safe and calm **within you**.\n\n— **Fill it with the senses.** What do you see, what do you hear, what is the temperature of the air, what scent, what ground beneath your feet? The more vivid, the more it holds you.\n\n— **Make it constant.** If you return to the same place repeatedly, it sets, and calm reaches you ever faster as you step in.\n\n— **Use it as grounding.** In a tense minute, amid a flooding piece of news or restless thoughts, a few breaths' return here is often enough to bring your attention back into the present.\n\nThe inner sanctuary thus prepares you not for the end of the world but gives a calm centre for **this day** — and that is the most honest, most defensible form of what the source misunderstood.",
-        "ro": "Sursa vorbește mult despre un sanctuar, dar acolo însemna un loc fizic — mutare, acumulare de provizii, izolarea de lume. Acea parte o **lăsăm deoparte**. Ce păstrăm este sensul **lăuntric** al cuvântului: un loc calm, sigur în imaginația ta, în care te poți retrage oricând, ca să te liniștești și să te ancorezi.\n\nNu este o fugă de realitate și nicio pretenție despre vreo lume exterioară. Este un **instrument interior** simplu, bine cunoscut: unirea imaginației cu așezarea trupului, care ajută la adunarea atenției și la calmarea sistemului nervos — înrudit cu respirația liniștită și imaginile ghidate.\n\n**Cum să-l construiești:**\n\n— **Alege locul sau lasă-l să apară.** Poate fi o amintire reală (un țărm liniștit, marginea unei păduri, o cameră) sau pur imaginat. Ce contează este să fie sigur și calm **în tine**.\n\n— **Umple-l cu simțurile.** Ce vezi, ce auzi, care e temperatura aerului, ce miros, ce sol sub picioare? Cu cât e mai viu, cu atât te ține mai bine.\n\n— **Fă-l constant.** Dacă te întorci mereu în același loc, se așază, iar calmul te ajunge tot mai repede pe măsură ce pășești înăuntru.\n\n— **Folosește-l ca ancorare.** Într-un minut tensionat, în mijlocul unei știri copleșitoare sau al gândurilor neliniștite, câteva respirații de întoarcere aici sunt adesea de ajuns ca să-ți aduci atenția înapoi în prezent.\n\nSanctuarul interior te pregătește astfel nu pentru sfârșitul lumii, ci îți dă un centru calm pentru **ziua de azi** — și aceasta este forma cea mai onestă, cea mai solidă a ceea ce sursa a înțeles greșit."
+        "hu": "A belső menedék nyugodt, biztonságos hely a képzeletedben, ahová bármikor visszavonulhatsz. **Képzeleti gyakorlat, nem mérés.** Nincs benne célpont, és semmit nem állít a külvilágról; akkor jó, ha lecsendesedsz tőle. Hatása egyszerű: a képzelt részletek lekötik a figyelmedet, a tested pedig a nyugodt helyre felel, lassabb légzéssel és lazább vállal.\n\n**Négy nap alatt felépíted, naponta 10 percben**\n\n— **1. nap: a hely.** Csukd be a szemed, és várd meg, mi jelenik meg. Lehet emlék (egy csendes part, egy erdőszél, a nagyszüleid konyhája) vagy tisztán képzelt. Ha több is jön, azt válaszd, amelyikben a legkönnyebb a légzésed. Nézz körül, és keress egy helyet, ahol le tudsz ülni.\n\n— **2. nap: az érzékek.** Járd végig őket sorban, mindegyiknél fél percet időzve: milyen a fény, mit hallasz, milyen a levegő a bőrödön, milyen illat van, mi van a talpad alatt. Ha valamelyik nem jön, hagyd ki.\n\n— **3. nap: a bejárat.** Adj a helynek egy kaput: ajtó, híd, ösvény vagy lépcső. Mindig itt lépsz be, és mindig itt jössz ki. Belépéskor mondj egy mondatot magadban, például: „Megérkeztem.”\n\n— **4. nap: a rövid út.** Próbáld ki, milyen gyorsan érsz oda. Kapu, mondat, egyetlen érzék, leülsz. Ha egy percen belül megvan, a menedék használható.\n\n**Kilépéskor** keresd meg azt az egy érzetet, amelyik ma a legerősebb volt: a fa illatát, a kő melegét. Mondd ki. Legközelebb ezzel hívd elő a helyet, mert gyorsabb, mint a részletek felsorolása. Aztán menj ki a kapun, mozgasd meg az ujjaidat, és nyisd ki a szemed.\n\n**Mire használd?** Ülés előtt két percre, ülés után háromra, feszült percben néhány lélegzetnyire. Este is jó, de ne aludj el benne minden alkalommal: a hely a nyugalomhoz kötődjön, ne csak az alváshoz.\n\n**Ha nem sikerül.** Nem mindenki lát képeket. Ha neked hang, meleg vagy súly jön kép helyett, az ugyanolyan jó anyag. Ha a hely magától megváltozik vagy kellemetlenné válik, menj ki a kapun, és legközelebb válassz egyszerűbbet: egy széket, egy ablakot és reggeli fényt.",
+        "en": "The inner sanctuary is a calm, safe place in your imagination to which you can withdraw at any time. **It is an exercise of the imagination, not a measurement.** It has no target and says nothing about the outer world; it is good if it quiets you. It works simply: the imagined details hold your attention, and your body answers the calm place with slower breathing and looser shoulders.\n\n**You build it in four days, 10 minutes a day**\n\n— **Day 1: the place.** Close your eyes and wait for what appears. It may be a memory (a quiet shore, the edge of a wood, your grandparents' kitchen) or purely imagined. If several come, choose the one where your breathing is easiest. Look around and find a spot where you can sit down.\n\n— **Day 2: the senses.** Go through them in turn, staying half a minute with each: what the light is like, what you hear, how the air feels on your skin, what it smells of, what is under your feet. If one does not come, leave it out.\n\n— **Day 3: the entrance.** Give the place a gate: a door, a bridge, a path or some steps. You always enter here and always leave here. As you go in, say a sentence to yourself, for example: “I have arrived.”\n\n— **Day 4: the short way.** Try how quickly you can get there. Gate, sentence, a single sense, sit down. If it takes less than a minute, the sanctuary is ready for use.\n\n**When you leave**, look for the one sensation that was strongest today: the smell of the wood, the warmth of the stone. Say it. Next time call the place up with this, because it is quicker than listing details. Then go out through the gate, move your fingers and open your eyes.\n\n**What should you use it for?** Two minutes before a session, three after it, a few breaths in a tense moment. The evening is fine too, but do not fall asleep in it every time: let the place be tied to calm and not only to sleep.\n\n**If it does not work.** Not everyone sees pictures. If sound, warmth or weight comes to you instead, that is just as good a material. If the place changes by itself or becomes unpleasant, go out through the gate and choose something simpler next time: a chair, a window and morning light.",
+        "ro": "Sanctuarul interior este un loc calm și sigur în imaginația ta, în care te poți retrage oricând. **E un exercițiu de imaginație, nu o măsurătoare.** Nu are țintă și nu spune nimic despre lumea din afară; e bun dacă te liniștește. În exerciții îl găsești sub numele de „refugiu”. Lucrează simplu: amănuntele imaginate îți țin atenția, iar trupul răspunde locului liniștit cu o respirație mai lentă și umeri mai destinși.\n\n**Îl clădești în patru zile, câte 10 minute pe zi**\n\n— **Ziua 1: locul.** Închide ochii și așteaptă să vezi ce apare. Poate fi o amintire (un țărm liniștit, o margine de pădure, bucătăria bunicilor) sau ceva pur imaginat. Dacă vin mai multe, alege-l pe cel în care respiri cel mai ușor. Privește în jur și caută un loc unde te poți așeza.\n\n— **Ziua 2: simțurile.** Treci prin ele pe rând, rămânând jumătate de minut la fiecare: cum e lumina, ce auzi, cum simți aerul pe piele, ce miros e, ce ai sub tălpi. Dacă vreunul nu vine, lasă-l deoparte.\n\n— **Ziua 3: intrarea.** Dă-i locului o poartă: o ușă, un pod, o potecă sau niște trepte. Intri mereu pe aici și ieși mereu pe aici. La intrare spune-ți în gând o propoziție, de pildă: „Am ajuns.”\n\n— **Ziua 4: drumul scurt.** Încearcă să vezi cât de repede ajungi acolo. Poarta, propoziția, un singur simț, te așezi. Dacă îți ia mai puțin de un minut, sanctuarul e gata de folosit.\n\n**La ieșire** caută senzația care a fost azi cea mai puternică: mirosul lemnului, căldura pietrei. Rostește-o. Data viitoare cheamă locul cu ea, pentru că e mai rapid decât înșirarea amănuntelor. Apoi ieși pe poartă, mișcă-ți degetele și deschide ochii.\n\n**La ce îl folosești?** Două minute înainte de sesiune, trei după ea, câteva respirații într-o clipă încordată. E bun și seara, dar nu adormi în el de fiecare dată: locul să se lege de calm, nu doar de somn.\n\n**Dacă nu iese.** Nu toată lumea vede imagini. Dacă la tine vine sunet, căldură sau greutate în loc de imagine, e un material la fel de bun. Dacă locul se schimbă de la sine sau devine neplăcut, ieși pe poartă și data viitoare alege ceva mai simplu: un scaun, o fereastră și lumină de dimineață."
       }
     },
     {
       "id": "rvs-md-ethics",
       "kind": "markdown",
       "nevek": {
-        "hu": "Megkülönböztetés, etika és határok",
-        "en": "Discernment, Ethics and Boundaries",
-        "ro": "Discernământ, etică și granițe"
+        "hu": "Határok és médiahigiénia",
+        "en": "Boundaries and Media Hygiene",
+        "ro": "Granițe și igienă media"
       },
       "text": {
-        "hu": "Ez a modul legfontosabb lecke — a **határok**. A belső gyakorlat csak addig ártalmatlan, amíg tiszteletben tartja őket.\n\n— **Csak önmagadra irányítsd.** A gyakorlás önismeret és figyelem-edzés. Ne olvass rá egy **megnevezett** másik emberre a beleegyezése nélkül — se szeretteidre, se idegenekre. Ez Bardon etikájának magja: a szabad akaratot **sérthetetlennek** tekintjük.\n\n— **Ne keress eltűnt embereket, holttesteket, áldozatokat.** Ne küldj koordinátákat családoknak vagy hatóságoknak. Ez a jó szándék ellenére valódi kárt okoz: hamis reményt, téves nyomozati irányt, újratraumatizálást. Ez nem a te feladatod, és a módszer erre nem alkalmas.\n\n— **Semmi haszonszerzés.** Nincs szerencsejáték, tőzsde, fogadás vagy pszi-pénzkeresés. Aki ilyet ígér, az becsap — magát vagy téged.\n\n— **Nincs végítélet.** Nem jósolunk katasztrófa-dátumokat, nem halmozunk fel félelemből, nem költözünk pánikból, és nem tekintünk gyanakvással a szomszédainkra. A pontos dátumhoz kötött próféciák újra meg újra tévednek; a hozzájuk tapadó szorongás viszont valódi kárt tesz.\n\n— **Médiahigiénia a félelem helyett.** Ha egy videó vagy cikk azt állítja, hogy távérzékelők megerősítették a közelgő véget, kezeld **ellenőrizhetetlen félelemkeltésként**. Zárd be, lélegezz, térj vissza a belső menedékbe, és a mai valós feladataidhoz. A nyugalom is gyakorolható készség.\n\n**Orvosi biztonság — kérjük, olvasd el.** Ha a gyakorlás során **parancsoló hangokat** hallasz, vagy önmagad vagy mások bántásának késztetését érzed, az **nem** pszichikus üzenet és **nem** spirituális jel — ez **orvosi vészhelyzet**. Azonnal fordulj szakemberhez vagy a sürgősségi szolgálathoz. Ez a modul nem orvosi vagy pszichológiai tanács; sosem helyettesíti és nem késleltetheti az ellátást. Ha bármilyen egészségügyi kérdés merül fel, keress fel egy szakembert. Válságban lévő emberek és gyermekek számára ez a gyakorlat nem alkalmas.",
-        "en": "This is the module's most important lesson — the **boundaries**. The inner practice stays harmless only so long as it honours them.\n\n— **Direct it at yourself alone.** The practice is self-knowledge and attention training. Do not read a **named** other person without their consent — not loved ones, not strangers. This is the core of Bardon's ethics: free will is held **inviolable**.\n\n— **Do not search for missing people, bodies or victims.** Do not send coordinates to families or authorities. Despite good intentions this does real harm: false hope, misdirected investigations, re-traumatization. It is not your task, and the method is not fit for it.\n\n— **No gain-seeking.** No gambling, trading, betting or making money with psi. Anyone promising such is deceiving — themselves or you.\n\n— **No doomsday.** We prophesy no disaster dates, hoard nothing from fear, move nowhere in panic, and look on no neighbour with suspicion. Date-bound prophecies fail again and again; the dread that clings to them, however, does real harm.\n\n— **Media hygiene in place of fear.** If a video or article claims that remote viewers have confirmed a coming end, treat it as **unverifiable fear-mongering**. Close it, breathe, return to the inner sanctuary and to your real tasks for today. Calm, too, is a trainable skill.\n\n**Medical safety — please read.** If during practice you hear **commanding voices**, or feel an urge to harm yourself or others, this is **not** a psychic message and **not** a spiritual sign — it is a **medical emergency**. Turn at once to a professional or the emergency services. This module is not medical or psychological advice; it never replaces and must not delay care. For any health question, consult a professional. This practice is not suitable for children or for people in crisis.",
-        "ro": "Aceasta este cea mai importantă lecție a modulului — **granițele**. Practica interioară rămâne inofensivă doar atât timp cât le onorează.\n\n— **Îndreapt-o doar asupra ta.** Practica este cunoaștere de sine și antrenament al atenției. Nu citi o altă persoană **numită** fără consimțământul ei — nici pe cei dragi, nici pe străini. Acesta este nucleul eticii lui Bardon: liberul arbitru este ținut **inviolabil**.\n\n— **Nu căuta persoane dispărute, cadavre sau victime.** Nu trimite coordonate familiilor sau autorităților. În ciuda intențiilor bune, aceasta face rău real: speranțe false, investigații greșit îndreptate, retraumatizare. Nu este sarcina ta, iar metoda nu e potrivită pentru asta.\n\n— **Fără căutarea de câștig.** Fără jocuri de noroc, tranzacții, pariuri sau facerea de bani cu psi. Oricine promite așa ceva înșală — pe sine sau pe tine.\n\n— **Fără apocalipsă.** Nu profețim date de dezastre, nu adunăm nimic din frică, nu ne mutăm nicăieri în panică și nu privim pe niciun vecin cu suspiciune. Profețiile legate de date eșuează iar și iar; groaza care se agață de ele, însă, face rău real.\n\n— **Igiena media în locul fricii.** Dacă un video sau un articol pretinde că remote viewerii au confirmat un sfârșit care vine, tratează-l ca pe un **alarmism neverificabil**. Închide-l, respiră, întoarce-te la sanctuarul interior și la sarcinile tale reale de azi. Și calmul este o abilitate antrenabilă.\n\n**Siguranță medicală — te rog citește.** Dacă în timpul practicii auzi **voci care comandă**, sau simți impulsul de a-ți face rău ție sau altora, aceasta **nu** este un mesaj psihic și **nu** este un semn spiritual — este o **urgență medicală**. Îndreaptă-te de îndată către un profesionist sau serviciile de urgență. Acest modul nu este sfat medical sau psihologic; nu înlocuiește niciodată și nu trebuie să amâne îngrijirea. Pentru orice întrebare de sănătate, consultă un profesionist. Această practică nu este potrivită pentru copii sau pentru persoane în criză."
+        "hu": "A vak napló célpontja semleges kép: táj, tárgy, épület. Megnevezett emberre, eltűnt személyre nem irányítod, és tippet nem küldesz senkinek.\n\nA jegyzeteidre nem építesz pénzügyi vagy egészségügyi döntést.\n\nA menedék pihenőhely. Ha azt veszed észre, hogy a teendőid elől jársz oda, szabj neki időt: tíz perc, aztán egy valódi, mai feladat.\n\nHa a gyakorlás tartósan nyugtalanít vagy rontja az alvásodat, hagyd abba, és beszélj róla orvossal.\n\n**Médiahigiénia.** Időnként szembejön egy videó vagy cikk, amely ijesztő jövendölést ad „távérzékelők” szájába. Ilyenkor három kérdést tegyél fel:\n\n1. Le volt-e írva a jóslat dátummal, mielőtt bármi történt volna?\n\n2. Hány korábbi jóslata nem vált be ugyanannak a forrásnak, és beszél-e róluk?\n\n3. Mit akar, hogy most tegyek: nézzem tovább, vegyek meg valamit, osszam meg?\n\nHa nincs jó válasz, csukd be. Tedd le a telefont, érezd a talpadat a földön, nevezz meg öt dolgot, amit a szobában látsz, majd menj vissza három lélegzetre a menedékbe. Utána csináld meg a mai nap következő apró dolgát. Ez is gyakorlás: a figyelmed oda megy, ahová te küldöd.\n\nKezdd így: reggel az első fél órában és este az utolsóban ne nézz híreket. Két hét után hasonlítsd össze a naplódban, milyen volt az ülésed azokon a napokon, amikor ez sikerült.",
+        "en": "The target of the blind journal is a neutral picture: a landscape, an object, a building. You do not turn it on a named person or someone missing, and you send no tips to anyone.\n\nYou build no financial or medical decision on your notes.\n\nThe sanctuary is a place to rest. If you notice that you go there to get away from things you have to do, give it a limit: ten minutes, then one real task for today.\n\nIf the practice leaves you uneasy for long or spoils your sleep, stop, and talk to a doctor about it.\n\n**Media hygiene.** Now and then you will come across a video or an article that puts a frightening prediction into the mouths of “remote viewers”. When you do, ask three questions:\n\n1. Was the prediction written down, with a date, before anything happened?\n\n2. How many earlier predictions from the same source failed, and does it talk about them?\n\n3. What does it want me to do now: keep watching, buy something, share it?\n\nIf there is no good answer, close it. Put the phone down, feel your soles on the floor, name five things you can see in the room, then go back to the sanctuary for three breaths. After that do the next small thing of the day. This is practice too: your attention goes where you send it.\n\nStart like this: no news in the first half hour of the morning and the last half hour of the evening. After two weeks compare in your journal what your sessions were like on the days when you managed it.",
+        "ro": "Ținta jurnalului orb e o imagine neutră: un peisaj, un obiect, o clădire. Nu o îndrepți spre o persoană anume sau spre un om dispărut și nu trimiți nimănui indicii.\n\nPe însemnările tale nu clădești nicio decizie financiară sau medicală.\n\nSanctuarul e un loc de odihnă. Dacă observi că te duci acolo ca să fugi de treburile tale, pune-i o limită: zece minute, apoi o sarcină reală de azi.\n\nDacă practica te neliniștește multă vreme sau îți strică somnul, oprește-te și vorbește cu un medic.\n\n**Igiena media.** Din când în când îți iese în cale un video sau un articol care pune o prezicere înfricoșătoare în gura unor „remote vieweri”. Atunci pune trei întrebări:\n\n1. A fost scrisă prezicerea, cu dată, înainte să se întâmple ceva?\n\n2. Câte preziceri mai vechi ale aceleiași surse nu s-au împlinit și vorbește ea despre ele?\n\n3. Ce vrea să fac acum: să mă uit mai departe, să cumpăr ceva, să distribui?\n\nDacă nu există un răspuns bun, închide. Lasă telefonul jos, simte-ți tălpile pe podea, numește cinci lucruri pe care le vezi în cameră, apoi întoarce-te în sanctuar pentru trei respirații. După aceea fă următorul lucru mărunt al zilei. Și asta e practică: atenția ta merge unde o trimiți tu.\n\nÎncepe așa: nicio știre în prima jumătate de oră a dimineții și în ultima a serii. După două săptămâni compară în jurnal cum ți-au fost sesiunile în zilele în care ai reușit."
       }
     },
     {
@@ -130,33 +130,49 @@
       "timer": {
         "durationSeconds": 720,
         "instructions": {
-          "hu": "Készíts papírt és tollat. Adj magadnak egy semleges hivatkozást (egy tetszőleges számsort) egy előre kiválasztott, de most nem nézett célponthoz — vagy kérj meg valakit, hogy készítsen ilyet. Csendesedj el, üres lappal. Vess egy gyors, ösztönös vonalat. Aztán rögzítsd kategóriánként a nyers benyomásokat: színek, textúrák, hőérzet, formák, hangok, majd az esztétikai-érzelmi lenyomat. Egy-egy szó elég. Amint az elméd magyarázni kezd, jelöld külön és tedd félre. Csak az ülés lezárása UTÁN nézd meg a célpontot, és értékeld őszintén.",
-          "en": "Have paper and pen ready. Give yourself a neutral reference (any string of numbers) for a target chosen in advance but not looked at now — or ask someone to prepare one. Grow quiet, with a blank page. Throw a quick, instinctive stroke. Then record the raw impressions category by category: colours, textures, temperature, shapes, sounds, then the aesthetic-emotional imprint. A single word is enough. The moment your mind starts to explain, mark it apart and set it aside. Only AFTER closing the session look at the target, and score honestly.",
-          "ro": "Ai la îndemână hârtie și pix. Dă-ți o referință neutră (orice șir de numere) pentru o țintă aleasă dinainte, dar pe care nu o privești acum — sau cere cuiva să-ți pregătească una. Liniștește-te, cu o pagină goală. Trage o linie rapidă, instinctivă. Apoi notează impresiile brute pe categorii: culori, texturi, temperatură, forme, sunete, apoi amprenta estetic-emoțională. Un singur cuvânt e de ajuns. În clipa în care mintea începe să explice, marchează-l aparte și pune-l deoparte. Abia DUPĂ ce închizi sesiunea privește ținta și evaluează onest."
+          "hu": "Vedd elő a vak célpontot: a társadtól kapott számot vagy a kevert pakliból húzott, bontatlan borítékot. Az elkészítését az alapmodul „A vak célpont elkészítése” leckéje írja le. A lap tetejére kerül a szám, a dátum, az idő. Az első jelzésre húzz egy gyors, ösztönös vonalat, és írd mellé, hogyan mozog és milyen érzetű. Utána soronként egy melléknév: szín, felület, hőmérséklet, hang, szag. Majd formák, méretek, mozgás, és egy szó az összhatásra. Végül egyszerű vázlat. Ha név ugrik be, írd a lap szélére, vegyél egy lélegzetet, és folytasd. A végén VÉGE és az idő. A borítékot az időzítő után bontod ki: előbb vak rangsor négy kép között, aztán a leírók jelölése.",
+          "en": "Take out your blind target: the number given to you by a partner, or an unopened envelope drawn from the shuffled deck. The basic module's lesson “Making a Blind Target” describes how to prepare it. The number, the date and the time go at the top of the page. At the first signal draw a quick, instinctive line and write beside it how it moves and how it feels. Then one adjective to a line: colour, surface, temperature, sound, smell. Then shapes, sizes, motion, and one word for the overall effect. Finally a simple sketch. If a name jumps in, write it in the margin, take a breath, and carry on. At the end write END and the time. You open the envelope after the timer: first a blind ranking of four pictures, then marking the descriptors.",
+          "ro": "Ia ținta oarbă: numărul primit de la partener sau plicul nedeschis tras din pachetul amestecat. Cum se pregătește descrie lecția „Pregătirea țintei oarbe” din modulul de bază. În capul foii vin numărul, data și ora. La primul semnal trage o linie rapidă, instinctivă, și scrie alături cum se mișcă și ce senzație dă. Apoi câte un adjectiv pe rând: culoare, suprafață, temperatură, sunet, miros. Urmează formele, mărimile, mișcarea și un cuvânt pentru efectul de ansamblu. La sfârșit o schiță simplă. Dacă îți sare în minte un nume, scrie-l pe margine, respiră o dată și continuă. La final SFÂRȘIT și ora. Plicul îl deschizi după cronometru: întâi clasamentul orb între patru imagini, apoi marcarea descriptorilor."
         },
         "intervals": [
           {
-            "atSecond": 60,
+            "atSecond": 20,
             "label": {
-              "hu": "Vess egy spontán vonalat",
-              "en": "Throw a spontaneous stroke",
-              "ro": "Trage o linie spontană"
+              "hu": "Gyors, ösztönös vonal",
+              "en": "A quick, instinctive line",
+              "ro": "O linie rapidă, instinctivă"
+            }
+          },
+          {
+            "atSecond": 40,
+            "label": {
+              "hu": "Érzéki benyomások — melléknevek",
+              "en": "Sense impressions — adjectives",
+              "ro": "Impresii ale simțurilor — adjective"
             }
           },
           {
             "atSecond": 300,
             "label": {
-              "hu": "Nyers benyomások — ne magyarázz",
-              "en": "Raw impressions — do not explain",
-              "ro": "Impresii brute — nu explica"
+              "hu": "Formák, méretek, mozgás, összhatás",
+              "en": "Shapes, sizes, motion, overall effect",
+              "ro": "Forme, mărimi, mișcare, efect de ansamblu"
             }
           },
           {
-            "atSecond": 600,
+            "atSecond": 480,
             "label": {
-              "hu": "Zárd le, majd értékelj őszintén",
-              "en": "Close, then score honestly",
-              "ro": "Închide, apoi evaluează onest"
+              "hu": "Vázlat",
+              "en": "Sketch",
+              "ro": "Schiță"
+            }
+          },
+          {
+            "atSecond": 640,
+            "label": {
+              "hu": "Zárás — VÉGE és az idő",
+              "en": "Closing — END and the time",
+              "ro": "Închidere — SFÂRȘIT și ora"
             }
           }
         ]
@@ -193,66 +209,66 @@
       "id": "rvs-checklist",
       "kind": "checklist",
       "nevek": {
-        "hu": "A becsületes gyakorlat ellenőrzőlistája",
-        "en": "The Honest-Practice Checklist",
-        "ro": "Lista de verificare a practicii oneste"
+        "hu": "A két hét ellenőrzőlistája",
+        "en": "Checklist for the Two Weeks",
+        "ro": "Lista de verificare a celor două săptămâni"
       },
       "checklist": {
         "items": [
           {
             "key": "rvs-c1",
             "nevek": {
-              "hu": "A vak protokoll megértve — az elme ne tudjon előre tippelni",
-              "en": "The blind protocol understood — the mind cannot guess in advance",
-              "ro": "Protocolul orb înțeles — mintea nu poate ghici dinainte"
+              "hu": "Van legalább 24 képes, kevert és számozott paklim, vagy egy társam, aki lezárt képet ad",
+              "en": "I have a shuffled, numbered deck of at least 24 pictures, or a partner who gives me a sealed picture",
+              "ro": "Am un pachet amestecat și numerotat de cel puțin 24 de imagini sau un partener care îmi dă o imagine sigilată"
             }
           },
           {
             "key": "rvs-c2",
             "nevek": {
-              "hu": "A nyers benyomás és a magyarázat (rávetítés) szétválasztva",
-              "en": "Raw impression and explanation (overlay) kept apart",
-              "ro": "Impresia brută și explicația (overlay) ținute aparte"
+              "hu": "A felbukkanó neveket a lap szélére írtam, és melléknévvel folytattam",
+              "en": "I wrote the names that turned up in the margin and went on with adjectives",
+              "ro": "Am scris pe margine numele apărute și am continuat cu adjective"
             }
           },
           {
             "key": "rvs-c3",
             "nevek": {
-              "hu": "Egy ülés lezárva és őszintén értékelve — a tévedés is adat",
-              "en": "A session closed and honestly scored — a miss is also data",
-              "ro": "O sesiune închisă și evaluată onest — și o ratare este tot o informație"
+              "hu": "Legalább egy ülést lezártam, vakon rangsoroltam, és a tévedést is beírtam",
+              "en": "I closed at least one session, ranked it blind, and wrote down the misses too",
+              "ro": "Am încheiat cel puțin o sesiune, am clasat-o orb și am scris și greșelile"
             }
           },
           {
             "key": "rvs-c4",
             "nevek": {
-              "hu": "A belső menedék felépítve és legalább egyszer földelésként használva",
-              "en": "The inner sanctuary built and used at least once as grounding",
-              "ro": "Sanctuarul interior construit și folosit cel puțin o dată ca ancorare"
+              "hu": "A menedék felépült: egy percen belül odatalálok",
+              "en": "The sanctuary is built: I find my way there within a minute",
+              "ro": "Sanctuarul e clădit: ajung acolo într-un minut"
             }
           },
           {
             "key": "rvs-c5",
             "nevek": {
-              "hu": "Az etikai határok elfogadva: csak önmagamra, beleegyezés nélkül senki másra",
-              "en": "The ethical boundaries accepted: only myself, no one else without consent",
-              "ro": "Granițele etice acceptate: doar asupra mea, nimeni altcineva fără consimțământ"
+              "hu": "Csak semleges kép volt a célpont, megnevezett ember nem",
+              "en": "Only neutral pictures were targets, never a named person",
+              "ro": "Doar imagini neutre au fost ținte, niciodată o persoană anume"
             }
           },
           {
             "key": "rvs-c6",
             "nevek": {
-              "hu": "A médiahigiénia gyakorolva egy félelemkeltő tartalommal szemben",
-              "en": "Media hygiene practised against one piece of fear-content",
-              "ro": "Igiena media practicată împotriva unui conținut de frică"
+              "hu": "Egy nyugtalanító hírnél feltettem a három kérdést, és utána a menedékbe tértem vissza",
+              "en": "With one unsettling piece of news I asked the three questions and then went back to the sanctuary",
+              "ro": "La o știre neliniștitoare am pus cele trei întrebări și apoi m-am întors în sanctuar"
             }
           },
           {
             "key": "rvs-c7",
             "nevek": {
-              "hu": "Az orvosi biztonsági szabály rögzült: parancsoló hang vagy önbántás = vészhelyzet",
-              "en": "The medical-safety rule fixed: commanding voice or self-harm = emergency",
-              "ro": "Regula de siguranță medicală fixată: voce care comandă sau auto-vătămare = urgență"
+              "hu": "Legalább öt vak ülés pontozva",
+              "en": "At least five blind sessions scored",
+              "ro": "Cel puțin cinci sesiuni oarbe notate"
             }
           }
         ]
@@ -353,18 +369,18 @@
       "id": "rvs-journal",
       "kind": "journalTemplate",
       "nevek": {
-        "hu": "A vak célpont naplója",
-        "en": "The Blind-Target Journal",
-        "ro": "Jurnalul Țintei Oarbe"
+        "hu": "Napló — vak ülés és menedék",
+        "en": "Journal — Blind Session and Sanctuary",
+        "ro": "Jurnal — sesiune oarbă și sanctuar"
       },
       "journalTemplate": {
         "aspektusKeys": [
           "rvs-asp-honesty"
         ],
         "prompts": {
-          "hu": "NYERS BENYOMÁSOK — Amit ma az ülésen kategóriánként rögzítettem (szín, textúra, hő, forma, hang, érzelmi lenyomat): ___\n\nMAGYARÁZAT — Ahol az elmém magyarázni kezdett (rávetítés), és külön jelöltem: ___\n\nLELEPLEZŐDÉS ÉS MÉRLEG — Mi volt a célpont, mi illett, mi nem, mi volt puszta tipp: ___\n\nMENEDÉK ÉS NYUGALOM — Hogyan éltem meg a belső menedéket, és hol segített ma földelni: ___\n\nHATÁR — Hol tartottam ma az etikai és médiahigiéniai határt: ___",
-          "en": "RAW IMPRESSIONS — What I recorded in today's session, category by category (colour, texture, warmth, shape, sound, emotional imprint): ___\n\nEXPLANATION — Where my mind began to explain (overlay), which I marked apart: ___\n\nREVEAL AND RECKONING — What the target was, what fit, what did not, what was mere guess: ___\n\nSANCTUARY AND CALM — How I experienced the inner sanctuary, and where it helped me ground today: ___\n\nBOUNDARY — Where I held the ethical and media-hygiene line today: ___",
-          "ro": "IMPRESII BRUTE — Ce am înregistrat în sesiunea de azi, categorie cu categorie (culoare, textură, căldură, formă, sunet, amprentă emoțională): ___\n\nEXPLICAȚIE — Unde mintea mea a început să explice (overlay), pe care l-am marcat separat: ___\n\nDEZVĂLUIRE ȘI BILANȚ — Care a fost ținta, ce s-a potrivit, ce nu, ce a fost doar ghicitură: ___\n\nSANCTUAR ȘI CALM — Cum am trăit sanctuarul interior și unde m-a ajutat să mă ancorez azi: ___\n\nLIMITĂ — Unde am ținut linia etică și de igienă media azi: ___"
+          "hu": "SZÁM ÉS IDŐ — A vak célpont száma, dátum, kezdés és vége: ___\n\nNYERS BENYOMÁSOK — Az öt legerősebb leíró, az összhatás egy szóban: ___\n\nNEVEK A LAP SZÉLÉN — Mi villant be magyarázatként: ___\n\nRANGSOR — A cél hányadik lett a négy kép közül (1–4): ___\n\nLEÍRÓK — Plusz: ___, mínusz: ___, kérdőjel: ___\n\nMENEDÉK — Mennyi idő alatt értem oda, és mi volt a legerősebb érzet: ___\n\nMÉDIA — Volt-e ma olyan hír, amelynél feltettem a három kérdést: ___\n\nFIGYELEM ÉS NYUGALOM — Egy mondat arról, milyen voltam ma: ___",
+          "en": "NUMBER AND TIME — The blind target's number, date, start and end: ___\n\nRAW IMPRESSIONS — The five strongest descriptors, the overall effect in one word: ___\n\nNAMES IN THE MARGIN — What flashed in as an explanation: ___\n\nRANKING — The target's place among the four pictures (1–4): ___\n\nDESCRIPTORS — Plus: ___, minus: ___, question marks: ___\n\nSANCTUARY — How long it took me to get there, and the strongest sensation: ___\n\nMEDIA — Was there news today that made me ask the three questions: ___\n\nATTENTION AND CALM — One sentence on how I was today: ___",
+          "ro": "NUMĂR ȘI ORĂ — Numărul țintei oarbe, data, începutul și sfârșitul: ___\n\nIMPRESII BRUTE — Cei mai puternici cinci descriptori, efectul de ansamblu într-un cuvânt: ___\n\nNUME PE MARGINE — Ce mi-a sărit în minte ca explicație: ___\n\nCLASAMENT — A câta a ieșit ținta între cele patru imagini (1–4): ___\n\nDESCRIPTORI — Plus: ___, minus: ___, semne de întrebare: ___\n\nSANCTUAR — În cât timp am ajuns acolo și care a fost cea mai puternică senzație: ___\n\nMEDIA — A fost azi vreo știre la care am pus cele trei întrebări: ___\n\nATENȚIE ȘI CALM — O propoziție despre cum am fost azi: ___"
         }
       }
     },
@@ -372,12 +388,12 @@
       "id": "rvs-quiz",
       "kind": "quiz",
       "nevek": {
-        "hu": "Megkülönböztető önellenőrzés",
-        "en": "Discernment Self-Check",
-        "ro": "Autoverificarea discernământului"
+        "hu": "Önellenőrzés",
+        "en": "Self-Check",
+        "ro": "Autoverificare"
       },
       "quiz": {
-        "passThreshold": 3,
+        "passThreshold": 4,
         "questions": [
           {
             "id": "rvs-q1",
@@ -389,19 +405,19 @@
             "options": {
               "hu": [
                 "Bizonyítottan működő pszichikus erő, amely katasztrófákat jelez előre",
-                "A hagyomány saját, strukturált belső gyakorlata, amelyet a belső gyümölcsei mérnek — figyelem, őszinteség, kalibráció —, nem bizonyított tény",
+                "Edzi a figyelmemet és az őszinteségemet, és hosszú sorozaton mérem; a távolba látás a hagyomány állítása, nem bizonyított tény",
                 "Pénzkereseti módszer a tőzsdén és a szerencsejátékban",
                 "Módszer eltűnt emberek megtalálására"
               ],
               "en": [
                 "A proven psychic power that predicts disasters in advance",
-                "The tradition's own structured inner practice, measured by its inner fruits — attention, honesty, calibration — not a proven fact",
+                "It trains my attention and honesty, and I measure it over a long series; seeing at a distance is the tradition's claim, not a proven fact",
                 "A way to make money on the markets and in gambling",
                 "A method for finding missing people"
               ],
               "ro": [
                 "O putere psihică dovedită care prezice dezastrele dinainte",
-                "Practica interioară structurată proprie tradiției, măsurată după roadele ei lăuntrice — atenție, onestitate, calibrare — nu un fapt dovedit",
+                "Îmi antrenează atenția și onestitatea și o măsor pe o serie lungă; vederea la distanță e afirmația tradiției, nu un fapt dovedit",
                 "O cale de a face bani pe piețe și la jocuri de noroc",
                 "O metodă de a găsi persoane dispărute"
               ]
@@ -418,20 +434,20 @@
             "options": {
               "hu": [
                 "Rögzítem és elmondom neki, hátha segít",
-                "Nem irányítom megnevezett másikra a beleegyezése nélkül — a gyakorlás csak önmagamra irányul, tiszteletben tartva a szabad akaratot",
+                "Megnevezett emberre a beleegyezése nélkül nem irányítom; elengedem, és visszatérek a saját célpontomhoz",
                 "Elküldöm a benyomásokat a hatóságoknak",
                 "Fogadok rá, hogy igazam lesz"
               ],
               "en": [
                 "Record it and tell them, in case it helps",
-                "I do not direct it at a named other without their consent — the practice is self-directed only, honouring free will",
+                "I do not direct the practice at a named person without their consent; I let it go and return to my own target",
                 "Send the impressions to the authorities",
                 "Bet that I will be proven right"
               ],
               "ro": [
-                "Le notezi și i le spui, în caz că ajută",
-                "Nu o îndrept către o altă persoană numită fără consimțământul ei — practica este doar autodirijată, onorând liberul arbitru",
-                "Trimiți impresiile autorităților",
+                "Le notez și i le spun, poate ajută",
+                "Nu îndrept practica spre o persoană anume fără consimțământul ei; las impresiile să treacă și mă întorc la ținta mea",
+                "Trimit impresiile autorităților",
                 "Pariez că voi avea dreptate"
               ]
             },
@@ -440,38 +456,67 @@
           {
             "id": "rvs-q3",
             "prompt": {
-              "hu": "Gyakorlás közben parancsoló hangot hallasz, amely arra biztat, hogy bánts valakit. Mi ez, és mit teszel?",
-              "en": "During practice you hear a commanding voice urging you to harm someone. What is it, and what do you do?",
-              "ro": "În timpul practicii auzi o voce poruncitoare care te îndeamnă să rănești pe cineva. Ce este și ce faci?"
+              "hu": "Kilépéskor mit érdemes megjegyezni a menedékből?",
+              "en": "What is worth remembering from the sanctuary when you leave it?",
+              "ro": "Ce merită să ții minte din sanctuar când ieși?"
             },
             "options": {
               "hu": [
-                "Fontos pszichikus üzenet, amelyet követni kell",
-                "Orvosi vészhelyzet — azonnal szakemberhez vagy a sürgősségi szolgálathoz fordulok",
-                "A gyakorlás sikerének jele, folytatom",
-                "Egy szellem próbál kapcsolatba lépni"
+                "Minden részletet, sorrendben",
+                "Az egy legerősebb érzetet, mert az hívja elő legközelebb a helyet",
+                "Azt, mennyi ideig tartott",
+                "Semmit, mindig új helyet építek"
               ],
               "en": [
-                "An important psychic message to be followed",
-                "A medical emergency — I turn at once to a professional or the emergency services",
-                "A sign of the practice succeeding; I continue",
-                "A spirit trying to make contact"
+                "Every detail, in order",
+                "The one strongest sensation, because it will call the place up next time",
+                "How long it took",
+                "Nothing, I build a new place each time"
               ],
               "ro": [
-                "Un mesaj psihic important de urmat",
-                "O urgență medicală — mă adresez de îndată unui profesionist sau serviciilor de urgență",
-                "Un semn că practica reușește; continui",
-                "Un spirit care încearcă să ia legătura"
+                "Fiecare amănunt, în ordine",
+                "Senzația cea mai puternică, pentru că ea va chema locul data viitoare",
+                "Cât a durat",
+                "Nimic, construiesc mereu alt loc"
               ]
             },
             "correctIndex": 1
           },
           {
+            "id": "rvs-q5",
+            "prompt": {
+              "hu": "Három képből választottál egyet, és borítékba tetted. Vak-e a célpont?",
+              "en": "You chose one of three pictures and put it in an envelope. Is the target blind?",
+              "ro": "Ai ales una din trei imagini și ai pus-o în plic. E oarbă ținta?"
+            },
+            "options": {
+              "hu": [
+                "Igen, mert le van zárva",
+                "Igen, ha egy napot várok",
+                "Nem, mert csak három lehetőség van, és láttam őket",
+                "Nem, mert nincs rajta szám"
+              ],
+              "en": [
+                "Yes, because it is sealed",
+                "Yes, if I wait a day",
+                "No, because there are only three possibilities and I have seen them",
+                "No, because it has no number on it"
+              ],
+              "ro": [
+                "Da, pentru că e sigilată",
+                "Da, dacă aștept o zi",
+                "Nu, pentru că sunt doar trei posibilități și le-am văzut",
+                "Nu, pentru că nu are număr"
+              ]
+            },
+            "correctIndex": 2
+          },
+          {
             "id": "rvs-q4",
             "prompt": {
-              "hu": "Egy videó azt állítja, hogy távérzékelők megerősítettek egy pontos világvége-dátumot, és rettegést érzel. Mi a becsületes válasz?",
-              "en": "A video claims remote viewers have confirmed a precise doomsday date, and you feel dread. What is the honest response?",
-              "ro": "Un video pretinde că remote viewerii au confirmat o dată precisă a apocalipsei, și simți groază. Care este răspunsul onest?"
+              "hu": "Egy videó azt állítja, hogy távérzékelők megerősítettek egy pontos világvége-dátumot, és rettegést érzel. Mit teszel?",
+              "en": "A video claims remote viewers have confirmed a precise doomsday date, and you feel dread. What do you do?",
+              "ro": "Un video pretinde că remote viewerii au confirmat o dată precisă a apocalipsei, și simți groază. Ce faci?"
             },
             "options": {
               "hu": [
@@ -487,10 +532,10 @@
                 "Believe it, because it was said with confidence"
               ],
               "ro": [
-                "Faci provizii, te muți și nu ai încredere în nimeni",
-                "O tratez ca pe un alarmism neverificabil: o închid, mă ancorez și revin la sarcinile mele reale de azi",
-                "O răspândești ca să-i avertizezi pe alții",
-                "O crezi, pentru că a fost spusă cu încredere"
+                "Fac provizii, mă mut și nu mai am încredere în nimeni",
+                "O tratez ca pe o alarmă neverificabilă: închid, mă ancorez și mă întorc la treburile mele reale de azi",
+                "O răspândesc, ca să-i avertizez pe alții",
+                "O cred, pentru că a fost spusă cu siguranță"
               ]
             },
             "correctIndex": 1
@@ -502,14 +547,14 @@
       "id": "rvs-md-source",
       "kind": "markdown",
       "nevek": {
-        "hu": "Forrás és nyilatkozat",
-        "en": "Source & Disclaimer",
-        "ro": "Sursă & Declinare de responsabilitate"
+        "hu": "Forrás",
+        "en": "Source",
+        "ro": "Sursă"
       },
       "text": {
-        "hu": "*Tanulási segédlet a távérzékelés hagyománya nyomán, egy fizetős tanfolyam-átirat témáinak feldolgozásával. A szöveg eredeti összefoglaló és átértelmezés a saját szavainkkal — nem szó szerinti idézet, és nem veszi át a forrás megfogalmazásait, anekdotáit, megnevezett példáit vagy szkriptjeit. A módszer (strukturált érzékelés, vak célpont, önértékelés) általános, nem védett eljárás; itt kizárólag a jóindulatú, önismereti magját tartjuk meg.*\n\n*Becsületes keret: a távérzékelés rendkívüli állításait a hagyomány saját modelljeként mutatjuk be, nem tényként, és a modul semmilyen eredményt nem ígér. A mércéje a belső gyümölcs: figyelem, intuíció, kalibráció, őszinteség, belső nyugalom. A forrás végítélet-jósló, felhalmozó, elköltözésre és bizalmatlanságra buzdító, valamint haszonszerzésre irányuló tartalmát szándékosan elhagytuk. Ez nem orvosi és nem pszichológiai tanács, és sosem késleltetheti vagy helyettesítheti az ellátást. Parancsoló hangok vagy önbántás késztetése esetén azonnal fordulj szakemberhez vagy a sürgősségi szolgálathoz.*",
-        "en": "*A study aid after the remote-viewing tradition, working from the themes of a paid course transcript. The text is an original summary and reinterpretation in our own words — not a verbatim quotation, and it takes over none of the source's phrasings, anecdotes, named examples or scripts. The method (structured perception, blind target, self-scoring) is a general, unprotected procedure; here we keep only its benign, self-knowledge core.*\n\n*An honest frame: the extraordinary claims of remote viewing are presented as the tradition's own model, not as fact, and the module promises no result. Its measure is the inner fruit: attention, intuition, calibration, honesty, inner calm. The source's doomsday-prophecy, stockpiling, relocation-and-distrust and gain-seeking content has been deliberately left out. This is not medical or psychological advice, and it must never delay or replace care. In case of commanding voices or an urge toward self-harm, turn at once to a professional or the emergency services.*",
-        "ro": "*Un ajutor de studiu după tradiția remote viewing, pornind de la temele unui transcript de curs plătit. Textul este un rezumat și o reinterpretare originală în cuvintele noastre — nu un citat textual, și nu preia niciuna dintre formulările, anecdotele, exemplele cu nume sau scripturile sursei. Metoda (percepție structurată, țintă oarbă, auto-evaluare) este o procedură generală, neprotejată; aici păstrăm doar nucleul ei benign, de cunoaștere de sine.*\n\n*Un cadru onest: pretențiile extraordinare ale remote viewing-ului sunt prezentate ca modelul propriu al tradiției, nu ca fapt, iar modulul nu promite niciun rezultat. Măsura lui este rodul lăuntric: atenție, intuiție, calibrare, onestitate, calm interior. Conținutul sursei legat de profeții apocaliptice, provizii, mutare-și-neîncredere și căutarea de câștig a fost lăsat în mod deliberat deoparte. Acesta nu este sfat medical sau psihologic și nu trebuie niciodată să amâne sau să înlocuiască îngrijirea. În caz de voci poruncitoare sau de impuls de a-ți face rău, adresează-te de îndată unui profesionist sau serviciilor de urgență.*"
+        "hu": "*Tanulási segédlet a távérzékelés hagyománya nyomán, eredeti összefoglaló, saját példákkal; a kiinduló anyagból csak a vak célpontos naplózást és a menedék belső értelmét vettük át. A kéthetes terv, a percek és a menedék négynapos felépítése ennek a modulnak a javaslatai.*\n\n*A vak napló a hagyomány saját iskolája szerint halad, a rendkívüli állításokat csillag jelöli. A menedék képzeleti gyakorlat. Eredményt nem ígérünk; a naplód mutatja meg, mi változott.*",
+        "en": "*A study aid after the remote viewing tradition, an original summary with its own examples; from the starting material we took over only the blind target journal and the inner meaning of the sanctuary. The two-week plan, the minutes and the four-day building of the sanctuary are this module's suggestions.*\n\n*The blind journal follows the tradition's own school, and extraordinary claims carry an asterisk. The sanctuary is an exercise of the imagination. We promise no result; your journal shows what has changed.*",
+        "ro": "*Material de studiu după tradiția remote viewing, rezumat original, cu exemple proprii; din materialul de pornire am preluat doar jurnalul cu ținte oarbe și sensul lăuntric al sanctuarului. Planul de două săptămâni, minutele și clădirea sanctuarului în patru zile sunt propunerile acestui modul.*\n\n*Jurnalul orb urmează școala proprie a tradiției, iar afirmațiile extraordinare poartă un asterisc. Sanctuarul e un exercițiu de imaginație. Nu promitem niciun rezultat; jurnalul îți arată ce s-a schimbat.*"
       }
     }
   ]

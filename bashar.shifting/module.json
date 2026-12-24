@@ -1,482 +1,590 @@
 {
- "formatVersion": 1,
- "id": "bashar-shifting",
- "version": "1.2.0",
- "nevek": {
-  "hu": "Bashar — Valóságváltás és a Cédulák forrása",
-  "en": "Bashar — Reality Shifting & the Source of Permission Slips",
-  "ro": "Bashar — Schimbarea realității & sursa Permission Slip-urilor"
- },
- "description": {
-  "hu": "A Sassani-vonal forrás-tanítása Bashar (Daryl Anka közvetítésében, 1983 óta) szellemében: a Permission Slip eredeti rendszere, a Formula (a legnagyobb lelkesedés követése), a tükörgyakorlat, valamint a frekvencia-alapú valóságváltás elmélete és lépésről lépésre gyakorlata. A Ryokah- és Saint Germain-modulok gyökere — önállóan is teljes.",
-  "en": "The source teaching of the Sassani line in the spirit of Bashar (channeled by Daryl Anka since 1983): the original Permission Slip system, the Formula (following your highest excitement), the mirror exercise, and the theory and step-by-step practice of frequency-based reality shifting. The root of the Ryokah and Saint Germain modules — complete on its own.",
-  "ro": "Învățătura-sursă a liniei Sassani în spiritul lui Bashar (canalizat de Daryl Anka din 1983): sistemul original al Permission Slip-urilor, Formula (urmarea celui mai înalt entuziasm), exercițiul oglinzii, precum și teoria și practica pas cu pas a schimbării realității pe bază de frecvență. Rădăcina modulelor Ryokah și Saint Germain — de sine stătător, complet."
- },
- "audioBase": "https://raw.githubusercontent.com/leonardnagy/magus-modules/main/bashar.shifting/audio",
- "items": [
-  {
-   "id": "bashar-shifting-md-intro",
-   "kind": "markdown",
-   "nevek": {
-    "hu": "Bevezető — a forrás",
-    "en": "Introduction — the Source",
-    "ro": "Introducere — Sursa"
-   },
-   "text": {
-    "hu": "Ha az eddigi modulokban Ryokah-val és a Lila Lánggal dolgoztál, most a **forráshoz** érkeztél. **Bashar** a Sassani civilizáció tanítója, akit **Daryl Anka** közvetít 1983 óta — az ő tanításaiból nőtt ki a Permission Slip fogalma, a lelkesedés-iránytű és a valóságváltás modellje, amelyre Ryokah is építkezik.\n\nA modul négy pillére:\n\n— **A Formula** — Bashar egyetlen mondatba sűrített tanítása.\n— **A Permission Slip eredeti rendszere** — miért működik minden eszköz, és miért egyik sem szükséges.\n— **A tükörgyakorlat** — a mester-cédula.\n— **A valóságváltás** — a frekvencia-modell elmélete és gyakorlata.\n\n**Őszinte keret:** a hagyomány szerint a kellően mély váltásban a tested fizikailag is átkerül egy másik helyre, időbe és valóságba — a teleportáció valóságos, megélhető esemény. * Ugyanakkor amit közvetlenül mérni tudsz, az a belső állapotod változása, a szinkronicitások sűrűsödése és az életkörülményeid átrendeződése; ez önmagában is mély munka. A többit tapasztald meg magad, nyitott, játékos kérdésként.\n\n**Megkülönböztetés:** csatornázott tanítás — semmit ne fogadj el vakon; azt tartsd meg, ami a tapasztalatodban igazolódik.[FINE]* A csillaggal jelölt kijelentés a hagyomány saját, rendkívüli állítása — a belső gyümölcsök szerint mérd, ne bizonyított tényként.",
-    "en": "If you have worked with Ryokah and the Violet Flame in the previous modules, you have now arrived at the **source**. **Bashar** is a teacher of the Sassani civilization, channeled by **Daryl Anka** since 1983 — from his teachings grew the Permission Slip concept, the excitement compass and the reality-shifting model on which Ryokah also builds.\n\nThe module's four pillars:\n\n— **The Formula** — Bashar's teaching condensed into a single sentence.\n— **The original Permission Slip system** — why every tool works, and why none is necessary.\n— **The mirror exercise** — the master slip.\n— **Reality shifting** — the theory and practice of the frequency model.\n\n**An honest frame:** the tradition holds that in a deep enough shift your body physically crosses into another place, time and reality — teleportation is a real, livable event. * At the same time, what you can directly measure is the change of your inner state, the thickening of synchronicities and the rearranging of your life circumstances; that alone is deep work. Discover the rest for yourself, as an open, playful question.\n\n**Discernment:** channeled teaching — accept nothing blindly; keep what is confirmed in your experience.[FINE]* A statement marked with an asterisk is the tradition's own extraordinary claim — measure it by its inner fruits, not as a proven fact.",
-    "ro": "Dacă ai lucrat cu Ryokah și Flacăra Violetă în modulele anterioare, ai ajuns acum la **sursă**. **Bashar** este un învățător al civilizației Sassani, canalizat de **Daryl Anka** din 1983 — din învățăturile lui au crescut conceptul de Permission Slip, busola entuziasmului și modelul de schimbare a realității pe care se sprijină și Ryokah.\n\nCei patru stâlpi ai modulului:\n\n— **Formula** — învățătura lui Bashar condensată într-o singură propoziție.\n— **Sistemul original al Permission Slip-urilor** — de ce funcționează fiecare unealtă și de ce niciuna nu e necesară.\n— **Exercițiul oglinzii** — slip-ul maestru.\n— **Schimbarea realității** — teoria și practica modelului pe frecvență.\n\n**Un cadru onest:** tradiția susține că, într-o schimbare suficient de adâncă, corpul tău trece fizic într-un alt loc, timp și realitate — teleportarea este un eveniment real, care poate fi trăit. * În același timp, ceea ce poți măsura direct este schimbarea stării tale interioare, îndesirea sincronicităților și rearanjarea circumstanțelor vieții tale; doar atât e deja o muncă adâncă. Restul descoperă-l tu însuți, ca pe o întrebare deschisă, jucăușă.\n\n**Discernământ:** învățătură canalizată — nu accepta nimic orbește; păstrează ce se confirmă în experiența ta.\n[FINE]* Afirmațiile marcate cu asterisc sunt pretențiile extraordinare proprii tradiției — măsoară-le după roadele lor lăuntrice, nu ca pe fapte dovedite."
-   }
+  "formatVersion": 1,
+  "id": "bashar-shifting",
+  "version": "1.3.0",
+  "nevek": {
+    "hu": "Bashar — Valóságváltás és a Cédulák forrása",
+    "en": "Bashar — Reality Shifting & the Source of Permission Slips",
+    "ro": "Bashar — Schimbarea realității & sursa Permission Slip-urilor"
   },
-  {
-   "id": "bashar-shifting-md-formula",
-   "kind": "markdown",
-   "nevek": {
-    "hu": "A Formula",
-    "en": "The Formula",
-    "ro": "Formula"
-   },
-   "text": {
-    "hu": "Bashar teljes tanítása belefér egyetlen mondatba — ő maga nevezi Formulának:\n\n**„Cselekedj a legnagyobb lelkesedésedből, a tőled telhető legjobban, amíg tovább nem tudsz menni — és semmilyen elvárással a kimenetel felé.”**\n\nBontsuk elemeire:\n\n**1. A legnagyobb lelkesedésed.** A lelkesedés nem szeszély: Bashar szerint az izgatottság, az öröm, a szenvedély érzése **a tested fordítása** — így érzékeled a saját valódi, természetes lényed rezgését. Ami a legjobban lelkesít az adott pillanatban elérhető lehetőségek közül, az a magasabb éned iránytűje.\n\n**2. Cselekedj belőle.** Nem elég éreznie — **tett** kell. A lelkesedés cselekvésre váltva nyitja a következő ajtót.\n\n**3. A tőled telhető legjobban, ameddig lehet.** Nem tökéletesen — a lehetőségeid határáig. Ha elakadsz, a lelkesedés-lista következő eleme jön.\n\n**4. Nulla elvárás a kimenetel felé.** Ez a legnehezebb és legfontosabb: a lelkesedést követed, nem az eredményt hajszolod. Az elvárás görcse pontosan azt a frekvenciát rontja el, amiből a lelkesedés fakadt.\n\n**Napi gyakorlat:** reggel kérdezd meg: *mi lelkesít ma a legjobban a ténylegesen megtehető dolgok közül?* — és tedd meg. Este a naplóban rögzítsd, mi történt. Ez a Formula-élet: egyszerű, de nem könnyű — és minden további gyakorlat üzemanyaga.",
-    "en": "Bashar's whole teaching fits into a single sentence — he himself calls it the Formula:\n\n**'Act on your highest excitement, to the best of your ability, taking it as far as you can — with zero insistence on the outcome.'**\n\nLet us take it apart:\n\n**1. Your highest excitement.** Excitement is no whim: according to Bashar the sensation of excitement, joy, passion is **your body's translation** — it is how you sense the vibration of your true, natural being. Whatever excites you most among the options actually available in the moment is the compass of your higher self.\n\n**2. Act on it.** Feeling it is not enough — **action** is required. Excitement converted into action opens the next door.\n\n**3. To the best of your ability, as far as you can.** Not perfectly — to the edge of your possibilities. When you stall, the next item on the excitement list comes.\n\n**4. Zero insistence on the outcome.** The hardest and most important part: you follow the excitement, you do not chase the result. The clench of insistence spoils exactly the frequency the excitement sprang from.\n\n**Daily practice:** in the morning ask: *what excites me most today among the things I can actually do?* — and do it. In the evening record in the journal what happened. This is Formula living: simple but not easy — and the fuel of every further practice.",
-    "ro": "Întreaga învățătură a lui Bashar încape într-o singură propoziție — el însuși o numește Formula:\n\n**'Acționează pornind de la cel mai înalt entuziasm al tău, cât de bine poți, ducându-l cât de departe poți — cu zero insistență asupra rezultatului.'**\n\nHai s-o desfacem pe părți:\n\n**1. Cel mai înalt entuziasm al tău.** Entuziasmul nu e un moft: după Bashar, senzația de entuziasm, bucurie, pasiune este **traducerea pe care ți-o face corpul** — așa simți vibrația ființei tale adevărate, naturale. Orice te entuziasmează cel mai mult dintre opțiunile cu adevărat disponibile în clipa de față este busola sinelui tău superior.\n\n**2. Acționează pornind de la el.** A-l simți nu e de ajuns — e nevoie de **acțiune**. Entuziasmul convertit în acțiune deschide următoarea ușă.\n\n**3. Cât de bine poți, cât de departe poți.** Nu perfect — până la marginea posibilităților tale. Când te blochezi, vine următorul lucru de pe lista entuziasmului.\n\n**4. Zero insistență asupra rezultatului.** Partea cea mai grea și cea mai importantă: urmezi entuziasmul, nu alergi după rezultat. Încleștarea insistenței strică exact frecvența din care a izvorât entuziasmul.\n\n**Practica zilnică:** dimineața întreabă-te: *ce mă entuziasmează cel mai mult azi dintre lucrurile pe care chiar le pot face?* — și fă acel lucru. Seara notează în jurnal ce s-a întâmplat. Asta e viața după Formulă: simplă, dar nu ușoară — și combustibilul oricărei practici ulterioare."
-   }
+  "description": {
+    "hu": "Bashar tanításának gyakorlati magja. Bashart Darryl Anka csatornázza, saját elmondása szerint 1983 óta nyilvánosan. A modulban megtalálod a Formula öt lépését, a hiedelem-vizsgálatot papíron, az engedély-cédula (Permission Slip) működését, a tükörgyakorlatot, az öt törvényt napi kérdésekkel, a 15 perces váltás-gyakorlatot, és „Az első hoppban állás” felvétel kísérő leckéjét. A végén kész hét nap vár, napi 10–15 percben.",
+    "en": "The practical core of Bashar’s teaching. Bashar is channeled by Darryl Anka, publicly since 1983 by his own account. In the module you will find the five steps of the Formula, belief work on paper, how a Permission Slip works, the mirror exercise, the five laws with daily questions, the 15-minute shifting practice, and a companion lesson to the recording “Standing in the first shift”. At the end a ready-made seven days awaits you, 10–15 minutes a day.",
+    "ro": "Miezul practic al învățăturii lui Bashar. Bashar este canalizat de Darryl Anka, public din 1983, după spusele lui. În modul găsești cei cinci pași ai Formulei, lucrul cu convingerile pe hârtie, cum funcționează un bilet de permisiune (Permission Slip), exercițiul oglinzii, cele cinci legi cu întrebări zilnice, practica de schimbare de 15 minute și lecția însoțitoare a înregistrării „Prima deplasare”. La sfârșit te așteaptă șapte zile gata alcătuite, câte 10–15 minute pe zi."
   },
-  {
-   "id": "bashar-shifting-md-slips",
-   "kind": "markdown",
-   "nevek": {
-    "hu": "A Permission Slip eredeti rendszere",
-    "en": "The Original Permission Slip System",
-    "ro": "Sistemul original al Permission Slip-urilor"
-   },
-   "text": {
-    "hu": "Bashar definíciója tágabb, mint gondolnád: **minden** Permission Slip. Minden technika, eszköz, szertartás, tárgy vagy fegyelem, amit arra használsz, hogy **megengedd magadnak: több légy abból, aki valójában vagy** — cédula. A kristály, a meditáció, a Chi-gömb, a Lila Láng, sőt maga a csatornázás is.\n\n**A három alapelv:**\n\n**1. Nem a képesség hiányzik — az engedély.** A képesség a lényed része; a hited szab neki kaput. A cédula a hidat adja a tudatos és a tudattalan elme között.\n\n**2. Az eszközben nincs erő — benned van.** A cédula attól működik, hogy **hiszel** neki. Ezért bármi cédulává tehető, és ezért nincs „egyetlen helyes” eszköz.\n\n**3. A cél a cédula elhagyása.** Az érett gyakorló egyre kevesebb eszközre szorul — végül maga a **választás** lesz az engedély. Addig viszont használd őket örömmel: a híd arra való, hogy átmenj rajta.\n\n**Klasszikus Bashar-cédulák:**\n\n— **A tükörgyakorlat** — a mester-cédula (a következő lecke).\n— **Hét napos kihívások** — egy kis gyakorlat hét napon át: az ismétlés maga a cédula.\n— **Fizikai tárgy kijelölése** — egy karkötő, kő vagy jel, amelyet te ruházol fel jelentéssel.\n— **Kimondott mondatok** — jelen idejű választás-kijelentések.\n\n**Az appban:** a 🎫 eszközben hozd létre és aktiváld a céduláidat — ez a modul a rendszer forrását adja hozzá.",
-    "en": "Bashar's definition is wider than you might think: **everything** is a Permission Slip. Every technique, tool, ritual, object or discipline you use to **give yourself permission to be more of who you truly are** — is a slip. The crystal, the meditation, the Chi Ball, the Violet Flame, even the channeling itself.\n\n**The three principles:**\n\n**1. It is not ability you lack — it is permission.** The ability is part of your being; your belief gates it. The slip provides the bridge between the conscious and the unconscious mind.\n\n**2. The power is not in the tool — it is in you.** The slip works because you **believe** it. That is why anything can become a slip, and why there is no 'one right' tool.\n\n**3. The goal is to outgrow the slip.** The mature practitioner needs fewer and fewer tools — finally the **choice itself** becomes the permission. Until then, use them with joy: a bridge exists to be crossed.\n\n**Classic Bashar slips:**\n\n— **The mirror exercise** — the master slip (next lesson).\n— **Seven-day challenges** — one small practice for seven days: the repetition itself is the slip.\n— **Designating a physical object** — a bracelet, stone or sign that YOU endow with meaning.\n— **Spoken sentences** — present-tense declarations of choice.\n\n**In the app:** create and activate your slips in the 🎫 tool — this module adds the source of the system.",
-    "ro": "Definiția lui Bashar e mai largă decât ai crede: **totul** este un Permission Slip. Orice tehnică, unealtă, ritual, obiect sau disciplină pe care o folosești ca să **îți dai permisiunea de a fi mai mult din cine ești cu adevărat** — este un slip. Cristalul, meditația, Chi Ball-ul, Flacăra Violetă, chiar și canalizarea însăși.\n\n**Cele trei principii:**\n\n**1. Nu-ți lipsește abilitatea — îți lipsește permisiunea.** Abilitatea face parte din ființa ta; credința ta o blochează. Slip-ul oferă puntea dintre mintea conștientă și cea inconștientă.\n\n**2. Puterea nu e în unealtă — e în tine.** Slip-ul funcționează pentru că **crezi** în el. De aceea orice poate deveni un slip și de aceea nu există „o singură unealtă corectă”.\n\n**3. Țelul e să depășești slip-ul.** Practicianul matur are nevoie de tot mai puține unelte — în cele din urmă **însăși alegerea** devine permisiunea. Până atunci, folosește-le cu bucurie: o punte există ca să fie trecută.\n\n**Slip-uri clasice Bashar:**\n\n— **Exercițiul oglinzii** — slip-ul maestru (lecția următoare).\n— **Provocări de șapte zile** — o practică mică timp de șapte zile: însăși repetiția e slip-ul.\n— **Desemnarea unui obiect fizic** — o brățară, o piatră sau un semn pe care TU îl înzestrezi cu sens.\n— **Propoziții rostite** — declarații de alegere la timpul prezent.\n\n**În aplicație:** creează-ți și activează-ți slip-urile în unealta 🎫 — acest modul adaugă sursa sistemului."
-   }
-  },
-  {
-   "id": "bashar-shifting-md-mirror",
-   "kind": "markdown",
-   "nevek": {
-    "hu": "A tükörgyakorlat — a mester-cédula",
-    "en": "The Mirror Exercise — the Master Slip",
-    "ro": "Exercițiul oglinzii — slip-ul maestru"
-   },
-   "text": {
-    "hu": "A valóság **tükör**: a külső világod hűen visszatükrözi a hiedelmeid, gondolataid és érzéseid — a körülményeid azonnal átrendeződnek, amint belül megváltozol. * A tükörnek nincs saját akarata — csak azt mutathatja, ami elé áll. Ezért a leggyorsabb munka nem a tükörképpel való birkózás, hanem **annak megváltoztatása, aki a tükör előtt áll**.\n\n**A gyakorlat:**\n\n**1.** Reggel és este állj tükör elé. Nézz a **saját szemedbe** — ne a hajadra, ne a bőrödre: a szemedbe.\n\n**2.** Mondd ki lassan, tagoltan, önmagadnak:\n\n*„Azért érzem magam így, mert így **választom**.”*\n\nMajd — ha készen állsz rá — a választásod irányát is:\n\n*„És most azt választom, hogy [nyugodt / szabad / lelkes] vagyok.”*\n\n**3.** Maradj a saját tekintetedben még néhány lélegzetig. Ne fordulj el az első kényelmetlenségnél — pont ott kezdődik a munka.\n\n**Miért mester-cédula?** Mert nincs benne semmilyen külső eszköz: csak te és a választásod. Aki ezt a gyakorlatot hetekig hűségesen végzi, az a saját szemében látja meg, hogy az állapota nem a körülmények **következménye**, hanem az ő **döntése** — és ez minden más gyakorlat alapköve.\n\n**Figyelmesség:** ha a gyakorlat mély, régi érzéseket hoz fel, lassíts, és bánj magaddal gyengéden. A tükör nem vallatófal — hanem barát.[FINE]* A csillaggal jelölt kijelentés a hagyomány saját, rendkívüli állítása — a belső gyümölcsök szerint mérd, ne bizonyított tényként.",
-    "en": "Reality is a **mirror**: your outer world faithfully reflects your beliefs, thoughts and feelings — your circumstances rearrange the instant you change within. * A mirror has no will of its own — it can only show what stands before it. Hence the fastest work is not wrestling the reflection but **changing the one standing before the mirror**.\n\n**The practice:**\n\n**1.** Morning and evening, stand before a mirror. Look into your **own eyes** — not your hair, not your skin: your eyes.\n\n**2.** Say slowly, deliberately, to yourself:\n\n*'I feel this way because I **choose** to.'*\n\nThen — when you are ready — the direction of your choice as well:\n\n*'And now I choose to be [calm / free / excited].'*\n\n**3.** Stay in your own gaze a few breaths longer. Do not turn away at the first discomfort — that is exactly where the work begins.\n\n**Why the master slip?** Because there is no external tool in it: only you and your choice. Whoever does this practice faithfully for weeks sees in their own eyes that their state is not the **consequence** of circumstances but their **decision** — and that is the cornerstone of every other practice.\n\n**Care:** if the practice surfaces deep old feelings, slow down and treat yourself gently. The mirror is not an interrogation wall — it is a friend.[FINE]* A statement marked with an asterisk is the tradition's own extraordinary claim — measure it by its inner fruits, not as a proven fact.",
-    "ro": "Realitatea este o **oglindă**: lumea ta exterioară reflectă fidel credințele, gândurile și sentimentele tale — circumstanțele se rearanjează în clipa în care te schimbi pe dinăuntru. * O oglindă nu are voință proprie — poate arăta doar ce stă în fața ei. De aceea munca cea mai rapidă nu e să te lupți cu reflexia, ci să **schimbi pe cel care stă în fața oglinzii**.\n\n**Practica:**\n\n**1.** Dimineața și seara, stai în fața unei oglinzi. Privește-ți **propriii ochi** — nu părul, nu pielea: ochii.\n\n**2.** Spune-ți încet, cu intenție:\n\n*'Mă simt așa pentru că **aleg** să mă simt așa.'*\n\nApoi — când ești gata — și direcția alegerii tale:\n\n*'Iar acum aleg să fiu [calm / liber / entuziasmat].'*\n\n**3.** Rămâi în propria privire încă câteva respirații. Nu te întoarce la primul disconfort — exact acolo începe munca.\n\n**De ce e slip-ul maestru?** Pentru că nu există nicio unealtă exterioară în el: doar tu și alegerea ta. Cine face această practică cu credință săptămâni la rând vede în propriii ochi că starea lui nu e **consecința** circumstanțelor, ci **decizia** lui — și asta e piatra de temelie a oricărei alte practici.\n\n**Grijă:** dacă practica scoate la suprafață sentimente vechi și adânci, încetinește și tratează-te cu blândețe. Oglinda nu e un zid de interogatoriu — e un prieten.\n[FINE]* Afirmațiile marcate cu asterisc sunt pretențiile extraordinare proprii tradiției — măsoară-le după roadele lor lăuntrice, nu ca pe fapte dovedite."
-   }
-  },
-  {
-   "id": "bashar-shifting-timer-mirror",
-   "kind": "timer",
-   "nevek": {
-    "hu": "Tükörgyakorlat — 3 perc",
-    "en": "Mirror Exercise — 3 min",
-    "ro": "Exercițiul oglinzii — 3 min"
-   },
-   "timer": {
-    "durationSeconds": 180,
-    "instructions": {
-     "hu": "Állj tükör elé, nézz a saját szemedbe. Mondd ki: „Azért érzem magam így, mert így választom.” Majd válaszd meg az állapotod — és maradj a tekintetedben néhány lélegzetig.",
-     "en": "Stand before a mirror and look into your own eyes. Say: 'I feel this way because I choose to.' Then choose your state — and stay in your gaze a few breaths longer.",
-     "ro": "Stai în fața unei oglinzi și privește-ți ochii. Spune: 'Mă simt așa pentru că aleg să mă simt așa.' Apoi alege-ți starea — și rămâi în privirea ta încă câteva respirații."
-    },
-    "intervals": [
-     {
-      "atSecond": 90,
-      "label": {
-       "hu": "Most a választásod iránya",
-       "en": "Now the direction of your choice",
-       "ro": "Acum direcția alegerii tale"
+  "audioBase": "https://raw.githubusercontent.com/leonardnagy/magus-modules/main/bashar.shifting/audio",
+  "items": [
+    {
+      "id": "bashar-shifting-md-intro",
+      "kind": "markdown",
+      "nevek": {
+        "hu": "Bevezető — a forrás",
+        "en": "Introduction — the Source",
+        "ro": "Introducere — Sursa"
+      },
+      "text": {
+        "hu": "**Ki az a Bashar?** Darryl Anka csatornázott tanítója. Anka a honlapján azt írja, hogy az 1973-as ufó-észlelései után tíz évvel egy csatornázó tanfolyamon tanult meg közvetíteni, és 1983 óta teszi ezt nyilvánosan. A tanítás szerint Bashar egy földön kívüli nép, a **Sassani** hangja, a világukat pedig **Essassani** néven emlegetik. A két nevet a források sokszor keverik. Mindez csatornázott állítás, így olvasd.\n\n**Mit találsz itt, ami tőle ered?** Három gondolatot, amelyre később mások is építettek:\n\n— az engedély-cédulát (Permission Slip): az eszköz azért hat, mert engedélyt adsz vele magadnak;\n— a lelkesedést mint iránytűt;\n— a váltást: áthangolódsz egy másik, már létező valóság-változatra.\n\nA Lila Láng más eredetű. Az 1930-as évek amerikai „I AM” mozgalmából jön, Saint Germain nevéhez kötődik, és saját modulja van. Ha használod, itt legfeljebb segédeszköz.\n\n**A modul útja:**\n\n1. A Formula öt lépése és a hozzá tartozó napi két kérdés.\n2. Hiedelem-vizsgálat papíron, 15 percben.\n3. A cédula: hogyan készíts és tölts fel egyet.\n4. A tükörgyakorlat, reggel és este három perc.\n5. Az öt törvény, öt nap alatt.\n6. A váltás elmélete és 15 perces gyakorlata.\n7. Vezetett felvétel: „Az első hoppban állás”.\n\nHa most kezded, vedd elő az ellenőrzőlistát a modul végén: hét napra beosztva végigvezet mindenen.\n\n**Mit írj fel?** A hagyomány szerint elég mély váltásban a tested is átkerül egy másik helyre és valóságba. Ezt nem tudod ellenőrizni; az állapotodat, a döntéseidet és a napjaid alakulását viszont igen. Minden este írj egy sort: milyen állapotban kezdted a napot, mit döntöttél másképp, és mi lett belőle. Hét sorból már látszik, merre mozdulsz.",
+        "en": "**Who is Bashar?** The teacher channeled by Darryl Anka. On his website Anka writes that he learned to channel in a class ten years after his UFO sightings of 1973, and that he has done it publicly since 1983. According to the teaching, Bashar is the voice of an extraterrestrial people, the **Sassani**, and their world is referred to as **Essassani**. The sources often mix the two names. All of this is a channeled claim; read it as such.\n\n**What here comes from him?** Three ideas on which others built later:\n\n— the Permission Slip: a tool works because you give yourself permission with it;\n— excitement as a compass;\n— shifting: you retune to another version of reality that already exists.\n\nThe Violet Flame has a different origin. It comes from the American “I AM” movement of the 1930s, is tied to the name of Saint Germain, and has its own module. If you use it, here it is an auxiliary tool at most.\n\n**The way through the module:**\n\n1. The five steps of the Formula and its two daily questions.\n2. Belief work on paper, in 15 minutes.\n3. The slip: how to make one and charge it.\n4. The mirror exercise, three minutes morning and evening.\n5. The five laws, over five days.\n6. The theory of shifting and its 15-minute practice.\n7. A guided recording: “Standing in the first shift” (Hungarian narration).\n\nIf you are just starting, take the checklist at the end of the module: spread over seven days, it leads you through everything.\n\n**What should you write down?** The tradition holds that in a deep enough shift your body too crosses into another place and reality. You cannot check that; your state, your decisions and how your days unfold you can. Write one line every evening: in what state you began the day, what you decided differently, and what came of it. Seven lines already show which way you are moving.",
+        "ro": "**Cine este Bashar?** Învățătorul canalizat de Darryl Anka. Pe site-ul lui, Anka scrie că a învățat să canalizeze la un curs, la zece ani după observațiile sale OZN din 1973, și că o face public din 1983. Potrivit învățăturii, Bashar este glasul unui popor extraterestru, **Sassani**, iar lumea lor este numită **Essassani**. Sursele amestecă adesea cele două nume. Toate acestea sunt afirmații canalizate; citește-le ca atare.\n\n**Ce vine aici de la el?** Trei idei pe care au clădit mai târziu și alții:\n\n— biletul de permisiune (Permission Slip): o unealtă funcționează fiindcă îți dai voie prin ea;\n— entuziasmul ca busolă;\n— schimbarea: te reacordezi la o altă versiune a realității, care există deja.\n\nFlacăra Violetă are altă origine. Vine din mișcarea americană „I AM” din anii 1930, se leagă de numele lui Saint Germain și are propriul modul. Dacă o folosești, aici este cel mult o unealtă ajutătoare.\n\n**Drumul prin modul:**\n\n1. Cei cinci pași ai Formulei și cele două întrebări zilnice.\n2. Lucrul cu convingerile pe hârtie, în 15 minute.\n3. Biletul: cum îți faci unul și cum îl încarci.\n4. Exercițiul oglinzii, trei minute dimineața și seara.\n5. Cele cinci legi, în cinci zile.\n6. Teoria schimbării și practica ei de 15 minute.\n7. O înregistrare ghidată: „Prima deplasare” (narațiune în maghiară).\n\nDacă abia începi, ia lista de la sfârșitul modulului: împărțită pe șapte zile, te trece prin toate.\n\n**Ce să notezi?** Tradiția susține că, într-o schimbare destul de adâncă, și corpul tău trece într-un alt loc și într-o altă realitate. Asta nu o poți verifica; starea ta, hotărârile tale și cum îți merg zilele, da. Scrie în fiecare seară un rând: în ce stare ai început ziua, ce ai hotărât altfel și ce a ieșit din asta. Din șapte rânduri se vede deja încotro te miști."
       }
-     }
-    ]
-   }
-  },
-  {
-   "id": "bashar-shifting-md-theory",
-   "kind": "markdown",
-   "nevek": {
-    "hu": "A valóságváltás elmélete",
-    "en": "The Theory of Reality Shifting",
-    "ro": "Teoria Reality Shifting-ului"
-   },
-   "text": {
-    "hu": "Bashar modellje radikális és elegáns:\n\n**1. Minden frekvencia.** Minden helynek, állapotnak, élethelyzetnek — és neked magadnak is — sajátos rezgése van.\n\n**2. Nem utazol — áthangolódsz.** **Másodpercenként milliárdszor váltasz** párhuzamos valóságok között, és ezt a szüntelen váltás-sorozatot érzékeled időként és mozgásként. * A „váltás” tehát nem újdonság — mindig is ezt csináltad. Az újdonság a **tudatosság**: melyik valóság-sávra hangolódsz.\n\n**3. Nem a világot változtatod — magadat.** Amikor a hiedelmeid, az állapotod, a frekvenciád megváltozik, egy olyan világ-változatra hangolódsz át, amely **már létezik**, és a változásodat tükrözi. * A tükör-elv nagyban.\n\n**4. A kis ugrások.** A hagyomány szerint a hétköznapokban is történnek észrevétlen „ugrások” — a hirtelen másképp alakuló helyzetek, a megmagyarázhatatlanul jó fordulatok, a sűrűsödő szinkronicitások. A gyakorló ezt figyeli és jegyzi: ezek a váltás lábnyomai.\n\n**A mi keretünk:** kezeld mindezt **munkamodellként**, ne dogmaként. A modell értékét nem az adja, hogy szó szerint igaz-e, hanem hogy **működik-e a kezedben**: tisztább állapot-választást, bátrabb cselekvést és megfigyelhető változást ad-e. A következő lecke gyakorlata pontosan ezt teszi mérhetővé.[FINE]* A csillaggal jelölt kijelentés a hagyomány saját, rendkívüli állítása — a belső gyümölcsök szerint mérd, ne bizonyított tényként.",
-    "en": "Bashar's model is radical and elegant:\n\n**1. Everything is frequency.** Every place, state, life situation — and you yourself — carries its own vibration.\n\n**2. You do not travel — you retune.** You **shift billions of times per second** between parallel realities, and you perceive that ceaseless series of shifts as time and motion. * Shifting is therefore nothing new — you have always done it. What is new is **awareness**: which band of reality you tune to.\n\n**3. You do not change the world — you change yourself.** When your beliefs, your state, your frequency change, you retune to a version of the world that **already exists** and reflects your change. * The mirror principle at large.\n\n**4. The small jumps.** The tradition holds that unnoticed 'jumps' happen in everyday life too — situations suddenly unfolding differently, inexplicably good turns, thickening synchronicities. The practitioner watches and records these: they are the footprints of the shift.\n\n**Our frame:** treat all this as a **working model**, not dogma. The model's worth lies not in whether it is literally true but in whether it **works in your hands**: does it give clearer state-choosing, braver action, observable change. The next lesson's practice makes exactly that measurable.[FINE]* A statement marked with an asterisk is the tradition's own extraordinary claim — measure it by its inner fruits, not as a proven fact.",
-    "ro": "Modelul lui Bashar este radical și elegant:\n\n**1. Totul este frecvență.** Fiecare loc, stare, situație de viață — și tu însuți — poartă propria vibrație.\n\n**2. Tu nu călătorești — te reacordezi.** Tu **faci shifting de miliarde de ori pe secundă** între realități paralele și percepi acea serie neîncetată de shift-uri ca timp și mișcare. * Shifting-ul nu e deci nimic nou — l-ai făcut dintotdeauna. Ce e nou este **conștiența**: pe ce bandă de realitate te acordezi.\n\n**3. Tu nu schimbi lumea — te schimbi pe tine.** Când convingerile tale, starea ta, frecvența ta se schimbă, te reacordezi la o versiune a lumii care **există deja** și care reflectă schimbarea ta. * Principiul oglinzii la scară largă.\n\n**4. Salturile mici.** Tradiția susține că 'salturi' neobservate se întâmplă și în viața de zi cu zi — situații care se desfășoară brusc altfel, întorsături inexplicabil de bune, sincronicități care se îndesesc. Practicianul le urmărește și le notează: sunt urmele shift-ului.\n\n**Cadrul nostru:** tratează toate acestea ca pe un **model de lucru**, nu ca dogmă. Valoarea modelului nu stă în faptul că ar fi literalmente adevărat, ci în faptul că **funcționează în mâinile tale**: îți dă o alegere mai clară a stării, acțiune mai curajoasă, schimbare observabilă. Practica din lecția următoare face exact asta măsurabil.[FINE]* Afirmațiile marcate cu asterisc sunt pretențiile extraordinare proprii tradiției — măsoară-le după roadele lor lăuntrice, nu ca pe fapte dovedite."
-   }
-  },
-  {
-   "id": "bashar-shifting-md-practice",
-   "kind": "markdown",
-   "nevek": {
-    "hu": "A váltás-gyakorlat — hat lépés",
-    "en": "The Shifting Practice — Six Steps",
-    "ro": "Practica de Shifting — Șase pași"
-   },
-   "text": {
-    "hu": "A teljes gyakorlat, Bashar tanításai nyomán — cédulával, frekvencia-hangolással és a Formulával.\n\n**Előkészület:** jelölj ki egy váltás-cédulát (tárgy, jel a kézen, mondat vagy egy Chi-gömb), és ellenőrizd: van-e benned **lelkesedés**? A lelkesedés az üzemanyag — nélküle csak technika marad.\n\n**1. Célpont.** Válaszd meg, hová hangolódsz — kezdd kicsivel: egy állapot, egy helyzet-változat, egy „olyan nap, ahol…”. Írd le **minden érzékszervvel**: látvány, hangok, illatok, hőérzet, testtartás. Ez a cél-frekvencia tervrajza.\n\n**2. Cédula-aktiválás.** Fogd meg, rajzold fel vagy mondd ki a cédulád: *„Ez most arra ad engedélyt, hogy könnyedén és biztonságosan áthangolódjak.”* (A 🎫 eszközben aktiváld, ha ott hoztad létre.)\n\n**3. Hangolás.** Ülj kényelmesen, lélegezz mélyen. Érezd a tested rezgését — majd képzeld el, hogy a tested és a célpont **ugyanazt a dallamot** játssza. Nem odamész: együtt rezegsz vele.\n\n**4. Már ott.** Ne „odaérést” vizualizálj — hanem **már-ott-levést**. Láss, hallj, érints a célpontban; és főleg: **érezd** a „végre itt vagyok” örömét. Az érzelmi állapot a váltás magja.\n\n**5. Engedély és elengedés.** Mondd ki: *„Megengedem magamnak, hogy átkerüljek. Ez természetes és biztonságos számomra.”* — majd **engedd el**. Nulla elvárás. Maradj a lelkesedésben, ne a leskelődésben.\n\n**6. A lábnyomok.** A gyakorlat után élj tovább a Formula szerint — és **jegyezz**: szinkronicitások, váratlan fordulatok, álmok, hangulat-váltások. A napló-sablon lentebb pontosan erre való. Heti visszaolvasásnál látod meg a mintát.\n\n**Haladó fúzió:** Lila Lánggal tisztítsd a blokkot a cél körül, Chi-gömbbe töltsd a cél-frekvenciát, és a hiedelem-munkát a tükörben végezd: *„A váltás természetes és könnyű számomra.”*",
-    "en": "The full practice, after Bashar's teachings — with slip, frequency attunement and the Formula.\n\n**Preparation:** designate a shifting slip (an object, a sign on your hand, a sentence or a Chi Ball), and check: is there **excitement** in you? Excitement is the fuel — without it only technique remains.\n\n**1. Target.** Choose what you tune to — start small: a state, a variant of a situation, 'a day where…'. Describe it **with every sense**: sights, sounds, scents, temperature, posture. This is the blueprint of the target frequency.\n\n**2. Slip activation.** Hold, draw or speak your slip: *'This now gives me permission to retune easily and safely.'* (Activate it in the 🎫 tool if you created it there.)\n\n**3. Attunement.** Sit comfortably, breathe deeply. Feel your body's vibration — then imagine your body and the target playing **the same melody**. You do not go there: you vibrate together with it.\n\n**4. Already there.** Do not visualize 'arriving' — visualize **already-being-there**. See, hear, touch within the target; above all **feel** the joy of 'at last I am here'. The emotional state is the core of the shift.\n\n**5. Permission and release.** Say: *'I allow myself to cross over. This is natural and safe for me.'* — then **let go**. Zero insistence. Stay in the excitement, not in the peeking.\n\n**6. The footprints.** After the practice keep living by the Formula — and **record**: synchronicities, unexpected turns, dreams, mood shifts. The journal template below serves exactly this. Reading back weekly, you will see the pattern.\n\n**Advanced fusion:** purify the block around the target with the Violet Flame, charge the target frequency into a Chi Ball, and do the belief work in the mirror: *'Shifting is natural and easy for me.'*",
-    "ro": "Practica completă, după învățăturile lui Bashar — cu slip, acordaj de frecvență și Formula.\n\n**Pregătire:** desemnează un slip de shifting (un obiect, un semn pe mână, o propoziție sau o Chi Ball) și verifică: există **entuziasm** în tine? Entuziasmul este combustibilul — fără el rămâne doar tehnica.\n\n**1. Ținta.** Alege la ce te acordezi — începe cu ceva mic: o stare, o variantă a unei situații, 'o zi în care…'. Descrie-o **cu toate simțurile**: imagini, sunete, mirosuri, temperatură, postură. Aceasta este schița frecvenței-țintă.\n\n**2. Activarea slip-ului.** Ține, desenează sau rostește slip-ul tău: *'Asta îmi dă acum permisiunea să mă reacordez ușor și în siguranță.'* (Activează-l în instrumentul 🎫 dacă l-ai creat acolo.)\n\n**3. Acordajul.** Stai confortabil, respiră adânc. Simte vibrația corpului tău — apoi imaginează-ți că trupul tău și ținta cântă **aceeași melodie**. Tu nu te duci acolo: vibrezi împreună cu ea.\n\n**4. Deja acolo.** Nu vizualiza 'sosirea' — vizualizează **a fi deja acolo**. Vezi, auzi, atinge din interiorul țintei; mai ales **simte** bucuria de 'în sfârșit sunt aici'. Starea emoțională este nucleul shift-ului.\n\n**5. Permisiune și eliberare.** Spune: *'Îmi permit să trec dincolo. Este natural și sigur pentru mine.'* — apoi **lasă totul**. Zero insistență. Rămâi în entuziasm, nu în privitul pe furiș.\n\n**6. Urmele.** După practică continuă să trăiești după Formulă — și **notează**: sincronicități, întorsături neașteptate, vise, schimbări de dispoziție. Șablonul de jurnal de mai jos servește exact la asta. Recitind săptămânal, vei vedea tiparul.\n\n**Fuziune avansată:** purifică blocajul din jurul țintei cu Flacăra Violetă, încarcă frecvența-țintă într-o Chi Ball și fă lucrul cu convingerile în oglindă: *'Shifting-ul este natural și ușor pentru mine.'*"
-   }
-  },
-  {
-   "id": "bashar-shifting-timer-shift",
-   "kind": "timer",
-   "nevek": {
-    "hu": "Váltás-gyakorlat — 15 perc",
-    "en": "Shifting Practice — 15 min",
-    "ro": "Practica de Shifting — 15 min"
-   },
-   "timer": {
-    "durationSeconds": 900,
-    "instructions": {
-     "hu": "Kövesd a hat lépést: cédula-aktiválás → hangolás (egy dallam a célponttal) → már-ott-levés minden érzékkel és örömmel → engedély → teljes elengedés. Utána jegyezd a lábnyomokat a naplóba.",
-     "en": "Follow the six steps: slip activation → attunement (one melody with the target) → already-being-there with every sense and with joy → permission → complete release. Afterwards record the footprints in the journal.",
-     "ro": "Urmează cei șase pași: activarea slip-ului → acordaj (o singură melodie cu ținta) → a fi deja acolo cu toate simțurile și cu bucurie → permisiune → eliberare completă. Apoi notează urmele în jurnal."
     },
-    "intervals": [
-     {
-      "atSecond": 180,
-      "label": {
-       "hu": "Hangolás — egy dallam",
-       "en": "Attunement — one melody",
-       "ro": "Acordaj — o singură melodie"
+    {
+      "id": "bashar-shifting-md-formula",
+      "kind": "markdown",
+      "nevek": {
+        "hu": "A Formula",
+        "en": "The Formula",
+        "ro": "Formula"
+      },
+      "text": {
+        "hu": "A Formula Bashar tanításának gyakorlati magja: öt lépés, amelyet minden nap elölről kezdhetsz. Az eredeti angol szöveg itt olvasható: [bashar.org/formula](https://www.bashar.org/formula). Mi a saját szavainkkal adjuk vissza.\n\n**1. Kövesd, ami a legjobban lelkesít.** Nézd meg, mi az, amit ebben a pillanatban ténylegesen megtehetsz, és ezek közül válaszd azt, amelyik a legjobban vonz. Bashar szerint a lelkesedés a valódi lényed rezgése, a tested nyelvére lefordítva. Lehet egészen apró dolog: felhívni valakit, kimenni sétálni, befejezni egy rajzot.\n\n**2. Vidd el addig, ameddig tudod.** A tőled telhető legjobban, amíg már nem tudsz továbblépni vele. Ha megállt, nézd meg, most mi vonz a legjobban, és azzal folytasd.\n\n**3. Ne ragaszkodj a kimenetelhez.** Semmi elvárás és semmi feltételezés arról, mi lesz belőle. A tett a tiéd, a folytatást hagyd nyitva.\n\n**4. Maradj jó állapotban, bármi történik.** Ez a lépés marad ki a legtöbb összefoglalóból, pedig a nehéz napokon ez dönt.\n\nEgy példa. Délután négyre vártál egy fontos hívást, és nem jött. Fél hat van. Mit teszel a következő tíz percben? Elteszed a telefont, felállsz, veszel három mély lélegzetet, és megkérdezed: ha tudnám, hogy ez is nekem dolgozik, mit csinálnék most? Aztán azt csinálod tíz percig: főzöl, megírsz egy másik levelet, lemész a boltba. Ha holnap is csend van, te telefonálsz. Az eseményt nem te választod, az állapotodat igen.\n\n**5. Vizsgáld a hiedelmeidet.** Folyamatosan. Ahol lelkesedés helyett félelmet vagy halogatást találsz, ott többnyire egy hiedelem áll az útban. Engedd el, ami félelemből való, vagy nem illik ahhoz, aki lenni szeretnél, és tegyél a helyére olyat, amelyik illik. A következő lecke ezt tanítja meg papíron.\n\n**Egy nap a Formula szerint.** Reggel írj fel három dolgot, amelyet ma megtehetsz, és amelyhez kedved van. A legerősebbel kezdd, akkor is, ha csak tíz perced van rá. A kötelező dolgoknál azt kérdezd meg, melyik módon csinálnád a legszívesebben.\n\n**Este két kérdés a naplóba:**\n\n— Mit tettem ma a legnagyobb lelkesedésemből?\n— Hol ragaszkodtam egy kimenetelhez, és mi történt, amikor elengedtem?\n\n**Ha semmi sem lelkesít,** többnyire fáradt vagy. Ilyenkor a legkisebb jó érzést keresd: egy zuhanyt, egy dalt, tíz perc napfényt. Onnan indulj tovább.",
+        "en": "The Formula is the practical core of Bashar’s teaching: five steps you can begin afresh every day. The original English text is here: [bashar.org/formula](https://www.bashar.org/formula). We give it in our own words.\n\n**1. Follow what excites you most.** Look at what you can actually do at this moment, and from among these choose the one that attracts you most. According to Bashar, excitement is the vibration of your true being, translated into the language of the body. It can be something quite small: calling someone, going out for a walk, finishing a drawing.\n\n**2. Take it as far as you can.** To the best of your ability, until you cannot take it any further. When it has come to a halt, see what attracts you most now, and go on with that.\n\n**3. Do not insist on the outcome.** No expectation and no assumption about what will come of it. The act is yours; leave the rest open.\n\n**4. Stay in a good state, whatever happens.** This is the step most summaries leave out, although on hard days it is the one that decides.\n\nAn example. You were expecting an important call at four in the afternoon, and it has not come. It is half past five. What do you do in the next ten minutes? You put the phone away, stand up, take three deep breaths and ask: if I knew that this too is working for me, what would I do now? Then you do that for ten minutes: you cook, write another letter, go down to the shop. If it is silent tomorrow as well, you make the call. You do not choose the event, but you do choose your state.\n\n**5. Examine your beliefs.** All the time. Where you find fear or putting off in place of excitement, there is mostly a belief in the way. Release what comes from fear or does not fit the person you want to be, and put in its place one that does. The next lesson teaches this on paper.\n\n**A day by the Formula.** In the morning write down three things you can do today and feel like doing. Begin with the strongest, even if you have only ten minutes for it. With the things you must do, ask in what way you would most like to do them.\n\n**In the evening, two questions for the diary:**\n\n— What did I do today out of my highest excitement?\n— Where did I insist on an outcome, and what happened when I let it go?\n\n**If nothing excites you,** you are mostly tired. Then look for the smallest good feeling: a shower, a song, ten minutes of sunshine. Go on from there.",
+        "ro": "Formula este miezul practic al învățăturii lui Bashar: cinci pași pe care îi poți lua de la capăt în fiecare zi. Textul original în engleză este aici: [bashar.org/formula](https://www.bashar.org/formula). Noi îl redăm cu vorbele noastre.\n\n**1. Urmează ce te entuziasmează cel mai mult.** Vezi ce poți face cu adevărat în clipa aceasta și alege dintre ele lucrul care te atrage cel mai tare. După Bashar, entuziasmul este vibrația ființei tale adevărate, tradusă în limba corpului. Poate fi ceva foarte mic: să suni pe cineva, să ieși la plimbare, să termini un desen.\n\n**2. Du-l cât de departe poți.** Cât poți tu de bine, până când nu mai poți merge mai departe cu el. Când s-a oprit, vezi ce te atrage acum cel mai mult și continuă cu acela.\n\n**3. Nu te crampona de rezultat.** Nicio așteptare și nicio presupunere despre ce va ieși. Fapta e a ta; restul lasă-l deschis.\n\n**4. Rămâi într-o stare bună, orice s-ar întâmpla.** Acesta este pasul pe care îl uită cele mai multe rezumate, deși în zilele grele el hotărăște.\n\nUn exemplu. Așteptai un telefon important la patru după-amiaza și nu a venit. E cinci și jumătate. Ce faci în următoarele zece minute? Pui telefonul deoparte, te ridici, respiri adânc de trei ori și întrebi: dacă aș ști că și asta lucrează pentru mine, ce aș face acum? Apoi faci lucrul acela zece minute: gătești, scrii o altă scrisoare, cobori la magazin. Dacă și mâine e liniște, suni tu. Evenimentul nu îl alegi tu, dar starea ta, da.\n\n**5. Cercetează-ți convingerile.** Mereu. Unde găsești teamă sau amânare în loc de entuziasm, de obicei stă o convingere în cale. Dă drumul celei care vine din teamă sau nu se potrivește cu omul care vrei să fii și pune în loc una care se potrivește. Lecția următoare te învață asta pe hârtie.\n\n**O zi după Formulă.** Dimineața scrie trei lucruri pe care le poți face azi și de care ai chef. Începe cu cel mai puternic, chiar dacă ai doar zece minute pentru el. La lucrurile obligatorii întreabă-te în ce fel ți-ar plăcea cel mai mult să le faci.\n\n**Seara, două întrebări pentru jurnal:**\n\n— Ce am făcut azi din cel mai înalt entuziasm al meu?\n— Unde m-am cramponat de un rezultat și ce s-a întâmplat când i-am dat drumul?\n\n**Dacă nimic nu te entuziasmează,** de cele mai multe ori ești obosit. Atunci caută cea mai mică senzație bună: un duș, un cântec, zece minute de soare. Pornește de acolo."
       }
-     },
-     {
-      "atSecond": 420,
-      "label": {
-       "hu": "Már ott vagy — érezd",
-       "en": "You are already there — feel it",
-       "ro": "Ești deja acolo — simte-o"
+    },
+    {
+      "id": "bashar-shifting-md-hiedelem",
+      "kind": "markdown",
+      "nevek": {
+        "hu": "Hiedelem-vizsgálat papíron, 15 perc",
+        "en": "Belief Work on Paper, 15 Minutes",
+        "ro": "Lucrul cu convingerile pe hârtie, 15 minute"
+      },
+      "text": {
+        "hu": "Ez a Formula ötödik lépése, kézzel megfogható formában. Tizenöt perc, egy lap, egy toll. Nyugodt órában csináld, ne a vita közepén.\n\n**1. A helyzet, 2 perc.** Írj le egy friss esetet, amelyben rosszul érezted magad. Egy mondat elég. „A megbeszélésen nem mertem megszólalni.” Alá írd oda az érzést egy szóval: szégyen, düh, szorongás.\n\n**2. A kulcskérdés, 5 perc.** Kérdezd meg: *mit kell igaznak hinnem magamról vagy a világról ahhoz, hogy itt ezt érezzem?* Írj legalább öt választ, gyorsan, javítgatás nélkül. Az első kettő többnyire a felszín. „A többiek okosabbak.” „Ha tévedek, kinevetnek.” „Aki hibázik, azt nem szeretik.” A harmadik után szokott megjönni az, amelyiknél összeszorul a gyomrod. Azt húzd alá.\n\n**3. Mitől félek, ha elengedem? 3 perc.** Minden hiedelem véd valamitől, ezért ragaszkodsz hozzá. Fejezd be ezt a mondatot háromszor: „Ha ezt nem hinném többé, akkor félek, hogy…” Itt derül ki, mi tartja a helyén. „…akkor meggondolatlan leszek, és mindenki rám néz.” Nézz rá felnőtt szemmel: valóban ez történne?\n\n**4. Az új meghatározás, 3 perc.** Írj egy mondatot jelen időben, amely igaz is lehet, és jobban illik hozzád. Ne ugorj túl nagyot. „Mindig zseniális vagyok” helyett ez működik: „Egy jó kérdés is hozzájárulás, és kérdezni tudok.” Olvasd fel hangosan kétszer. Ha a tested kienged tőle, jó a mondat.\n\n**5. Egy apró tett még ma, 2 perc.** Válassz valamit, amit az új mondat szerint élő ember megtenne ma. Írj egy üzenetet, tegyél fel egy kérdést, jelentkezz valamire. Kicsi legyen, és írd mellé az órát is, amikor megteszed.\n\n**A siker jele.** Néhány nap múlva a régi mondat idegennek vagy kicsit nevetségesnek hangzik. A helyzet ugyanaz lehet, de már nem szorul össze tőle a gyomrod.\n\n**Ha elakadsz.** Ha nem jön válasz, menj vissza az érzéshez, és kérdezd meg: mikor éreztem ezt először? Írd le azt a jelenetet, és tedd fel rá ugyanazt a kulcskérdést. Ha tíz „hiedelmed” van és mind egyforma hangos, azt vedd, amelyiknél a legtöbbször mondtad, hogy „ez egyszerűen így van”.\n\n**Milyen gyakran?** Hetente egyszer, egyetlen hiedelemmel. Aki egy este alatt mindet ki akarja irtani, az egyiket sem engedi el. A hét végén olvasd vissza a lapot, és írd rá, melyik nap használtad az új mondatot.\n\n**Az appban** a „Hiedelem-boncoló” eszköz ugyanezt az utat vezeti végig kérdésről kérdésre, és a végén az új mondatból cédulát menthetsz. Ha üresnek látod, az 1. tréning gyakorlatcsomagjával érkezik meg.",
+        "en": "This is the fifth step of the Formula in a form you can hold in your hand. Fifteen minutes, a sheet, a pen. Do it in a quiet hour, not in the middle of an argument.\n\n**1. The situation, 2 minutes.** Write down a recent case in which you felt bad. One sentence is enough. “I did not dare to speak at the meeting.” Under it put the feeling in one word: shame, anger, anxiety.\n\n**2. The key question, 5 minutes.** Ask: *what would I have to believe is true about myself or the world in order to feel this here?* Write at least five answers, quickly, without correcting. The first two are mostly the surface. “The others are cleverer.” “If I am wrong, they will laugh.” “People who make mistakes are not loved.” After the third there usually comes the one at which your stomach tightens. Underline it.\n\n**3. What am I afraid of if I let it go? 3 minutes.** Every belief protects you from something, which is why you hold on to it. Finish this sentence three times: “If I no longer believed this, I am afraid that…” Here it turns out what keeps it in place. “…I would be careless and everyone would stare at me.” Look at it with adult eyes: would that really happen?\n\n**4. The new definition, 3 minutes.** Write a sentence in the present tense that can be true and suits you better. Do not jump too far. Instead of “I am always brilliant”, this works: “A good question is a contribution too, and I can ask.” Read it aloud twice. If your body loosens at it, the sentence is good.\n\n**5. A small act today, 2 minutes.** Choose something that a person living by the new sentence would do today. Write a message, ask a question, sign up for something. Let it be small, and write beside it the hour at which you will do it.\n\n**Sign of success.** In a few days the old sentence sounds strange or slightly funny. The situation may be the same, but your stomach no longer tightens at it.\n\n**If you get stuck.** If no answer comes, go back to the feeling and ask: when did I first feel this? Write that scene down and put the same key question to it. If you have ten “beliefs” and all are equally loud, take the one about which you most often said “that is simply how it is”.\n\n**How often?** Once a week, with a single belief. If you want to root them all out in one evening, you let go of none. At the end of the week read the sheet again and note on which days you used the new sentence.\n\n**In the app** the “Belief dissector” tool leads you along the same road question by question, and at the end you can save the new sentence as a slip. If you find it empty, it comes with training 1’s practice pack.",
+        "ro": "Acesta este pasul al cincilea al Formulei, într-o formă pe care o poți ține în mână. Cincisprezece minute, o foaie, un pix. Fă-l într-o oră liniștită, nu în mijlocul unei certe.\n\n**1. Situația, 2 minute.** Scrie un caz recent în care te-ai simțit prost. Ajunge o propoziție. „La ședință n-am îndrăznit să vorbesc.” Sub ea pune simțirea într-un cuvânt: rușine, furie, neliniște.\n\n**2. Întrebarea-cheie, 5 minute.** Întreabă: *ce trebuie să cred că e adevărat despre mine sau despre lume ca să simt asta aici?* Scrie cel puțin cinci răspunsuri, repede, fără corecturi. Primele două sunt de obicei suprafața. „Ceilalți sunt mai deștepți.” „Dacă greșesc, vor râde de mine.” „Cine greșește nu e iubit.” După al treilea vine de regulă cel la care ți se strânge stomacul. Subliniază-l.\n\n**3. De ce mă tem dacă îi dau drumul? 3 minute.** Orice convingere te apără de ceva, de aceea te ții de ea. Termină de trei ori propoziția: „Dacă n-aș mai crede asta, mă tem că…” Aici se vede ce o ține pe loc. „…aș fi nesăbuit și toți s-ar uita la mine.” Privește-o cu ochi de adult: chiar asta s-ar întâmpla?\n\n**4. Noua definiție, 3 minute.** Scrie o propoziție la prezent care poate fi adevărată și ți se potrivește mai bine. Nu sări prea departe. În loc de „Sunt mereu genial” merge asta: „Și o întrebare bună este o contribuție, iar eu știu să întreb.” Citește-o cu voce tare de două ori. Dacă trupul ți se destinde, propoziția e bună.\n\n**5. O faptă mică încă azi, 2 minute.** Alege ceva ce ar face azi un om care trăiește după noua propoziție. Scrie un mesaj, pune o întrebare, înscrie-te undeva. Să fie mică, și notează alături ora la care o faci.\n\n**Semnul reușitei.** Peste câteva zile vechea propoziție sună străin sau puțin caraghios. Situația poate fi aceeași, dar nu ți se mai strânge stomacul.\n\n**Dacă te împotmolești.** Dacă nu vine niciun răspuns, întoarce-te la simțire și întreabă: când am simțit asta prima dată? Scrie scena aceea și pune-i aceeași întrebare-cheie. Dacă ai zece „convingeri” și toate sunt la fel de zgomotoase, ia-o pe cea despre care ai spus cel mai des „pur și simplu așa stau lucrurile”.\n\n**Cât de des?** O dată pe săptămână, cu o singură convingere. Cine vrea să le stârpească pe toate într-o seară nu dă drumul niciuneia. La sfârșitul săptămânii recitește foaia și notează în ce zile ai folosit noua propoziție.\n\n**În aplicație,** unealta „Belief dissector” te duce pe același drum, întrebare cu întrebare, iar la sfârșit poți salva noua propoziție ca bilet. Dacă o găsești goală, conținutul vine odată cu pachetul de practici al trainingului 1."
       }
-     },
-     {
-      "atSecond": 720,
-      "label": {
-       "hu": "Engedély — és elengedés",
-       "en": "Permission — and release",
-       "ro": "Permisiune — și eliberare"
+    },
+    {
+      "id": "bashar-shifting-md-slips",
+      "kind": "markdown",
+      "nevek": {
+        "hu": "Az engedély-cédula: hogyan működik, hogyan készíts egyet",
+        "en": "The Permission Slip: How It Works, How to Make One",
+        "ro": "Biletul de permisiune: cum funcționează, cum îți faci unul"
+      },
+      "text": {
+        "hu": "Az angol *permission slip* az a papír, amelyet a szülő ír alá, hogy a gyerek elmehessen a kirándulásra. Bashar ezt a képet használja minden eszközre: a technika, a szertartás, a kristály vagy a meditáció olyan papír, amellyel **te magad adsz engedélyt magadnak** arra, hogy még inkább önmagad legyél.\n\nEbből három dolog következik.\n\n**1. Az erő benned van.** Az eszköz azért hat, mert illik ahhoz, amit most hinni tudsz. Ezért válik be az egyik embernek a tükör, a másiknak egy kő vagy egy ima.\n\n**2. Nincs egyetlen helyes eszköz.** Az a jó, amelyik vonz, és amelyikkel tényleg dolgozol. Egy máshol tanult módszer is lehet cédula.\n\n**3. A híd arra való, hogy átmenj rajta.** Ahogy erősödsz, egyre kevesebb kellék kell. Végül elég maga a döntés. Addig használd őket jó kedvvel.\n\n**Négy cédula, amellyel elkezdheted:**\n\n— **Tükör.** Reggel és este a saját szemedbe nézve kimondod, milyen állapotot választasz. A következő lecke erről szól.\n— **Hét nap.** Egy apró gyakorlat hét napon át, ugyanabban az órában. Az ismétlés maga az engedély.\n— **Tárgy.** Egy karkötő, kő vagy kulcstartó, amelynek te adsz jelentést.\n— **Mondat.** Jelen idejű, rövid választás: „Most nyugodt vagyok.”\n\n**Készíts egyet most, öt perc alatt:**\n\n1. Válassz egy állapotot, amelyre a héten szükséged lesz. Egyetlen szó legyen: nyugalom, bátorság, könnyedség.\n2. Válassz hozzá egy tárgyat, amely napközben nálad van.\n3. Fogd a kezedbe, hunyd le a szemed, és idézz fel egy emléket, amikor ez az állapot valóban megvolt benned. Maradj benne tíz lélegzetig.\n4. Amikor a legerősebb, szorítsd meg a tárgyat, és mondd ki: „Ez engedélyt ad nekem a nyugalomra.”\n5. Tedd le, nézz körül a szobában, aztán vedd újra kézbe. Ha az állapotból valami visszajön, kész a cédulád.\n\n**Hogyan használd?** Naponta háromszor, először nyugodt percekben, és csak utána nehéz helyzetben. Ha a harmadik napon sem mozdít semmit, válassz erősebb emléket vagy másik tárgyat. Ha elhagytad vagy eltört, köszönd meg, és készíts újat: a tárgy cserélhető.\n\n**Az appban** az „Engedély-cédulák” eszközben hozhatod létre és aktiválhatod a céduláidat.",
+        "en": "A *permission slip* is the paper a parent signs so that a child may go on the school trip. Bashar uses this image for every tool: a technique, a ritual, a crystal or a meditation is a paper with which **you give yourself permission** to be more of who you are.\n\nThree things follow from this.\n\n**1. The power is in you.** The tool works because it fits what you are able to believe now. That is why the mirror works for one person, and a stone or a prayer for another.\n\n**2. There is no single right tool.** The right one is the one that draws you and that you actually work with. A method you learned elsewhere can be a slip too.\n\n**3. A bridge is there to be crossed.** As you grow stronger you need fewer and fewer props. In the end the decision itself is enough. Until then use them with good cheer.\n\n**Four slips to begin with:**\n\n— **Mirror.** Morning and evening, looking into your own eyes, you say which state you choose. The next lesson is about this.\n— **Seven days.** One small practice for seven days, at the same hour. The repetition itself is the permission.\n— **Object.** A bracelet, a stone or a key ring to which you give the meaning.\n— **Sentence.** A short choice in the present tense: “I am calm now.”\n\n**Make one now, in five minutes:**\n\n1. Choose a state you will need this week. Let it be a single word: calm, courage, ease.\n2. Choose an object for it that you have with you during the day.\n3. Take it in your hand, close your eyes and recall a memory of a time when this state was really there in you. Stay in it for ten breaths.\n4. When it is strongest, squeeze the object and say: “This gives me permission to be calm.”\n5. Put it down, look around the room, then pick it up again. If something of the state comes back, your slip is ready.\n\n**How do you use it?** Three times a day, first in quiet minutes and only then in a difficult situation. If on the third day it still moves nothing, choose a stronger memory or another object. If you lose it or it breaks, thank it and make a new one: the object is replaceable.\n\n**In the app** you can create and activate your slips in the “Permission Slips” tool.",
+        "ro": "În engleză, *permission slip* este hârtia pe care o semnează părintele ca un copil să poată merge în excursie. Bashar folosește imaginea pentru orice unealtă: o tehnică, un ritual, un cristal sau o meditație este o hârtie prin care **îți dai singur voie** să fii mai mult din cine ești.\n\nDe aici urmează trei lucruri.\n\n**1. Puterea e în tine.** Unealta funcționează fiindcă se potrivește cu ce poți crede acum. De aceea unuia îi merge cu oglinda, altuia cu o piatră sau cu o rugăciune.\n\n**2. Nu există o singură unealtă corectă.** Bună este cea care te atrage și cu care lucrezi cu adevărat. Poate fi bilet și o metodă învățată în altă parte.\n\n**3. Puntea e făcută ca s-o treci.** Pe măsură ce te întărești, ai nevoie de tot mai puține obiecte. La sfârșit ajunge hotărârea însăși. Până atunci folosește-le cu voie bună.\n\n**Patru bilete cu care poți începe:**\n\n— **Oglinda.** Dimineața și seara, privindu-te în ochi, spui ce stare alegi. Despre asta este lecția următoare.\n— **Șapte zile.** O practică mică, șapte zile, la aceeași oră. Repetarea însăși este permisiunea.\n— **Obiectul.** O brățară, o piatră sau un breloc căruia îi dai tu sensul.\n— **Propoziția.** O alegere scurtă, la prezent: „Acum sunt calm.”\n\n**Fă-ți unul acum, în cinci minute:**\n\n1. Alege o stare de care vei avea nevoie săptămâna aceasta. Un singur cuvânt: calm, curaj, ușurință.\n2. Alege pentru ea un obiect pe care îl ai la tine peste zi.\n3. Ia-l în mână, închide ochii și adu-ți aminte de o clipă în care starea aceasta chiar era în tine. Rămâi în ea zece respirații.\n4. Când e cea mai puternică, strânge obiectul și spune: „Acesta îmi dă voie să fiu calm.”\n5. Pune-l jos, uită-te prin cameră, apoi ia-l din nou. Dacă se întoarce ceva din stare, biletul tău e gata.\n\n**Cum îl folosești?** De trei ori pe zi, întâi în minute liniștite și abia apoi într-o situație grea. Dacă nici a treia zi nu mișcă nimic, alege o amintire mai puternică sau alt obiect. Dacă îl pierzi sau se strică, mulțumește-i și fă altul: obiectul se poate înlocui.\n\n**În aplicație** îți poți crea și activa biletele în unealta „Permission Slips”."
       }
-     }
-    ]
-   }
-  },
-  {
-   "id": "bashar-shifting-aspektusok",
-   "kind": "aspektusPack",
-   "nevek": {
-    "hu": "A váltó jellemvonásai",
-    "en": "The Shifter's character traits",
-    "ro": "Trăsăturile de caracter ale Shifter-ului"
-   },
-   "aspektusPack": [
-    {
-     "key": "bs-asp-circumstance",
-     "elem": "fold",
-     "tukor": "fekete",
-     "nevek": {
-      "hu": "A körülmények rabsága",
-      "en": "Slavery to circumstances",
-      "ro": "Sclavia față de circumstanțe"
-     }
     },
     {
-     "key": "bs-asp-insistence",
-     "elem": "tuz",
-     "tukor": "fekete",
-     "nevek": {
-      "hu": "Elvárás a kimenetel felé",
-      "en": "Insistence on the outcome",
-      "ro": "Insistența asupra rezultatului"
-     }
+      "id": "bashar-shifting-md-mirror",
+      "kind": "markdown",
+      "nevek": {
+        "hu": "A tükörgyakorlat",
+        "en": "The Mirror Exercise",
+        "ro": "Exercițiul oglinzii"
+      },
+      "text": {
+        "hu": "Bashar a tükörhöz hasonlítja a külső világot. A tükörképed nem mosolyog addig, amíg te el nem mosolyodsz. Hiába nyúlsz az üveghez, hogy felhúzd a száját. A hagyomány szerint a körülményeid ugyanígy követik, ami benned változik. Ezért a munka a tükör innenső oldalán kezdődik.\n\nMi „mester-cédulának” is hívjuk ezt a gyakorlatot, mert nem kell hozzá semmi, csak te és a döntésed.\n\n**A gyakorlat, reggel és este 3 perc:**\n\n1. Állj tükör elé jó fényben, karnyújtásnyira. Vegyél három lassú lélegzetet.\n2. Nézz a saját szemedbe. Ha kettő közt ugrál a tekinteted, válaszd a balt, és maradj ott.\n3. Nevezd meg, amit most érzel, kertelés nélkül: „Fáradt vagyok.” „Ideges vagyok.”\n4. Mondd ki lassan: *„Azért érzem magam így, mert így **választom**.”* Ne vitatkozz vele, csak figyeld meg, mit szól hozzá a tested.\n5. A második percben válassz irányt: *„Most azt választom, hogy nyugodt vagyok.”* A saját szavadat tedd bele.\n6. Mosolyodj el, először csak kicsit, és várd meg, amíg a szemed is mosolyog. Maradj ebben néhány lélegzetig.\n\n**Kérdéses változat, 15 perc.** Bashar egy 2022-es tükörgyakorlatában három kérdés követi egymást, mindegyik öt percig: Ki vagy te valójában? Miért vagy itt valójában? Mihez ragaszkodsz, amire igazából nincs szükséged? Az aktuális kérdést percenként egyszer tedd fel hangosan a tükörképednek, és hallgasd meg, mi jön. Hetente egyszer elég, egy lap papírral a kezed ügyében.\n\n**A siker jele.** Az első napokban kínos vagy színpadias. Egy hét után könnyebben nézel a saját szemedbe, és napközben is eszedbe jut, hogy az állapotodat választhatod.\n\n**Ha elakadsz.** Ha a „választom” szó felháborít, mert valami rossz történt veled, vedd így: az eseményt nem te választottad, a következő tíz perced állapotát viszont igen. Ha régi, mély érzés jön fel, állj meg, tedd a kezed a mellkasodra, és aznap elég ennyi.\n\n**Írd fel** minden este: melyik szót választottad, és 1-től 10-ig mennyire hitted el. Hét nap múlva a számok megmutatják, merre haladsz.",
+        "en": "Bashar compares the outer world to a mirror. Your reflection will not smile until you smile. It is no use reaching for the glass to pull up its mouth. The tradition holds that your circumstances follow in the same way what changes in you. So the work begins on this side of the mirror.\n\nWe also call this exercise the “master slip”, because it needs nothing but you and your decision.\n\n**The exercise, 3 minutes morning and evening:**\n\n1. Stand before a mirror in good light, at arm’s length. Take three slow breaths.\n2. Look into your own eyes. If your gaze jumps between the two, choose the left one and stay there.\n3. Name what you feel now, without beating about the bush: “I am tired.” “I am on edge.”\n4. Say slowly: *“I feel this way because I **choose** to.”* Do not argue with it; only notice what your body says to it.\n5. In the second minute choose a direction: *“Now I choose to be calm.”* Put in your own word.\n6. Smile, only a little at first, and wait until your eyes smile too. Stay in this for a few breaths.\n\n**A version with questions, 15 minutes.** In a mirror exercise by Bashar from 2022 three questions follow one another, five minutes each: Who are you, really? Why are you here, really? What are you holding on to that you don’t really need? Put the current question to your reflection aloud once a minute, and listen to what comes. Once a week is enough, with a sheet of paper at hand.\n\n**Sign of success.** In the first days it is awkward or theatrical. After a week you look into your own eyes more easily, and during the day too you remember that you can choose your state.\n\n**If you get stuck.** If the word “choose” outrages you because something bad has happened to you, take it like this: you did not choose the event, but you do choose the state of your next ten minutes. If an old, deep feeling comes up, stop, put your hand on your chest, and let that be enough for the day.\n\n**Write down** every evening which word you chose, and from 1 to 10 how much you believed it. In seven days the numbers show which way you are going.",
+        "ro": "Bashar compară lumea din afară cu o oglindă. Reflexia ta nu zâmbește până nu zâmbești tu. Degeaba întinzi mâna spre sticlă ca să-i ridici colțurile gurii. Tradiția susține că împrejurările tale urmează la fel ce se schimbă în tine. De aceea munca începe de partea aceasta a oglinzii.\n\nNoi îi spunem exercițiului și „biletul-maestru”, fiindcă nu cere nimic în afară de tine și de hotărârea ta.\n\n**Exercițiul, 3 minute dimineața și seara:**\n\n1. Stai în fața unei oglinzi, la lumină bună, la o lungime de braț. Respiră rar de trei ori.\n2. Privește-te în ochi. Dacă privirea sare de la unul la altul, alege-l pe cel stâng și rămâi acolo.\n3. Numește ce simți acum, fără ocolișuri: „Sunt obosit.” „Sunt nervos.”\n4. Spune rar: *„Mă simt așa fiindcă așa **aleg**.”* Nu te certa cu propoziția; observă doar ce răspunde corpul.\n5. În al doilea minut alege o direcție: *„Acum aleg să fiu calm.”* Pune cuvântul tău.\n6. Zâmbește, întâi doar puțin, și așteaptă până zâmbesc și ochii. Rămâi așa câteva respirații.\n\n**Varianta cu întrebări, 15 minute.** Într-un exercițiu al oglinzii ținut de Bashar în 2022 se succed trei întrebări, câte cinci minute fiecare: Cine ești tu, de fapt? De ce ești aici, de fapt? De ce te ții, deși nu ai cu adevărat nevoie? Pune-i reflexiei întrebarea curentă cu voce tare, o dată pe minut, și ascultă ce vine. Ajunge o dată pe săptămână, cu o foaie la îndemână.\n\n**Semnul reușitei.** În primele zile e stânjenitor sau teatral. După o săptămână te privești mai ușor în ochi și îți amintești și peste zi că îți poți alege starea.\n\n**Dacă te împotmolești.** Dacă te revoltă cuvântul „aleg”, fiindcă ți s-a întâmplat ceva rău, ia-o așa: evenimentul nu l-ai ales tu, dar starea următoarelor zece minute o alegi. Dacă iese la suprafață o simțire veche și adâncă, oprește-te, pune mâna pe piept și pentru ziua aceea e destul.\n\n**Notează** în fiecare seară ce cuvânt ai ales și, de la 1 la 10, cât l-ai crezut. În șapte zile numerele arată încotro mergi."
+      }
     },
     {
-     "key": "bs-asp-peeking",
-     "elem": "levego",
-     "tukor": "fekete",
-     "nevek": {
-      "hu": "Kételkedő leskelődés",
-      "en": "Doubtful peeking",
-      "ro": "Privitul pe furiș cu îndoială"
-     }
+      "id": "bashar-shifting-timer-mirror",
+      "kind": "timer",
+      "nevek": {
+        "hu": "Tükörgyakorlat — 3 perc",
+        "en": "Mirror Exercise — 3 min",
+        "ro": "Exercițiul oglinzii — 3 min"
+      },
+      "timer": {
+        "durationSeconds": 180,
+        "instructions": {
+          "hu": "Állj tükör elé, nézz a saját szemedbe. Mondd ki: „Azért érzem magam így, mert így választom.” Majd válaszd meg az állapotod — és maradj a tekintetedben néhány lélegzetig.",
+          "en": "Stand before a mirror and look into your own eyes. Say: 'I feel this way because I choose to.' Then choose your state — and stay in your gaze a few breaths longer.",
+          "ro": "Stai în fața unei oglinzi și privește-ți ochii. Spune: 'Mă simt așa pentru că aleg să mă simt așa.' Apoi alege-ți starea — și rămâi în privirea ta încă câteva respirații."
+        },
+        "intervals": [
+          {
+            "atSecond": 90,
+            "label": {
+              "hu": "Most a választásod iránya",
+              "en": "Now the direction of your choice",
+              "ro": "Acum direcția alegerii tale"
+            }
+          }
+        ]
+      }
     },
     {
-     "key": "bs-asp-numbness",
-     "elem": "viz",
-     "tukor": "fekete",
-     "nevek": {
-      "hu": "A lelkesedés elfojtása",
-      "en": "Suppressing excitement",
-      "ro": "Suprimarea entuziasmului"
-     }
+      "id": "bashar-shifting-md-ot-torveny",
+      "kind": "markdown",
+      "nevek": {
+        "hu": "Az öt törvény, öt nap alatt",
+        "en": "The Five Laws, in Five Days",
+        "ro": "Cele cinci legi, în cinci zile"
+      },
+      "text": {
+        "hu": "Bashar öt törvényt nevez meg, amely szerinte minden valóságban érvényes. Az eredeti rövid lista itt olvasható: [bashar.org/fivelaws](https://www.bashar.org/fivelaws). Alább mindegyik mellé néhány mondat magyarázat és egy napi kérdés kerül; ezek már a mieink.\n\n**1. Létezel.** Aki van, az nem válhat semmivé, csak a formája változik. Ez a törvény a félelem alját érinti: nem kell kiérdemelned, hogy itt lehess.\n*Az 1. nap kérdése:* hol viselkedtem ma úgy, mintha bizonyítanom kellene, hogy jogom van itt lenni?\n\n**2. Minden itt és most van.** Múlt és jövő ebben a képben ugyanannak a jelennek más-más nézete. A váltás elmélete erre épül: amit választasz, az már létezik, neked csak rá kell hangolódnod.\n*A 2. nap kérdése:* hányszor voltam ma máshol, miközben itt ültem? Mi történt, amikor visszajöttem?\n\n**3. Az egy a minden, és a minden az egy.** Minden rész az egészet hordozza, ahogyan a hologram darabkájában is benne van a teljes kép. Aki szembejön veled, az is te vagy, más nézőpontból.\n*A 3. nap kérdése:* kiben láttam ma olyat, amit magamban nem szívesen ismerek el?\n\n**4. Amit kiadsz, azt kapod vissza.** Ez a tükör törvénye. A hangod, a feltételezésed és a hangulatod visszajön hozzád, gyakran ugyanazon a napon.\n*A 4. nap kérdése:* mivel léptem be ma egy szobába, és mi jött rá válaszul?\n\n**5. Minden változik, kivéve az első négy törvényt.** A változás tehát rendben van, nem kell megállítanod. A nagy váltás sok apró ugrásból áll, és ezek naponta történnek.\n*Az 5. nap kérdése:* mi volt ma egy kicsit másképp, mint tegnap?\n\n**Hogyan csináld?** Reggel olvasd el az aznapi törvényt, és írd fel a kérdését egy cetlire vagy a telefonod zárolási képernyőjére. Napközben háromszor nézz rá. Este egyetlen sort írj a naplóba: egy konkrét esetet, nem véleményt.\n\n**Mi segít, ha túl elvont?** Az elsőt mondd ki a tükör előtt, a másodikat egy lassú sétán próbáld ki, a harmadikat a sorban állva, a negyediket egy telefonhívás előtt, az ötödiket lefekvéskor.\n\nAz ötödik estén olvasd vissza az öt sort. Amelyik nap a legtöbbet mozdított rajtad, azt a törvényt vidd magaddal a váltás-gyakorlatba.\n\nHa a magyar felvételt is hallgatod, tudd, hogy „Az első hoppban állás” másképp számol: négy törvényt sorol fel, és az „itt és most” törvényét szám nélkül mondja ki. A sorrend itt a hivatalos.",
+        "en": "Bashar names five laws that, according to him, hold in every reality. The original short list is here: [bashar.org/fivelaws](https://www.bashar.org/fivelaws). Below, each is followed by a few sentences of explanation and a daily question; these are ours.\n\n**1. You exist.** Whoever is cannot become nothing; only the form changes. This law touches the bottom of fear: you do not have to earn being here.\n*Question for day 1:* where did I behave today as if I had to prove my right to be here?\n\n**2. Everything is here and now.** In this picture past and future are different views of the same present. The theory of shifting rests on this: what you choose already exists, and you only have to tune to it.\n*Question for day 2:* how many times was I somewhere else today while sitting here? What happened when I came back?\n\n**3. The One is the All, and the All are the One.** Every part carries the whole, just as a fragment of a hologram contains the full image. The person coming towards you is also you, from another point of view.\n*Question for day 3:* in whom did I see something today that I do not gladly admit in myself?\n\n**4. What you put out is what you get back.** This is the law of the mirror. Your tone, your assumptions and your mood come back to you, often on the same day.\n*Question for day 4:* with what did I enter a room today, and what came in answer?\n\n**5. Everything changes, except the first four laws.** So change is in order; you do not have to stop it. A great shift consists of many small jumps, and these happen every day.\n*Question for day 5:* what was a little different today from yesterday?\n\n**How do you do it?** In the morning read the law of the day and write its question on a slip of paper or on your phone’s lock screen. Look at it three times during the day. In the evening write a single line in the diary: a concrete case, not an opinion.\n\n**What helps if it is too abstract?** Say the first before the mirror, try the second on a slow walk, the third while standing in a queue, the fourth before a phone call, the fifth when you go to bed.\n\nOn the fifth evening read the five lines again. Take the law of the day that moved you most with you into the shifting practice.\n\nIf you also listen to the Hungarian recording, know that “Standing in the first shift” counts differently: it lists four laws and says the law of “here and now” without a number. The order given here is the official one.",
+        "ro": "Bashar numește cinci legi care, după el, sunt valabile în orice realitate. Lista scurtă originală este aici: [bashar.org/fivelaws](https://www.bashar.org/fivelaws). Mai jos, fiecare e urmată de câteva propoziții de lămurire și de o întrebare zilnică; acestea sunt ale noastre.\n\n**1. Exiști.** Cine este nu poate deveni nimic; se schimbă doar forma. Legea aceasta atinge fundul fricii: nu trebuie să meriți ca să fii aici.\n*Întrebarea zilei 1:* unde m-am purtat azi ca și cum ar trebui să-mi dovedesc dreptul de a fi aici?\n\n**2. Totul este aici și acum.** În această imagine, trecutul și viitorul sunt vederi diferite ale aceluiași prezent. Pe asta se sprijină teoria schimbării: ce alegi există deja, tu trebuie doar să te acordezi.\n*Întrebarea zilei 2:* de câte ori am fost azi în altă parte, deși stăteam aici? Ce s-a întâmplat când m-am întors?\n\n**3. Unul este Totul, iar Totul este Unul.** Fiecare parte poartă întregul, așa cum un ciob de hologramă cuprinde toată imaginea. Omul care îți vine în față ești tot tu, din alt punct de vedere.\n*Întrebarea zilei 3:* în cine am văzut azi ceva ce nu recunosc bucuros la mine?\n\n**4. Ce dai, aceea primești înapoi.** Aceasta este legea oglinzii. Tonul tău, presupunerile și dispoziția ta se întorc la tine, adesea chiar în aceeași zi.\n*Întrebarea zilei 4:* cu ce am intrat azi într-o încăpere și ce a venit drept răspuns?\n\n**5. Totul se schimbă, în afară de primele patru legi.** Schimbarea este deci în regulă, nu trebuie s-o oprești. Marea schimbare e făcută din multe salturi mici, iar ele se petrec zilnic.\n*Întrebarea zilei 5:* ce a fost azi puțin altfel decât ieri?\n\n**Cum faci?** Dimineața citește legea zilei și scrie-i întrebarea pe un bilețel sau pe ecranul de blocare al telefonului. Uită-te la ea de trei ori peste zi. Seara scrie un singur rând în jurnal: un caz concret, nu o părere.\n\n**Ce ajută dacă e prea abstract?** Pe prima spune-o în fața oglinzii, a doua încearc-o la o plimbare înceată, a treia stând la coadă, a patra înaintea unui telefon, a cincea la culcare.\n\nÎn a cincea seară recitește cele cinci rânduri. Legea zilei care te-a mișcat cel mai mult ia-o cu tine în practica de schimbare.\n\nDacă asculți și înregistrarea în maghiară, să știi că „Prima deplasare” numără altfel: înșiră patru legi și rostește legea „aici și acum” fără număr. Ordinea de aici este cea oficială."
+      }
     },
     {
-     "key": "bs-asp-excitement",
-     "elem": "tuz",
-     "tukor": "feher",
-     "nevek": {
-      "hu": "A legnagyobb lelkesedés követése",
-      "en": "Following the highest excitement",
-      "ro": "Urmarea celui mai înalt entuziasm"
-     }
+      "id": "bashar-shifting-md-theory",
+      "kind": "markdown",
+      "nevek": {
+        "hu": "A valóságváltás elmélete",
+        "en": "The Theory of Reality Shifting",
+        "ro": "Teoria Reality Shifting-ului"
+      },
+      "text": {
+        "hu": "Bashar szerint másodpercenként milliárdszor váltasz valóságot, és ezt a sorozatot érzed időnek és mozgásnak. * Lépésekre bontva így néz ki.\n\n**1. Minden rezgés.** Egy helynek, egy hangulatnak, egy élethelyzetnek és neked magadnak is saját frekvenciája van. * Hétköznapi megfelelője: belépsz két irodába, és mindkettőben az első percben érzed, milyen ott a levegő.\n\n**2. A világok már megvannak.** Bashar a filmkockákhoz hasonlítja őket. Mindegyik kocka áll, a mozgás attól lesz, hogy egymás után nézed őket. * Két szomszédos kocka között alig van különbség, ezért tűnik folyamatosnak az életed.\n\n**3. Te hangolódsz, a kép ehhez igazodik.** Ha változik az állapotod, a hiedelmed vagy a döntésed, másik kockára kerülsz: olyan világba, amely eleve ehhez a változatodhoz tartozik. * Ezért kezdi ez a tanítás mindig nálad a munkát, és csak utána a körülményeknél.\n\n**4. A kis ugrások.** Ezek naponta megtörténnek, csak ritkán vesszük észre őket. Példa: két hete kerülöd a szomszédodat egy vita miatt. Egy reggel úgy döntesz, te köszönsz először. Megáll, elmosolyodik, és kiderül, hogy ő már rég túl van rajta. A hagyomány nyelvén átléptél egy olyan változatba, amelyben ez a vita lezárult. * Kívülről nézve te köszöntél másképp, és ő arra felelt. A teendő mindkét leírásban ugyanaz: te lépsz először.\n\n**Mire használd ma?** Válassz egy mai helyzetet, amelytől tartasz, és írj róla két mondatot: hogyan viselkedik benne az a te, akinél ez már rendben van? Milyen a hangja, mit mond először, mennyire siet? Aztán így menj be. Este írj egy sort arról, mi alakult másképp, mint reggel gondoltad.\n\n**Miről látod, hogy a modell használ?** Egy hét után rövidebb ideig maradsz rossz állapotban, hamarabb döntesz, és van két-három olyan esti sorod, amelyik meglepett. Ha a sorok üresek, túl nagy helyzetet választottál. Kezdd egy telefonhívással vagy egy bolti sorban állással.\n\n**Tovább:** a következő lecke 15 perces váltás-gyakorlata ugyanezt végzi el, egy héten át, egyetlen célponttal.[FINE]* A csillaggal jelölt kijelentések a hagyomány saját, rendkívüli állításai — a saját tapasztalatod szerint mérd őket, ne bizonyított tényként.",
+        "en": "According to Bashar you shift between realities billions of times per second, and you feel this series as time and motion. * Broken into steps, it looks like this.\n\n**1. Everything vibrates.** A place, a mood, a life situation and you yourself each have a frequency of their own. * The everyday counterpart: you walk into two offices, and in each of them you can tell within a minute what the air is like.\n\n**2. The worlds are already there.** Bashar compares them to the frames of a film. Every frame stands still; the motion comes from your looking at them one after another. * There is hardly any difference between two neighbouring frames, which is why your life seems continuous.\n\n**3. You retune, and the picture follows.** When your state, your belief or your decision changes, you land on another frame: in a world that belonged to this version of you from the start. * That is why this teaching always begins the work with you, and only then turns to the circumstances.\n\n**4. The small jumps.** They happen every day; we just rarely notice them. An example: for two weeks you have been avoiding your neighbour because of an argument. One morning you decide to say hello first. He stops, smiles, and it turns out he got over it long ago. In the language of the tradition you stepped into a version in which the argument is over. * Seen from outside, you greeted him differently and he answered that. What there is to do is the same in both descriptions: you go first.\n\n**How to use it today.** Pick a situation today that you are uneasy about and write two sentences: how does the you behave for whom this is already all right? What is their voice like, what do they say first, how much of a hurry are they in? Then walk in like that. In the evening write one line about what went differently from what you expected in the morning.\n\n**How do you know the model is useful?** After a week you stay in a bad state for a shorter time, you decide sooner, and you have two or three evening lines that surprised you. If the lines are empty, the situation you chose was too big. Start with a phone call or a queue in a shop.\n\n**Next:** the 15-minute shifting practice in the next lesson does the same thing for a week, with a single target.[FINE]* The statements marked with an asterisk are the tradition's own extraordinary claims — measure them by your own experience, not as proven fact.",
+        "ro": "După Bashar, treci de miliarde de ori pe secundă dintr-o realitate în alta și simți această serie ca timp și mișcare. * Pe pași, arată așa.\n\n**1. Totul vibrează.** Un loc, o dispoziție, o situație de viață și tu însuți aveți fiecare propria frecvență. * Corespondentul de zi cu zi: intri în două birouri și în fiecare simți din primul minut cum e aerul acolo.\n\n**2. Lumile există deja.** Bashar le compară cu cadrele unui film. Fiecare cadru stă pe loc; mișcarea apare pentru că le privești unul după altul. * Între două cadre vecine aproape că nu e diferență, de aceea viața ta pare continuă.\n\n**3. Tu te acordezi, iar imaginea te urmează.** Când se schimbă starea, convingerea sau hotărârea ta, ajungi pe alt cadru: într-o lume care de la început ținea de această versiune a ta. * De aceea învățătura începe mereu lucrul cu tine și abia apoi trece la împrejurări.\n\n**4. Salturile mici.** Se întâmplă în fiecare zi, doar că rar le observăm. Un exemplu: de două săptămâni îți ocolești vecinul din cauza unei certe. Într-o dimineață hotărăști să saluți tu primul. Se oprește, zâmbește și se dovedește că el a trecut de mult peste asta. În limbajul tradiției, ai pășit într-o versiune în care cearta s-a încheiat. * Privit din afară, tu ai salutat altfel, iar el a răspuns la asta. Ce ai de făcut e la fel în ambele descrieri: tu faci primul pas.\n\n**La ce îți folosește azi?** Alege o situație de azi de care te temi puțin și scrie două propoziții: cum se poartă acel tu pentru care lucrul ăsta e deja în regulă? Cum îi e vocea, ce spune mai întâi, cât de tare se grăbește? Apoi intră așa. Seara scrie un rând despre ce a ieșit altfel decât credeai dimineața.\n\n**După ce vezi că modelul îți folosește?** După o săptămână stai mai puțin timp într-o stare proastă, te hotărăști mai repede și ai două-trei rânduri de seară care te-au surprins. Dacă rândurile sunt goale, ai ales o situație prea mare. Începe cu un telefon sau cu o coadă la magazin.\n\n**Mai departe:** practica de schimbare de 15 minute din lecția următoare face același lucru timp de o săptămână, cu o singură țintă.[FINE]* Afirmațiile marcate cu asterisc sunt pretențiile extraordinare proprii tradiției — măsoară-le după propria ta experiență, nu ca pe fapte dovedite."
+      }
     },
     {
-     "key": "bs-asp-statechoice",
-     "elem": "viz",
-     "tukor": "feher",
-     "nevek": {
-      "hu": "Állapot-választás",
-      "en": "Choosing the state",
-      "ro": "Alegerea stării"
-     }
+      "id": "bashar-shifting-md-practice",
+      "kind": "markdown",
+      "nevek": {
+        "hu": "A váltás-gyakorlat, 15 perc",
+        "en": "The Shifting Practice, 15 Minutes",
+        "ro": "Practica de schimbare, 15 minute"
+      },
+      "text": {
+        "hu": "Napi tizenöt perc, ugyanabban az órában, **hét napon át ugyanazzal a célponttal**. A hozzá tartozó időzítő jelzi a szakaszokat.\n\n**Előtte, egyszer: a célpont.** Írd le, mire hangolódsz át. Az első héten kicsi legyen, és olyan, amit egy hét alatt ellenőrizni tudsz. Például: „Nyugodtan beszélek a főnökömmel”, vagy „Olyan nap, amelyen délután is van erőm.” Írj mellé öt részletet: mit látsz, mit hallasz, milyen az illat, milyen meleg van, hogyan tartod magad. Végül ellenőrizd: van-e hozzá kedved? Ha nincs, válassz másikat.\n\n**0–3. perc: cédula.** Ülj kényelmesen, talpad a földön. Fogd meg a cédulád, vagy mondd ki a mondatod: *„Ez engedélyt ad nekem, hogy könnyen és biztonságosan áthangolódjak.”* Lélegezz lassan, és engedd el a vállad.\n\n**3–7. perc: hangolás.** Figyeld meg, milyen most a tested: nehéz, könnyű, vibráló, tompa. Aztán képzeld el, hogy a célpontnak is van egy hangja, és te lassan felveszed ugyanazt. Olyan ez, mint amikor egy énekes a kórushoz igazítja a hangját. Dúdolhatsz is hozzá.\n\n**7–12. perc: már ott vagy.** Belülről nézz ki a jelenetből, ne kívülről nézd magad. Vedd sorra az öt részletet. A legfontosabb az öröm, a „végre itt vagyok” érzése. Ha megvan, maradj benne, és hagyd, hogy a kép változzon.\n\n**12–15. perc: engedély és elengedés.** Mondd ki: *„Megengedem magamnak, hogy átkerüljek. Ez természetes és biztonságos nekem.”* Vegyél három mély lélegzetet, és a harmadik kilégzéssel engedd el az egészet. Nyisd ki a szemed, állj fel, és kezdj valami hétköznapiba.\n\n**Utána, két perc: a lábnyomok.** Írd be a naplóba, mennyire volt mély a „már ott” érzés 1-től 10-ig. Este írd mellé, ha történt valami a célponttal kapcsolatban: váratlan fordulat, egybeesés, álom, más hangulat.\n\n**A siker jele.** Két dolog együtt: az érzés legalább hatos, és napközben nem ellenőrizgeted, bejött-e már.\n\n**Ha elakadsz:**\n\n— Nincs kép? Válassz egyetlen érzéket: egy hangot, egy illatot, a szék tapintását. A többi ráépül.\n— Nincs öröm? Túl nagy a célpont. Vedd a felét, vagy csak az első öt percét annak a napnak.\n— Folyton leskelődsz? Írd le reggel, mit keresel, tedd el a papírt, és csak este nézd meg.\n— Kimaradt egy nap? Tedd a hét végére, ne kezdd elölről.\n\n**A nyolcadik napon** olvasd végig a hét sort, és húzd alá a lábnyomokat. Ha a célpont elmozdult, vagy te mozdultál el hozzá, jöhet a következő. Ha nem, bontsd kisebbre, és nézd meg a hiedelem-leckével, mi tartja a helyén. Csak ezután válts célpontot.",
+        "en": "Fifteen minutes a day, at the same hour, **with the same target for seven days**. The timer that goes with it marks the sections.\n\n**Beforehand, once: the target.** Write down what you are tuning to. In the first week let it be small, and something you can check within a week. For example: “I speak calmly with my boss”, or “A day on which I still have strength in the afternoon.” Beside it write five details: what you see, what you hear, what the smell is, how warm it is, how you hold yourself. Finally check: do you feel like it? If not, choose another.\n\n**Minutes 0–3: the slip.** Sit comfortably, soles on the floor. Hold your slip, or say your sentence: *“This gives me permission to retune easily and safely.”* Breathe slowly and let your shoulders drop.\n\n**Minutes 3–7: attunement.** Notice what your body is like now: heavy, light, buzzing, dull. Then imagine that the target too has a note, and that you slowly take up the same one, as a singer matches the choir. You may hum along.\n\n**Minutes 7–12: you are already there.** Look out from inside the scene; do not watch yourself from outside. Go through the five details. The most important is joy, the feeling of “at last I am here”. When you have it, stay in it and let the picture change.\n\n**Minutes 12–15: permission and release.** Say: *“I allow myself to cross over. This is natural and safe for me.”* Take three deep breaths, and with the third out-breath let the whole thing go. Open your eyes, stand up, and begin something ordinary.\n\n**Afterwards, two minutes: the footprints.** Write in the diary how deep the “already there” feeling was, from 1 to 10. In the evening add anything that happened in connection with the target: an unexpected turn, a coincidence, a dream, a different mood.\n\n**Sign of success.** Two things together: the feeling is at least a six, and during the day you do not keep checking whether it has come true.\n\n**If you get stuck:**\n\n— No picture? Choose a single sense: a sound, a smell, the touch of the chair. The rest builds on it.\n— No joy? The target is too big. Take half of it, or only the first five minutes of that day.\n— Do you keep peeking? In the morning write down what you are looking for, put the paper away, and look at it only in the evening.\n— Missed a day? Add it at the end of the week; do not start again.\n\n**On the eighth day** read the seven lines through and underline the footprints. If the target has moved, or you have moved towards it, the next one can come. If not, break it into smaller pieces, and use the belief lesson to see what keeps it in place. Only then change the target.",
+        "ro": "Cincisprezece minute pe zi, la aceeași oră, **cu aceeași țintă timp de șapte zile**. Cronometrul care îi aparține anunță etapele.\n\n**Înainte, o singură dată: ținta.** Scrie la ce te acordezi. În prima săptămână să fie mică și să o poți verifica într-o săptămână. De exemplu: „Vorbesc calm cu șeful meu” sau „O zi în care am putere și după-amiaza.” Alături scrie cinci amănunte: ce vezi, ce auzi, cum miroase, cât de cald e, cum îți ții corpul. La sfârșit verifică: ai chef de ea? Dacă nu, alege alta.\n\n**Minutele 0–3: biletul.** Stai comod, cu tălpile pe podea. Ține biletul în mână sau spune-ți propoziția: *„Acesta îmi dă voie să mă reacordez ușor și în siguranță.”* Respiră rar și lasă umerii în jos.\n\n**Minutele 3–7: acordajul.** Observă cum e corpul tău acum: greu, ușor, vibrând, amorțit. Apoi imaginează-ți că și ținta are un ton, iar tu îl iei încet pe același, așa cum un cântăreț își potrivește vocea cu a corului. Poți și să fredonezi.\n\n**Minutele 7–12: ești deja acolo.** Privește din interiorul scenei, nu te uita la tine din afară. Ia pe rând cele cinci amănunte. Cel mai important este bucuria, senzația de „în sfârșit sunt aici”. Când o ai, rămâi în ea și lasă imaginea să se schimbe.\n\n**Minutele 12–15: permisiune și eliberare.** Spune: *„Îmi dau voie să trec dincolo. E firesc și sigur pentru mine.”* Respiră adânc de trei ori și, cu a treia expirație, dă drumul la tot. Deschide ochii, ridică-te și apucă-te de ceva obișnuit.\n\n**După aceea, două minute: urmele.** Scrie în jurnal cât de adâncă a fost senzația de „deja acolo”, de la 1 la 10. Seara adaugă dacă s-a întâmplat ceva legat de țintă: o întorsătură neașteptată, o coincidență, un vis, altă dispoziție.\n\n**Semnul reușitei.** Două lucruri împreună: senzația e cel puțin șase, iar peste zi nu verifici mereu dacă s-a împlinit.\n\n**Dacă te împotmolești:**\n\n— Nu e nicio imagine? Alege un singur simț: un sunet, un miros, atingerea scaunului. Restul se clădește pe el.\n— Nu e bucurie? Ținta e prea mare. Ia jumătate din ea sau doar primele cinci minute ale acelei zile.\n— Tragi mereu cu ochiul? Scrie dimineața ce cauți, pune hârtia deoparte și uită-te la ea abia seara.\n— Ai sărit o zi? Adaug-o la sfârșitul săptămânii, nu lua de la capăt.\n\n**În ziua a opta** citește cele șapte rânduri și subliniază urmele. Dacă ținta s-a mișcat sau te-ai mișcat tu spre ea, poate veni următoarea. Dacă nu, împarte-o în bucăți mai mici și vezi cu lecția despre convingeri ce o ține pe loc. Abia apoi schimbă ținta."
+      }
     },
     {
-     "key": "bs-asp-frequency",
-     "elem": "eter",
-     "tukor": "feher",
-     "nevek": {
-      "hu": "Frekvencia-tudatosság",
-      "en": "Frequency awareness",
-      "ro": "Conștientizarea frecvenței"
-     }
+      "id": "bashar-shifting-timer-shift",
+      "kind": "timer",
+      "nevek": {
+        "hu": "Váltás-gyakorlat — 15 perc",
+        "en": "Shifting Practice — 15 min",
+        "ro": "Practica de schimbare — 15 min"
+      },
+      "timer": {
+        "durationSeconds": 900,
+        "instructions": {
+          "hu": "Ülj kényelmesen, legyen nálad a hétre választott célpontod és a hozzá írt öt részlet. 0–3. perc: lélegezz lassan, és mondd ki: „Ez engedélyt ad nekem, hogy könnyen és biztonságosan áthangolódjak.” 3–7.: képzeld el, hogy a célpontnak is van egy hangja, és vedd fel lassan ugyanazt; dúdolhatsz is hozzá. 7–12.: már ott vagy. Belülről nézz ki a jelenetből, vedd sorra az öt részletet, és maradj az örömben. 12–15.: mondd ki: „Megengedem magamnak, hogy átkerüljek. Ez természetes és biztonságos nekem.” Végy három mély lélegzetet, és a harmadik kilégzéssel engedd el. Utána írd fel, mennyire volt mély az érzés 1-től 10-ig.",
+          "en": "Sit comfortably, with the target you chose for the week and the five details you wrote beside it. Minutes 0–3: breathe slowly and say: “This gives me permission to retune easily and safely.” 3–7: imagine that the target too has a note, and slowly take up the same one; you may hum along. 7–12: you are already there. Look out from inside the scene, go through the five details, and stay in the joy. 12–15: say: “I allow myself to cross over. This is natural and safe for me.” Take three deep breaths, and let go with the third out-breath. Afterwards write down how deep the feeling was, from 1 to 10.",
+          "ro": "Stai comod, cu ținta aleasă pentru săptămâna aceasta și cu cele cinci amănunte scrise alături. Minutele 0–3: respiră rar și spune: „Acesta îmi dă voie să mă reacordez ușor și în siguranță.” 3–7: imaginează-ți că și ținta are un ton și ia-l încet pe același; poți și să fredonezi. 7–12: ești deja acolo. Privește din interiorul scenei, ia pe rând cele cinci amănunte și rămâi în bucurie. 12–15: spune: „Îmi dau voie să trec dincolo. E firesc și sigur pentru mine.” Respiră adânc de trei ori și dă drumul cu a treia expirație. Apoi notează cât de adâncă a fost senzația, de la 1 la 10."
+        },
+        "intervals": [
+          {
+            "atSecond": 180,
+            "label": {
+              "hu": "Hangolás: vedd fel a célpont hangját",
+              "en": "Attunement: take up the note of the target",
+              "ro": "Acordaj: ia tonul țintei"
+            }
+          },
+          {
+            "atSecond": 420,
+            "label": {
+              "hu": "Már ott vagy: öt részlet és az öröm",
+              "en": "You are already there: five details and the joy",
+              "ro": "Ești deja acolo: cinci amănunte și bucuria"
+            }
+          },
+          {
+            "atSecond": 720,
+            "label": {
+              "hu": "Engedély, három lélegzet, elengedés",
+              "en": "Permission, three breaths, release",
+              "ro": "Permisiune, trei respirații, eliberare"
+            }
+          }
+        ]
+      }
     },
     {
-     "key": "bs-asp-synchronicity",
-     "elem": "levego",
-     "tukor": "feher",
-     "nevek": {
-      "hu": "Szinkronicitás-figyelem",
-      "en": "Attention to synchronicity",
-      "ro": "Atenția la sincronicitate"
-     }
+      "id": "bashar-shifting-hoppban-allas",
+      "kind": "markdown",
+      "nevek": {
+        "hu": "Kísérő lecke: „Az első hoppban állás”",
+        "en": "Companion Lesson: “Standing in the First Shift”",
+        "ro": "Lecție însoțitoare: „Prima deplasare”"
+      },
+      "text": {
+        "hu": "A modulhoz tartozik egy 48 perces, magyar nyelvű vezetett felvétel, „Az első hoppban állás”. Ez a lecke elmondja, mire szolgál, mi történik benne, és hogyan hallgasd.\n\n**Mit jelent hoppban állni?** Azt a pillanatot, amikor a képzeletedben egyetlen csettintésre átlépsz egy kiválasztott helyre, és ott a talpadon állsz. A felvétel a váltás-gyakorlat hosszú, testközeli változata. Az első alkalommal elég annyi, hogy megérkezz, és érezd a talajt.\n\n**Mikor és hogyan?** Este vagy szabad délután, amikor utána sincs sürgős dolgod. Szánj rá egy teljes órát. Ülj hátradőlve vagy feküdj, a hátad legyen megtámasztva, a telefon némán, a szemed csukva. Nyugodt helyen hallgasd, vezetés közben soha.\n\n**Mi történik benne?**\n\n— **0–4. perc.** Megérkezés, légzés: négyre be, tartás, hatra ki. Megjelenik egy hely, és leteszed a szívedbe.\n— **4–7. perc.** Figyelem a testen végig a lábujjaktól az arcodig, aztán belépsz egy fényből szőtt ajtón.\n— **7–10. perc.** Tűz és bátorság: arany szál a talpad alatt, szikra a mellkasodban, végül a vágy.\n— **10–13. perc.** Mantra: Om Namah Krisna, előbb együtt, aztán magadban.\n— **13–14. perc.** A siker érzése, mintha már megtörtént volna.\n— **14–18. perc.** Lépcsők: a levegő, a víz és a föld elem Bashar törvényeivel, utánuk szeretet, öröm, béke.\n— **18–20. perc.** Egyesülés a legmagasabb éneddel.\n— **20–23. perc.** Előhívod a kiválasztott helyet, és körbejárod.\n— **23–26. perc.** A 4–7–8-as légzés, háromszor együtt, egyszer egyedül. Ha a tartás kellemetlen, lélegezz egyszerűen lassan.\n— **26–30. perc.** Aranykötél a szíved és a hely között, csettintés, átlépsz egy méterrel a föld fölött, és talpra érkezel.\n— **30–43. perc.** Háromszor kimondod: „Én vagyok a dimenziók ura.” Utána hosszú csend, maradsz.\n— **43–48. perc.** Visszatérés az aranykötélen, a csettintés értelme, számolás egytől ötig, nyújtózás.\n\n**Mi jön Bashartól, és mi máshonnan?** Bashartól valók a törvények, a „már ott vagyok” hangolódása, és az a gondolat, hogy a csettintés csak engedély, amelyet te adsz magadnak. A felvétel más forrásból merít az elemek képeivel, a mantrával és a 4–7–8-as légzéssel, az aranykötél pedig a mi képünk. A törvényeket a felvétel saját sorrendben sorolja, a hivatalos öt törvényt „Az öt törvény, öt nap alatt” című leckében találod.\n\n**Terv az első három alkalomra.** Tarts köztük két-három nap szünetet, és mindháromszor ugyanazt a helyet válaszd: egy szobát, kertet vagy partot, amelyet jól ismersz.\n\n1. **Ismerkedés.** Fekve hallgasd, ne várj semmit. Ha elalszol, legközelebb ülj.\n2. **Érkezés.** Csak a talpadra figyelj a csettintés után: hideg vagy meleg, kemény vagy puha, amin állsz?\n3. **Egy érzék.** Válaszd ki, amelyik eddig a legélesebb volt, és a hosszú csendben azzal járd körbe a helyet.\n\nNegyedszerre választhatsz új helyet.\n\n**A siker jele.** A megérkezéskor valami megmozdul a testedben: a térded, a gyomrod vagy a talpad. Képek nélkül is érvényes. Ha a hosszú csendben elkalandozol, menj vissza a talpadhoz, onnan újra felépül a hely.\n\n**A naplóba utána:** Hol voltál? Melyik érzéked volt a legélesebb? Három nappal később írd oda azt is: mi alakult másképp azóta?",
+        "en": "The module comes with a 48-minute guided recording narrated in Hungarian, “Standing in the first shift”. This lesson tells you what it is for, what happens in it and how to listen to it. If you do not understand Hungarian, use the list below as a script: read it through, set a timer, and lead yourself.\n\n**What does it mean?** The moment when, in your imagination, a single snap of the fingers takes you across to a chosen place and you stand there on your own feet. The recording is a long, bodily version of the shifting practice. The first time it is enough to arrive and feel the ground.\n\n**When and how?** In the evening or on a free afternoon, when nothing urgent follows. Set aside a full hour. Sit leaning back or lie down, back supported, phone silent, eyes closed. Listen in a quiet place, never while driving.\n\n**What happens in it?**\n\n— **Minutes 0–4.** Arriving, breathing: in for four, hold, out for six. A place appears and you lay it in your heart.\n— **Minutes 4–7.** Attention through the body from the toes to the face, then you step through a door woven of light.\n— **Minutes 7–10.** Fire and courage: a golden thread under your soles, a spark in your chest, finally desire.\n— **Minutes 10–13.** Mantra: Om Namah Krishna, first together, then on your own.\n— **Minutes 13–14.** The feeling of success, as if it had already happened.\n— **Minutes 14–18.** Steps: the elements of air, water and earth with Bashar’s laws, then love, joy, peace.\n— **Minutes 18–20.** Union with your highest self.\n— **Minutes 20–23.** You call up the chosen place and walk around in it.\n— **Minutes 23–26.** The 4–7–8 breath, three times together, once alone. If holding is uncomfortable, simply breathe slowly.\n— **Minutes 26–30.** A golden rope between your heart and the place, the snap, you step across one metre above the ground and land on your feet.\n— **Minutes 30–43.** Three times you say: “I am the master of dimensions.” Then a long silence; you stay.\n— **Minutes 43–48.** Return along the golden rope, the meaning of the snap, counting from one to five, stretching.\n\n**What comes from Bashar, and what from elsewhere?** From Bashar come the laws, the attunement of “I am already there”, and the thought that the snap is only a permission you give yourself. The images of the elements, the mantra and the 4–7–8 breath are drawn from other sources, and the golden rope is our own image. The recording lists the laws in its own order; the official list of five is in the lesson “The Five Laws”.\n\n**A plan for the first three times.** Leave two or three days between them, and choose the same place all three times: a room, a garden or a shore you know well.\n\n1. **Getting acquainted.** Listen lying down, expect nothing. If you fall asleep, sit next time.\n2. **Arriving.** After the snap attend only to your soles: is what you stand on cold or warm, hard or soft?\n3. **One sense.** Choose the one that has been sharpest so far, and in the long silence explore the place with it.\n\nThe fourth time you may choose a new place.\n\n**Sign of success.** On arrival something moves in your body: your knees, your stomach or your soles. It is valid without images too. If you drift off in the long silence, go back to your soles; the place builds up again from there.\n\n**Afterwards in the diary:** Where were you? Which sense was the sharpest? Three days later add: what has turned out differently since?",
+        "ro": "Modulul are o înregistrare ghidată de 48 de minute, cu narațiune în maghiară, „Prima deplasare”. Lecția aceasta îți spune la ce folosește, ce se petrece în ea și cum s-o asculți. Dacă nu înțelegi maghiara, folosește lista de mai jos ca scenariu: citește-o, pune un cronometru și condu-te singur.\n\n**Ce înseamnă?** Clipa în care, în imaginație, o singură pocnitură din degete te trece într-un loc ales, iar acolo stai pe picioarele tale. Înregistrarea este o variantă lungă, apropiată de corp, a practicii de schimbare. Prima dată ajunge să sosești și să simți pământul.\n\n**Când și cum?** Seara sau într-o după-amiază liberă, când nu urmează nimic urgent. Păstrează-i o oră întreagă. Stai rezemat sau întinde-te, cu spatele sprijinit, telefonul pe silențios, ochii închiși. Ascult-o într-un loc liniștit, niciodată la volan.\n\n**Ce se petrece în ea?**\n\n— **Minutele 0–4.** Sosirea, respirația: inspiri pe patru, ții, expiri pe șase. Apare un loc și îl așezi în inimă.\n— **Minutele 4–7.** Atenția trece prin corp, de la degetele picioarelor până la față, apoi pășești printr-o ușă țesută din lumină.\n— **Minutele 7–10.** Foc și curaj: un fir de aur sub tălpi, o scânteie în piept, la urmă dorința.\n— **Minutele 10–13.** Mantra: Om Namah Krișna, întâi împreună, apoi singur.\n— **Minutele 13–14.** Senzația reușitei, ca și cum s-ar fi întâmplat deja.\n— **Minutele 14–18.** Trepte: elementele aer, apă și pământ cu legile lui Bashar, apoi iubire, bucurie, pace.\n— **Minutele 18–20.** Unirea cu sinele tău cel mai înalt.\n— **Minutele 20–23.** Chemi locul ales și te plimbi prin el.\n— **Minutele 23–26.** Respirația 4–7–8, de trei ori împreună, o dată singur. Dacă reținerea e neplăcută, respiră pur și simplu rar.\n— **Minutele 26–30.** O funie de aur între inimă și loc, pocnitura, treci la un metru deasupra pământului și ajungi pe picioare.\n— **Minutele 30–43.** Spui de trei ori: „Eu sunt stăpânul dimensiunilor.” Apoi o tăcere lungă; rămâi.\n— **Minutele 43–48.** Întoarcerea pe funia de aur, înțelesul pocniturii, numărătoarea de la unu la cinci, întinderea.\n\n**Ce vine de la Bashar și ce din altă parte?** De la Bashar vin legile, acordajul lui „sunt deja acolo” și gândul că pocnitura este doar o permisiune pe care ți-o dai singur. Imaginile elementelor, mantra și respirația 4–7–8 vin din alte surse, iar funia de aur este imaginea noastră. Înregistrarea înșiră legile în ordinea ei; lista oficială de cinci se află în lecția „Cele cinci legi”.\n\n**Un plan pentru primele trei dăți.** Lasă între ele două-trei zile și alege de fiecare dată același loc: o cameră, o grădină sau un țărm pe care îl cunoști bine.\n\n1. **Cunoașterea.** Ascultă întins, nu aștepta nimic. Dacă adormi, data viitoare stai așezat.\n2. **Sosirea.** După pocnitură fii atent doar la tălpi: e rece sau cald, tare sau moale pe ce stai?\n3. **Un simț.** Alege-l pe cel mai ascuțit de până acum și, în tăcerea lungă, cercetează locul cu el.\n\nA patra oară poți alege un loc nou.\n\n**Semnul reușitei.** La sosire se mișcă ceva în corp: genunchii, stomacul sau tălpile. E valabil și fără imagini. Dacă te pierzi în tăcerea lungă, întoarce-te la tălpi; de acolo locul se clădește din nou.\n\n**În jurnal, după aceea:** Unde ai fost? Care simț a fost cel mai ascuțit? Peste trei zile adaugă și: ce s-a așezat altfel de atunci?"
+      }
+    },
+    {
+      "id": "bashar-shifting-aspektusok",
+      "kind": "aspektusPack",
+      "nevek": {
+        "hu": "A váltó jellemvonásai",
+        "en": "The Shifter's character traits",
+        "ro": "Trăsăturile de caracter ale Shifter-ului"
+      },
+      "aspektusPack": [
+        {
+          "key": "bs-asp-circumstance",
+          "elem": "fold",
+          "tukor": "fekete",
+          "nevek": {
+            "hu": "A körülmények rabsága",
+            "en": "Slavery to circumstances",
+            "ro": "Sclavia față de circumstanțe"
+          }
+        },
+        {
+          "key": "bs-asp-insistence",
+          "elem": "tuz",
+          "tukor": "fekete",
+          "nevek": {
+            "hu": "Elvárás a kimenetel felé",
+            "en": "Insistence on the outcome",
+            "ro": "Insistența asupra rezultatului"
+          }
+        },
+        {
+          "key": "bs-asp-peeking",
+          "elem": "levego",
+          "tukor": "fekete",
+          "nevek": {
+            "hu": "Kételkedő leskelődés",
+            "en": "Doubtful peeking",
+            "ro": "Privitul pe furiș cu îndoială"
+          }
+        },
+        {
+          "key": "bs-asp-numbness",
+          "elem": "viz",
+          "tukor": "fekete",
+          "nevek": {
+            "hu": "A lelkesedés elfojtása",
+            "en": "Suppressing excitement",
+            "ro": "Suprimarea entuziasmului"
+          }
+        },
+        {
+          "key": "bs-asp-excitement",
+          "elem": "tuz",
+          "tukor": "feher",
+          "nevek": {
+            "hu": "A legnagyobb lelkesedés követése",
+            "en": "Following the highest excitement",
+            "ro": "Urmarea celui mai înalt entuziasm"
+          }
+        },
+        {
+          "key": "bs-asp-statechoice",
+          "elem": "viz",
+          "tukor": "feher",
+          "nevek": {
+            "hu": "Állapot-választás",
+            "en": "Choosing the state",
+            "ro": "Alegerea stării"
+          }
+        },
+        {
+          "key": "bs-asp-frequency",
+          "elem": "eter",
+          "tukor": "feher",
+          "nevek": {
+            "hu": "Frekvencia-tudatosság",
+            "en": "Frequency awareness",
+            "ro": "Conștientizarea frecvenței"
+          }
+        },
+        {
+          "key": "bs-asp-synchronicity",
+          "elem": "levego",
+          "tukor": "feher",
+          "nevek": {
+            "hu": "Szinkronicitás-figyelem",
+            "en": "Attention to synchronicity",
+            "ro": "Atenția la sincronicitate"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bashar-shifting-journal",
+      "kind": "journalTemplate",
+      "nevek": {
+        "hu": "Ugrás-napló",
+        "en": "Reality Jump Log",
+        "ro": "Jurnalul salturilor"
+      },
+      "journalTemplate": {
+        "aspektusKeys": [
+          "bs-asp-excitement"
+        ],
+        "prompts": {
+          "hu": "FORMULA — A mai legnagyobb lelkesedésem, és amit belőle megtettem: ___\n\nRAGASZKODÁS — Hol vártam egy bizonyos kimenetelt, és mi történt, amikor elengedtem (vagy ha nem engedtem el): ___\n\nTÜKÖR — A ma választott állapotom egy szóval, és mennyire hittem el (1–10): ___\n\nVÁLTÁS — Célpont: ___, cédula: ___, a „már ott” érzés mélysége (1–10): ___\n\nLÁBNYOMOK — Egybeesés, váratlan fordulat, álom, más hangulat: ___\n\nHIEDELEM (hetente egyszer) — A régi mondat: ___, az új mondat: ___, a tett, amit megtettem érte: ___",
+          "en": "FORMULA — My highest excitement today, and what I did out of it: ___\n\nINSISTENCE — Where I expected a certain outcome, and what happened when I let it go (or did not): ___\n\nMIRROR — The state I chose today in one word, and how much I believed it (1–10): ___\n\nSHIFT — Target: ___, slip: ___, depth of the “already there” feeling (1–10): ___\n\nFOOTPRINTS — Coincidence, unexpected turn, dream, different mood: ___\n\nBELIEF (once a week) — The old sentence: ___, the new sentence: ___, the act I did for it: ___",
+          "ro": "FORMULA — Cel mai înalt entuziasm al meu de azi și ce am făcut din el: ___\n\nCRAMPONARE — Unde am așteptat un anumit rezultat și ce s-a întâmplat când i-am dat drumul (sau când nu i-am dat): ___\n\nOGLINDĂ — Starea aleasă azi, într-un cuvânt, și cât am crezut-o (1–10): ___\n\nSCHIMBARE — Ținta: ___, biletul: ___, adâncimea senzației de „deja acolo” (1–10): ___\n\nURME — Coincidență, întorsătură neașteptată, vis, altă dispoziție: ___\n\nCONVINGERE (o dată pe săptămână) — Propoziția veche: ___, propoziția nouă: ___, fapta pe care am făcut-o pentru ea: ___"
+        }
+      }
+    },
+    {
+      "id": "bashar-shifting-checklist",
+      "kind": "checklist",
+      "nevek": {
+        "hu": "Az első hét, napra lebontva",
+        "en": "The First Week, Day by Day",
+        "ro": "Prima săptămână, zi cu zi"
+      },
+      "checklist": {
+        "items": [
+          {
+            "key": "c1",
+            "nevek": {
+              "hu": "1. nap, 10 perc: írj tíz dolgot, ami lelkesít és ma vagy holnap megtehető. A legerősebbet még ma tedd meg.",
+              "en": "Day 1, 10 min: write ten things that excite you and can be done today or tomorrow. Do the strongest one today.",
+              "ro": "Ziua 1, 10 min: scrie zece lucruri care te entuziasmează și se pot face azi sau mâine. Pe cel mai puternic fă-l încă azi."
+            }
+          },
+          {
+            "key": "c2",
+            "nevek": {
+              "hu": "2. nap, 2 × 3 perc: tükörgyakorlat reggel és este, egyetlen választott szóval. Este írd fel, mennyire hitted el.",
+              "en": "Day 2, 2 × 3 min: mirror exercise morning and evening with a single chosen word. In the evening write down how much you believed it.",
+              "ro": "Ziua 2, 2 × 3 min: exercițiul oglinzii dimineața și seara, cu un singur cuvânt ales. Seara notează cât l-ai crezut."
+            }
+          },
+          {
+            "key": "c3",
+            "nevek": {
+              "hu": "3. nap, 10 perc: készíts és tölts fel egy cédulát a lecke öt lépésével, és vedd elő háromszor a nap folyamán.",
+              "en": "Day 3, 10 min: make and charge a slip with the five steps of the lesson, and take it out three times during the day.",
+              "ro": "Ziua 3, 10 min: fă și încarcă un bilet după cei cinci pași din lecție și scoate-l de trei ori peste zi."
+            }
+          },
+          {
+            "key": "c4",
+            "nevek": {
+              "hu": "4. nap, 15 perc: vizsgálj meg papíron egyetlen hiedelmet, és tedd meg még aznap az új mondathoz illő apró tettet.",
+              "en": "Day 4, 15 min: examine a single belief on paper, and do the small act that fits the new sentence the same day.",
+              "ro": "Ziua 4, 15 min: cercetează pe hârtie o singură convingere și fă în aceeași zi fapta mică potrivită noii propoziții."
+            }
+          },
+          {
+            "key": "c5",
+            "nevek": {
+              "hu": "5. nap, 15 perc: váltás-gyakorlat egy kis célponttal, az időzítővel. Írd fel az érzés mélységét.",
+              "en": "Day 5, 15 min: shifting practice with a small target, using the timer. Write down the depth of the feeling.",
+              "ro": "Ziua 5, 15 min: practica de schimbare cu o țintă mică, cu cronometrul. Notează adâncimea senzației."
+            }
+          },
+          {
+            "key": "c6",
+            "nevek": {
+              "hu": "6. nap, 15 perc: ugyanaz a célpont még egyszer, és napközben egyetlen tett úgy, mintha már ott volnál.",
+              "en": "Day 6, 15 min: the same target once more, and during the day one act as if you were already there.",
+              "ro": "Ziua 6, 15 min: aceeași țintă încă o dată, iar peste zi o singură faptă, ca și cum ai fi deja acolo."
+            }
+          },
+          {
+            "key": "c7",
+            "nevek": {
+              "hu": "7. nap, 10 perc: olvasd vissza a hetet, írj ki három lábnyomot, és dönts el egyetlen dolgot a jövő hétre.",
+              "en": "Day 7, 10 min: read back over the week, write out three footprints, and decide a single thing for next week.",
+              "ro": "Ziua 7, 10 min: recitește săptămâna, scrie trei urme și hotărăște un singur lucru pentru săptămâna viitoare."
+            }
+          },
+          {
+            "key": "c8",
+            "nevek": {
+              "hu": "Ha egy nap kimaradt, másnap pótoltam, és onnan mentem tovább.",
+              "en": "If I missed a day, I made it up the next day and went on from there.",
+              "ro": "Dacă am sărit o zi, am recuperat-o a doua zi și am mers mai departe de acolo."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "bashar-shifting-quiz",
+      "kind": "quiz",
+      "nevek": {
+        "hu": "Önellenőrzés",
+        "en": "Self-Check",
+        "ro": "Autoverificare"
+      },
+      "quiz": {
+        "passThreshold": 4,
+        "questions": [
+          {
+            "id": "q1",
+            "prompt": {
+              "hu": "Mi a valóságváltás Bashar modelljében?",
+              "en": "What is reality shifting in Bashar’s model?",
+              "ro": "Ce este schimbarea realității în modelul lui Bashar?"
+            },
+            "options": {
+              "hu": [
+                "Utazás egy távoli helyre az asztráltestben",
+                "Áthangolódás a valóság egy másik, már létező változatára azzal, hogy magadat változtatod meg",
+                "A körülmények akaratos átalakítása",
+                "Az idő megállítása"
+              ],
+              "en": [
+                "Traveling to a distant place in the astral body",
+                "Retuning to another, already existing version of reality by changing yourself",
+                "Forcefully reshaping circumstances",
+                "Stopping time"
+              ],
+              "ro": [
+                "Călătoria într-un loc îndepărtat în corpul astral",
+                "Reacordarea la o altă versiune a realității, deja existentă, schimbându-te pe tine",
+                "Remodelarea forțată a circumstanțelor",
+                "Oprirea timpului"
+              ]
+            },
+            "correctIndex": 1
+          },
+          {
+            "id": "q2",
+            "prompt": {
+              "hu": "Mi a Formula öt lépése?",
+              "en": "What are the five steps of the Formula?",
+              "ro": "Care sunt cei cinci pași ai Formulei?"
+            },
+            "options": {
+              "hu": [
+                "Vizualizáció, ismétlés, hit, türelem, hála",
+                "Követed, ami a legjobban lelkesít; elviszed, ameddig tudod; nem ragaszkodsz a kimenetelhez; jó állapotban maradsz, bármi történik; vizsgálod a hiedelmeidet",
+                "Cél, terv, munka, ellenőrzés, jutalom",
+                "Meditáció, böjt, csend, ima, szolgálat"
+              ],
+              "en": [
+                "Visualization, repetition, faith, patience, gratitude",
+                "You follow what excites you most; you take it as far as you can; you do not insist on the outcome; you stay in a good state whatever happens; you examine your beliefs",
+                "Goal, plan, work, check, reward",
+                "Meditation, fasting, silence, prayer, service"
+              ],
+              "ro": [
+                "Vizualizare, repetare, credință, răbdare, recunoștință",
+                "Urmezi ce te entuziasmează cel mai mult; îl duci cât de departe poți; nu te cramponezi de rezultat; rămâi într-o stare bună orice s-ar întâmpla; îți cercetezi convingerile",
+                "Țel, plan, muncă, verificare, răsplată",
+                "Meditație, post, tăcere, rugăciune, slujire"
+              ]
+            },
+            "correctIndex": 1
+          },
+          {
+            "id": "q3",
+            "prompt": {
+              "hu": "Mit mond ki a tükörgyakorlat kulcsmondata?",
+              "en": "What does the key sentence of the mirror exercise say?",
+              "ro": "Ce declară propoziția-cheie a exercițiului oglinzii?"
+            },
+            "options": {
+              "hu": [
+                "Hogy a körülmények okozzák az érzéseimet",
+                "Hogy mások felelősek az állapotomért",
+                "Hogy az állapotom az én választásom: „Azért érzem magam így, mert így választom”",
+                "Hogy az érzések nem számítanak"
+              ],
+              "en": [
+                "That circumstances cause my feelings",
+                "That others are responsible for my state",
+                "That my state is my choice: “I feel this way because I choose to”",
+                "That feelings do not matter"
+              ],
+              "ro": [
+                "Că împrejurările îmi provoacă stările",
+                "Că alții răspund de starea mea",
+                "Că starea mea este alegerea mea: „Mă simt așa fiindcă așa aleg”",
+                "Că stările nu contează"
+              ]
+            },
+            "correctIndex": 2
+          },
+          {
+            "id": "q4",
+            "prompt": {
+              "hu": "Mi a hiedelem-vizsgálat kulcskérdése?",
+              "en": "What is the key question of belief work?",
+              "ro": "Care este întrebarea-cheie în lucrul cu convingerile?"
+            },
+            "options": {
+              "hu": [
+                "Ki tehet arról, hogy így érzem magam?",
+                "Hogyan felejthetném el ezt a leggyorsabban?",
+                "Mit kell igaznak hinnem ahhoz, hogy itt ezt érezzem?",
+                "Mit szólnának ehhez a többiek?"
+              ],
+              "en": [
+                "Whose fault is it that I feel like this?",
+                "How could I forget this the fastest?",
+                "What would I have to believe is true in order to feel this here?",
+                "What would the others say about it?"
+              ],
+              "ro": [
+                "Cine e de vină că mă simt așa?",
+                "Cum aș putea uita asta cel mai repede?",
+                "Ce trebuie să cred că e adevărat ca să simt asta aici?",
+                "Ce ar zice ceilalți despre asta?"
+              ]
+            },
+            "correctIndex": 2
+          },
+          {
+            "id": "q5",
+            "prompt": {
+              "hu": "Hogyan szól az ötödik törvény?",
+              "en": "What does the fifth law say?",
+              "ro": "Ce spune legea a cincea?"
+            },
+            "options": {
+              "hu": [
+                "Minden változik, kivéve az első négy törvényt",
+                "Semmi sem változik soha",
+                "Csak a tárgyak változnak, az emberek nem",
+                "Minden változik, a törvények is"
+              ],
+              "en": [
+                "Everything changes, except the first four laws",
+                "Nothing ever changes",
+                "Only things change, people do not",
+                "Everything changes, the laws too"
+              ],
+              "ro": [
+                "Totul se schimbă, în afară de primele patru legi",
+                "Nimic nu se schimbă niciodată",
+                "Se schimbă doar lucrurile, oamenii nu",
+                "Totul se schimbă, și legile"
+              ]
+            },
+            "correctIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "bashar-shifting-md-source",
+      "kind": "markdown",
+      "nevek": {
+        "hu": "Források",
+        "en": "Sources",
+        "ro": "Surse"
+      },
+      "text": {
+        "hu": "**Bashar** tanításait **Darryl Anka** csatornázza, saját elmondása szerint 1983 óta nyilvánosan. Ez a modul a saját szavainkkal foglalja össze őket, tanuláshoz.\n\n**Ahol az eredetit megtalálod (angolul):**\n\n— A Formula: [bashar.org/formula](https://www.bashar.org/formula)\n— Az öt törvény: [bashar.org/fivelaws](https://www.bashar.org/fivelaws)\n— Darryl Anka bemutatkozása: [bashar.org/darryl-anka](https://www.bashar.org/darryl-anka)\n— Felvételek és meditációk: [tv.bashar.org](https://tv.bashar.org)\n\n**Ami a mi hozzátételünk:** a percbeosztások, a példák, a napi kérdések, a hétnapos terv, a „mester-cédula” elnevezés, és a magyar nyelvű vezetett felvétel.\n\n**Hogyan olvasd?** A csatornázott tanítást próbáld ki, és a naplódból nézd meg, mit adott: változott-e az állapotod, és döntöttél-e valamiben másképp. A testi átlépés a hagyomány állítása.",
+        "en": "The teachings of **Bashar** are channeled by **Darryl Anka**, publicly since 1983 by his own account. This module sums them up in our own words, for study.\n\n**Where to find the originals:**\n\n— The Formula: [bashar.org/formula](https://www.bashar.org/formula)\n— The five laws: [bashar.org/fivelaws](https://www.bashar.org/fivelaws)\n— Darryl Anka about himself: [bashar.org/darryl-anka](https://www.bashar.org/darryl-anka)\n— Recordings and meditations: [tv.bashar.org](https://tv.bashar.org)\n\n**What we have added:** the division into minutes, the examples, the daily questions, the seven-day plan, the name “master slip”, and the guided recording in Hungarian.\n\n**How should you read it?** Try channeled teaching out, and see from your diary what it has given you: whether your state has changed, and whether you decided anything differently. Bodily crossing is the tradition’s claim.",
+        "ro": "Învățăturile lui **Bashar** sunt canalizate de **Darryl Anka**, public din 1983, după spusele lui. Modulul le rezumă cu vorbele noastre, pentru studiu.\n\n**Unde găsești originalul (în engleză):**\n\n— Formula: [bashar.org/formula](https://www.bashar.org/formula)\n— Cele cinci legi: [bashar.org/fivelaws](https://www.bashar.org/fivelaws)\n— Darryl Anka despre sine: [bashar.org/darryl-anka](https://www.bashar.org/darryl-anka)\n— Înregistrări și meditații: [tv.bashar.org](https://tv.bashar.org)\n\n**Ce am adăugat noi:** împărțirea pe minute, exemplele, întrebările zilnice, planul de șapte zile, numele „biletul-maestru” și înregistrarea ghidată în maghiară.\n\n**Cum s-o citești?** Încearcă învățătura canalizată și vezi din jurnal ce ți-a dat: dacă ți s-a schimbat starea și dacă ai hotărât ceva altfel. Trecerea corporală este afirmația tradiției."
+      }
     }
-   ]
-  },
-  {
-   "id": "bashar-shifting-journal",
-   "kind": "journalTemplate",
-   "nevek": {
-    "hu": "Ugrás-napló",
-    "en": "Reality Jump Log",
-    "ro": "Jurnalul salturilor de realitate"
-   },
-   "journalTemplate": {
-    "aspektusKeys": [
-     "bs-asp-excitement"
-    ],
-    "prompts": {
-     "hu": "FORMULA — A mai legnagyobb lelkesedésem és a tett, amit belőle megtettem: ___\n\nTÜKÖR — A ma választott állapotom: ___\n\nVÁLTÁS — Célpont: ___, cédula: ___, a „már ott” érzés mélysége (1–10): ___\n\nLÁBNYOMOK — Szinkronicitások, váratlan fordulatok, kis ugrások: ___",
-     "en": "FORMULA — My highest excitement today and the action I took from it: ___\n\nMIRROR — The state I chose today: ___\n\nSHIFT — Target: ___, slip: ___, depth of the 'already there' feeling (1–10): ___\n\nFOOTPRINTS — Synchronicities, unexpected turns, small jumps: ___",
-     "ro": "FORMULA — Cel mai înalt entuziasm al meu de azi și acțiunea pe care am întreprins-o din el: ___\n\nOGLINDĂ — Starea pe care am ales-o azi: ___\n\nSHIFT — Țintă: ___, slip: ___, adâncimea sentimentului de 'deja acolo' (1–10): ___\n\nURME — Sincronicități, întorsături neașteptate, salturi mici: ___"
+  ],
+  "meditaciok": [
+    {
+      "nevek": {
+        "hu": "Az első hoppban állás",
+        "en": "Standing in the first shift (Hungarian narration)",
+        "ro": "Prima deplasare (narațiune în maghiară)"
+      },
+      "csoport": {
+        "hu": "Bashar — vezetett gyakorlat",
+        "en": "Bashar — guided practice",
+        "ro": "Bashar — practică ghidată"
+      },
+      "sorszam": 1,
+      "url": "https://raw.githubusercontent.com/leonardnagy/magus-modules/main/bashar.shifting/audio/meditacio/bashar-shifting-timer-hoppban-allas.m4a"
     }
-   }
-  },
-  {
-   "id": "bashar-shifting-checklist",
-   "kind": "checklist",
-   "nevek": {
-    "hu": "A gyakorlat elsajátítása",
-    "en": "Mastery of the Practice",
-    "ro": "Măiestria practicii"
-   },
-   "checklist": {
-    "items": [
-     {
-      "key": "c1",
-      "nevek": {
-       "hu": "A Formula napi életté vált: lelkesedés → tett → nulla elvárás",
-       "en": "The Formula became daily life: excitement → action → zero insistence",
-       "ro": "Formula a devenit viața de zi cu zi: entuziasm → acțiune → zero insistență"
-      }
-     },
-     {
-      "key": "c2",
-      "nevek": {
-       "hu": "Tükörgyakorlat reggel és este, legalább egy hétig",
-       "en": "Mirror exercise morning and evening, at least one week",
-       "ro": "Exercițiul oglinzii dimineața și seara, cel puțin o săptămână"
-      }
-     },
-     {
-      "key": "c3",
-      "nevek": {
-       "hu": "Saját váltás-cédula kijelölve és feltöltve (🎫)",
-       "en": "A personal shifting slip designated and charged (🎫)",
-       "ro": "Un slip personal de shifting desemnat și încărcat (🎫)"
-      }
-     },
-     {
-      "key": "c4",
-      "nevek": {
-       "hu": "Célpont-tervrajz megírva minden érzékszervvel",
-       "en": "Target blueprint written with every sense",
-       "ro": "Schița țintei scrisă cu toate simțurile"
-      }
-     },
-     {
-      "key": "c5",
-      "nevek": {
-       "hu": "Váltás-gyakorlat rendszeresen, elengedéssel zárva",
-       "en": "Shifting practice regularly, closed with release",
-       "ro": "Practica de shifting făcută regulat, încheiată cu eliberare"
-      }
-     },
-     {
-      "key": "c6",
-      "nevek": {
-       "hu": "Lábnyomok naplózva és hetente visszaolvasva",
-       "en": "Footprints logged and re-read weekly",
-       "ro": "Urmele notate și recitite săptămânal"
-      }
-     },
-     {
-      "key": "c7",
-      "nevek": {
-       "hu": "Hét napos kihívás végigvive egy választott gyakorlattal",
-       "en": "A seven-day challenge completed with a chosen practice",
-       "ro": "O provocare de șapte zile finalizată cu o practică aleasă"
-      }
-     }
-    ]
-   }
-  },
-  {
-   "id": "bashar-shifting-quiz",
-   "kind": "quiz",
-   "nevek": {
-    "hu": "Önellenőrzés",
-    "en": "Self-Check",
-    "ro": "Autoverificare"
-   },
-   "quiz": {
-    "passThreshold": 3,
-    "questions": [
-     {
-      "id": "q1",
-      "prompt": {
-       "hu": "Mi a valóságváltás Bashar modelljében?",
-       "en": "What is reality shifting in Bashar's model?",
-       "ro": "Ce este schimbarea realității în modelul lui Bashar?"
-      },
-      "options": {
-       "hu": [
-        "Utazás egy távoli helyre az asztráltestben",
-        "Áthangolódás egy már létező párhuzamos valóság-változatra — önmagad megváltoztatásával",
-        "A körülmények akaratos átalakítása",
-        "Az idő megállítása"
-       ],
-       "en": [
-        "Traveling to a distant place in the astral body",
-        "Retuning to an already-existing parallel version of reality — by changing yourself",
-        "Forcefully reshaping circumstances",
-        "Stopping time"
-       ],
-       "ro": [
-        "Călătoria într-un loc îndepărtat în corpul astral",
-        "Reacordarea la o versiune paralelă deja existentă a realității — schimbându-te pe tine",
-        "Remodelarea forțată a circumstanțelor",
-        "Oprirea timpului"
-       ]
-      },
-      "correctIndex": 1
-     },
-     {
-      "id": "q2",
-      "prompt": {
-       "hu": "Mi a Formula négy eleme?",
-       "en": "What are the four elements of the Formula?",
-       "ro": "Care sunt cele patru elemente ale Formulei?"
-      },
-      "options": {
-       "hu": [
-        "Vizualizáció, ismétlés, hit, türelem",
-        "Lelkesedés követése + cselekvés + a tőled telhető legjobb + nulla elvárás a kimenetel felé",
-        "Cél, terv, munka, jutalom",
-        "Meditáció, böjt, csend, ima"
-       ],
-       "en": [
-        "Visualization, repetition, faith, patience",
-        "Following excitement + action + your best ability + zero insistence on the outcome",
-        "Goal, plan, work, reward",
-        "Meditation, fasting, silence, prayer"
-       ],
-       "ro": [
-        "Vizualizare, repetiție, credință, răbdare",
-        "Urmarea entuziasmului + acțiune + cea mai bună abilitate a ta + zero insistență asupra rezultatului",
-        "Scop, plan, muncă, recompensă",
-        "Meditație, post, tăcere, rugăciune"
-       ]
-      },
-      "correctIndex": 1
-     },
-     {
-      "id": "q3",
-      "prompt": {
-       "hu": "Mit mond ki a tükörgyakorlat kulcsmondata?",
-       "en": "What does the mirror exercise's key sentence declare?",
-       "ro": "Ce declară propoziția-cheie a exercițiului oglinzii?"
-      },
-      "options": {
-       "hu": [
-        "Hogy a körülmények okozzák az érzéseimet",
-        "Hogy mások felelősek az állapotomért",
-        "Hogy az állapotom az én választásom: „Azért érzem magam így, mert így választom”",
-        "Hogy az érzések nem számítanak"
-       ],
-       "en": [
-        "That circumstances cause my feelings",
-        "That others are responsible for my state",
-        "That my state is my choice: 'I feel this way because I choose to'",
-        "That feelings do not matter"
-       ],
-       "ro": [
-        "Că circumstanțele îmi cauzează sentimentele",
-        "Că alții sunt responsabili pentru starea mea",
-        "Că starea mea este alegerea mea: 'Mă simt așa pentru că aleg să mă simt așa'",
-        "Că sentimentele nu contează"
-       ]
-      },
-      "correctIndex": 2
-     }
-    ]
-   }
-  },
-  {
-   "id": "bashar-shifting-md-source",
-   "kind": "markdown",
-   "nevek": {
-    "hu": "Forrás és nyilatkozat",
-    "en": "Source & Disclaimer",
-    "ro": "Sursă și declinare de responsabilitate"
-   },
-   "text": {
-    "hu": "*Tanulási segédlet Bashar tanításainak szellemében, amelyeket Daryl Anka közvetít 1983 óta (bashar.org — köztük „The Formula” kézirat). A szöveg eredeti összefoglaló, nem szó szerinti idézet — a teljes tanításokért keresd az eredeti forrásokat.*\n\n*A csatornázott tanításokat mindig saját megkülönböztető képességeddel mérlegeld: azt tartsd meg, ami a tapasztalatodban igazolódik. A fizikai teleportáció a hagyomány állítása — a gyakorlatod gyümölcsét a belső változásban és az életed megfigyelhető alakulásában mérd. Ez nem orvosi és nem pszichológiai tanács; ha lelki nehézséget tapasztalsz, fordulj szakemberhez. A gyakorlatokat nyugodt, biztonságos helyzetben végezd — vezetés vagy gépkezelés közben soha.*",
-    "en": "*Study aid in the spirit of the teachings of Bashar as channeled by Daryl Anka since 1983 (bashar.org — including 'The Formula' handout). This text is an original paraphrase, not a verbatim quotation — seek the original sources for the complete teachings.*\n\n*Always weigh channeled teachings with your own discernment: keep what is confirmed in your experience. Physical teleportation is the tradition's claim — measure the fruit of your practice in inner change and the observable unfolding of your life. This is not medical or psychological advice; if you experience distress, consult a professional. Do the practices in calm, safe settings — never while driving or operating machinery.*",
-    "ro": "*Material de studiu în spiritul învățăturilor lui Bashar, canalizate de Daryl Anka din 1983 (bashar.org — inclusiv materialul 'The Formula'). Acest text este o parafrază originală, nu un citat textual — caută sursele originale pentru învățăturile complete.*\n\n*Cântărește întotdeauna învățăturile canalizate cu propriul tău discernământ: păstrează ce se confirmă în experiența ta. Teleportarea fizică este pretenția tradiției — măsoară roadele practicii tale în schimbarea lăuntrică și în desfășurarea observabilă a vieții tale. Acesta nu este sfat medical sau psihologic; dacă treci prin suferință, consultă un profesionist. Fă practicile în medii calme și sigure — niciodată în timp ce conduci sau manevrezi utilaje.*"
-   }
-  }
- ],
- "meditaciok": [
-  {
-   "nevek": {
-    "hu": "Az első hoppban állás",
-    "en": "Standing in the first shift (Hungarian narration)",
-    "ro": "Prima deplasare (narațiune în maghiară)"
-   },
-   "csoport": {
-    "hu": "Bashar — vezetett gyakorlat",
-    "en": "Bashar — guided practice",
-    "ro": "Bashar — practică ghidată"
-   },
-   "sorszam": 1,
-   "url": "https://raw.githubusercontent.com/leonardnagy/magus-modules/main/bashar.shifting/audio/meditacio/bashar-shifting-timer-hoppban-allas.m4a"
-  }
- ]
+  ]
 }

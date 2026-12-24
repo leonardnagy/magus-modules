@@ -1,681 +1,776 @@
 {
- "formatVersion": 1,
- "id": "practice-pack-channeled",
- "nevek": {
-  "hu": "Csatornázott mesterek",
-  "en": "Channeled masters",
-  "ro": "Maeștri canalizați"
- },
- "audioBase": "https://raw.githubusercontent.com/leonardnagy/magus-modules/main/audio/practices",
- "gyakorlatok": [
-  {
-   "id": "chan-mirror-choice",
-   "mester": "Bashar",
-   "szint": "kezdo",
-   "sik": "lelek",
-   "elem": "Viz",
-   "cim": {
-    "hu": "Tükör-választás",
-    "en": "Mirror choice",
-    "ro": "Alegerea oglinzii"
-   },
-   "cel": {
-    "hu": "Napi tükörgyakorlattal átélni, hogy a belső állapotod nem a körülmények következménye, hanem a saját döntésed.",
-    "en": "Through a daily mirror practice, to experience that your inner state is not a consequence of circumstances but your own decision.",
-    "ro": "Printr-o practică zilnică a oglinzii, să experimentezi că starea ta interioară nu este o consecință a circumstanțelor, ci propria ta decizie."
-   },
-   "modszer": [
-    {
-     "hu": "Reggel és este állj tükör elé, és nézz a saját szemedbe — ne az arcvonásaidra, csak a tekintetedbe.",
-     "en": "Morning and evening, stand before a mirror and look into your own eyes — not at your features, only into your gaze.",
-     "ro": "Dimineața și seara, stai în fața unei oglinzi și privește-ți ochii — nu trăsăturile, ci doar privirea."
-    },
-    {
-     "hu": "Mondd ki lassan, tagoltan: „Így érzem magam, mert most ezt választom.”",
-     "en": "Say slowly and deliberately: 'I feel this way because right now I choose to.'",
-     "ro": "Spune încet și hotărât: «Mă simt așa pentru că chiar acum aleg să mă simt așa.»"
-    },
-    {
-     "hu": "Ha készen állsz, tedd hozzá a választásod irányát is: „És most azt választom, hogy nyugodt / szabad / eleven vagyok.”",
-     "en": "When ready, add the direction of your choice: 'And now I choose to be calm / free / alive.'",
-     "ro": "Când ești gata, adaugă direcția alegerii tale: «Și acum aleg să fiu calm / liber / viu.»"
-    },
-    {
-     "hu": "Maradj a saját tekintetedben még néhány lélegzetig, akkor is, ha kényelmetlen.",
-     "en": "Stay in your own gaze a few breaths longer, even if it feels uncomfortable.",
-     "ro": "Rămâi în propria privire încă câteva respirații, chiar dacă e inconfortabil."
-    },
-    {
-     "hu": "Este jegyezd fel, milyen állapotot választottál, és mi történt vele napközben.",
-     "en": "In the evening note which state you chose and what became of it during the day.",
-     "ro": "Seara notează ce stare ai ales și ce s-a ales de ea pe parcursul zilei."
-    }
-   ],
-   "keret": {
-    "hu": "Ez a hagyomány önmegismerő gyakorlata; nem varázsformula, hanem egy szokás, amelynek gyümölcsét a saját állapotod finom változásaiban mérheted.",
-    "en": "This is the tradition's self-knowledge exercise; not a magic formula but a habit whose fruit you can measure in the subtle shifts of your own state.",
-    "ro": "Acesta este exercițiul de autocunoaștere al tradiției; nu o formulă magică, ci un obicei ale cărui roade le poți măsura în schimbările subtile ale propriei stări."
-   },
-   "etika": {
-    "hu": "Ha a gyakorlat mély, régi érzéseket hoz fel, lassíts és bánj magaddal gyengéden; nem terápia, és nehéz lelki állapotban nem helyettesíti a szakember segítségét.",
-    "en": "If the practice surfaces deep old feelings, slow down and treat yourself gently; it is not therapy and, in real distress, does not replace professional help.",
-    "ro": "Dacă practica scoate la suprafață sentimente vechi și adânci, încetinește și tratează-te cu blândețe; nu este terapie și, în caz de suferință reală, nu înlocuiește ajutorul profesional."
-   },
-   "sorszam": 1
+  "formatVersion": 1,
+  "id": "practice-pack-channeled",
+  "nevek": {
+    "hu": "Csatornázott mesterek",
+    "en": "Channeled masters",
+    "ro": "Maeștri canalizați"
   },
-  {
-   "id": "chan-frequency-shift",
-   "mester": "Bashar",
-   "szint": "halado",
-   "sik": "szellem",
-   "elem": "Eter",
-   "cim": {
-    "hu": "Frekvencia-hangolás gyakorlat",
-    "en": "Frequency attunement practice",
-    "ro": "Practica de acordare pe frecvență"
-   },
-   "cel": {
-    "hu": "A hagyomány valóságváltás-modellje szerint gyakorolni az állapot-választást: nem a világot erőltetni, hanem magadat egy kívánt belső hangolásra hozni, és figyelni az életed megfigyelhető alakulását.",
-    "en": "To practise state-choosing after the tradition's reality-shifting model: not to force the world but to bring yourself to a desired inner attunement, and to watch your life's observable unfolding.",
-    "ro": "Să exersezi alegerea stării după modelul tradiției de schimbare a realității: nu ca să forțezi lumea, ci ca să te aduci la o acordare interioară dorită și să privești desfășurarea observabilă a vieții tale."
-   },
-   "modszer": [
+  "audioBase": "https://raw.githubusercontent.com/leonardnagy/magus-modules/main/audio/practices",
+  "gyakorlatok": [
     {
-     "hu": "Válassz egy kicsi, konkrét célt — egy állapotot vagy egy „olyan nap, ahol…” képet —, és írd le minden érzékszervvel: látvány, hangok, testérzet, hangulat.",
-     "en": "Choose one small, concrete aim — a state or an image of 'a day where…' — and describe it with every sense: sights, sounds, body-feeling, mood.",
-     "ro": "Alege un țel mic și concret — o stare sau o imagine a «unei zile în care…» — și descrie-l cu toate simțurile: imagini, sunete, senzație corporală, dispoziție."
+      "id": "chan-mirror-choice",
+      "mester": "Bashar",
+      "szint": "kezdo",
+      "sik": "lelek",
+      "elem": "Viz",
+      "cim": {
+        "hu": "Tükör-választás",
+        "en": "Mirror choice",
+        "ro": "Alegerea oglinzii"
+      },
+      "cel": {
+        "hu": "Naponta kétszer a saját szemedbe nézve kimondani, milyen állapotban vagy, és melyiket választod következőnek. Két-három perc, huszonegy napig.",
+        "en": "Twice a day, looking into your own eyes, to say what state you are in and which one you choose next. Two or three minutes, for twenty-one days.",
+        "ro": "De două ori pe zi, privindu-te în ochi, să spui în ce stare ești și pe care o alegi mai departe. Două-trei minute, timp de douăzeci și una de zile."
+      },
+      "modszer": [
+        {
+          "hu": "Reggel és este állj a tükör elé karnyújtásnyira. Nézz az egyik szemedbe, és maradj ott; az arcod többi részével most ne foglalkozz.",
+          "en": "Morning and evening stand at arm’s length from the mirror. Look into one of your eyes and stay there; leave the rest of your face alone for now.",
+          "ro": "Dimineața și seara stai în fața oglinzii, la o lungime de braț. Privește într-unul dintre ochi și rămâi acolo; de restul feței nu te ocupa acum."
+        },
+        {
+          "hu": "Nevezd meg egy szóval, hogy vagy: „feszült”, „álmos”, „derűs”.",
+          "en": "Name in one word how you are: “tense”, “sleepy”, “cheerful”.",
+          "ro": "Spune într-un cuvânt cum ești: „încordat”, „somnoros”, „senin”."
+        },
+        {
+          "hu": "Mondd ki lassan: „Így érzem magam, mert most ezt választom.” Ha tiltakozol ellene, figyeld meg a tiltakozást, és mondd így: „Most ez van bennem, és van benne választásom.”",
+          "en": "Say slowly: “I feel this way because this is what I am choosing now.” If you protest inside, notice the protest and say it like this: “This is what is in me now, and I have a choice in it.”",
+          "ro": "Spune rar: „Mă simt așa pentru că asta aleg acum.” Dacă ceva protestează în tine, observă protestul și spune așa: „Asta e în mine acum și am de ales în privința ei.”"
+        },
+        {
+          "hu": "Tedd hozzá az irányt, egyetlen szóval: „És most azt választom, hogy nyugodt vagyok.” Olyat mondj, amihez van legalább egy emléked.",
+          "en": "Add the direction in a single word: “And now I choose to be calm.” Pick something you have at least one memory of.",
+          "ro": "Adaugă direcția, cu un singur cuvânt: „Și acum aleg să fiu liniștit.” Alege ceva din care ai măcar o amintire."
+        },
+        {
+          "hu": "Maradj a saját tekintetedben öt lélegzetig, és engedd, hogy az arcod, a vállad kövesse a szót.",
+          "en": "Stay in your own gaze for five breaths and let your face and shoulders follow the word.",
+          "ro": "Rămâi în propria privire cinci respirații și lasă fața și umerii să urmeze cuvântul."
+        },
+        {
+          "hu": "Reggel válassz hozzá egy apró tettet, amely ehhez az állapothoz tartozik: lassabban iszod meg a kávét, te köszönsz először. Este írd fel a szót, és azt, megtetted-e.",
+          "en": "In the morning pick a small act that belongs to this state: drink your coffee more slowly, be the first to say hello. In the evening write down the word and whether you did it.",
+          "ro": "Dimineața alege și o faptă mică ce ține de această stare: îți bei cafeaua mai încet, saluți tu primul. Seara notează cuvântul și dacă ai făcut-o."
+        }
+      ],
+      "keret": {
+        "hu": "Jól megy, ha napközben is eszedbe jut a reggeli szó, és egyszer-kétszer már tükör nélkül is tudsz váltani. Az elején sokan zavarba jönnek a saját tekintetüktől; kezdd egy lélegzettel, és naponta adj hozzá egyet. Ha a szó üresen cseng, válassz közelebbit: „derűs” helyett „egy kicsit könnyebb”. Bashar tanításában az állapotot a mögötte álló meggyőződés hozza létre, ezért ha egy szó napokig nem megy, írd fel: miben kellene hinnem ahhoz, hogy ezt válasszam? A huszonegy nap az app javaslata. A végén számold meg, hány napon tetted meg a reggeli apró tettet.",
+        "en": "It is going well if the morning word comes back to you during the day and once or twice you can shift even without a mirror. At first many people are embarrassed by their own gaze; start with one breath and add one each day. If the word rings hollow, choose a nearer one: “a little lighter” instead of “cheerful”. In Bashar’s teaching a state is created by the belief behind it, so if a word does not work for days, write down: what would I have to believe in order to choose this? The twenty-one days are the app’s suggestion. At the end count on how many days you did the small morning act.",
+        "ro": "Merge bine dacă peste zi îți revine în minte cuvântul de dimineață și dacă o dată sau de două ori poți schimba starea și fără oglindă. La început mulți se jenează de propria privire; începe cu o respirație și adaugă câte una pe zi. Dacă cuvântul sună gol, alege unul mai apropiat: „puțin mai ușor” în loc de „senin”. În învățătura lui Bashar starea e creată de convingerea din spatele ei, așa că, dacă un cuvânt nu merge zile la rând, notează: ce ar trebui să cred ca să pot alege asta? Cele douăzeci și una de zile sunt propunerea aplicației. La sfârșit numără în câte zile ai făcut fapta mică de dimineață."
+      },
+      "etika": {
+        "hu": "Gyászban vagy betegségben elég a második lépés: megnevezni, hogy vagy.",
+        "en": "In grief or illness the second step is enough: naming how you are.",
+        "ro": "În doliu sau în boală ajunge al doilea pas: să spui cum ești."
+      },
+      "sorszam": 1
     },
     {
-     "hu": "Ülj le, lélegezz mélyen, és érezd a tested jelen rezgését, majd képzeld, hogy ez a rezgés és a célod ugyanazt a dallamot játssza.",
-     "en": "Sit, breathe deeply, feel your body's present vibration, then imagine that this vibration and your aim play the same melody.",
-     "ro": "Așază-te, respiră adânc, simte vibrația prezentă a corpului tău, apoi imaginează-ți că această vibrație și țelul tău cântă aceeași melodie."
+      "id": "chan-frequency-shift",
+      "mester": "Bashar",
+      "szint": "halado",
+      "sik": "szellem",
+      "elem": "Eter",
+      "cim": {
+        "hu": "Frekvencia-hangolás gyakorlat",
+        "en": "Frequency attunement practice",
+        "ro": "Practica de acordare pe frecvență"
+      },
+      "cel": {
+        "hu": "Hét napon át naponta 15 percben egyetlen kiválasztott állapotra hangolódni, és a hét végén számokkal megnézni, mi változott.",
+        "en": "To attune for 15 minutes a day, over seven days, to a single chosen state, and at the end of the week to look in numbers at what has changed.",
+        "ro": "Să te acordezi șapte zile, câte 15 minute, la o singură stare aleasă și, la sfârșitul săptămânii, să vezi în numere ce s-a schimbat."
+      },
+      "modszer": [
+        {
+          "hu": "Válassz egyetlen célt az egész hétre. Az első héten állapot legyen, amelyet este meg tudsz mérni: „Nyugodt vagyok a reggeli rohanásban.” Külső helyzetet csak a második héttől válassz.",
+          "en": "Choose a single aim for the whole week. In the first week let it be a state you can measure in the evening: “I am calm in the morning rush.” Choose an outer situation only from the second week on.",
+          "ro": "Alege un singur țel pentru toată săptămâna. În prima săptămână să fie o stare pe care o poți măsura seara: „Sunt calm în graba dimineții.” O situație din afară alege abia din a doua săptămână."
+        },
+        {
+          "hu": "0–3. perc, csak az első napon írásban. Írd le a célt öt részlettel: mit látsz, mit hallasz, milyen a tested, milyen a kedved, mit csinál a kezed. A többi napon olvasd fel magadnak lassan.",
+          "en": "Minutes 0–3, in writing on the first day only. Write down the aim with five details: what you see, what you hear, how your body feels, what your mood is, what your hands are doing. On the other days read it slowly to yourself.",
+          "ro": "Minutele 0–3, în scris doar în prima zi. Scrie țelul cu cinci amănunte: ce vezi, ce auzi, cum e corpul, cum e dispoziția, ce fac mâinile. În celelalte zile citește-ți-l rar."
+        },
+        {
+          "hu": "3–7. perc, a mostani hangod. Ülj csukott szemmel, lélegezz mélyen, és figyeld meg, milyen most a tested. Aztán képzeld el, hogy a célnak is van egy dallama, és a tiéd lassan hozzásimul.",
+          "en": "Minutes 3–7, your present note. Sit with closed eyes, breathe deeply and notice what your body is like now. Then imagine that the aim too has a melody, and that yours slowly blends with it.",
+          "ro": "Minutele 3–7, tonul tău de acum. Stai cu ochii închiși, respiră adânc și observă cum e corpul tău acum. Apoi imaginează-ți că și țelul are o melodie, iar a ta se contopește încet cu ea."
+        },
+        {
+          "hu": "7–12. perc, megérkezés. Már ott vagy, belülről nézel ki a jelenetből. Vedd sorra mind az öt részletet, és maradj annál, amelyik a legélőbb. Mosolyodj el, ahogyan akkor tennéd.",
+          "en": "Minutes 7–12, arrival. You are already there, looking out from inside the scene. Go through all five details and stay with the liveliest one. Smile as you would then.",
+          "ro": "Minutele 7–12, sosirea. Ești deja acolo, privești din interiorul scenei. Ia pe rând toate cele cinci amănunte și rămâi la cel mai viu. Zâmbește așa cum ai face-o atunci."
+        },
+        {
+          "hu": "12–15. perc, engedély és elengedés. Mondd ki: „Megengedem magamnak, hogy erre hangolódjak.” Három mély lélegzet, nyisd ki a szemed, és kelj fel valami egyszerű teendőhöz.",
+          "en": "Minutes 12–15, permission and release. Say: “I allow myself to attune to this.” Take three deep breaths, open your eyes, and get up to do something simple.",
+          "ro": "Minutele 12–15, permisiune și eliberare. Spune: „Îmi dau voie să mă acordez la asta.” Trei respirații adânci, deschide ochii și ridică-te pentru o treabă simplă."
+        },
+        {
+          "hu": "Este pontozd 1-től 10-ig, mennyire volt jelen ma az állapot, és írj mellé egyetlen lábnyomot: egybeesést, fordulatot, hangulatot.",
+          "en": "In the evening score from 1 to 10 how present the state was today, and add a single footprint: a coincidence, a turn, a mood.",
+          "ro": "Seara punctează de la 1 la 10 cât de prezentă a fost azi starea și adaugă o singură urmă: o coincidență, o întorsătură, o dispoziție."
+        }
+      ],
+      "keret": {
+        "hu": "A siker jele: a hét végére magasabb az esti szám, vagy hamarabb térsz vissza az állapotba, ha kibillentél. Ha nem jön kép, elég egyetlen hang vagy testi érzés. Ha hamisnak hat az öröm, vedd kisebbre a célt, amíg el nem hiszed.\n\nA hetedik nap után dönts: marad (még dolgozik), cserélem (nem az enyém), vagy kész (magától jön). Csak ezután kezdj újat.\n\nA párhuzamos valóságok a hagyomány állítása. Itt munkamodellként szolgálnak, az értéküket a tisztább állapot és a bátrabb tett adja.",
+        "en": "Sign of success: by the end of the week the evening number is higher, or you return to the state sooner when you have been thrown out of it. If no image comes, a single sound or bodily feeling is enough. If the joy feels false, make the aim smaller until you believe it.\n\nAfter the seventh day decide: it stays (it is still at work), I change it (it is not mine), or it is done (it comes by itself). Only then begin a new one.\n\nParallel realities are the tradition’s claim. Here they serve as a working model; their worth is in the clearer state and the braver act.",
+        "ro": "Semnul reușitei: la sfârșitul săptămânii numărul de seară e mai mare sau te întorci mai repede în stare când ai fost scos din ea. Dacă nu vine nicio imagine, ajunge un singur sunet sau o senzație din corp. Dacă bucuria sună fals, micșorează țelul până îl crezi.\n\nDupă ziua a șaptea hotărăște: rămâne (încă lucrează), îl schimb (nu e al meu) sau e gata (vine de la sine). Abia apoi începe altul.\n\nRealitățile paralele sunt afirmația tradiției. Aici servesc drept model de lucru; valoarea lor stă în starea mai limpede și în fapta mai curajoasă."
+      },
+      "sorszam": 2
     },
     {
-     "hu": "Ne az „odaérést” képzeld, hanem a „már ott vagyok” érzését: láss, hallj, érezz a célban, és éld át a megérkezés örömét.",
-     "en": "Do not imagine 'arriving' but the feeling of 'I am already there': see, hear and feel within the aim, and live the joy of having arrived.",
-     "ro": "Nu-ți imagina «sosirea», ci sentimentul «sunt deja acolo»: vezi, auzi și simte din interiorul țelului și trăiește bucuria de a fi ajuns."
+      "id": "chan-permission-slip",
+      "mester": "Ryokah",
+      "szint": "kezdo",
+      "sik": "lelek",
+      "cim": {
+        "hu": "Engedély-cédula készítése",
+        "en": "Making a permission slip",
+        "ro": "Crearea unui bilet de permisiune"
+      },
+      "cel": {
+        "hu": "Személyes jelet készíteni, amelyre két hét múlva fél perc alatt előjön a kívánt állapot. A tanítás szerint a jel csak híd, az erő benned van.",
+        "en": "To make a personal sign at which, two weeks from now, the desired state comes up within half a minute. According to the teaching the sign is only a bridge; the power is in you.",
+        "ro": "Să faci un semn personal la care, peste două săptămâni, starea dorită apare într-o jumătate de minut. Potrivit învățăturii, semnul e doar o punte; puterea e în tine."
+      },
+      "modszer": [
+        {
+          "hu": "Válassz egyetlen állapotot, amelyre a következő hetekben szükséged lesz, és foglald engedélybe. Például: „Megengedem magamnak, hogy nyugodt legyek.”",
+          "en": "Choose a single state you will need in the coming weeks and put it into a permission. For example: “I allow myself to be calm.”",
+          "ro": "Alege o singură stare de care vei avea nevoie în săptămânile următoare și pune-o într-o permisiune. De exemplu: „Îmi dau voie să fiu calm.”"
+        },
+        {
+          "hu": "Válassz hozzá hordozót, amely mindig nálad van: egy kis tárgyat, egy mozdulatot vagy egy ujjtartást. Például a hüvelyk- és a középső ujjad összeérintését.",
+          "en": "Choose a carrier for it that is always with you: a small object, a gesture or a finger posture. For example, touching your thumb and middle finger together.",
+          "ro": "Alege-i un purtător pe care îl ai mereu la tine: un obiect mic, un gest sau o poziție a degetelor. De exemplu, atingerea degetului mare de cel mijlociu."
+        },
+        {
+          "hu": "Töltsd fel. Amikor az állapot magától megjelenik, például egy jó séta végén, végezd el a mozdulatot vagy fogd meg a tárgyat, mondd ki magadban a mondatot, és maradj így három lélegzetig. Ez 5–7 alkalom legyen, két hét alatt.",
+          "en": "Charge it. When the state appears by itself, for example at the end of a good walk, make the gesture or hold the object, say the sentence silently, and stay so for three breaths. Let there be 5–7 such occasions within two weeks.",
+          "ro": "Încarcă-l. Când starea apare de la sine, de pildă la sfârșitul unei plimbări bune, fă gestul sau ține obiectul, spune propoziția în gând și rămâi așa trei respirații. Să fie 5–7 asemenea prilejuri în două săptămâni."
+        },
+        {
+          "hu": "Próbáld ki egy közömbös percben, például sorban állás közben. Akkor kész, ha a jel fél percen belül legalább ötösre hozza meg az állapotot egy tízes skálán.",
+          "en": "Test it in a neutral minute, while standing in a queue for example. It is ready when within half a minute the sign brings the state to at least a five on a scale of ten.",
+          "ro": "Încearcă-l într-un minut neutru, de pildă stând la coadă. E gata când semnul aduce starea, într-o jumătate de minut, cel puțin la cinci pe o scară de zece."
+        },
+        {
+          "hu": "Vidd éles helyzetbe. Közvetlenül egy nehéz beszélgetés, telefonhívás vagy vizsga előtt használd a jelet, mondd ki a mondatot, és csak három lélegzet után kezdj bele.",
+          "en": "Take it into a real situation. Right before a difficult conversation, phone call or exam use the sign, say the sentence, and begin only after three breaths.",
+          "ro": "Du-l într-o situație reală. Chiar înaintea unei discuții grele, a unui telefon sau a unui examen folosește semnul, spune propoziția și începe abia după trei respirații."
+        },
+        {
+          "hu": "Egy hónap után hetente egyszer próbáld meg jel nélkül, csak a mondattal. Ha az állapot így is megjön, a cédulát elteheted.",
+          "en": "After a month try it once a week without the sign, with the sentence only. If the state comes even so, you can put the slip away.",
+          "ro": "După o lună încearcă o dată pe săptămână fără semn, doar cu propoziția. Dacă starea vine și așa, poți pune biletul deoparte."
+        }
+      ],
+      "keret": {
+        "hu": "Az engedély-cédula fogalma Bashar tanításából jön, Ryokah fejlesztette tovább. A lényege mindkettőjüknél ugyanaz: az eszköz híd, az erő a tiéd.\n\nA siker jele: a jel után megváltozik a légzésed vagy a tartásod. Ha a próba ötnél kevesebbet ad, tölts rá még három-négy alkalommal, vagy válassz olyan hordozót, amelyhez igazi emléked kötődik. Ha megkopik, nem romlott el: egy erős pillanatban töltsd újra.",
+        "en": "The concept of the permission slip comes from Bashar’s teaching; Ryokah developed it further. Its essence is the same with both: the tool is a bridge, the power is yours.\n\nSign of success: after the sign your breathing or your posture changes. If the test gives less than five, charge it three or four more times, or choose a carrier to which a real memory is attached. If it wears thin, it is not broken: charge it again in a strong moment.",
+        "ro": "Noțiunea de bilet de permisiune vine din învățătura lui Bashar; Ryokah a dezvoltat-o mai departe. Esența e aceeași la amândoi: unealta e o punte, puterea e a ta.\n\nSemnul reușitei: după semn ți se schimbă respirația sau ținuta. Dacă proba dă sub cinci, mai încarcă-l de trei-patru ori sau alege un purtător de care te leagă o amintire adevărată. Dacă se tocește, nu s-a stricat: încarcă-l din nou într-o clipă puternică."
+      },
+      "sorszam": 3
     },
     {
-     "hu": "Zárd egy csendes engedéllyel — „megengedem magamnak, hogy erre hangolódjak” —, majd teljesen engedd el, minden elvárás nélkül a kimenetel felé.",
-     "en": "Close with a quiet permission — 'I allow myself to attune to this' — then let it go completely, with no insistence on the outcome.",
-     "ro": "Încheie cu o permisiune liniștită — «Îmi permit să mă acordez la asta» — apoi lasă totul complet, fără a insista asupra rezultatului."
+      "id": "chan-fermentation-rot",
+      "mester": "Ryokah",
+      "szint": "halado",
+      "sik": "lelek",
+      "elem": "Fold",
+      "cim": {
+        "hu": "Fermentáció — a szent bomlás",
+        "en": "Fermentation — the sacred rot",
+        "ro": "Fermentația — putrezirea sacră"
+      },
+      "cel": {
+        "hu": "Egy széteső szerep, kapcsolat vagy életszakasz mellett türelmesen jelen lenni napi tíz percben, legfeljebb negyven napig, amíg meg nem látod, mi sarjad a helyén.",
+        "en": "To be patiently present, ten minutes a day for forty days at most, beside a role, relationship or chapter of life that is falling apart, until you see what is sprouting in its place.",
+        "ro": "Să fii prezent cu răbdare, zece minute pe zi, cel mult patruzeci de zile, lângă un rol, o relație sau o etapă a vieții care se destramă, până vezi ce încolțește în loc."
+      },
+      "modszer": [
+        {
+          "hu": "Írd le egy mondatban, mi bomlik: „Véget ért a kapcsolatunk”, vagy „Már nem az vagyok, aki mindenkinek segít.” Tedd mellé a mai dátumot, és számolj ki negyven napot.",
+          "en": "Write in one sentence what is decaying: “Our relationship has ended”, or “I am no longer the one who helps everybody.” Put today’s date beside it and count out forty days.",
+          "ro": "Scrie într-o propoziție ce se descompune: „S-a încheiat relația noastră” sau „Nu mai sunt cel care ajută pe toată lumea.” Pune alături data de azi și numără patruzeci de zile."
+        },
+        {
+          "hu": "Naponta ülj le tíz percre, ugyanabban az órában, telefon nélkül. Vegyél három hosszú lélegzetet, a kezed legyen a hasadon.",
+          "en": "Sit down for ten minutes every day, at the same hour, without the phone. Take three long breaths, with your hand on your belly.",
+          "ro": "Așază-te zilnic zece minute, la aceeași oră, fără telefon. Respiră lung de trei ori, cu mâna pe burtă."
+        },
+        {
+          "hu": "Az első öt percben kérdezd meg: mi bomlik bennem ma? Ne javítsd, ne magyarázd. Nevezd meg, hol érzed a testedben, és maradj mellette. A gazda sem húzgálja a csírát a földből.",
+          "en": "In the first five minutes ask: what is decaying in me today? Do not repair or explain it. Name where you feel it in your body, and stay beside it. The farmer does not tug at the sprout either.",
+          "ro": "În primele cinci minute întreabă: ce se descompune azi în mine? Nu repara, nu explica. Numește locul din corp unde îl simți și rămâi lângă el. Nici țăranul nu trage plăntuța din pământ ca să crească."
+        },
+        {
+          "hu": "A második öt percben kérdezd meg: mi mozdul? Bármilyen apró dolog számít: egy érdeklődés, egy ismeretlen utca, egy kedv, amely rég nem volt.",
+          "en": "In the second five minutes ask: what is stirring? Anything small counts: an interest, an unknown street, an appetite you have not had for a long time.",
+          "ro": "În următoarele cinci minute întreabă: ce se mișcă? Contează orice lucru mic: un interes, o stradă necunoscută, un chef pe care nu l-ai mai avut demult."
+        },
+        {
+          "hu": "Írj két rövid sort a naplóba: „Bomlik: …” és „Mozdul: …”. Ha az egyik üres, hagyd üresen.",
+          "en": "Write two short lines in the diary: “Decaying: …” and “Stirring: …”. If one is empty, leave it empty.",
+          "ro": "Scrie două rânduri scurte în jurnal: „Se descompune: …” și „Se mișcă: …”. Dacă unul e gol, lasă-l gol."
+        },
+        {
+          "hu": "Hetente egyszer olvasd vissza a hét napot, és karikázd be, ami a „Mozdul” sorban kétszer is szerepel. Tedd meg a héten a legkisebb változatát.",
+          "en": "Once a week read back the seven days and circle whatever appears twice in the “Stirring” line. Do its smallest version during the coming week.",
+          "ro": "O dată pe săptămână recitește cele șapte zile și încercuiește ce apare de două ori la „Se mișcă”. Fă în săptămâna care vine varianta lui cea mai mică."
+        }
+      ],
+      "keret": {
+        "hu": "Az alkímiában a rothadás az a szakasz, amelyben a régi forma elengedi az anyagát. Ryokah lélektani képként használja: a bomlás termőtalaj.\n\nA vége jele: három egymást követő napon többet írsz az új mozgásról, mint a veszteségről. Ekkor jöhet a „Desztilláció — a lényeg kinyerése”, utána a „Koaguláció — a napi horgony-tett”. Ha a negyvenedik napon még nincs új, hagyd abba az üléseket, és élj egy hónapot rendes ritmusban: evés, alvás, mozgás, emberek. A csíra sokszor akkor bújik ki, amikor már nem nézed.\n\nHa elakadsz: ha minden nap ugyanazt írod, változtass a helyen; menj ki, és tedd ugyanezt egy padon.",
+        "en": "In alchemy putrefaction is the stage in which the old form lets go of its matter. Ryokah uses it as a psychological image: decay is fertile soil.\n\nThe sign that it is over: on three days in a row you write more about the new stirring than about the loss. Then “Distillation — extracting the essence” can come, and after it “Coagulation — the daily anchor-deed”. If on the fortieth day there is still nothing new, stop the sittings and live for a month in an ordinary rhythm: food, sleep, movement, people. The sprout often comes out when you are no longer watching.\n\nIf you get stuck: if you write the same thing every day, change the place; go out and do the same on a bench.",
+        "ro": "În alchimie, putrefacția este etapa în care vechea formă își lasă materia. Ryokah o folosește ca imagine psihologică: descompunerea e pământ roditor.\n\nSemnul sfârșitului: trei zile la rând scrii mai mult despre mișcarea nouă decât despre pierdere. Atunci poate veni „Distilare — extragerea esenței”, iar după ea „Coagulare — fapta-ancoră zilnică”. Dacă în ziua a patruzecea nu e încă nimic nou, oprește ședințele și trăiește o lună într-un ritm obișnuit: mâncare, somn, mișcare, oameni. Plăntuța iese adesea când n-o mai privești.\n\nDacă te împotmolești: dacă scrii zilnic același lucru, schimbă locul; ieși și fă la fel pe o bancă."
+      },
+      "etika": {
+        "hu": "Ha a nap nagyobb részét reménytelennek érzed, ne egyedül vidd: mondd el valakinek, akiben bízol, és kérj hozzá szakembert.",
+        "en": "If most of the day feels hopeless, do not carry it alone: tell someone you trust, and ask a professional to help with it.",
+        "ro": "Dacă cea mai mare parte a zilei ți se pare fără speranță, nu o duce singur: spune-i cuiva în care ai încredere și cere și ajutorul unui specialist."
+      },
+      "sorszam": 4
     },
     {
-     "hu": "A következő napokban jegyezd a „lábnyomokat”: szinkronicitások, váratlan fordulatok, hangulatváltások — és hetente olvasd vissza.",
-     "en": "In the following days record the 'footprints': synchronicities, unexpected turns, mood shifts — and re-read them weekly.",
-     "ro": "În zilele următoare notează «urmele»: sincronicități, cotituri neașteptate, schimbări de dispoziție — și recitește-le săptămânal."
+      "id": "chan-distillation-essence",
+      "mester": "Ryokah",
+      "szint": "halado",
+      "sik": "szellem",
+      "elem": "Levego",
+      "cim": {
+        "hu": "Desztilláció — a lényeg kinyerése",
+        "en": "Distillation — extracting the essence",
+        "ro": "Distilare — extragerea esenței"
+      },
+      "cel": {
+        "hu": "Esti tíz percben egy erős élményből kiemelni azt az egy mondatot, amelyet érdemes továbbvinni.",
+        "en": "In ten minutes in the evening, to draw from a strong experience the one sentence that is worth carrying forward.",
+        "ro": "În zece minute, seara, să scoți dintr-o trăire puternică acea singură propoziție care merită dusă mai departe."
+      },
+      "modszer": [
+        {
+          "hu": "Este, lefekvés előtt ülj le füzettel, és állíts be tíz percet. Válassz a napból egyetlen élményt, amely még mozog benned.",
+          "en": "In the evening before bed sit down with a notebook and set ten minutes. Choose a single experience from the day that is still moving in you.",
+          "ro": "Seara, înainte de culcare, așază-te cu un caiet și pune zece minute pe ceas. Alege din zi o singură trăire care încă se mișcă în tine."
+        },
+        {
+          "hu": "Három percig írd le a nyers tényeket, ahogy egy kamera látta volna. Például: „A megbeszélésen félbeszakított. Elhallgattam.”",
+          "en": "For three minutes write down the raw facts as a camera would have seen them. For example: “He interrupted me at the meeting. I fell silent.”",
+          "ro": "Trei minute scrie faptele brute, așa cum le-ar fi văzut o cameră. De exemplu: „M-a întrerupt la ședință. Am tăcut.”"
+        },
+        {
+          "hu": "Írd alá az érzést egy szóval, és hogy hol volt a testedben: „szégyen, a torkomban”.",
+          "en": "Below it write the feeling in one word, and where it was in your body: “shame, in my throat”.",
+          "ro": "Dedesubt scrie sentimentul într-un cuvânt și unde era în corp: „rușine, în gât”."
+        },
+        {
+          "hu": "Tedd fel a kérdést, és írd le az első három választ: „Mit kellene igaznak hinnem ahhoz, hogy ezt érezzem?” Például: „Amit mondok, nem fontos.”",
+          "en": "Ask the question and write down the first three answers: “What would I have to believe to be true in order to feel this?” For example: “What I say is not important.”",
+          "ro": "Pune întrebarea și scrie primele trei răspunsuri: „Ce ar trebui să cred că e adevărat ca să simt asta?” De exemplu: „Ce spun eu nu e important.”"
+        },
+        {
+          "hu": "Fogalmazd meg a párlatot egyetlen mondatban, amely belefér egy kilégzésbe: mit viszel tovább ebből? Például: „Legközelebb befejezem a mondatomat.”",
+          "en": "Put the distillate into a single sentence that fits into one out-breath: what do you carry forward from this? For example: “Next time I will finish my sentence.”",
+          "ro": "Formulează distilatul într-o singură propoziție care încape într-o expirație: ce duci mai departe din asta? De exemplu: „Data viitoare îmi termin propoziția.”"
+        },
+        {
+          "hu": "Olvasd fel hangosan, csukd be a füzetet, és végy három lélegzetet. Ma már ne térj vissza hozzá.",
+          "en": "Read it aloud, close the notebook and take three breaths. Do not return to it today.",
+          "ro": "Citește-o cu voce tare, închide caietul și respiră de trei ori. Azi nu te mai întoarce la ea."
+        },
+        {
+          "hu": "Három-négy hét múlva vedd elő ugyanazt a témát, és írj új párlatot a régi elolvasása nélkül. Utána hasonlítsd össze a kettőt.",
+          "en": "Three or four weeks later take up the same theme and write a new distillate without reading the old one. Then compare the two.",
+          "ro": "Peste trei-patru săptămâni reia aceeași temă și scrie un distilat nou, fără să-l citești pe cel vechi. Apoi compară-le."
+        }
+      ],
+      "keret": {
+        "hu": "Hogy az érzés egy hiedelem lenyomata, az Ryokah munkahipotézise; a saját tapasztalatodon mérd le. Akkor sikerült, ha a mondat rövidebb, mint a történet, és könnyebb szívvel olvasod, mint a tényeket. Ha a párlat vádként hangzik („ő sosem figyel rám”), kérdezd meg: és ez rólam mit mond? Ha nem jön mondat, hagyd ott a tényeknél, és folytasd másnap. Hetente két-három alkalom elég.",
+        "en": "That a feeling is the imprint of a belief is Ryokah's working hypothesis; measure it by your own experience. It has succeeded when the sentence is shorter than the story and lighter to read than the facts were. If the distillate sounds like an accusation (“he never listens to me”), ask: and what does this say about me? If no sentence comes, leave it at the facts and go on the next day. Two or three times a week are enough.",
+        "ro": "Că sentimentul e amprenta unei credințe este ipoteza de lucru a lui Ryokah; măsoar-o cu propria ta experiență. A reușit când propoziția e mai scurtă decât povestea și mai ușor de citit decât au fost faptele. Dacă distilatul sună ca o acuzație („nu mă ascultă niciodată”), întreabă: și ce spune asta despre mine? Dacă nu vine nicio propoziție, rămâi la fapte și continuă a doua zi. Ajung două-trei ori pe săptămână."
+      },
+      "sorszam": 5
+    },
+    {
+      "id": "chan-coagulation-deed",
+      "mester": "Ryokah",
+      "szint": "halado",
+      "sik": "test",
+      "elem": "Fold",
+      "cim": {
+        "hu": "Koaguláció — a napi horgony-tett",
+        "en": "Coagulation — the daily anchor-deed",
+        "ro": "Coagulare — fapta-ancoră zilnică"
+      },
+      "cel": {
+        "hu": "Egy felismerésedet naponta egyetlen kis tettel testbe írni, hogy két hét múlva ne kelljen már emlékezned rá. Reggel három perc, napközben a tett, este egy sor.",
+        "en": "Writing one realization of yours into the body with a single small deed a day, so that in two weeks you no longer have to remember it. Three minutes in the morning, the deed during the day, one line in the evening.",
+        "ro": "Să înscrii o înțelegere a ta în corp cu o singură faptă mică pe zi, ca peste două săptămâni să nu mai trebuiască să ți-o amintești. Dimineața trei minute, peste zi fapta, seara un rând."
+      },
+      "modszer": [
+        {
+          "hu": "Vedd elő a párlat-mondatodat a „Desztilláció — a lényeg kinyerése” gyakorlatból, például: „A hangomnak helye van.” Írd egy kártyára; két hétig ez marad.",
+          "en": "Take out your distillate sentence from the practice “Distillation — extracting the essence”, for example: “My voice has a place.” Write it on a card; it stays for two weeks.",
+          "ro": "Scoate-ți propoziția-distilat din practica „Distilare — extragerea esenței”, de pildă: „Vocea mea are un loc.” Scrie-o pe un cartonaș; rămâne aceeași două săptămâni."
+        },
+        {
+          "hu": "Reggel olvasd fel, és írj alá három tettet, amelyet ma megtehetsz belőle, mindegyiket öt percen belül. Válaszd a legkisebbet, amelytől mégis megdobban a szíved.",
+          "en": "In the morning read it aloud, and write under it three deeds you can do from it today, each within five minutes. Choose the smallest one that still makes your heart beat faster.",
+          "ro": "Dimineața citește-o cu voce tare și scrie sub ea trei fapte pe care le poți face azi din ea, fiecare în cel mult cinci minute. Alege-o pe cea mai mică dintre cele care totuși îți fac inima să bată mai tare."
+        },
+        {
+          "hu": "Írd mellé, hol és mikor: „A délelőtti megbeszélésen egyszer megszólalok, mielőtt kérdeznének.”",
+          "en": "Write beside it where and when: “At the morning meeting I will speak once before I am asked.”",
+          "ro": "Scrie alături unde și când: „La ședința de dimineață iau cuvântul o dată înainte să fiu întrebat.”"
+        },
+        {
+          "hu": "Amikor eljön a pillanat, tedd a talpad laposan a földre, lélegezz ki, és tedd meg. Ne vezesd be, és ne magyarázd meg utána.",
+          "en": "When the moment comes, put your feet flat on the ground, breathe out, and do it. Do not introduce it, and do not explain it afterwards.",
+          "ro": "Când vine clipa, pune tălpile bine pe pământ, expiră și fă-o. Nu o introduce și nu o explica după aceea."
+        },
+        {
+          "hu": "Állj meg utána egy lélegzetre, és vedd észre, hol érzed a testedben, hogy megtörtént.",
+          "en": "Afterwards stop for one breath, and notice where in your body you feel that it has happened.",
+          "ro": "După ea oprește-te o respirație și observă unde simți în corp că s-a întâmplat."
+        },
+        {
+          "hu": "Este írd a kártya hátuljára a tettet és egy számot 1-től 5-ig: mennyi erőfeszítés kellett hozzá.",
+          "en": "In the evening write on the back of the card the deed and a number from 1 to 5: how much effort it took.",
+          "ro": "Seara scrie pe spatele cartonașului fapta și un număr de la 1 la 5: cât efort ți-a cerut."
+        }
+      ],
+      "keret": {
+        "hu": "A mondat akkor szilárdult meg, ha a számok lejjebb mentek 4-ről 2-re, vagy azon kapod magad, hogy a tettet észre sem vetted. Ha elmarad egy nap, másnap a három jelölt közül a legkisebbet tedd meg, akár üzenetben. Ha a tett mindig túl nagy, kérdezd meg: mi volna ennek a tizede? Két hét után válassz új mondatot. Ryokah az utolsó fázisban azt tanítja, hogy a felismerés önmagában elpárolog, és a test a pecsét: amit a test megtesz, azt a tudat elhiszi.",
+        "en": "The sentence has solidified if the numbers have gone down from 4 to 2, or you catch yourself having done the deed without noticing. If a day is missed, the next day do the smallest of the three candidates, by message if need be. If the deed is always too big, ask: what would be a tenth of this? After two weeks choose a new sentence. In the last phase Ryokah teaches that insight alone evaporates, and that the body is the seal: what the body does, the mind believes.",
+        "ro": "Propoziția s-a întărit dacă numerele au coborât de la 4 la 2 sau dacă te prinzi că ai făcut fapta fără să-ți dai seama. Dacă sari o zi, a doua zi fă-o pe cea mai mică dintre cele trei, chiar și printr-un mesaj. Dacă fapta e mereu prea mare, întreabă-te: care ar fi a zecea parte din ea? După două săptămâni alege o propoziție nouă. În ultima fază Ryokah învață că înțelegerea singură se evaporă și că trupul e pecetea: ce face corpul, mintea crede."
+      },
+      "sorszam": 6
+    },
+    {
+      "id": "chan-spell-crafting",
+      "mester": "Ryokah",
+      "szint": "mester",
+      "sik": "szellem",
+      "cim": {
+        "hu": "Varázslat-készítés hét lépésben",
+        "en": "Spell crafting in seven steps",
+        "ro": "Crearea vrăjii în șapte pași"
+      },
+      "cel": {
+        "hu": "Egy szándékot strukturált, jelképes teremtő aktusként megkomponálni, majd elengedni — a hangsúly a tiszta megfogalmazáson, az átélt érzelmen és a görcs elengedésén.",
+        "en": "To compose an intention as a structured, symbolic creative act and then release it — the emphasis on clear wording, felt emotion and letting go of the clench.",
+        "ro": "A compune o intenție ca act creativ structurat, simbolic, și apoi a o elibera — accentul pe formulare clară, emoție simțită și renunțarea la strânsoare."
+      },
+      "modszer": [
+        {
+          "hu": "Tiszta szándék (0–1. perc). Mondd ki pontosan, jelen időben, magadról. Kövessünk végig egy példát, egy nehéz beszélgetést az apáddal: „Nyugodtan beszélek apámmal, és végighallgatom.”",
+          "en": "Clear intent (minute 0–1). State it precisely, in the present tense, about yourself. Let us follow one example through, a difficult talk with your father: “I speak calmly with my father, and I hear him out.”",
+          "ro": "Intenție clară (minutul 0–1). Spune-o precis, la timpul prezent, despre tine. Să urmărim un exemplu până la capăt, o discuție grea cu tatăl tău: „Vorbesc liniștit cu tata și îl ascult până la capăt.”"
+        },
+        {
+          "hu": "Tiszta alap (1–3. perc). Tedd rendbe magad körül az asztalt, ülj le, és vegyél tíz lassú lélegzetet. Ha van hozzá gyakorlatod, vidd át magadon a Lila Lángot.",
+          "en": "A clean base (minutes 1–3). Tidy the table around you, sit down and take ten slow breaths. If you have practice in it, let the Violet Flame pass through you.",
+          "ro": "O bază curată (minutele 1–3). Fă ordine pe masa din jurul tău, așază-te și respiră rar de zece ori. Dacă ai exercițiu, lasă Flacăra Violetă să treacă prin tine."
+        },
+        {
+          "hu": "Jelkép és feltöltés (3–8. perc). Válassz egy hordozót, amelynek neked jelentése van: színt, tárgyat, mozdulatot. A példában egy kék kő, a kék a nyugodt beszéd színe. Tartsd a tenyeredben, és minden kilégzéssel mondd bele halkan a mondatot.",
+          "en": "Symbol and charging (minutes 3–8). Choose a carrier that means something to you: a colour, an object, a gesture. In the example it is a blue stone, blue being the colour of calm speech. Hold it in your palm, and with every out-breath say the sentence softly into it.",
+          "ro": "Simbol și încărcare (minutele 3–8). Alege un purtător care înseamnă ceva pentru tine: o culoare, un obiect, un gest. În exemplu e o piatră albastră, albastrul fiind culoarea vorbei liniștite. Ține-o în palmă și, la fiecare expirație, rostește încet propoziția în ea."
+        },
+        {
+          "hu": "Átélt kép (8–13. perc). Lépj be a jelenetbe, mintha most történne. Apád konyhájában ülsz, halk a hangod, a vállad laza, ő mond valamit, és te kivárod a végét. A kezed a mellkasodon: ez a mozdulat fogja később visszahozni az érzést.",
+          "en": "The lived image (minutes 8–13). Step into the scene as if it were happening now. You are sitting in your father’s kitchen, your voice is low, your shoulders loose; he says something, and you wait until he has finished. Your hand is on your chest: this gesture will bring the feeling back later.",
+          "ro": "Imaginea trăită (minutele 8–13). Intră în scenă ca și cum s-ar petrece acum. Stai în bucătăria tatălui tău, ai vocea joasă, umerii destinși; el spune ceva, iar tu aștepți până termină. Mâna e pe piept: gestul acesta va readuce mai târziu senzația."
+        },
+        {
+          "hu": "Pecsét (13–14. perc). Zárd le egyetlen határozott tettel. A példában leteszed a követ, és kimondod: „Elkészült. Legyen mindkettőnk javára.”",
+          "en": "Seal (minute 13–14). Close it with one decisive act. In the example you put the stone down and say: “It is done. May it serve us both.”",
+          "ro": "Pecete (minutul 13–14). Închide cu un singur act hotărât. În exemplu pui piatra jos și spui: „E gata. Să fie spre binele amândurora.”"
+        },
+        {
+          "hu": "Engedély (14–15. perc). Mondd ki: „Megengedem magamnak, hogy ez így legyen.” Aztán kérdezd meg: mi szól bennem ellene? Ha jön rá válasz, például „úgysem figyel rám”, írd fel, és előbb azzal a mondattal dolgozz a Hiedelem-boncolóban.",
+          "en": "Permission (minute 14–15). Say: “I allow myself to have it so.” Then ask: what in me speaks against it? If an answer comes, for example “he never listens to me anyway”, write it down and work with that sentence first in the Belief dissector.",
+          "ro": "Permisiune (minutul 14–15). Spune: „Îmi dau voie să fie așa.” Apoi întreabă: ce se împotrivește în mine? Dacă vine un răspuns, de pildă „oricum nu mă ascultă”, scrie-l și lucrează întâi cu propoziția aceea în unealta „Belief dissector”."
+        },
+        {
+          "hu": "Engedés és tett. Még aznap tegyél egy valódi lépést; a példában felhívod apádat, és megbeszélitek a vasárnapot. Írd a naplóba a mondatot, a jelképet, a pecsétet, a mai dátumot és a harminc nappal későbbit. Addig ne ellenőrizgesd.",
+          "en": "Release and act. Take a real step the same day; in the example you call your father and agree on Sunday. Write in the diary the sentence, the symbol, the seal, today’s date and the date thirty days from now. Until then do not keep checking.",
+          "ro": "Eliberare și faptă. Fă în aceeași zi un pas adevărat; în exemplu îl suni pe tata și vă înțelegeți pentru duminică. Scrie în jurnal propoziția, simbolul, pecetea, data de azi și cea de peste treizeci de zile. Până atunci nu tot verifica."
+        }
+      ],
+      "keret": {
+        "hu": "Ryokah hét lépése a figyelmet, az érzelmet és a cselekvést állítja egyetlen célra. Az eredményt abban mérd, mit tettél másképp, és mi alakult ettől.\n\nA siker jele: a pecsét után megkönnyebbülsz, és a mai lépést szívesen teszed meg. Ha üres maradt a kép, egy valódi emlékből indulj, amikor már sikerült valami hasonló. Ha állandóan visszatérsz rá gondolatban, érintsd meg a mellkasodat, és menj vissza a dolgodhoz.\n\nHarminc nap múlva olvasd vissza, és írd mellé, mi történt. Addig ugyanarra a célra ne készíts újat.",
+        "en": "Ryokah’s seven steps turn attention, emotion and action towards a single aim. Measure the result by what you did differently, and what took shape from it.\n\nSign of success: after the seal you feel relief, and you take today’s step gladly. If the image stayed empty, start from a real memory of a time when something similar succeeded. If you keep returning to it in thought, touch your chest and go back to what you were doing.\n\nIn thirty days read it back and write beside it what happened. Until then do not make a new one for the same aim.",
+        "ro": "Cei șapte pași ai lui Ryokah îndreaptă atenția, emoția și fapta spre un singur țel. Măsoară rezultatul în ce ai făcut altfel și în ce s-a legat de aici.\n\nSemnul reușitei: după pecete simți ușurare, iar pasul de azi îl faci cu drag. Dacă imaginea a rămas goală, pornește de la o amintire adevărată, când ți-a reușit ceva asemănător. Dacă te tot întorci la ea cu gândul, atinge-ți pieptul și revino la treaba ta.\n\nPeste treizeci de zile recitește și scrie alături ce s-a întâmplat. Până atunci nu face alta pentru același țel."
+      },
+      "etika": {
+        "hu": "A mondat mindig rólad szóljon. A példában a te nyugalmad és figyelmed a cél, az apád válasza az övé marad.",
+        "en": "Let the sentence always be about you. In the example the aim is your own calm and attention; your father’s answer remains his.",
+        "ro": "Propoziția să fie mereu despre tine. În exemplu, țelul e liniștea și atenția ta; răspunsul tatălui rămâne al lui."
+      },
+      "pecset": true,
+      "sorszam": 7
+    },
+    {
+      "id": "chan-violet-flame",
+      "mester": "Saint Germain",
+      "szint": "kezdo",
+      "sik": "lelek",
+      "elem": "Tuz",
+      "cim": {
+        "hu": "Lila Láng transzmutáció",
+        "en": "Violet Flame transmutation",
+        "ro": "Transmutarea Flăcării Violete"
+      },
+      "cel": {
+        "hu": "Egyetlen megnevezett terhet hét napon át, napi 15 percben átadni a lila lángnak, szóval és képpel, és számmal követni, hogyan könnyebbül.",
+        "en": "To hand a single named burden over to the violet flame, in word and image, for 15 minutes a day over seven days, and to follow in numbers how it lightens.",
+        "ro": "Să dai flăcării violete o singură povară numită, prin cuvânt și imagine, 15 minute pe zi, șapte zile, și să urmărești în numere cum se ușurează."
+      },
+      "modszer": [
+        {
+          "hu": "Válassz egyetlen terhet, és nevezd meg pontosan: „a harag, amiért a testvérem nem jött el a születésnapomra”. Írd fel, 1-től 10-ig mennyire nyom most. Hét napig ugyanezzel dolgozz.",
+          "en": "Choose a single burden and name it precisely: “the anger because my brother did not come to my birthday”. Write down from 1 to 10 how heavily it weighs now. Work with this same one for seven days.",
+          "ro": "Alege o singură povară și numește-o precis: „supărarea că fratele meu nu a venit la ziua mea”. Scrie, de la 1 la 10, cât de mult apasă acum. Lucrează cu aceeași timp de șapte zile."
+        },
+        {
+          "hu": "0–4. perc, megszólítás és fényoszlop. Ülj egyenes háttal, és képzelj magad köré egy fehér fényoszlopot a fejed fölül a talpadig. Szólítsd meg hangosan a lángot, és mondd ki, mit adsz át neki. Például: „Lila láng, neked adom a haragot, amiért a testvérem nem jött el.”",
+          "en": "Minutes 0–4, address and pillar of light. Sit with a straight back and imagine around you a pillar of white light, from above your head down to your soles. Address the flame aloud and say what you are handing over to it. For example: “Violet flame, I give you the anger because my brother did not come.”",
+          "ro": "Minutele 0–4, chemarea și stâlpul de lumină. Stai cu spatele drept și imaginează-ți în jurul tău un stâlp de lumină albă, de deasupra capului până la tălpi. Cheamă flacăra cu voce tare și spune ce îi dai. De exemplu: „Flacără violetă, îți dau supărarea că fratele meu nu a venit.”"
+        },
+        {
+          "hu": "4–11. perc, dekrétum. Mondd hangosan újra meg újra ezt a négy sort, előbb lassan, soronként egy kilégzéssel, aztán egyre élénkebben:\n„Lila láng, járj át ma engem,\nami nehéz, oldjad bennem.\nAmi volt, az füstté válik,\nszívem tiszta, és világít.”",
+          "en": "Minutes 4–11, the decree. Say these four lines aloud again and again, slowly at first, one out-breath to a line, then more and more lively:\n“Violet flame, pass through me now,\nloosen what is hard to bear.\nWhat has been turns into smoke,\nmy heart is clear, and light is there.”",
+          "ro": "Minutele 4–11, decretul. Rostește cu voce tare, iar și iar, aceste patru versuri, întâi rar, câte o expirație la fiecare vers, apoi tot mai viu:\n„Violetă flacără, treci prin mine,\nia povara care mă ține.\nCe-a fost se face fum ușor,\ninima-mi e limpede izvor.”"
+        },
+        {
+          "hu": "11–14. perc, a láng képe. Csendben nézd, ahogy a lila láng alulról fölfelé átjár. A teher sötét pelyhekben válik le rólad, a lángban fénnyé lobban, és felszáll. Ha emlék jön, adj neki helyet a lángban, és bocsáss meg benne annyit, amennyit ma tudsz.",
+          "en": "Minutes 11–14, the image of the flame. In silence watch the violet flame pass through you from below upwards. The burden comes off you in dark flakes, flares into light in the flame and rises. If a memory comes, give it a place in the flame, and forgive in it as much as you can today.",
+          "ro": "Minutele 11–14, imaginea flăcării. În tăcere, privește cum flacăra violetă te străbate de jos în sus. Povara se desprinde de pe tine în fulgi întunecați, se aprinde în lumină și urcă. Dacă vine o amintire, dă-i loc în flacără și iartă în ea atât cât poți astăzi."
+        },
+        {
+          "hu": "14–15. perc, kiterjesztés. Hagyd, hogy a fény kitöltse a szobát, mondj köszönetet, és vegyél három lassú lélegzetet.",
+          "en": "Minutes 14–15, extension. Let the light fill the room, give thanks, and take three slow breaths.",
+          "ro": "Minutele 14–15, extindere. Lasă lumina să umple camera, mulțumește și respiră rar de trei ori."
+        },
+        {
+          "hu": "Írd fel újra a számot 1-től 10-ig, és mellé egy mondatot arról, mi lett könnyebb.",
+          "en": "Write down the number from 1 to 10 again, and beside it one sentence about what became lighter.",
+          "ro": "Scrie din nou numărul, de la 1 la 10, și alături o propoziție despre ce s-a ușurat."
+        }
+      ],
+      "keret": {
+        "hu": "A karma feloldása a hagyomány nyelve. A gyakorlatban a megnevezés, a hangos szó és a kép együtt segít elengedni.\n\nA siker jele: az ülés végére mélyebb a légzésed, és a hét során legalább két-három ponttal csökken a szám. Ha nem látod a lángot, érezd melegnek, vagy nézz egy gyertyát.\n\nHa a hetedik napon sem mozdult, nevezd meg pontosabban: gyakran más van alatta, a harag alatt például csalódás. Vagy vidd tovább egy beszélgetésbe azzal, akiről szól. Továbblépés: ha a szám kettő vagy kevesebb, jöhet a következő teher.",
+        "en": "The dissolving of karma is the tradition’s language. In practice, naming, the spoken word and the image together help you let go.\n\nSign of success: by the end of the sitting your breathing is deeper, and during the week the number falls by at least two or three points. If you do not see the flame, feel it as warmth, or look at a candle.\n\nIf it has not moved by the seventh day either, name it more precisely: often something else lies beneath, disappointment beneath anger for example. Or take it on into a conversation with the person it is about. Moving on: when the number is two or less, the next burden can come.",
+        "ro": "Dizolvarea karmei este limbajul tradiției. În practică, numirea, cuvântul rostit și imaginea te ajută împreună să lași lucrurile să plece.\n\nSemnul reușitei: la sfârșitul ședinței respiri mai adânc, iar în cursul săptămânii numărul scade cu cel puțin două-trei puncte. Dacă nu vezi flacăra, simte-o ca pe o căldură sau privește o lumânare.\n\nDacă nici în ziua a șaptea nu s-a mișcat, numește-o mai precis: adesea dedesubt e altceva, sub supărare, de exemplu, dezamăgire. Sau du-o mai departe într-o discuție cu cel despre care e vorba. Mai departe: când numărul e doi sau mai mic, poate veni povara următoare."
+      },
+      "etika": {
+        "hu": "Ha túl sok jön fel egyszerre, nyisd ki a szemed, és aznapra hagyd abba. Nagyobb traumával szakember mellett dolgozz. A lángot magadra kérd, másokra csak a beleegyezésükkel.",
+        "en": "If too much comes up at once, open your eyes and stop for that day. Work on a greater trauma with a professional. Ask the flame for yourself, and for others only with their consent.",
+        "ro": "Dacă iese prea mult deodată la suprafață, deschide ochii și oprește-te pe ziua aceea. O traumă mai mare lucreaz-o alături de un specialist. Cere flacăra pentru tine, iar pentru alții numai cu acordul lor."
+      },
+      "sorszam": 8
+    },
+    {
+      "id": "chan-decree-rhythm",
+      "mester": "Saint Germain",
+      "szint": "kezdo",
+      "sik": "test",
+      "elem": "Tuz",
+      "cim": {
+        "hu": "A dekrétum — ritmikus kimondott szó",
+        "en": "The decree — rhythmic spoken word",
+        "ro": "Decretul — cuvântul rostit ritmic"
+      },
+      "cel": {
+        "hu": "Egy rövid, saját megerősítést ritmikusan, egyre gyorsulva kimondani, hogy a figyelem összpontosuljon és a kívánt minőség testi-hangi élménnyé váljon.",
+        "en": "To speak a short, personal affirmation rhythmically and with quickening pace, so that attention gathers and the desired quality becomes a felt, vocal experience.",
+        "ro": "Să rostești o afirmație scurtă, personală, ritmic și cu un ritm care se accelerează, astfel încât atenția să se adune și calitatea dorită să devină o experiență simțită, vocală."
+      },
+      "modszer": [
+        {
+          "hu": "Válassz szöveget. Tisztulásra:\n„Lila láng, járj át ma engem,\nami nehéz, oldjad bennem.\nAmi volt, az füstté válik,\nszívem tiszta, és világít.”",
+          "en": "Choose a text. For cleansing:\n“Violet flame, pass through me now,\nloosen what is hard to bear.\nWhat has been turns into smoke,\nmy heart is clear, and light is there.”",
+          "ro": "Alege un text. Pentru curățire:\n„Violetă flacără, treci prin mine,\nia povara care mă ține.\nCe-a fost se face fum ușor,\ninima-mi e limpede izvor.”"
+        },
+        {
+          "hu": "Vagy erőre:\n„Állok, mint a hegy, nyugodtan,\ntűz ég bennem, mozdulatlan.\nAmit kezdek, végigviszem,\nvan erőm hozzá, és hiszem.”",
+          "en": "Or for strength:\n“I stand as quiet as a hill,\na fire burns in me, and is still.\nWhat I begin I carry through,\nI have the strength, I know it’s true.”",
+          "ro": "Sau pentru putere:\n„Stau ca muntele, liniștit,\nfocu-n mine arde potolit.\nCe încep duc până la sfârșit,\nam puterea, stau neclintit.”"
+        },
+        {
+          "hu": "Állj meg egyenesen, vagy ülj egyenes háttal, a vállad legyen laza. Az egész öt perc, hangosan. Ha nem lehetsz hangos, suttogj, de mozogjon a szád.",
+          "en": "Stand upright, or sit with a straight back, your shoulders loose. The whole takes five minutes, aloud. If you cannot be loud, whisper, but let your lips move.",
+          "ro": "Stai drept în picioare sau șezi cu spatele drept, cu umerii destinși. Totul ține cinci minute, cu voce tare. Dacă nu poți vorbi tare, șoptește, dar mișcă buzele."
+        },
+        {
+          "hu": "0–2,5. perc, lassan. Minden sor egy kilégzés. Lásd is, amit mondasz: a lángot, a füstöt, a hegyet.",
+          "en": "Minutes 0–2.5, slowly. Each line is one out-breath. See what you are saying: the flame, the smoke, the hill.",
+          "ro": "Minutele 0–2,5, rar. Fiecare vers e o expirație. Vezi ceea ce spui: flacăra, fumul, muntele."
+        },
+        {
+          "hu": "2,5–5. perc, gyorsulva. Két sor jut egy kilégzésre, és a szöveg lüktetni kezd. A kezed vagy a lábad is ütheti a ritmust. Addig gyorsíts, amíg minden szó érthető.",
+          "en": "Minutes 2.5–5, quickening. Two lines go to one out-breath, and the text begins to pulse. Your hand or foot may beat the rhythm too. Quicken only as long as every word is clear.",
+          "ro": "Minutele 2,5–5, tot mai repede. Două versuri la o expirație, iar textul începe să pulseze. Și mâna sau piciorul poate bate ritmul. Grăbește doar cât timp fiecare cuvânt se înțelege."
+        },
+        {
+          "hu": "Kezdésnek kilencszer mondd el, hármas csoportokban, az ujjaidon számolva; ha ezzel öt percnél hamarabb végzel, az is jó. A 36 ismétlés akkor jöhet, ha kilenc alatt végig ott a figyelmed.",
+          "en": "To begin with say it nine times, in groups of three, counting on your fingers; if this takes less than five minutes, that is fine too. The 36 repetitions can come when your attention stays present throughout the nine.",
+          "ro": "La început spune-l de nouă ori, în grupe de câte trei, numărând pe degete; dacă termini în mai puțin de cinci minute, e bine și așa. Cele 36 de repetări pot veni când atenția îți rămâne prezentă pe tot parcursul celor nouă."
+        },
+        {
+          "hu": "Az utolsó sor után hallgass el, és maradj így fél percig. Figyeld, mi zeng tovább benned.",
+          "en": "After the last line fall silent and stay so for half a minute. Notice what goes on sounding in you.",
+          "ro": "După ultimul vers taci și rămâi așa o jumătate de minut. Observă ce mai răsună în tine."
+        }
+      ],
+      "keret": {
+        "hu": "A dekrétum a Saint Germain-hagyomány kimondott szava. A két minta saját szöveg, szabadon alakíthatod.\n\nA siker jele: a végén mélyebb a légzésed, melegebb a kezed, és a csend sűrűbb, mint az elején volt. Ha gépiessé válik, lassíts vissza egyetlen sorra, és azt mondd háromszor, úgy, mintha valakinek szólna. Ha zavarban vagy a saját hangodtól, kezdd halkan, a harmadik nap után természetes lesz.\n\nTovábblépés: két hét után írj sajátot: négy rövid sor, jelen idő, egy tiszta kép. A saját szavad a legerősebb.",
+        "en": "The decree is the spoken word of the Saint Germain tradition. The two samples are original texts; shape them freely.\n\nSign of success: at the end your breathing is deeper, your hands are warmer, and the silence is denser than at the beginning. If it becomes mechanical, slow down to a single line and say it three times as if it were meant for someone. If your own voice embarrasses you, begin softly; after the third day it will be natural.\n\nMoving on: after two weeks write your own: four short lines, present tense, one clear image. Your own word is the strongest.",
+        "ro": "Decretul este cuvântul rostit al tradiției Saint Germain. Cele două modele sunt texte proprii; le poți schimba liber.\n\nSemnul reușitei: la sfârșit respiri mai adânc, ai mâinile mai calde, iar tăcerea e mai deasă decât la început. Dacă devine mecanic, revino la un singur vers și spune-l de trei ori, ca și cum ar fi pentru cineva. Dacă te stânjenește propria voce, începe încet; după a treia zi va fi firesc.\n\nMai departe: după două săptămâni scrie unul al tău: patru versuri scurte, timpul prezent, o imagine limpede. Cuvântul tău e cel mai puternic."
+      },
+      "sorszam": 9
+    },
+    {
+      "id": "chan-jyoti-light",
+      "mester": "Sathya Sai Baba",
+      "szint": "kezdo",
+      "sik": "lelek",
+      "elem": "Tuz",
+      "cim": {
+        "hu": "Fény-meditáció (Jyoti)",
+        "en": "Light meditation (Jyoti)",
+        "ro": "Meditația luminii (Jyoti)"
+      },
+      "cel": {
+        "hu": "Egy láng belső képével feltölteni figyelemmel és jóindulattal a tested és a napodat, majd a fényt kiterjeszteni magadon túl a jóakarat gyakorlásaként.",
+        "en": "To fill your body and your day with attention and goodwill using the inner image of a flame, then to extend the light beyond yourself as a practice of goodwill.",
+        "ro": "Să-ți umpli corpul și ziua cu atenție și bunăvoință folosind imaginea interioară a unei flăcări, apoi să extinzi lumina dincolo de tine ca pe o practică de bunăvoință."
+      },
+      "modszer": [
+        {
+          "hu": "Ülj le egy égő gyertya elé, lehetőleg minden nap ugyanabban az órában. Az egész 15 perc.",
+          "en": "Sit down before a lit candle, if possible at the same hour every day. The whole takes 15 minutes.",
+          "ro": "Așază-te în fața unei lumânări aprinse, pe cât se poate zilnic la aceeași oră. Totul ține 15 minute."
+        },
+        {
+          "hu": "0–3. perc, a láng. Nézd nyugodtan a lángot, pislogj, ahogy jólesik. Aztán csukd be a szemed, és tartsd meg a képét a két szemöldököd között.",
+          "en": "Minutes 0–3, the flame. Look at the flame calmly, blinking as you need. Then close your eyes and keep its image between your eyebrows.",
+          "ro": "Minutele 0–3, flacăra. Privește liniștit flacăra, clipind cum îți vine. Apoi închide ochii și păstrează-i imaginea între sprâncene."
+        },
+        {
+          "hu": "3–7. perc, a szív. Vidd le a lángot a mellkasod közepébe. Képzelj oda egy bimbót, amely a fényben szirmonként kinyílik. Maradj nála, és lélegezz lassan.",
+          "en": "Minutes 3–7, the heart. Bring the flame down into the middle of your chest. Imagine a bud there that opens petal by petal in the light. Stay with it and breathe slowly.",
+          "ro": "Minutele 3–7, inima. Coboară flacăra în mijlocul pieptului. Imaginează-ți acolo un boboc care se deschide în lumină, petală cu petală. Rămâi la el și respiră rar."
+        },
+        {
+          "hu": "7–11. perc, a test. Vidd végig a fényt, és mindenhol mondj egy mondatot a mai napról. Kéz: „ma ezzel segítek”. Láb: „ma jó helyre visz”. Szem: „ma észreveszem a jót”. Fül: „ma végighallgatok valakit”. Nyelv: „ma igazat mondok, kedvesen”. Elme: „ma világosan gondolkodom”.",
+          "en": "Minutes 7–11, the body. Lead the light through, and at each place say one sentence about today. Hands: “today I help with these”. Feet: “today they take me to a good place”. Eyes: “today I notice what is good”. Ears: “today I hear someone out”. Tongue: “today I speak the truth, kindly”. Mind: “today I think clearly”.",
+          "ro": "Minutele 7–11, corpul. Poartă lumina prin tot corpul și în fiecare loc spune o propoziție despre ziua de azi. Mâini: „azi ajut cu ele”. Picioare: „azi mă duc într-un loc bun”. Ochi: „azi observ ce e bun”. Urechi: „azi ascult pe cineva până la capăt”. Limbă: „azi spun adevărul, cu blândețe”. Minte: „azi gândesc limpede”."
+        },
+        {
+          "hu": "11–15. perc, kiárasztás. A szívedből küldd tovább a fényt: először annak, akit szeretsz, aztán egy ismeretlennek, aztán valakinek, akivel nehéz, végül minden lénynek.",
+          "en": "Minutes 11–15, radiating. From your heart send the light on: first to someone you love, then to a stranger, then to someone who is difficult for you, and finally to all beings.",
+          "ro": "Minutele 11–15, revărsarea. Din inimă trimite lumina mai departe: întâi celui pe care îl iubești, apoi unui necunoscut, apoi cuiva cu care ți-e greu, la urmă tuturor ființelor."
+        },
+        {
+          "hu": "Térj vissza a szíved lángjához, és mondd ki: „A fény bennem van. A fény vagyok.” Nyisd ki a szemed, és oltsd el a gyertyát.",
+          "en": "Return to the flame in your heart and say: “The light is in me. I am the light.” Open your eyes and put out the candle.",
+          "ro": "Întoarce-te la flacăra din inimă și spune: „Lumina este în mine. Eu sunt lumina.” Deschide ochii și stinge lumânarea."
+        }
+      ],
+      "keret": {
+        "hu": "A fény-meditáció Sathya Sai Baba tanításából való. A menete mindig ugyanaz: láng, szív, test, mindenki.\n\nA siker jele: a végén meleg a mellkasod, és napközben eszedbe jut a hat mondat valamelyike. Ha a láng képe elvész, nyisd ki a szemed a gyertyára három lélegzetig, és folytasd ott, ahol tartottál. Ha a nehéz embernél bezárulsz, hagyd ki aznap, és legközelebb csak egy lélegzetig maradj nála.\n\nTovábblépés: három hét után próbáld gyertya nélkül. Este nézd meg, a hat mondatból melyik valósult meg aznap.",
+        "en": "The light meditation comes from the teaching of Sathya Sai Baba. Its course is always the same: flame, heart, body, everyone.\n\nSign of success: at the end your chest is warm, and during the day one of the six sentences comes to mind. If the image of the flame is lost, open your eyes to the candle for three breaths and go on from where you were. If you close up at the difficult person, leave them out that day, and next time stay with them for only one breath.\n\nMoving on: after three weeks try it without a candle. In the evening look at which of the six sentences came true that day.",
+        "ro": "Meditația luminii vine din învățătura lui Sathya Sai Baba. Desfășurarea e mereu aceeași: flacără, inimă, corp, toți ceilalți.\n\nSemnul reușitei: la sfârșit ai pieptul cald, iar peste zi îți vine în minte una dintre cele șase propoziții. Dacă pierzi imaginea flăcării, deschide ochii spre lumânare trei respirații și continuă de unde ai rămas. Dacă te închizi la omul cu care ți-e greu, lasă-l deoparte în ziua aceea, iar data viitoare rămâi la el doar o respirație.\n\nMai departe: după trei săptămâni încearcă fără lumânare. Seara vezi care dintre cele șase propoziții s-a împlinit în ziua aceea."
+      },
+      "etika": {
+        "hu": "A kiárasztás a saját jóindulatod gyakorlása. Nem gyógyítás, és senkinek a dolgába nem szól bele.",
+        "en": "The radiating is an exercise of your own goodwill. It is not healing, and it does not interfere in anyone’s affairs.",
+        "ro": "Revărsarea este un exercițiu al propriei bunăvoințe. Nu e vindecare și nu se amestecă în treburile nimănui."
+      },
+      "sorszam": 10
+    },
+    {
+      "id": "chan-seva-service",
+      "mester": "Sathya Sai Baba",
+      "szint": "kezdo",
+      "sik": "test",
+      "elem": "Fold",
+      "cim": {
+        "hu": "Széva — önzetlen szolgálat",
+        "en": "Seva — selfless service",
+        "ro": "Seva — serviciul dezinteresat"
+      },
+      "cel": {
+        "hu": "Hetente egyszer csendben elvégezni egy kis szolgálatot, köszönet várása nélkül. Heti egy óra, négy hétig.",
+        "en": "To do one small service quietly once a week, without waiting for thanks. An hour a week, for four weeks.",
+        "ro": "Să faci o dată pe săptămână, în tăcere, un mic serviciu, fără să aștepți mulțumiri. O oră pe săptămână, timp de patru săptămâni."
+      },
+      "modszer": [
+        {
+          "hu": "Írj fel három embert vagy helyet a közeledben, ahol elkelne a segítség: egy idős szomszéd, egy fáradt kolléga, egy elhanyagolt park.",
+          "en": "Write down three people or places nearby where help would be welcome: an elderly neighbour, a tired colleague, a neglected park.",
+          "ro": "Notează trei oameni sau locuri din apropiere unde ar prinde bine un ajutor: un vecin în vârstă, un coleg obosit, un parc neîngrijit."
+        },
+        {
+          "hu": "Válassz egyet, és kérdezd meg: „Szombaton ráérek egy órát. Miben lennék hasznodra?” Azt csináld, amit ő mond, akkor is, ha te mást tartanál fontosnak.",
+          "en": "Choose one and ask: “I have an hour on Saturday. What would be useful to you?” Do what they say, even if you would have thought something else more important.",
+          "ro": "Alege unul și întreabă: „Sâmbătă am o oră liberă. Cu ce ți-aș fi de folos?” Fă ce spune el, chiar dacă tu ai fi considerat altceva mai important."
+        },
+        {
+          "hu": "Írd be a naptárba ugyanazt a napot és órát négy hétre előre.",
+          "en": "Put the same day and hour in your calendar for four weeks ahead.",
+          "ro": "Trece în calendar aceeași zi și aceeași oră pentru patru săptămâni înainte."
+        },
+        {
+          "hu": "Végezd el csendben. Ha köszönetet kapsz, fogadd el egy mosollyal. Ha nem kapsz, figyeld meg, mit érzel. Másnak ne meséld el.",
+          "en": "Do it quietly. If you are thanked, accept it with a smile. If you are not, notice what you feel. Do not tell others about it.",
+          "ro": "Fă-l în tăcere. Dacă primești mulțumiri, primește-le cu un zâmbet. Dacă nu, observă ce simți. Nu povesti altora."
+        },
+        {
+          "hu": "Szabj plafont egy pazarlásodnak ezen a héten, ételben, pénzben vagy időben. Amit megspórolsz, tedd a szolgálathoz.",
+          "en": "Set a ceiling this week on one thing you waste, whether food, money or time. Put what you save towards the service.",
+          "ro": "Pune săptămâna aceasta o limită unei risipe a ta, la mâncare, bani sau timp. Ce economisești adaugă la serviciu."
+        },
+        {
+          "hu": "Este írj két sort: megtörtént-e, és vártál-e érte valamit.",
+          "en": "In the evening write two lines: did it happen, and did you expect something for it?",
+          "ro": "Seara scrie două rânduri: s-a întâmplat? Ai așteptat ceva în schimb?"
+        }
+      ],
+      "keret": {
+        "hu": "Sikerült, ha négyből legalább három héten megtörtént, és közben ritkult benned a „megérdemelném, hogy megköszönjék”. Ha elfáradsz vagy bosszankodsz, kisebbet vállalj, ne többet: húsz perc is szolgálat. Ha a másik nemet mond, válaszd a listáról a következőt. Sathya Sai Baba tanításában a széva a szeretet tettben, és az étel, a pénz, az idő kímélése is hozzátartozik. Négy hét után döntsd el, folytatod-e ugyanott, vagy átadod valaki másnak.",
+        "en": "It worked if it happened in at least three of the four weeks, and the thought “I deserve to be thanked” grew rarer. If you get tired or annoyed, take on something smaller, not more: twenty minutes is service too. If the other person says no, take the next one on the list. In Sathya Sai Baba’s teaching seva is love in action, and sparing food, money and time belongs to it. After four weeks decide whether you go on in the same place or hand it over to someone else.",
+        "ro": "A reușit dacă s-a întâmplat în cel puțin trei din cele patru săptămâni și dacă gândul „aș merita o mulțumire” s-a rărit. Dacă obosești sau te enervezi, ia-ți ceva mai mic, nu mai mult: și douăzeci de minute sunt serviciu. Dacă celălalt spune nu, treci la următorul de pe listă. În învățătura lui Sathya Sai Baba, seva e iubirea în faptă, iar cruțarea hranei, a banilor și a timpului ține și ea de asta. După patru săptămâni hotărăște dacă mergi mai departe în același loc sau predai altcuiva."
+      },
+      "sorszam": 11
+    },
+    {
+      "id": "chan-namasmarana",
+      "mester": "Sathya Sai Baba",
+      "szint": "kezdo",
+      "sik": "szellem",
+      "elem": "Eter",
+      "cim": {
+        "hu": "Námaszmarana — a név emlékezete",
+        "en": "Namasmarana — remembrance of the name",
+        "ro": "Namasmarana — amintirea numelui"
+      },
+      "cel": {
+        "hu": "Egy szent név vagy mantra folytonos, szelíd ismétlésével jó munkát adni a nyugtalan elmének, és napi horgonyt teremteni a csendhez.",
+        "en": "Through the continuous, gentle repetition of a holy name or mantra, to give the restless mind good work and to create a daily anchor for stillness.",
+        "ro": "Prin repetarea continuă și blândă a unui nume sfânt sau a unei mantre, să dai minții neliniștite o treabă bună și să creezi o ancoră zilnică pentru liniște."
+      },
+      "modszer": [
+        {
+          "hu": "Válassz egy szent nevet vagy rövid mantrát, amely közel áll a szívedhez. Baba köréből való az „Om Sai Ram”, de a saját hagyományodból is választhatsz, például Jézus nevét. Huszonegy napig maradj ennél az egynél: ez az első kör.",
+          "en": "Choose a holy name or a short mantra that is close to your heart. “Om Sai Ram” comes from Baba’s circle, but you may also choose from your own tradition, the name of Jesus for example. Stay with this one for twenty-one days: this is the first round.",
+          "ro": "Alege un nume sfânt sau o mantră scurtă apropiată inimii tale. „Om Sai Ram” vine din cercul lui Baba, dar poți alege și din tradiția ta, de pildă numele lui Iisus. Rămâi la acesta timp de douăzeci și una de zile: acesta e primul tur."
+        },
+        {
+          "hu": "Válassz mértéket is. Vagy tíz perc órával, vagy 108 ismétlés egy 108 szemes malán, vagyis imafüzéren, szemenként egy névvel.",
+          "en": "Choose a measure as well. Either ten minutes by the clock, or 108 repetitions on a mala, a string of 108 prayer beads, one name to each bead.",
+          "ro": "Alege și o măsură. Fie zece minute după ceas, fie 108 repetări pe o mala, un șirag de 108 mărgele, câte un nume la fiecare."
+        },
+        {
+          "hu": "Az első harmadban hangosan. Ülj egyenes háttal, és minden kilégzésre mondd ki egyszer a nevet, a saját beszédhangodon. Ez nagyjából három perc, vagy 36 szem.",
+          "en": "In the first third, aloud. Sit with a straight back and say the name once on every out-breath, in your own speaking voice. This is a little over three minutes, or 36 beads.",
+          "ro": "În prima treime, cu voce tare. Stai cu spatele drept și spune numele o dată la fiecare expirație, cu vocea ta obișnuită. Înseamnă puțin peste trei minute sau 36 de mărgele."
+        },
+        {
+          "hu": "A második harmadban suttogva. Az ajkad mozog, a hang alig hallatszik. Figyeld, ahogy a név közelebb kerül.",
+          "en": "In the second third, whispering. Your lips move, the sound is barely audible. Notice how the name comes closer.",
+          "ro": "În a doua treime, în șoaptă. Buzele se mișcă, sunetul abia se aude. Observă cum numele se apropie."
+        },
+        {
+          "hu": "Az utolsó harmadban csak belül. A szád nyugszik, a név a légzésedben szól, a mellkasod közepén.",
+          "en": "In the last third, only within. Your mouth is at rest; the name sounds in your breath, in the middle of your chest.",
+          "ro": "În ultima treime, numai înăuntru. Gura se odihnește; numele răsună în respirație, în mijlocul pieptului."
+        },
+        {
+          "hu": "Ha az elméd elszaladt, mondd ki a nevet két lélegzetig újra hangosan, aztán térj vissza oda, ahol tartottál.",
+          "en": "If your mind has run off, say the name aloud again for two breaths, then return to where you were.",
+          "ro": "Dacă mintea a fugit, spune numele din nou cu voce tare timp de două respirații, apoi întoarce-te unde ai rămas."
+        },
+        {
+          "hu": "Zárásul engedd el a nevet, és maradj fél percig csendben nélküle.",
+          "en": "To close, let the name go and stay in silence without it for half a minute.",
+          "ro": "La încheiere, dă drumul numelui și rămâi o jumătate de minut în tăcere, fără el."
+        },
+        {
+          "hu": "Napközben két állandó helyen vedd elő: például a lépcsőn és mosogatás közben, három-három lélegzetig.",
+          "en": "During the day take it up at two fixed places: on the stairs and while washing up, for example, for three breaths each.",
+          "ro": "Peste zi reia-l în două locuri stabile: de pildă pe scări și la spălatul vaselor, câte trei respirații."
+        }
+      ],
+      "keret": {
+        "hu": "A námaszmarana szó szerint a névre való emlékezés. Sathya Sai Baba az indiai bhakti, vagyis az odaadás hagyományából vette át. Rokon gyakorlat máshol is él, például a keleti keresztények Jézus-imája.\n\nA siker jele: napközben magától megszólal a név, többnyire a második hét táján. Ha elálmosodsz, maradj végig a hangos résznél, vagy ismételd séta közben. Ha a név üressé válik, ne cseréld le, lassíts, és hallgasd úgy, mintha más mondaná neked.\n\nTovábblépés: a huszonegyedik nap után döntsd el, hogy marad-e. Ha igen, vidd tovább ugyanazt a nevet a negyvenedik napig. Lassan kevesebb szó kell hozzá, és több csend marad. A két kör hossza az app javaslata.",
+        "en": "Namasmarana literally means remembering the name. Sathya Sai Baba took it from the Indian tradition of bhakti, devotion. A kindred practice lives elsewhere too, for example the Jesus Prayer of Eastern Christians.\n\nSign of success: during the day the name sounds by itself, mostly around the second week. If you grow sleepy, stay with the spoken part throughout, or repeat it while walking. If the name becomes empty, do not change it; slow down and listen as if someone else were saying it to you.\n\nMoving on: after the twenty-first day decide whether it stays. If it does, carry the same name on to the fortieth day. Slowly it needs fewer words, and more silence remains. The length of the two rounds is the app’s suggestion.",
+        "ro": "Namasmarana înseamnă, literal, amintirea numelui. Sathya Sai Baba a preluat-o din tradiția indiană bhakti, a devoțiunii. O practică înrudită trăiește și în alte părți, de exemplu Rugăciunea lui Iisus la creștinii răsăriteni.\n\nSemnul reușitei: peste zi numele răsună singur, de obicei pe la a doua săptămână. Dacă ți se face somn, rămâi tot timpul la partea cu voce tare sau repetă-l mergând. Dacă numele se golește, nu-l schimba; rărește și ascultă-l ca și cum ți l-ar spune altcineva.\n\nMai departe: după ziua a douăzeci și una hotărăște dacă rămâne. Dacă da, du același nume mai departe până în ziua a patruzecea. Încet-încet ai nevoie de mai puține cuvinte și rămâne mai multă tăcere. Lungimea celor două tururi este propunerea aplicației."
+      },
+      "sorszam": 12
+    },
+    {
+      "id": "chan-greet-the-light",
+      "mester": "Sathya Sai Baba",
+      "szint": "halado",
+      "sik": "lelek",
+      "elem": "Levego",
+      "cim": {
+        "hu": "A fény köszöntése másokban",
+        "en": "Greeting the light in others",
+        "ro": "Salutarea luminii din ceilalți"
+      },
+      "cel": {
+        "hu": "Hét napon át minden szembejövő emberben némán köszönteni a benne élő fényt, a nehéz emberben is. Esténként három perc írás.",
+        "en": "For seven days, to greet silently the light living in everyone you meet, the difficult person included. Three minutes of writing each evening.",
+        "ro": "Șapte zile la rând să saluți în tăcere lumina care trăiește în fiecare om întâlnit, și în cel dificil. Seara, trei minute de scris."
+      },
+      "modszer": [
+        {
+          "hu": "Reggel válaszd ki a mai köszöntésedet, egy rövid mondatot magadban: „Köszöntöm benned a fényt.”",
+          "en": "In the morning choose today’s greeting, a short sentence to say inwardly: “I greet the light in you.”",
+          "ro": "Dimineața alege salutul de azi, o propoziție scurtă în gând: „Salut lumina din tine.”"
+        },
+        {
+          "hu": "Kezdd könnyű emberekkel: a pékkel, a buszvezetővel, a gyerekeddel. Amikor a szemükbe nézel, mondd el magadban a mondatot, és hajts fejet belül.",
+          "en": "Begin with easy people: the baker, the bus driver, your child. When you look them in the eye, say the sentence inwardly and bow within.",
+          "ro": "Începe cu cei cu care ți-e ușor: brutarul, șoferul de autobuz, copilul tău. Când îi privești în ochi, spune propoziția în gând și înclină-te lăuntric."
+        },
+        {
+          "hu": "A harmadik naptól tedd meg naponta egyszer valakivel, aki bosszant. Előbb egy kilégzés, aztán a mondat, és csak utána szólalj meg.",
+          "en": "From the third day do it once a day with someone who annoys you. First one out-breath, then the sentence, and only then speak.",
+          "ro": "Din a treia zi fă-o o dată pe zi cu cineva care te enervează. Întâi o expirație, apoi propoziția și abia după aceea vorbește."
+        },
+        {
+          "hu": "Válaszd szét magadban a kettőt: „A fényt köszöntöm. Azt, hogy elkéstél, szóvá teszem.” A bántó viselkedésre ugyanúgy nemet mondasz, mint eddig.",
+          "en": "Keep the two apart in your mind: “I greet the light. That you were late, I will bring up.” You say no to hurtful behaviour just as before.",
+          "ro": "Desparte în gând cele două: „Salut lumina. Că ai întârziat, îți voi spune.” La un comportament care rănește spui nu la fel ca până acum."
+        },
+        {
+          "hu": "Este írd fel, kinél volt a legkönnyebb, kinél a legnehezebb, és mi változott a nehéz beszélgetésben, ha változott valami.",
+          "en": "In the evening write down with whom it was easiest, with whom hardest, and what changed in the difficult conversation, if anything did.",
+          "ro": "Seara notează cu cine a fost cel mai ușor, cu cine cel mai greu și ce s-a schimbat în discuția dificilă, dacă s-a schimbat ceva."
+        },
+        {
+          "hu": "A hetedik napon tedd meg a tükör előtt is: magadat köszöntsd.",
+          "en": "On the seventh day do it in front of the mirror too: greet yourself.",
+          "ro": "În a șaptea zi fă-o și în fața oglinzii: salută-te pe tine."
+        }
+      ],
+      "keret": {
+        "hu": "Jól megy, ha a nehéz emberrel lassabban válaszolsz, mint szoktál, és közben pontosabban meg tudod mondani, mi zavar. Ha gépiessé válik, csökkentsd napi három emberre, és náluk állj meg igazán. Ha valakinél egyszerűen nem megy, köszöntsd őt este, távolból, egyetlen lélegzettel. Sathya Sai Baba hagyománya szerint mindenkiben ugyanaz a fény lakik; gyakorlatként a türelmedet edzi, és azt, hogy az embert és a tettét külön lásd.",
+        "en": "It is going well if you answer the difficult person more slowly than usual and can say more precisely what bothers you. If it turns mechanical, cut it to three people a day and really stop with them. If with someone it simply will not work, greet them in the evening, from a distance, with a single breath. In Sathya Sai Baba’s tradition the same light dwells in everyone; as a practice it trains your patience and the ability to see a person and their deeds separately.",
+        "ro": "Merge bine dacă îi răspunzi omului dificil mai încet decât de obicei și poți spune mai exact ce te deranjează. Dacă devine mecanic, redu la trei oameni pe zi și oprește-te cu adevărat la ei. Dacă la cineva pur și simplu nu merge, salută-l seara, de la distanță, cu o singură respirație. În tradiția lui Sathya Sai Baba aceeași lumină locuiește în fiecare; ca practică, îți antrenează răbdarea și puterea de a vedea omul separat de fapta lui."
+      },
+      "sorszam": 13
     }
-   ],
-   "keret": {
-    "hu": "A párhuzamos valóságok és a másodpercenkénti váltás a hagyomány saját állítása; itt munkamodellként használjuk, amelynek értékét nem az igazságtartalma, hanem a benned kiváltott tisztább állapot és bátrabb cselekvés adja.",
-    "en": "Parallel realities and per-second shifting are the tradition's own claim; here we use it as a working model whose worth lies not in its literal truth but in the clearer state and braver action it evokes in you.",
-    "ro": "Realitățile paralele și schimbarea pe secundă sunt afirmația proprie a tradiției; aici o folosim ca model de lucru a cărui valoare nu stă în adevărul ei literal, ci în starea mai clară și acțiunea mai curajoasă pe care le trezește în tine."
-   },
-   "sorszam": 2
-  },
-  {
-   "id": "chan-permission-slip",
-   "mester": "Ryokah",
-   "szint": "kezdo",
-   "sik": "lelek",
-   "cim": {
-    "hu": "Engedély-cédula készítése",
-    "en": "Making a permission slip",
-    "ro": "Crearea unui bilet de permisiune"
-   },
-   "cel": {
-    "hu": "Létrehozni egy személyes jelképes „kulcsot”, amely segít megengedni magadnak egy kívánt belső állapotot — abból a felismerésből, hogy az eszköz csak híd, az erő benned van.",
-    "en": "To create a personal symbolic 'key' that helps you allow yourself a desired inner state — from the insight that the tool is only a bridge and the power is in you.",
-    "ro": "Să creezi o «cheie» simbolică personală care te ajută să-ți permiți o stare interioară dorită — din înțelegerea că unealta e doar o punte, iar puterea e în tine."
-   },
-   "modszer": [
-    {
-     "hu": "Nevezd meg pontosan az állapotot, amire engedélyt adsz magadnak: nyugalom, bátorság, bőség, kapcsolódás.",
-     "en": "Name precisely the state you grant yourself permission for: calm, courage, abundance, connection.",
-     "ro": "Numește precis starea pentru care îți acorzi permisiunea: calm, curaj, abundență, conexiune."
-    },
-    {
-     "hu": "Válassz hordozót: egy tárgy, egy mozdulat, egy ujjtartás vagy egy rövid, jelen idejű mondat — bármi, ami neked jelent valamit.",
-     "en": "Choose a carrier: an object, a gesture, a finger posture or a short present-tense sentence — anything that means something to you.",
-     "ro": "Alege un purtător: un obiect, un gest, o postură a degetelor sau o propoziție scurtă la timpul prezent — orice care are un sens pentru tine."
-    },
-    {
-     "hu": "„Töltsd fel”: amikor az állapot magától jelen van benned, végezd el a mozdulatot vagy fogd meg a tárgyat, és kösd össze a kettőt, többször ismételve.",
-     "en": "'Charge' it: when the state is naturally present, perform the gesture or hold the object and bind the two together, repeating several times.",
-     "ro": "«Încarcă-l»: când starea e prezentă în mod natural, fă gestul sau ține obiectul și leagă-le pe cele două, repetând de mai multe ori."
-    },
-    {
-     "hu": "Használd tudatosan a hétköznapokban — hordd, idézd fel, ismételd —, amikor az állapotra szükséged van.",
-     "en": "Use it consciously in daily life — carry it, recall it, repeat it — when you need the state.",
-     "ro": "Folosește-l conștient în viața de zi cu zi — poartă-l, amintește-ți de el, repetă-l — când ai nevoie de stare."
-    },
-    {
-     "hu": "Idővel engedd el: a cél az, hogy egyre kevesebb eszközre szorulj, míg végül maga a szándék lesz az engedély.",
-     "en": "In time, outgrow it: the aim is to need fewer and fewer tools until intention itself becomes the permission.",
-     "ro": "Cu timpul, depășește-l: scopul e să ai nevoie de tot mai puține unelte până când intenția însăși devine permisiunea."
-    }
-   ],
-   "keret": {
-    "hu": "A hagyomány szerint az eszköznek önmagában nincs ereje — a cédula pszichológiai híd, amely a saját hitedet mozgósítja; ennyiben becsületes és ártalmatlan önsegítő technika.",
-    "en": "According to the tradition the tool has no power in itself — the slip is a psychological bridge that mobilizes your own belief; in that sense it is an honest and harmless self-help technique.",
-    "ro": "Potrivit tradiției, unealta nu are putere în sine — biletul e o punte psihologică ce-ți mobilizează propria credință; în acest sens e o tehnică de autoajutor onestă și inofensivă."
-   },
-   "sorszam": 3
-  },
-  {
-   "id": "chan-fermentation-rot",
-   "mester": "Ryokah",
-   "szint": "halado",
-   "sik": "lelek",
-   "elem": "Fold",
-   "cim": {
-    "hu": "Fermentáció — a szent bomlás",
-    "en": "Fermentation — the sacred rot",
-    "ro": "Fermentația — putrezirea sacră"
-   },
-   "cel": {
-    "hu": "Egy széteső régi identitás, kapcsolat vagy életszakasz idején nem visszaépíteni a régit, hanem türelmesen jelen lenni a bomlásnál, amelyből az új sarjadhat.",
-    "en": "During the falling-apart of an old identity, relationship or life-chapter, not to rebuild the old but to be patiently present with the decay from which the new may sprout.",
-    "ro": "În timpul destrămării unei vechi identități, relații sau capitole de viață, nu să reconstruiești vechiul, ci să fii prezent cu răbdare la descompunerea din care noul poate răsări."
-   },
-   "modszer": [
-    {
-     "hu": "Ülj le csendben naponta néhány percre, és tedd fel a kérdést: mi az, ami bennem most lebomlik, elenged, véget ér?",
-     "en": "Sit in silence a few minutes daily and ask: what in me is now decomposing, releasing, ending?",
-     "ro": "Stai în tăcere câteva minute zilnic și întreabă-te: ce se descompune, se eliberează, se încheie acum în mine?"
-    },
-    {
-     "hu": "Ne javítsd meg és ne magyarázd el — csak légy jelen vele, ahogy a gazda sem húzgálja a csírát a földből.",
-     "en": "Do not fix it or explain it — simply be present with it, as a farmer does not tug the sprout from the soil.",
-     "ro": "Nu-l repara și nu-l explica — fii pur și simplu prezent cu el, așa cum un țăran nu trage mugurul din pământ."
-    },
-    {
-     "hu": "Figyeld meg, hol jelenik meg az első halvány új impulzus: egy váratlan érdeklődés, egy friss inspiráció.",
-     "en": "Notice where the first faint new impulse appears: an unexpected interest, a fresh inspiration.",
-     "ro": "Observă unde apare primul impuls nou, abia schițat: un interes neașteptat, o inspirație proaspătă."
-    },
-    {
-     "hu": "Engedd, hogy a veszteség szorítása lassan kíváncsisággá alakuljon — ne siettesd, ez heteket vehet igénybe.",
-     "en": "Let the grip of loss slowly turn into curiosity — do not rush it; this can take weeks.",
-     "ro": "Lasă strânsoarea pierderii să se transforme încet în curiozitate — nu o grăbi; asta poate dura săptămâni."
-    },
-    {
-     "hu": "Jegyezd naponta egy mondatban, mi bomlik és mi mozdul — a mintát a visszaolvasás mutatja meg.",
-     "en": "Record daily in one sentence what is decomposing and what is stirring — re-reading reveals the pattern.",
-     "ro": "Notează zilnic într-o singură propoziție ce se descompune și ce se trezește — recitirea dezvăluie tiparul."
-    }
-   ],
-   "keret": {
-    "hu": "Ez az alkímiai út lélektani képként való használata: a „bomlás mint termőtalaj” metafora, amelynek célja, hogy a válságot ne hibaként, hanem folyamat részeként éld meg.",
-    "en": "This uses the alchemical path as a psychological image: the 'decay as fertile soil' metaphor, meant to help you experience crisis not as a mistake but as part of a process.",
-    "ro": "Aceasta folosește calea alchimică drept imagine psihologică: metafora «descompunerea ca sol fertil», menită să te ajute să trăiești criza nu ca pe o greșeală, ci ca pe parte dintr-un proces."
-   },
-   "etika": {
-    "hu": "Ha a szétesés élménye tartós reménytelenségbe, mély gyászba vagy önveszélyes gondolatokba fordul, ez már nem gyakorlat kérdése — fordulj szakemberhez.",
-    "en": "If the experience of falling apart turns into lasting hopelessness, deep grief or thoughts of self-harm, this is no longer a matter of practice — consult a professional.",
-    "ro": "Dacă experiența de a te destrăma se transformă în deznădejde de durată, doliu profund sau gânduri de autovătămare, asta nu mai ține de practică — consultă un specialist."
-   },
-   "sorszam": 4
-  },
-  {
-   "id": "chan-distillation-essence",
-   "mester": "Ryokah",
-   "szint": "halado",
-   "sik": "szellem",
-   "elem": "Levego",
-   "cim": {
-    "hu": "Desztilláció — a lényeg kinyerése",
-    "en": "Distillation — extracting the essence",
-    "ro": "Distilare — extragerea esenței"
-   },
-   "cel": {
-    "hu": "Egy erős napi élményt addig forgatni tudatos figyelemmel, amíg a nehéz „történet” elválik a könnyű, tanulságot hordozó lényegtől.",
-    "en": "To turn a strong daily experience in conscious attention until the heavy 'story' separates from the light, lesson-bearing essence.",
-    "ro": "A ține o experiență zilnică puternică în atenție conștientă până când «povestea» grea se desparte de esența ușoară, purtătoare de învățătură."
-   },
-   "modszer": [
-    {
-     "hu": "Este vedd elő a nap egy erős élményét, és írd le nyersen, ítélet nélkül, hogy pontosan mi történt.",
-     "en": "In the evening take one strong experience of the day and write down, raw and without judgment, exactly what happened.",
-     "ro": "Seara ia o experiență puternică a zilei și notează, crud și fără judecată, exact ce s-a întâmplat."
-    },
-    {
-     "hu": "Írd le, mit éreztél, és milyen hiedelem mozoghatott alatta — az érzés az út a hiedelemhez.",
-     "en": "Write down what you felt and what belief may have moved beneath it — the feeling is the road to the belief.",
-     "ro": "Notează ce ai simțit și ce credință s-ar fi putut mișca pe dedesubt — sentimentul este drumul către credință."
-    },
-    {
-     "hu": "Egyetlen tiszta mondatban fogalmazd meg a párlatot: mit viszek tovább ebből magamról vagy az életemről?",
-     "en": "In a single clear sentence state the distillate: what do I carry forward from this about myself or my life?",
-     "ro": "Într-o singură propoziție clară formulează distilatul: ce duc mai departe din asta despre mine sau despre viața mea?"
-    },
-    {
-     "hu": "Egy-egy visszatérő nagy témádat hetek múlva desztilláld át újra — meglepően tisztább esszenciát kaphatsz.",
-     "en": "Distil a recurring great theme again weeks later — you may receive a surprisingly clearer essence.",
-     "ro": "Distilează din nou o temă mare recurentă săptămâni mai târziu — s-ar putea să primești o esență surprinzător de mai clară."
-    }
-   ],
-   "keret": {
-    "hu": "Ez egy strukturált napló-módszer az önreflexióhoz; „az érzelem egy hiedelem lenyomata” a hagyomány munkahipotézise, amelyet a saját tapasztalatodon mérj le.",
-    "en": "This is a structured journaling method for self-reflection; 'emotion is the imprint of a belief' is the tradition's working hypothesis, to be tested against your own experience.",
-    "ro": "Aceasta este o metodă structurată de jurnal pentru auto-reflecție; «emoția este amprenta unei credințe» este ipoteza de lucru a tradiției, de verificat pe propria ta experiență."
-   },
-   "sorszam": 5
-  },
-  {
-   "id": "chan-coagulation-deed",
-   "mester": "Ryokah",
-   "szint": "halado",
-   "sik": "test",
-   "elem": "Fold",
-   "cim": {
-    "hu": "Koaguláció — a napi horgony-tett",
-    "en": "Coagulation — the daily anchor-deed",
-    "ro": "Coagulare — fapta-ancoră zilnică"
-   },
-   "cel": {
-    "hu": "Egy belátást vagy „párlatot” konkrét fizikai tetté váltani minden nap, hogy a felismerés ne párologjon el, hanem megszokássá és jellemmé szilárduljon.",
-    "en": "To turn an insight or 'distillate' into one concrete physical deed each day, so the realization does not evaporate but solidifies into habit and character.",
-    "ro": "A transforma o intuiție sau un «distilat» într-o faptă fizică concretă în fiecare zi, astfel încât realizarea să nu se evapore, ci să se solidifice în obicei și caracter."
-   },
-   "modszer": [
-    {
-     "hu": "Vedd elő a legutóbbi párlat-mondatodat — például: „a hangomnak helye van”.",
-     "en": "Take your latest distillate sentence — for example: 'my voice has a place'.",
-     "ro": "Ia ultima ta propoziție-distilat — de exemplu: «vocea mea are un loc»."
-    },
-    {
-     "hu": "Válassz hozzá egyetlen kicsi, pontos, ma megtehető tettet, amely ebből az új énből fakad.",
-     "en": "Choose one small, precise deed you can do today that springs from this new self.",
-     "ro": "Alege o faptă mică, precisă, pe care o poți face azi și care izvorăște din acest sine nou."
-    },
-    {
-     "hu": "Tedd meg — ne nagy gesztust, hanem egy valóságosat: szólalj fel egyszer ott, ahol eddig hallgattál.",
-     "en": "Do it — not a grand gesture but a real one: speak up once where you used to stay silent.",
-     "ro": "Fă-o — nu un gest grandios, ci unul real: ia cuvântul o dată acolo unde obișnuiai să taci."
-    },
-    {
-     "hu": "Este jegyezd fel a tettet, és figyeld, mikor válik a régen erőfeszítést igénylő új viselkedés természetessé.",
-     "en": "In the evening record the deed, and notice when the once-effortful new behaviour becomes natural.",
-     "ro": "Seara notează fapta și observă când noul comportament, odinioară efortuos, devine natural."
-    }
-   ],
-   "keret": {
-    "hu": "„A test a pecsét: amit a test megtesz, azt a tudat elhiszi” — ez a szokásépítés józan lélektana, becsületes önformáló gyakorlat, nem varázslat.",
-    "en": "'The body is the seal: what the body does, the mind believes' — this is the sound psychology of habit-building, an honest self-forming practice, not magic.",
-    "ro": "«Corpul este sigiliul: ce face corpul, mintea crede» — aceasta este psihologia solidă a formării obiceiurilor, o practică onestă de auto-formare, nu magie."
-   },
-   "sorszam": 6
-  },
-  {
-   "id": "chan-spell-crafting",
-   "mester": "Ryokah",
-   "szint": "mester",
-   "sik": "szellem",
-   "cim": {
-    "hu": "Varázslat-készítés hét lépésben",
-    "en": "Spell crafting in seven steps",
-    "ro": "Crearea vrăjii în șapte pași"
-   },
-   "cel": {
-    "hu": "Egy szándékot strukturált, jelképes teremtő aktusként megkomponálni, majd elengedni — a hangsúly a tiszta megfogalmazáson, az átélt érzelmen és a görcs elengedésén.",
-    "en": "To compose an intention as a structured, symbolic creative act and then release it — the emphasis on clear wording, felt emotion and letting go of the clench.",
-    "ro": "A compune o intenție ca act creativ structurat, simbolic, și apoi a o elibera — accentul pe formulare clară, emoție simțită și renunțarea la strânsoare."
-   },
-   "modszer": [
-    {
-     "hu": "1. Tiszta szándék: fogalmazd meg pontosan, pozitívan, jelen időben — „ez most történik” vagy „…vagyok”. A homályos szándék homályos eredményt szül.",
-     "en": "1. Clear intent: state it precisely, positively, in the present tense — „this is happening now” or „I am…”. Vague intent breeds vague results.",
-     "ro": "1. Intenție clară: formuleaz-o precis, pozitiv, la timpul prezent — „asta se întâmplă acum” sau „eu sunt…”. Intenția vagă naște rezultate vagi."
-    },
-    {
-     "hu": "2. Energetikai alap: tisztítsd meg a teret és önmagad — néhány mély lélegzettel, egy Chi-gömbbel, vagy a Lila Lánggal. Tiszta edénybe kerül a mű.",
-     "en": "2. Energetic base: purify the space and yourself — with a few deep breaths, a Chi ball, or the Violet Flame. The work belongs in a clean vessel.",
-     "ro": "2. Bază energetică: purifică spațiul și pe tine — cu câteva respirații adânci, o bilă de Chi sau Flacăra Violetă. Lucrarea aparține unui vas curat."
-    },
-    {
-     "hu": "3. Jelképes elemek: válassz neked jelentéssel bíró hordozókat — szín, hang, mozdulat, tárgy, geometria (a piramis-forma rendezett erőt ad).",
-     "en": "3. Symbolic elements: choose carriers that mean something TO YOU — colour, sound, gesture, object, geometry (a pyramid form lends ordered power).",
-     "ro": "3. Elemente simbolice: alege purtători care înseamnă ceva PENTRU TINE — culoare, sunet, gest, obiect, geometrie (o formă de piramidă oferă putere ordonată)."
-    },
-    {
-     "hu": "4. Programozás: vidd bele a szándékot az energiába szóval, képpel és átélt érzelemmel — érezd, milyen MÁR megvalósulva. Az érzelem az üzemanyag.",
-     "en": "4. Programming: carry the intent into the energy with word, image and felt emotion — feel it as ALREADY fulfilled. Emotion is the fuel.",
-     "ro": "4. Programare: du intenția în energie prin cuvânt, imagine și emoție simțită — simte-o ca DEJA împlinită. Emoția este combustibilul."
-    },
-    {
-     "hu": "5. Lezárás és pecsét: zárd le egy határozott aktussal — kimondott mondattal vagy mozdulattal, amely késznek nyilvánítja a művet, a legfőbb jó szerint.",
-     "en": "5. Closing and seal: close with a decisive act — a spoken sentence or gesture that declares the work done, according to the highest good.",
-     "ro": "5. Închidere și sigiliu: închide cu un act decisiv — o propoziție rostită sau un gest care declară lucrarea încheiată, conform celui mai înalt bine."
-    },
-    {
-     "hu": "6. Engedélyezés: adj magadnak belső engedélyt, hogy a szándék dolgozhasson — enélkül a legszebb szertartás is üres marad.",
-     "en": "6. Permission: give yourself inner permission for the intent to work — without it even the finest ceremony stays empty.",
-     "ro": "6. Permisiune: dă-ți permisiunea interioară ca intenția să lucreze — fără ea, chiar și cea mai fină ceremonie rămâne goală."
-    },
-    {
-     "hu": "7. Engedés: ne erőltesd, ne ellenőrizgesd, „működik-e már”; kövesd a legnagyobb lelkesedésed, és jegyezd fel a naplódba (szándék, eszközök, pecsét, dátum).",
-     "en": "7. Allowing: do not force it or check „whether it works yet”; follow your highest excitement, and record it in your journal (intent, tools, seal, date).",
-     "ro": "7. Permitere: nu forța și nu verifica „dacă funcționează deja”; urmează-ți cea mai înaltă entuziasmare și notează în jurnal (intenție, unelte, sigiliu, dată)."
-    }
-   ],
-   "keret": {
-    "hu": "A hagyomány szerint a „varázslat” a saját figyelmed, érzelmed és cselekvésed rendezett fókuszálása egy célra; eredményét a belső változásban és az életed megfigyelhető alakulásában mérd, ne ígért csodákban.",
-    "en": "According to the tradition the 'spell' is the ordered focusing of your own attention, emotion and action on an aim; measure its result in inner change and your life's observable unfolding, not in promised miracles.",
-    "ro": "Potrivit tradiției, «vraja» este focalizarea ordonată a propriei tale atenții, emoții și acțiuni asupra unui țel; măsoară-i rezultatul în schimbarea lăuntrică și în desfășurarea observabilă a vieții tale, nu în miracole promise."
-   },
-   "etika": {
-    "hu": "A szándék soha ne mások befolyásolására vagy akaratának felülírására irányuljon — csak a saját életedre és fejlődésedre; tiszteld mindenki szabad akaratát.",
-    "en": "The intention must never aim to influence others or override their will — only your own life and growth; honour everyone's free will.",
-    "ro": "Intenția nu trebuie niciodată să vizeze influențarea altora sau anularea voinței lor — doar propria ta viață și creștere; onorează liberul arbitru al fiecăruia."
-   },
-   "sorszam": 7,
-   "pecset": true
-  },
-  {
-   "id": "chan-violet-flame",
-   "mester": "Saint Germain",
-   "szint": "kezdo",
-   "sik": "lelek",
-   "elem": "Tuz",
-   "cim": {
-    "hu": "Lila Láng transzmutáció",
-    "en": "Violet Flame transmutation",
-    "ro": "Transmutarea Flăcării Violete"
-   },
-   "cel": {
-    "hu": "Egy konkrét nehéz érzés vagy régi teher tudatos megnevezése és jelképes „átadása” egy belső lila lángnak, hogy ne elfojtsd, hanem feldolgozva elengedd.",
-    "en": "To consciously name a concrete heavy feeling or old burden and symbolically 'hand it' to an inner violet flame, so that instead of suppressing it you process and release it.",
-    "ro": "Să numești conștient un sentiment greu concret sau o povară veche și să o „încredințezi” simbolic unei flăcări violete interioare, astfel încât, în loc să o reprimezi, să o prelucrezi și să o eliberezi."
-   },
-   "modszer": [
-    {
-     "hu": "Ülj le nyugodt helyen, és először teremts belső biztonságérzetet: képzelj magad köré egy védő fényoszlopot, amely tetőtől talpig beburkol.",
-     "en": "Sit in a calm place, and first create an inner sense of safety: imagine a protective pillar of light around you, enveloping you head to toe.",
-     "ro": "Așază-te într-un loc liniștit și creează mai întâi un sentiment interior de siguranță: imaginează-ți un stâlp protector de lumină în jurul tău, care te învăluie din cap până-n picioare."
-    },
-    {
-     "hu": "Nevezd meg pontosan a terhet: „átadom a lángnak a haragomat X helyzet miatt” — a pontosság adja az erőt.",
-     "en": "Name the burden precisely: 'I hand to the flame my anger about situation X' — precision gives it power.",
-     "ro": "Numește povara cu precizie: „Încredințez flăcării mânia mea legată de situația X” — precizia îi dă putere."
-    },
-    {
-     "hu": "Lásd magad körül a lila lángoszlopot, és képzeld, ahogy a nehéz energia sötét pelyhekként válik le rólad, a lángban fénnyé lobban és felszáll.",
-     "en": "See the violet pillar of flame around you and imagine the heavy energy peeling off as dark flecks, flaring into light in the flame and rising.",
-     "ro": "Vezi stâlpul violet de flacără în jurul tău și imaginează-ți energia grea desprinzându-se ca niște fulgi întunecați, aprinzându-se în lumină în flacără și ridicându-se."
-    },
-    {
-     "hu": "Ha régi emlék merül fel, ne fojtsd el: áraszd el a lánggal, bocsáss meg — magadnak is —, és engedd el.",
-     "en": "If an old memory surfaces, do not suppress it: flood it with the flame, forgive — yourself included — and release it.",
-     "ro": "Dacă iese la suprafață o amintire veche, nu o reprima: inund-o cu flacăra, iartă — inclusiv pe tine — și elibereaz-o."
-    },
-    {
-     "hu": "Zárd hálával, és ha jólesik, terjeszd ki a fényt az otthonodra vagy szeretteidre.",
-     "en": "Close with gratitude, and if it feels right, extend the light to your home or loved ones.",
-     "ro": "Încheie cu recunoștință și, dacă ți se pare potrivit, extinde lumina către casa ta sau către cei dragi."
-    }
-   ],
-   "keret": {
-    "hu": "A „karma feloldása” a hagyomány saját nyelve; itt egy vizualizációs és megbocsátás-gyakorlatként közelítjük, amelynek gyümölcse a megkönnyebbülés és a belső elengedés érzése.",
-    "en": "'Dissolving karma' is the tradition's own language; here we approach it as a visualization and forgiveness practice whose fruit is a sense of relief and inner release.",
-    "ro": "„Dizolvarea karmei” este limbajul propriu al tradiției; aici o abordăm ca pe o practică de vizualizare și iertare al cărei rod este un sentiment de ușurare și eliberare interioară."
-   },
-   "etika": {
-    "hu": "Ez nem terápia, és nem helyettesíti a szakszerű ellátást; ha a felszínre kerülő anyag túl nehéz, lassíts, és kérj szakmai segítséget. A gyakorlatot csak magadon végezd, mások „megtisztítása” az engedélyük nélkül nem tiszteli a szabad akaratukat.",
-    "en": "This is not therapy and does not replace professional care; if the material that surfaces is too heavy, slow down and seek professional help. Do the practice only on yourself — 'clearing' others without their consent does not honour their free will.",
-    "ro": "Aceasta nu este terapie și nu înlocuiește îngrijirea profesională; dacă materialul care iese la suprafață este prea greu, încetinește și caută ajutor profesionist. Fă practica doar pe tine — a „curăța” pe alții fără consimțământul lor nu le onorează liberul arbitru."
-   },
-   "sorszam": 8
-  },
-  {
-   "id": "chan-decree-rhythm",
-   "mester": "Saint Germain",
-   "szint": "kezdo",
-   "sik": "test",
-   "elem": "Tuz",
-   "cim": {
-    "hu": "A dekrétum — ritmikus kimondott szó",
-    "en": "The decree — rhythmic spoken word",
-    "ro": "Decretul — cuvântul rostit ritmic"
-   },
-   "cel": {
-    "hu": "Egy rövid, saját megerősítést ritmikusan, egyre gyorsulva kimondani, hogy a figyelem összpontosuljon és a kívánt minőség testi-hangi élménnyé váljon.",
-    "en": "To speak a short, personal affirmation rhythmically and with quickening pace, so that attention gathers and the desired quality becomes a felt, vocal experience.",
-    "ro": "Să rostești o afirmație scurtă, personală, ritmic și cu un ritm care se accelerează, astfel încât atenția să se adune și calitatea dorită să devină o experiență simțită, vocală."
-   },
-   "modszer": [
-    {
-     "hu": "Válassz vagy írj egy rövid, jelen idejű, tiszta képekkel dolgozó megerősítést — néhány sor a szabadságról, tisztaságról, erőről.",
-     "en": "Choose or write a short, present-tense affirmation with clear images — a few lines about freedom, clarity, strength.",
-     "ro": "Alege sau scrie o afirmație scurtă, la timpul prezent, cu imagini clare — câteva rânduri despre libertate, claritate, putere."
-    },
-    {
-     "hu": "Mondd ki előbb lassan, minden szót átérezve, hogy a képzeleted lássa, amit a szád kimond.",
-     "en": "Speak it first slowly, feeling every word, so your imagination sees what your mouth says.",
-     "ro": "Roastește-o mai întâi încet, simțind fiecare cuvânt, astfel încât imaginația ta să vadă ce spune gura ta."
-    },
-    {
-     "hu": "Majd fokozatosan gyorsíts, ritmusban — ekkor a szavak már nem gondolatok, hanem hordozóhullám.",
-     "en": "Then gradually quicken, in rhythm — now the words are no longer thoughts but a carrier wave.",
-     "ro": "Apoi accelerează treptat, în ritm — acum cuvintele nu mai sunt gânduri, ci o undă purtătoare."
-    },
-    {
-     "hu": "Számold hármasával: 3, 9, akár 36 ismétlés; a számolás maga is a figyelem horgonya.",
-     "en": "Count in threes: 3, 9, even 36 repetitions; the counting itself anchors attention.",
-     "ro": "Numără în multipli de trei: 3, 9, chiar 36 de repetări; numărarea însăși ancorează atenția."
-    },
-    {
-     "hu": "Ha érik benned egy saját dekrétum, írd a naplódba — a saját szavad a legerősebb.",
-     "en": "When a decree of your own ripens in you, write it in your journal — your own word is the strongest.",
-     "ro": "Când un decret al tău se coace în tine, scrie-l în jurnal — cuvântul tău propriu este cel mai puternic."
-    }
-   ],
-   "keret": {
-    "hu": "A ritmikus, átélt ismétlés összpontosít és megnyugtat; a szöveg „szentségénél” fontosabb a ritmus, az átélés és a figyelem — a hatását a saját közérzeteden mérd.",
-    "en": "Rhythmic, felt repetition focuses and calms; more than the 'sanctity' of the text, what matters is rhythm, feeling and attention — measure its effect on your own sense of well-being.",
-    "ro": "Repetarea ritmică, simțită, focalizează și calmează; mai mult decât „sfințenia” textului, contează ritmul, simțirea și atenția — măsoară-i efectul asupra propriului tău sentiment de bine."
-   },
-   "sorszam": 9
-  },
-  {
-   "id": "chan-jyoti-light",
-   "mester": "Sathya Sai Baba",
-   "szint": "kezdo",
-   "sik": "lelek",
-   "elem": "Tuz",
-   "cim": {
-    "hu": "Fény-meditáció (Jyoti)",
-    "en": "Light meditation (Jyoti)",
-    "ro": "Meditația luminii (Jyoti)"
-   },
-   "cel": {
-    "hu": "Egy láng belső képével feltölteni figyelemmel és jóindulattal a tested és a napodat, majd a fényt kiterjeszteni magadon túl a jóakarat gyakorlásaként.",
-    "en": "To fill your body and your day with attention and goodwill using the inner image of a flame, then to extend the light beyond yourself as a practice of goodwill.",
-    "ro": "Să-ți umpli corpul și ziua cu atenție și bunăvoință folosind imaginea interioară a unei flăcări, apoi să extinzi lumina dincolo de tine ca pe o practică de bunăvoință."
-   },
-   "modszer": [
-    {
-     "hu": "Ülj le, és nézz néhány lélegzeten át egy nyugodt lángot — gyertyát vagy belső képet —, hagyd, hogy a szemedben éljen.",
-     "en": "Sit and gaze for a few breaths at a calm flame — a candle or an inner image — and let it live in your eyes.",
-     "ro": "Așază-te și privește câteva respirații o flacără calmă — o lumânare sau o imagine interioară — și las-o să trăiască în ochii tăi."
-    },
-    {
-     "hu": "Csukott szemmel vidd a lángot a két szemöldököd közé, majd ereszd le a szívedbe, és lásd, ahogy ott ég szelíden.",
-     "en": "With eyes closed bring the flame to the point between your brows, then lower it into your heart, and see it burning gently there.",
-     "ro": "Cu ochii închiși adu flacăra în punctul dintre sprâncene, apoi coboar-o în inimă și vezi-o arzând blând acolo."
-    },
-    {
-     "hu": "Vezesd a fényt lassan végig magadon — a kezedbe, hogy jót tegyenek; a szemedbe, hogy a jót lássák; a nyelvedre, hogy igazat és szépet szóljon; az elmédbe, hogy a fényben gondolkodjék.",
-     "en": "Lead the light slowly through yourself — into your hands, that they do good; your eyes, that they see the good; your tongue, that it speak true and kind; your mind, that it think in the light.",
-     "ro": "Condu lumina încet prin tine — în mâinile tale, ca să facă bine; în ochii tăi, ca să vadă binele; pe limba ta, ca să vorbească adevărat și blând; în mintea ta, ca să gândească în lumină."
-    },
-    {
-     "hu": "A szívedből küldd a fényt a szeretteidre, majd azokra is, akikkel nehéz vagy, végül minden lényre — egyetlen fényhálóként.",
-     "en": "From your heart send the light to your loved ones, then to those you struggle with, finally to all beings — as one web of light.",
-     "ro": "Din inimă trimite lumina celor dragi, apoi celor cu care te lupți, în cele din urmă tuturor ființelor — ca o singură rețea de lumină."
-    },
-    {
-     "hu": "Zárd a szív lángjához visszatérve, és mondd magadban: „A fény bennem van.”",
-     "en": "Close by returning to the flame in the heart and say inwardly: 'The light is in me.'",
-     "ro": "Încheie revenind la flacăra din inimă și spune în interior: „Lumina este în mine.”"
-    }
-   ],
-   "keret": {
-    "hu": "Ez egy szelíd, koncentrációt és együttérzést fejlesztő meditáció; a „fény kiárasztása” belső jóindulat-gyakorlat, amelynek hatását a saját nyugalmadban és emberi kapcsolataidban mérheted.",
-    "en": "This is a gentle meditation cultivating concentration and compassion; 'radiating the light' is an inner goodwill practice whose effect you can measure in your own calm and your relationships.",
-    "ro": "Aceasta este o meditație blândă care cultivă concentrarea și compasiunea; „radierea luminii” este o practică interioară de bunăvoință al cărei efect îl poți măsura în propria ta liniște și în relațiile tale."
-   },
-   "etika": {
-    "hu": "Ez nem gyógyítás és nem helyettesíti a szakszerű ellátást. A fény kiárasztása másokra a saját jóindulatod belső gyakorlata: nem küldesz senkire semmit az akarata ellenére, és nem avatkozol be senki testi vagy lelki állapotába — tiszteld mindenki szabad akaratát.",
-    "en": "This is not healing and does not replace professional care. Radiating the light to others is an inner practice of your own goodwill: you send nothing onto anyone against their will and do not intervene in anyone's bodily or mental state — honour everyone's free will.",
-    "ro": "Aceasta nu este vindecare și nu înlocuiește îngrijirea profesională. Radierea luminii către alții este o practică interioară a propriei tale bunăvoințe: nu trimiți nimic asupra nimănui împotriva voinței lor și nu intervii în starea corporală sau mentală a nimănui — onorează liberul arbitru al fiecăruia."
-   },
-   "sorszam": 10
-  },
-  {
-   "id": "chan-seva-service",
-   "mester": "Sathya Sai Baba",
-   "szint": "kezdo",
-   "sik": "test",
-   "elem": "Fold",
-   "cim": {
-    "hu": "Széva — önzetlen szolgálat",
-    "en": "Seva — selfless service",
-    "ro": "Seva — serviciul dezinteresat"
-   },
-   "cel": {
-    "hu": "Rendszeres, csendes, elvárás nélküli szolgálatot beépíteni a hétköznapokba, amely egyszerre gyakorolja az őszinteséget, a helyes cselekvést, a békét és a szeretetet.",
-    "en": "To build regular, quiet, expectation-free service into daily life, which at once exercises honesty, right action, peace and love.",
-    "ro": "Să integrezi în viața de zi cu zi un serviciu regulat, tăcut, fără așteptări, care exersează deodată onestitatea, acțiunea corectă, pacea și iubirea."
-   },
-   "modszer": [
-    {
-     "hu": "Válassz egy konkrét, kicsi, tartható heti szolgálat-vállalást a közeledben — egy idős szomszéd, egy fáradt kolléga, egy elhagyott hely.",
-     "en": "Choose one concrete, small, sustainable weekly service commitment near you — an elderly neighbour, a tired colleague, an abandoned place.",
-     "ro": "Alege un angajament concret, mic, sustenabil de serviciu săptămânal aproape de tine — un vecin în vârstă, un coleg obosit, un loc abandonat."
-    },
-    {
-     "hu": "Végezd csendben: ne beszélj róla, ne várj hálát — a tett maga a jutalom.",
-     "en": "Do it in silence: do not talk about it, expect no gratitude — the deed is the reward.",
-     "ro": "Fă-l în tăcere: nu vorbi despre el, nu aștepta recunoștință — fapta este răsplata."
-    },
-    {
-     "hu": "Szabj plafont egy pazarlásnak — ételben, pénzben, időben —, és amit megtakarítasz, fordítsd a szolgálatra.",
-     "en": "Set a ceiling on one waste — in food, money, time — and turn what you save toward the service.",
-     "ro": "Stabilește un plafon pentru o risipă — la mâncare, bani, timp — și îndreaptă ce economisești către slujire."
-    },
-    {
-     "hu": "Írd be a vállalást a naplódba, és hetente jegyezd, megtörtént-e — a rendszeresség többet formál, mint egyetlen nagy gesztus.",
-     "en": "Write the commitment in your journal and note weekly whether it happened — regularity shapes more than a single grand gesture.",
-     "ro": "Scrie angajamentul în jurnal și notează săptămânal dacă s-a împlinit — regularitatea modelează mai mult decât un singur gest grandios."
-    }
-   ],
-   "keret": {
-    "hu": "Ez a hagyomány leggyakorlatiasabb, ellenőrizhető magja: a jóakarat kézzelfogható segítséggé fordítása; a „gyümölcse” a türelmesebb, adakozóbb élet.",
-    "en": "This is the tradition's most practical, verifiable core: turning goodwill into tangible help; its 'fruit' is a more patient, more giving life.",
-    "ro": "Acesta este nucleul cel mai practic și verificabil al tradiției: transformarea bunăvoinței în ajutor concret; „rodul” ei este o viață mai răbdătoare, mai darnică."
-   },
-   "etika": {
-    "hu": "A szolgálat tiszteljen mindenkit: kérdezz rá, mire van valóban szüksége a másiknak, ne kényszeríts rá segítséget, és ne lépd túl a saját határaidat. A jótékonyság nem helyettesíti a szükséghelyzetben lévők szakszerű ellátását.",
-    "en": "Let service respect everyone: ask what the other truly needs, do not force help on anyone, and do not overstep your own limits. Charity does not replace proper professional care for those in real need.",
-    "ro": "Lasă slujirea să-i respecte pe toți: întreabă ce are nevoie cu adevărat celălalt, nu forța ajutorul asupra nimănui și nu-ți depăși propriile limite. Caritatea nu înlocuiește îngrijirea profesională potrivită pentru cei aflați în nevoie reală."
-   },
-   "sorszam": 11
-  },
-  {
-   "id": "chan-namasmarana",
-   "mester": "Sathya Sai Baba",
-   "szint": "kezdo",
-   "sik": "szellem",
-   "elem": "Eter",
-   "cim": {
-    "hu": "Námaszmarana — a név emlékezete",
-    "en": "Namasmarana — remembrance of the name",
-    "ro": "Namasmarana — amintirea numelui"
-   },
-   "cel": {
-    "hu": "Egy szent név vagy mantra folytonos, szelíd ismétlésével jó munkát adni a nyugtalan elmének, és napi horgonyt teremteni a csendhez.",
-    "en": "Through the continuous, gentle repetition of a holy name or mantra, to give the restless mind good work and to create a daily anchor for stillness.",
-    "ro": "Prin repetarea continuă și blândă a unui nume sfânt sau a unei mantre, să dai minții neliniștite o treabă bună și să creezi o ancoră zilnică pentru liniște."
-   },
-   "modszer": [
-    {
-     "hu": "Válassz egy nevet vagy mantrát — bármely, a szívedhez szóló szent szó a saját utadról ugyanúgy megfelel.",
-     "en": "Choose a name or mantra — any sacred word from your own path that speaks to your heart is equally suitable.",
-     "ro": "Alege un nume sau o mantră — orice cuvânt sacru din propria ta cale care îți vorbește inimii este la fel de potrivit."
-    },
-    {
-     "hu": "Ülj le, és mondd előbb hangosan, majd suttogva, végül csak belül; a ritmusa kösse a légzésedhez.",
-     "en": "Sit and speak it first aloud, then whispering, finally only within; let its rhythm bind to your breath.",
-     "ro": "Așază-te și rostește-l mai întâi cu voce tare, apoi în șoaptă, în cele din urmă doar înăuntru; lasă ritmul lui să se lege de respirația ta."
-    },
-    {
-     "hu": "Amikor az elme elszökik, ne büntesd magad — a szelíd visszatérés maga a gyakorlat.",
-     "en": "When the mind escapes, do not punish yourself — the gentle returning is itself the practice.",
-     "ro": "Când mintea fuge, nu te pedepsi — întoarcerea blândă este însăși practica."
-    },
-    {
-     "hu": "Napközben horgonyozz: várakozásban, gyaloglás vagy mosogatás közben hívd elő a nevet.",
-     "en": "Anchor during the day: in waiting, in walking or over the dishes, call the name up.",
-     "ro": "Ancorează pe parcursul zilei: la așteptare, la mers pe jos sau la spălatul vaselor, cheamă numele."
-    }
-   ],
-   "keret": {
-    "hu": "Ez egy egyszerű koncentrációs és megnyugtató gyakorlat, amely minden hagyományban rokon technikákkal bír; nem igényel hitvallást, és a hatását a saját elmecsended jelzi.",
-    "en": "This is a simple concentration and calming practice with kindred techniques in every tradition; it requires no creed, and its effect is shown by your own quieting mind.",
-    "ro": "Aceasta este o practică simplă de concentrare și calmare, cu tehnici înrudite în fiecare tradiție; nu cere niciun crez, iar efectul ei se arată prin propria ta minte care se liniștește."
-   },
-   "sorszam": 12
-  },
-  {
-   "id": "chan-greet-the-light",
-   "mester": "Sathya Sai Baba",
-   "szint": "halado",
-   "sik": "lelek",
-   "elem": "Levego",
-   "cim": {
-    "hu": "A fény köszöntése másokban",
-    "en": "Greeting the light in others",
-    "ro": "Salutarea luminii din ceilalți"
-   },
-   "cel": {
-    "hu": "Napközben minden emberben — a nehéz emberben is — némán köszönteni a benne élő méltóságot, miközben a viselkedését továbbra is józanul megítéled.",
-    "en": "During the day to silently greet the dignity living in every person — even the difficult one — while still judging their behaviour soberly.",
-    "ro": "Pe parcursul zilei să saluți în tăcere demnitatea care trăiește în fiecare persoană — chiar și în cea dificilă — judecând totuși sobru comportamentul ei."
-   },
-   "modszer": [
-    {
-     "hu": "Amikor valakivel találkozol, tégy egy belső, néma főhajtást a benne élő méltóság vagy „fény” felé.",
-     "en": "When you meet someone, make an inner, silent bow toward the dignity or 'light' living in them.",
-     "ro": "Când întâlnești pe cineva, fă o plecăciune interioară, tăcută, către demnitatea sau „lumina” care trăiește în el."
-    },
-    {
-     "hu": "Ezt a bosszantó vagy nehéz emberrel is tedd meg — nem naivitásból, hanem gyakorlásból.",
-     "en": "Do this with the annoying or difficult person too — not from naivety but as practice.",
-     "ro": "Fă asta și cu persoana enervantă sau dificilă — nu din naivitate, ci ca practică."
-    },
-    {
-     "hu": "Tartsd külön a lényét és a tettét: a méltóságát köszöntöd, a viselkedését továbbra is a saját mérlegeden méred.",
-     "en": "Keep their being and their deed separate: you greet their dignity while still weighing their behaviour on your own scale.",
-     "ro": "Ține separate ființa și fapta: saluți demnitatea lor cântărind totuși comportamentul pe propriul tău cântar."
-    },
-    {
-     "hu": "Este jegyezd fel, kiben volt ma nehéz köszönteni a fényt, és mit tett ez a napoddal.",
-     "en": "In the evening note in whom it was hard to greet the light today, and what this did to your day.",
-     "ro": "Seara notează la cine ți-a fost greu să saluți lumina azi și ce ți-a făcut asta zilei."
-    }
-   ],
-   "keret": {
-    "hu": "„Mindenkiben ott a fény” a hagyomány hitbeli állítása; gyakorlatként az együttérzés és a méltóság-tudat edzése, amelynek gyümölcse a saját türelmed és kapcsolataid minősége.",
-    "en": "'The light is in everyone' is the tradition's article of faith; as practice it trains compassion and awareness of dignity, whose fruit is your own patience and the quality of your relationships.",
-    "ro": "„Lumina este în fiecare” este articolul de credință al tradiției; ca practică antrenează compasiunea și conștientizarea demnității, al căror rod este propria ta răbdare și calitatea relațiilor tale."
-   },
-   "etika": {
-    "hu": "A méltóság köszöntése nem jelenti a bántó viselkedés eltűrését: tartsd meg a határaidat, és védd magad ott, ahol szükséges — a másik szabad akaratának tisztelete a saját biztonságod feladása nélkül érvényes.",
-    "en": "Greeting someone's dignity does not mean tolerating harmful behaviour: keep your boundaries and protect yourself where needed — honouring another's free will holds without surrendering your own safety.",
-    "ro": "Salutarea demnității cuiva nu înseamnă a tolera comportamentul dăunător: păstrează-ți limitele și protejează-te unde e nevoie — onorarea liberului arbitru al altuia se menține fără a renunța la propria ta siguranță."
-   },
-   "sorszam": 13
-  }
- ]
+  ]
 }

@@ -70,7 +70,7 @@ short caption), copied from `tools/modul-polcok.json` — a new module gets its 
 
 | Bundle | Raw link |
 |---|---|
-| Everything (749 practices, 76 modules, 83 quotes) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/everything.json` |
+| Everything (807 practices, 76 modules, 83 quotes) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/everything.json` |
 
 ## Quote packs (Idézetek és titkok)
 
@@ -92,39 +92,39 @@ Downloadable packs of example practices for the in-app Practice Library
 (Practice Journal → ⋯ → Gyakorlat-tár → + → paste a link or scan a QR).
 Installed packs **add to** the app's built-in seed practices.
 
-Together these packs hold **749 practices** (installed packs de-duplicate by id, so the built-in seed is never doubled).
+Together these packs hold **807 practices** (installed packs de-duplicate by id, so the built-in seed is never doubled).
 
 | Pack | Raw link |
 |---|---|
 | Core practice pack (15) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/core.json` |
 | Built-in practices (11) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/seed.json` |
-| Bardon — the ten Steps (14) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/bardon-steps.json` |
-| The elements & vital energy (10) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/elements.json` |
+| Bardon — the ten Steps (26) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/bardon-steps.json` |
+| The elements & vital energy (11) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/elements.json` |
 | Soul work & mirrors (12) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/soul.json` |
-| Egyptian masters (18) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/egyptian.json` |
+| Egyptian masters (26) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/egyptian.json` |
 | Channeled masters (13) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/channeled.json` |
 | Modern masters & the shield (12) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/modern.json` |
-| Remote Viewing — core practices (31) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/rv-basics.json` |
-| Remote Viewing — advanced practices (36) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/rv-advanced.json` |
+| Remote Viewing — core practices (32) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/rv-basics.json` |
+| Remote Viewing — advanced practices (38) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/rv-advanced.json` |
 | Associative RV — binary trials (12) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/rv-associative.json` |
 | Remote Viewing & place (29) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/rv-place.json` |
-| Blind targets & the inner sanctuary (27) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/rv-sanctuary.json` |
+| Blind targets & the inner sanctuary (28) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/rv-sanctuary.json` |
 | Intention turned inward (25) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/remote-influencing.json` |
-| Mediumship & discernment (39) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/mediumship.json` |
-| Telekinesis — the Kinesis path (35) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/telekinesis.json` |
+| Mediumship & discernment (40) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/mediumship.json` |
+| Telekinesis — the Kinesis path (37) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/telekinesis.json` |
 | Silva Mind Control — practices (10) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/silva-mindcontrol.json` |
 | Silva You the Healer — practices (9) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/silva-healing.json` |
 | Dispenza: The Placebo — practices (9) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/dispenza-placebo.json` |
-| Dispenza: Breaking the Habit — practices (10) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/dispenza-newself.json` |
+| Dispenza: Breaking the Habit — practices (11) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/dispenza-newself.json` |
 | Dispenza: Becoming Supernatural — practices (9) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/dispenza-supernatural.json` |
-| Arion's Counsel — practices (8) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/arion-answers.json` |
+| Arion's Counsel — practices (12) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/arion-answers.json` |
 | Evolve Your Brain — practices (8) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/thinking-school.json` |
-| Astral foundations — practices (38) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/astral-basics.json` |
-| The indirect path — practices (45) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/astral-indirect.json` |
-| The dawn gate — practices (38) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/astral-sid.json` |
+| Astral foundations — practices (39) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/astral-basics.json` |
+| The indirect path — practices (46) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/astral-indirect.json` |
+| The dawn gate — practices (39) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/astral-sid.json` |
 | The direct method — practices (57) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/astral-direct.json` |
 | Astral explorations — practices (29) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/astral-explorations.json` |
-| A Course in Miracles — practices (12) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/acim.json` |
+| A Course in Miracles — practices (22) | `https://raw.githubusercontent.com/leonardnagy/magus-modules/main/practices/acim.json` |
 
 Pack format: `{ formatVersion, id, nevek{hu,en}, gyakorlatok:[…] }`, where each practice has
 `id, mester, szint (kezdo|halado|mester), sik (szellem|lelek|test|null),

@@ -1,16 +1,16 @@
 {
   "formatVersion": 1,
   "id": "rv.associative",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "nevek": {
     "hu": "Asszociatív távérzékelés — a bináris intuíció-próba",
     "en": "Associative Remote Viewing — the Binary Intuition Trial",
     "ro": "Associative Remote Viewing — Proba de Intuiție Binară"
   },
   "description": {
-    "hu": "Egy önállóan játszható kalibrációs játék a bináris intuícióhoz. Az asszociatív távérzékelés hagyományában két különböző képet kötnek két lehetséges kimenetelhez; te vakon figyelsz, majd megfejted, melyik képre hasonlítanak a benyomásaid. Itt becsületesen keretezve: belső figyelem- és intuíció-gyakorlat, amelyet sok próbán át pontozol — soha nem pénzkeresési mód, és soha nem mások helyett jósolsz. Semmilyen gyakorlat nem helyettesíti az orvosi ellátást.",
-    "en": "A self-run calibration game for binary intuition. In the associative branch of the remote-viewing tradition, two distinct images are bound to two possible outcomes; you observe blind, then decode which image your impressions resemble. Framed honestly here as an inner attention-and-intuition practice you score over many trials — never a way to make money, never a way to predict for others. No practice replaces medical care.",
-    "ro": "Un joc de calibrare pe care îl rulezi singur pentru intuiția binară. În ramura asociativă a tradiției de remote viewing, două imagini distincte sunt legate de două rezultate posibile; observi orb, apoi decodifici care imagine seamănă cu impresiile tale. Încadrat aici cu onestitate ca o practică interioară de atenție și intuiție pe care o notezi pe parcursul multor probe — niciodată un mijloc de a face bani, niciodată un mijloc de a prezice pentru alții. Nicio practică nu înlocuiește îngrijirea medicală."
+    "hu": "Kalibrációs játék az igen-nem megérzésekhez, amelyet egyedül is játszhatsz. Az asszociatív távérzékelés hagyományában két nagyon különböző képet kötsz egy kérdés két lehetséges kimeneteléhez; vakon leírod a benyomásaidat, aztán megfejted, melyik képre hasonlítanak. Sok próbán át pontozol, és az arányból látod, mennyit érnek a megérzéseid. Pénzre nem játszol, és másoknak nem jósolsz vele.",
+    "en": "A calibration game for yes-or-no hunches that you can play by yourself. In the tradition of associative remote viewing you tie two very different pictures to the two possible outcomes of a question; you describe your impressions blind, then decode which picture they resemble. You score over many trials, and the rate shows you what your hunches are worth. You do not play for money, and you make no predictions for others.",
+    "ro": "Un joc de calibrare pentru presimțiri de tip da sau nu, pe care îl poți juca și singur. În tradiția remote viewing-ului asociativ legi două imagini foarte diferite de cele două deznodăminte posibile ale unei întrebări; îți descrii impresiile orb, apoi decodifici cu care imagine seamănă. Punctezi pe parcursul multor probe, iar din rată vezi cât valorează presimțirile tale. Nu joci pe bani și nu faci preziceri pentru alții."
   },
   "audioBase": "https://raw.githubusercontent.com/leonardnagy/magus-modules/main/rv.associative/audio",
   "items": [
@@ -18,28 +18,28 @@
       "id": "rvm-md-intro",
       "kind": "markdown",
       "nevek": {
-        "hu": "Bevezető — a becsületes kalibrációs játék",
-        "en": "Introduction — the Honest Calibration Game",
-        "ro": "Introducere — Jocul Onest de Calibrare"
+        "hu": "Bevezető — kalibrációs játék két képpel",
+        "en": "Introduction — a Calibration Game with Two Pictures",
+        "ro": "Introducere — un joc de calibrare cu două imagini"
       },
       "text": {
-        "hu": "Üdv. Ez a modul egyetlen szűk, önmagában megálló gyakorlatot tanít, amely a távérzékelés úgynevezett **asszociatív** ágából ered — itt azonban átépítve, **nyugodt kalibrációs játékká** a saját intuíciód számára.\n\nAz alapötlet egyszerű. Előre felállítasz egy kérdést, amelynek pontosan **két** lehetséges válasza van. Kiválasztasz két különböző képet, és — a tudtodon kívül — az egyik kép az első válaszhoz, a másik a második válaszhoz kötődik. Ezután leülsz, és **vakon** leírsz minden benyomást, ami feltámad benned, anélkül hogy tudnád, melyik kép melyik válaszhoz tartozik. Utána összeveted a jegyzeteidet a két képpel, eldöntöd, melyikre hasonlítanak jobban a benyomásaid, és leolvasod azt a választ, amelyhez az a kép kötve volt. A hagyomány szerint a benned feltámadó benyomások nem puszta találgatások — kinyúlnak, és megérintik magát a lezárt képet, rajta keresztül pedig egy még el nem dőlt kimenetelt. *\n\nVégül megnézed, mi történt valójában, és egyetlen becsületes jelet írsz le: **találat vagy tévesztés**. Sok próbán át ezekből a jelekből **pontszám** lesz — és éppen ez a türelmesen vezetett pontszám a modul valódi tárgya. **Nem a jövő ismeretét tanulod. Azt tanulod, hogy figyeld gondosan a saját elmédet, és vezess őszinte számadást.**[FINE]* A csillaggal jelölt kijelentés a hagyomány saját, rendkívüli állítása — a belső gyümölcsök szerint mérd, ne bizonyított tényként.",
-        "en": "Welcome. This module teaches one narrow, self-contained exercise drawn from the so-called **associative** branch of the remote-viewing tradition — rebuilt here as a **calm calibration game** for your own intuition.\n\nThe idea is simple. In advance you frame a question with exactly **two** possible answers. You choose two different images, and — outside your awareness — one image is tied to the first answer and the other to the second. You then sit down and, **blind**, describe whatever impressions arise, without knowing which image belongs to which answer. Afterwards you compare your notes to the two images, decide which one your impressions resemble more, and read off the answer that image was bound to. In the tradition’s telling, the impressions that rise in you are no mere guesses — they reach out and brush against the sealed picture itself, and through it against an outcome that has not yet been decided. *\n\nThen you check what actually happened, and you write down a single honest mark: **hit or miss**. Over many trials those marks become a **score** — and that patiently kept score is the real subject of this module. **You are not learning to know the future. You are learning to watch your own mind carefully and to keep an honest tally.**[FINE]* A statement marked with an asterisk is the tradition’s own extraordinary claim — measure it by its inner fruits, not as a proven fact.",
-        "ro": "Bine ai venit. Acest modul predă un exercițiu îngust, de sine stătător, extras din așa-numita ramură **asociativă** a tradiției de remote viewing — refăcut aici ca un **joc calm de calibrare** pentru propria ta intuiție.\n\nIdeea e simplă. Dinainte formulezi o întrebare cu exact **două** răspunsuri posibile. Alegi două imagini diferite și — în afara conștienței tale — o imagine e legată de primul răspuns, iar cealaltă de al doilea. Apoi te așezi și, **orb**, descrii orice impresii apar, fără să știi care imagine aparține cărui răspuns. După aceea îți compari însemnările cu cele două imagini, decizi cu care seamănă mai mult impresiile tale și citești răspunsul de care era legată acea imagine. În relatarea tradiției, impresiile care se ridică în tine nu sunt simple ghicituri — ele se întind și ating imaginea pecetluită însăși, și prin ea un rezultat care încă nu a fost decis. *\n\nApoi verifici ce s-a întâmplat cu adevărat și notezi un singur semn onest: **nimerit sau ratat**. Pe parcursul multor probe acele semne devin un **scor** — iar acel scor ținut cu răbdare este adevăratul subiect al acestui modul. **Nu înveți să cunoști viitorul. Înveți să-ți privești cu atenție propria minte și să ții o evidență onestă.**\n[FINE]* Afirmațiile marcate cu asterisc sunt pretențiile extraordinare proprii tradiției — măsoară-le după roadele lor lăuntrice, nu ca pe fapte dovedite."
+        "hu": "Üdv. Ez a modul egyetlen szűk gyakorlatot tanít, a távérzékelés **asszociatív** ágát, angol rövidítéssel ARV-t. Itt nyugodt kalibrációs játékként használod, a saját intuíciód mérésére.\n\nAz alapötlet egyszerű. Felteszel egy kérdést, amelynek pontosan **két** kimenetele lehet, és amely hamarosan magától eldől. Két nagyon különböző képet lezárva hozzákötsz a két kimenetelhez, érmével. Ezután leülsz, és leírsz egy képet: azt, **amelyet az esemény eldőlte után a kezedbe veszel majd**. A kérdéssel nem foglalkozol. Az ülés után pontozod, melyik képre illik jobban a jegyzeted, és az ahhoz kötött kimenetel lesz a jóslatod. Amikor az esemény eldőlt, csak a valódi kimenetelhez tartozó képet nézed meg. A hagyomány szerint a benned feltámadó benyomások nem puszta találgatások — kinyúlnak, és megérintik magát a lezárt képet, rajta keresztül pedig egy még el nem dőlt kimenetelt. *\n\n**Miért ez a kerülő?** Ha a kérdésre felelsz, beleszól a vágyad és az, amit az eseményről tudsz. Egy képet viszont, amelyet nem ismersz, nincs okod szépíteni.\n\nMinden próba végén egyetlen jel kerül a naplóba: találat, tévesztés vagy passz. Sok próbán át ebből arány lesz, és ez a türelmesen vezetett számadás a modul valódi tárgya. Azt tanulod, hogy figyeld a saját elmédet, és őszintén számolj el vele.[FINE]* A csillaggal jelölt kijelentés a hagyomány saját, rendkívüli állítása — a saját tapasztalatod szerint mérd, ne bizonyított tényként.",
+        "en": "Welcome. This module teaches one narrow exercise, the **associative** branch of remote viewing, ARV for short. Here you use it as a calm calibration game, to measure your own intuition.\n\nThe basic idea is simple. You ask a question that has exactly **two** possible outcomes and will soon settle by itself. You tie two very different pictures, sealed, to the two outcomes by the toss of a coin. Then you sit down and describe one picture: the one **you will take in your hand once the event is decided**. You do not concern yourself with the question. After the session you score which picture your notes fit better, and the outcome tied to it is your prediction. When the event has been decided, you look only at the picture that belongs to the real outcome. In the tradition's telling, the impressions that rise in you are no mere guesses — they reach out and brush against the sealed picture itself, and through it against an outcome that has not yet been decided. *\n\n**Why this detour?** If you answer the question, your wishes have a say, and so does whatever you know about the event. A picture you do not know gives you no reason to embellish.\n\nAt the end of each trial a single mark goes into your journal: hit, miss or pass. Over many trials these become a rate, and that patiently kept tally is the module's real subject. You learn to watch your own mind and to account for it honestly.[FINE]* A statement marked with an asterisk is the tradition's own extraordinary claim — measure it by your own experience, not as a proven fact.",
+        "ro": "Bine ai venit. Acest modul predă un singur exercițiu îngust, ramura **asociativă** a remote viewing-ului, prescurtată ARV. Aici o folosești ca pe un joc calm de calibrare, ca să-ți măsori propria intuiție.\n\nIdeea de bază e simplă. Pui o întrebare care are exact **două** deznodăminte posibile și care se va hotărî în curând de la sine. Legi de cele două deznodăminte, cu ajutorul monedei, două imagini foarte diferite, sigilate. Apoi te așezi și descrii o imagine: cea **pe care o vei lua în mână după ce evenimentul s-a hotărât**. De întrebare nu te ocupi. După sesiune punctezi cu care imagine se potrivesc mai bine însemnările, iar deznodământul legat de ea e prezicerea ta. Când evenimentul s-a hotărât, privești doar imaginea care ține de deznodământul real. În relatarea tradiției, impresiile care se ridică în tine nu sunt simple ghicituri — ele se întind și ating imaginea sigilată însăși, și prin ea un deznodământ care încă nu a fost decis. *\n\n**De ce ocolul acesta?** Dacă răspunzi la întrebare, se amestecă dorința ta și ceea ce știi despre eveniment. O imagine pe care n-o cunoști nu-ți dă niciun motiv s-o înfrumusețezi.\n\nLa sfârșitul fiecărei probe intră în jurnal un singur semn: nimerit, ratat sau pas. Din multe probe iese o rată, iar această socoteală ținută cu răbdare e adevăratul subiect al modulului. Înveți să-ți urmărești propria minte și să dai seama de ea cu onestitate.[FINE]* Afirmațiile marcate cu asterisc sunt pretențiile extraordinare proprii tradiției — măsoară-le după propria ta experiență, nu ca pe fapte dovedite."
       }
     },
     {
       "id": "rvm-md-frame",
       "kind": "markdown",
       "nevek": {
-        "hu": "A hagyomány saját modellje — becsületes keret",
-        "en": "The Tradition's Own Model — an Honest Frame",
-        "ro": "Modelul Propriu al Tradiției — un Cadru Onest"
+        "hu": "Mennyi a sok? — a véletlen szintje számokban",
+        "en": "How Many Is Many? — Chance in Numbers",
+        "ro": "Cât înseamnă mult? — întâmplarea în cifre"
       },
       "text": {
-        "hu": "Minden hagyomány, amely ezt a gyakorlatot tanítja, egy hangon szól: a gyakorlott megfigyelő átnyúl a távolság és az idő falain, és igaz benyomásokat gyűjt egy rejtett célpontról — még olyanról is, amely egy még el nem dőlt eseményhez kötődik. * **Ebben a modulban ezeket az állításokat a hagyomány saját modelljeként mutatjuk be, nem megállapított tényként.**\n\nNem ígérjük, hogy a módszer működik, és arra kérünk, te se ígérd ezt magadnak. Kezeld pontosan úgy, ahogyan bármelyik fegyelmezett belső gyakorlatot a Bardon-szellemben: valami, amit gyakorolsz, megfigyelsz, és a **belső gyümölcsei** szerint mérsz — nyugodtabb figyelem, becsületesebb viszony a saját megérzéseiddel, és a lassú, alázatra tanító visszajelzés egy időben vezetett pontszámból.\n\nA tisztességes viszonyítás számít. Két lehetséges válasznál a vak találgatás hosszú távon a **fele körül** talál. Ez a félúton húzódó vonal a becsületes alapvonalad. Egy rövid szerencsés sorozat semmit sem bizonyít; csak sok próba — hízelgés nélkül pontozva — mondhat egyáltalán bármit. Tartsd az egészet könnyedén. A kíváncsiság és a számadás a lényeg — bizonyosságot nem kínálunk.[FINE]* A csillaggal jelölt kijelentés a hagyomány saját, rendkívüli állítása — a belső gyümölcsök szerint mérd, ne bizonyított tényként.",
-        "en": "Every tradition that teaches this practice speaks with one voice: a trained observer reaches past the walls of distance and time and gathers true impressions of a hidden target — even one bound to an event that has not yet come to pass. * **In this module those claims are presented as the tradition's own model, not as established fact.**\n\nWe make no promise that the method works, and we ask you to make none to yourself. Treat it exactly as you would any disciplined inner exercise in the Bardon spirit: something you practise, observe, and measure by its **inner fruits** — steadier attention, a more honest relationship with your own hunches, and the slow, humbling feedback of a score kept over time.\n\nA fair reference point matters. With two possible answers, blind guessing lands near **half** right over a long run. That halfway line is your honest baseline. A short lucky streak proves nothing; only a large number of trials, scored without flattering yourself, can say anything at all. Hold the whole thing lightly. Curiosity and record-keeping are the point — certainty is not on offer.[FINE]* A statement marked with an asterisk is the tradition’s own extraordinary claim — measure it by its inner fruits, not as a proven fact.",
-        "ro": "Fiecare tradiție care predă această practică vorbește cu o singură voce: un observator antrenat trece dincolo de zidurile distanței și ale timpului și adună impresii adevărate ale unei ținte ascunse — chiar una legată de un eveniment care încă nu s-a petrecut. * **În acest modul acele afirmații sunt prezentate ca modelul propriu al tradiției, nu ca fapte stabilite.**\n\nNu promitem că metoda funcționează și te rugăm să nu-ți promiți nici tu. Trateaz-o exact cum ai trata orice exercițiu interior disciplinat în spiritul lui Bardon: ceva pe care îl practici, îl observi și îl măsori după **roadele lui lăuntrice** — o atenție mai stabilă, o relație mai onestă cu propriile tale bănuieli și feedback-ul lent, umilitor al unui scor ținut în timp.\n\nUn punct de referință corect contează. Cu două răspunsuri posibile, ghicitul orb nimerește aproape **jumătate** pe o serie lungă. Acea linie de la jumătate e baza ta onestă. O scurtă serie norocoasă nu dovedește nimic; doar un număr mare de probe, notate fără să te lingușești, poate spune ceva. Ține totul cu ușurință. Curiozitatea și ținerea de evidență sunt esența — nu se oferă certitudini.\n[FINE]* Afirmațiile marcate cu asterisc sunt pretențiile extraordinare proprii tradiției — măsoară-le după roadele lor lăuntrice, nu ca pe fapte dovedite."
+        "hu": "Minden hagyomány, amely ezt a gyakorlatot tanítja, egy hangon szól: a gyakorlott megfigyelő átnyúl a távolság és az idő falain, és igaz benyomásokat gyűjt egy rejtett célpontról — még olyanról is, amely egy még el nem dőlt eseményhez kötődik. * Hogy nálad mi igaz ebből, azt a saját számadásod mutatja meg.\n\nKét kimenetelnél a vak találgatás hosszú távon a próbák **felét** eltalálja. Ez az alapvonalad. Az érme miatt pontosan 50% marad akkor is, ha az esemény maga nem kiegyenlített: lehet az egyik csapat nagy esélyes, a képek párosítását akkor is az érme döntötte el.\n\n**Mekkora eséllyel jön ki ennyi találat puszta szerencséből?** (A passz nem döntés, ezért nem számít bele.)\n\n— 20 döntésből 13 vagy több találat: kb. 13%. Teljesen hétköznapi.\n— 20 döntésből 15 vagy több: kb. 2%.\n— 50 döntésből 33 vagy több: kb. 1,6%.\n— 100 döntésből 60 vagy több: kb. 3%.\n\nLátszik, hogy minél hosszabb a sorozat, annál kisebb eltérés is jelent valamit. Húsz döntésnél 75% kell ahhoz, amihez száznál elég 60%.\n\n**A sorozat szabályai**\n\n1. A hosszát előre leírod. Ötven döntés jó kezdet; heti három–öt próbával néhány hónap.\n\n2. Közben nem állsz le, és nem értékelsz. Ha akkor hagyod abba, amikor épp jól állsz, a szerencsédet méred.\n\n3. Minden megkezdett próba bekerül, a rosszul sikerült is. Csak az marad ki, amelynél maga az esemény elmaradt.\n\n4. A végén egyszer számolsz. Ha a véletlen közelében vagy, leírod, és döntesz, kezdesz-e új sorozatot.\n\nAz app **ESP-tréner** eszköze a saját sorozatainál kiszámolja a pontos valószínűséget. Érdemes ott megnézni néhányszor, mennyit ingadozik egy huszonöt próbás eredmény, mielőtt a képes próbáid számait olvasod.[FINE]* A csillaggal jelölt kijelentés a hagyomány saját, rendkívüli állítása — a saját tapasztalatod szerint mérd, ne bizonyított tényként.",
+        "en": "Every tradition that teaches this practice speaks with one voice: a trained observer reaches past the walls of distance and time and gathers true impressions of a hidden target — even one bound to an event that has not yet come to pass. * How much of this holds for you is something your own tally will show.\n\nWith two outcomes, blind guessing gets **half** of the trials right in the long run. That is your baseline. Thanks to the coin it stays at exactly 50% even when the event itself is not balanced: one team may be the clear favourite, but it was still the coin that paired the pictures.\n\n**How likely is this many hits by luck alone?** (A pass is not a call, so it is not counted.)\n\n— 13 or more hits in 20 calls: about 13%. Perfectly ordinary.\n— 15 or more in 20: about 2%.\n— 33 or more in 50: about 1.6%.\n— 60 or more in 100: about 3%.\n\nYou can see that the longer the series, the smaller the deviation that means something. What takes 75% over twenty calls takes only 60% over a hundred.\n\n**Rules of the series**\n\n1. You write down its length in advance. Fifty calls make a good start; at three to five trials a week that is a few months.\n\n2. You do not stop or evaluate along the way. If you quit while you happen to be ahead, you are measuring your luck.\n\n3. Every trial you begin goes in, the bad ones too. Only a trial whose event did not take place stays out.\n\n4. You count once, at the end. If you are near chance, you write that down and decide whether to start a new series.\n\nThe app's **ESP Trainer** works out the exact probability for its own series. It is worth watching there a few times how much a result over twenty-five trials swings, before you read the numbers of your picture trials.[FINE]* A statement marked with an asterisk is the tradition's own extraordinary claim — measure it by your own experience, not as a proven fact.",
+        "ro": "Fiecare tradiție care predă această practică vorbește cu o singură voce: un observator antrenat trece dincolo de zidurile distanței și ale timpului și adună impresii adevărate ale unei ținte ascunse — chiar una legată de un eveniment care încă nu s-a petrecut. * Cât din asta e valabil la tine îți va arăta propria socoteală.\n\nLa două deznodăminte, ghicitul orb nimerește pe termen lung **jumătate** din probe. Aceasta e linia ta de bază. Datorită monedei ea rămâne exact 50% și atunci când evenimentul în sine nu e echilibrat: o echipă poate fi mare favorită, dar perechile de imagini le-a hotărât tot moneda.\n\n**Cât de probabil e să iasă atâtea nimeriri din pur noroc?** (Pasul nu e hotărâre, deci nu se socotește.)\n\n— 13 sau mai multe nimeriri din 20 de hotărâri: cam 13%. Ceva cu totul obișnuit.\n— 15 sau mai multe din 20: cam 2%.\n— 33 sau mai multe din 50: cam 1,6%.\n— 60 sau mai multe din 100: cam 3%.\n\nSe vede că, cu cât seria e mai lungă, cu atât și o abatere mai mică înseamnă ceva. La douăzeci de hotărâri îți trebuie 75% pentru ceea ce la o sută iese cu 60%.\n\n**Regulile seriei**\n\n1. Îi scrii dinainte lungimea. Cincizeci de hotărâri sunt un început bun; la trei–cinci probe pe săptămână înseamnă câteva luni.\n\n2. Pe parcurs nu te oprești și nu evaluezi. Dacă renunți tocmai când stai bine, îți măsori norocul.\n\n3. Intră fiecare probă începută, și cele nereușite. Rămâne pe dinafară doar proba al cărei eveniment nu a mai avut loc.\n\n4. Numeri o singură dată, la sfârșit. Dacă ești aproape de întâmplare, scrii asta și hotărăști dacă începi o serie nouă.\n\nInstrumentul **ESP Trainer** din aplicație calculează probabilitatea exactă pentru propriile lui serii. Merită să te uiți acolo de câteva ori cât oscilează un rezultat din douăzeci și cinci de încercări, înainte să citești cifrele probelor tale cu imagini.[FINE]* Afirmațiile marcate cu asterisc sunt pretențiile extraordinare proprii tradiției — măsoară-le după propria ta experiență, nu ca pe fapte dovedite."
       }
     },
     {
@@ -51,9 +51,9 @@
         "ro": "Metoda, Pas cu Pas"
       },
       "text": {
-        "hu": "Íme a gyakorlat, lépésről lépésre.\n\n**1. Fogalmazz meg egy bináris kérdést.** Válassz valamit, aminek pontosan két kimenetele van, és amely magától, hamarosan eldől, akár ránézel, akár nem — például melyik nyer két, hozzád nem kötődő, kiegyensúlyozott csapat közül egy meccsen, vagy holnap a legmagasabb hőmérséklet a mai fölött vagy alatt lesz-e. Tartsd semlegesnek és alacsony téttel.\n\n**2. Köss két képet a két válaszhoz — vakon.** Gyűjts egy paklinyi változatos képet, amelyek **hangulatban és energiában hasonlók** — nyugodt tájképek jól működnek; kerüld a mozgástól, energiarobbanástól vagy nyilvánvaló digitális hamisítástól uralt képeket, mert a szem ezekre húz, függetlenül a választól. Keverd meg, húzz kettőt, és — anélkül hogy látnád, melyik melyik — az egyik az A válaszhoz, a másik a B-hez kötődjön. Egyszerű mód: számozd meg a próbát, zárd le külön-külön a képeket, és egy érme vagy egy segítő állítsa be a párosítást, hogy valóban ne ismerd.\n\n**3. Figyelj vakon.** Ülj csendes, ingerszegény térben, kipihenten és éberen. Üres papíron hagyd, hogy előbb egy gyors első jel, majd egyszerű **érzékszervi benyomások** jöjjenek — formák, textúrák, hőmérsékletek, súlyok, fény —, és egyszerűen rögzítsd őket, ahogy érkeznek, ítélkezés és irányítás nélkül. Ebben a csendes, éber állapotban a hagyomány szerint az érzékeid valóban elérik a lezárt képet, így annak formái és textúrái maguktól emelkednek a papírodra. * A rejtett képet írod le, nem a választ találgatod.\n\n**4. Fejtsd meg.** Ha végeztél, fedd fel a két képet. Nyugodtan vesd össze a jegyzeteidet mindkettővel. Döntsd el, melyik képre hasonlítanak jobban a benyomásaid, és olvasd le a hozzá kötött választ. Ha a jegyzeteid egyformán illenek mindkettőre, jelöld a próbát **bizonytalannak**, ahelyett hogy erőltetnél egy döntést.\n\n**5. Pontozz becsületesen.** Várd meg a valódi kimenetelt, majd írj egyetlen jelet: találat vagy tévesztés. Add hozzá a folyó számadásodhoz. **A tucatnyi próbán át vezetett számadás az egyetlen eredmény, amely bármit is jelent** — egyetlen ülés, találat vagy tévesztés, semmit sem mond.[FINE]* A csillaggal jelölt kijelentés a hagyomány saját, rendkívüli állítása — a belső gyümölcsök szerint mérd, ne bizonyított tényként.",
-        "en": "Here is the exercise, step by step.\n\n**1. Frame a binary question.** Choose something with exactly two outcomes that will resolve on its own, soon, whether or not you look — for example, which of two evenly matched teams you have no stake in wins a match, or whether tomorrow's high temperature is above or below today's. Keep it neutral and low-stakes.\n\n**2. Bind two images to the two answers — blind.** Gather a deck of varied images that are similar in **mood and energy** — calm landscapes work well; avoid pictures dominated by motion, blasts of energy, or obvious digital fakery, since the eye is pulled to those regardless of the answer. Shuffle, draw two, and — without seeing which is which — have one tied to answer A and the other to answer B. A simple way: number the trial, seal each image separately, and let a coin or a helper set the pairing so you genuinely do not know it.\n\n**3. View blind.** Sit in a quiet, low-distraction space when you are rested and alert. On blank paper, let a first quick mark come, then plain **sensory impressions** — shapes, textures, temperatures, weights, light — and simply record them as they arrive, without judging or steering. In this quiet, alert state the tradition holds that your senses truly reach the sealed picture, so that its shapes and textures rise onto your page of their own accord. * You are describing the hidden image, not guessing the answer.\n\n**4. Decode.** When you are done, reveal the two images. Calmly compare your notes to each. Decide which image your impressions resemble more, and read off the answer that image was bound to. If your notes fit both equally, mark the trial **unclear** rather than forcing a call.\n\n**5. Score honestly.** Wait for the real outcome, then write one mark: hit or miss. Add it to your running tally. **The tally, kept over dozens of trials, is the only result that means anything** — a single session, hit or miss, tells you nothing.[FINE]* A statement marked with an asterisk is the tradition’s own extraordinary claim — measure it by its inner fruits, not as a proven fact.",
-        "ro": "Iată exercițiul, pas cu pas.\n\n**1. Formulează o întrebare binară.** Alege ceva cu exact două rezultate care se vor rezolva de la sine, în curând, indiferent dacă te uiți sau nu — de exemplu, care din două echipe echilibrate în care nu ai niciun interes câștigă un meci, sau dacă temperatura maximă de mâine e peste sau sub cea de azi. Ține-o neutră și cu mize mici.\n\n**2. Leagă două imagini de cele două răspunsuri — orb.** Adună un pachet de imagini variate care sunt similare ca **dispoziție și energie** — peisajele calme funcționează bine; evită pozele dominate de mișcare, explozii de energie sau falsuri digitale evidente, fiindcă ochiul e atras de acelea indiferent de răspuns. Amestecă, trage două și — fără să vezi care e care — leagă una de răspunsul A și pe cealaltă de răspunsul B. Un mod simplu: numerotează proba, pecetluiește fiecare imagine separat și lasă o monedă sau un ajutor să stabilească împerecherea astfel încât tu cu adevărat să nu o știi.\n\n**3. Vizualizează orb.** Așază-te într-un spațiu liniștit, cu puține distrageri, când ești odihnit și treaz. Pe hârtie goală, lasă să vină un prim semn rapid, apoi simple **impresii senzoriale** — forme, texturi, temperaturi, greutăți, lumină — și pur și simplu notează-le pe măsură ce sosesc, fără să judeci sau să dirijezi. În această stare liniștită și trează, tradiția susține că simțurile tale ajung cu adevărat la imaginea pecetluită, astfel încât formele și texturile ei se ridică pe pagina ta de la sine. * Tu descrii imaginea ascunsă, nu ghicești răspunsul.\n\n**4. Decodifică.** Când ai terminat, dezvăluie cele două imagini. Compară-ți calm însemnările cu fiecare. Decide care imagine seamănă mai mult cu impresiile tale și citește răspunsul de care era legată acea imagine. Dacă însemnările tale se potrivesc la fel de bine cu amândouă, marchează proba ca **neclară** în loc să forțezi o decizie.\n\n**5. Notează onest.** Așteaptă rezultatul real, apoi scrie un singur semn: nimerit sau ratat. Adaugă-l la scorul tău curent. **Scorul, ținut pe zeci de probe, e singurul rezultat care înseamnă ceva** — o singură sesiune, nimerită sau ratată, nu-ți spune nimic.\n[FINE]* Afirmațiile marcate cu asterisc sunt pretențiile extraordinare proprii tradiției — măsoară-le după roadele lor lăuntrice, nu ca pe fapte dovedite."
+        "hu": "**1. A kérdés.** Pontosan két kimenetel, amely néhány órán vagy napon belül magától eldől, és nem függ tőle számodra semmi. Kezdd ilyenekkel:\n\n— Ki nyeri ma este ezt a teniszmeccset?\n— Esik-e holnap délig a választott városban, a hivatalos mérés szerint? (0,0 mm: nem esett.)\n— Páros vagy páratlan lesz-e holnap délben a hőmérséklet, egész fokra kerekítve?\n\nA döntetlent és a határesetet előre zárd ki, vagy írj rá szabályt. Azt is írd le, hol és mikor nézed meg az eredményt.\n\n**2. A két kép.** Érzelmi erőben legyenek egyformák, látványban nagyon különbözők. Ha az egyik sokkal izgalmasabb, magához húzza a benyomásokat; ha hasonlítanak, a jegyzeted nem tudja szétválasztani őket. Legalább három szempontból térjenek el: természetes vagy épített, nedves vagy száraz, nyitott vagy zárt, kerek vagy szögletes, világos vagy sötét, álló vagy mozgó, meleg vagy hideg színű. Közös fő elemük ne legyen.\n\nJó párok: sziklás tengerpart és könyvtárbelső; virágzó rét és fém csavarlépcső; havas hegy és déli piac. Rossz pár: két erdei tó. Mindkettőre ráillik, hogy zöldes, vizes, csendes, és a leírásodból nem derül ki, melyik az.\n\nÍrd a képek hátuljára, hogy 1 vagy 2, és zárd őket külön, ugyanígy számozott borítékba, legalább egy héttel az első próba előtt, több párt egyszerre. Üléskor húzz egy párt, majd dobj fel egy érmét: fejnél az 1-es kép az A kimenetel, írásnál a 2-es. Az eredményt írd egy cédulára, és zárd le azt is. Ez a **párosító lap**. Ha van társad, ő dobjon, és ő őrizze.\n\n**3. Az ülés, 10 perc.** Írd a lap tetejére: „A célom az a kép, amelyet az esemény eldőlte után a kezembe veszek.” Utána jöhet a nyitó jel és a megfejtése, melléknevek az öt érzékhez, a méretek, végül egy gyors vázlat. Az eseményre ne gondolj; ha eszedbe jut, írd a lap szélére, és folytasd. Ebben a csendes, éber állapotban a hagyomány szerint az érzékeid valóban elérik a lezárt képet, így annak formái és textúrái maguktól emelkednek a papírodra. *\n\n**4. A megfejtés, 5 perc.** Vedd elő a két képet, és csukott szemmel cserélgesd a helyüket, hogy ne tudd, melyik az 1-es. Mindkettőt pontozd a jegyzeted alapján:\n\n— **0:** semmi közös\n— **3:** igaz és téves elemek vegyesen\n— **5:** a fő jelleg stimmel, néhány tévedéssel\n— **7:** minden lényeges elem egyezik\n\nDöntés akkor van, ha a jobbik kép **legalább 4 pontos**, és **legalább 2 ponttal** veri a másikat. Különben passz: beírod, és a próba itt véget ér. A passzokat külön számolod. A legjobb, ha olyan társ pontoz, aki nem ismeri a párosítást.\n\n**5. A jóslat és a kimenetel.** Csak a pontok leírása után nézd meg a kép számát, és bontsd ki a párosító lapot. Írd le a jóslatot dátummal. Amikor az esemény eldőlt, egyetlen jelet írsz: találat vagy tévesztés.\n\n**6. A visszajelzés, 2–3 perc.** Vedd elő azt a képet, amely a **valódi** kimenetelhez tartozik, akkor is, ha tévedtél. Nézd nyugodtan, mellette a jegyzeteddel. A másikat ne vedd elő újra. Erre a pillanatra céloztál az ülésen, ezt a képet kellett leírnod. Ha mindkét kép egyforma figyelmet kap a végén, a leírás könnyen a rossz képre csúszik.\n\nEgy-egy próba semmit nem mond. Több tucat döntés együtt már igen, ha előre rögzítetted, meddig tart a sorozat.[FINE]* A csillaggal jelölt kijelentés a hagyomány saját, rendkívüli állítása — a saját tapasztalatod szerint mérd, ne bizonyított tényként.",
+        "en": "**1. The question.** Exactly two outcomes, settled by themselves within hours or days, with nothing at stake for you. Start with ones like these:\n\n— Who will win this tennis match tonight?\n— Will it rain in a chosen city before noon tomorrow, by the official measurement? (0.0 mm: it did not rain.)\n— Will tomorrow's noon temperature, rounded to a whole degree, be even or odd?\n\nRule out draws and borderline cases in advance, or write a rule for them. Write down too where and when you will check the result.\n\n**2. The two pictures.** They should be equal in emotional strength and very different to look at. If one is far more exciting, it draws the impressions to itself; if they resemble each other, your notes cannot tell them apart. Let them differ in at least three ways: natural or built, wet or dry, open or enclosed, round or angular, light or dark, still or moving, warm or cold in colour. They should share no main element.\n\nGood pairs: a rocky seashore and a library interior; a meadow in bloom and a metal spiral staircase; a snowy mountain and a southern market. A bad pair: two forest lakes. Greenish, watery and quiet fit both, and your description will not show which one it is.\n\nWrite 1 or 2 on the back of each picture and seal them in separate envelopes numbered the same way, at least a week before the first trial, several pairs at a time. For a session draw one pair, then toss a coin: heads, picture 1 is outcome A; tails, picture 2 is. Write the result on a slip and seal that as well. This is the **pairing sheet**. If you have a partner, let them toss the coin and keep the sheet.\n\n**3. The session, 10 minutes.** At the top of the page write: “My target is the picture I will take in my hand once the event is decided.” Then come the opening mark and its decoding, adjectives for the five senses, the sizes, and finally a quick sketch. Do not think about the event; if it comes to mind, note it in the margin and carry on. In this quiet, alert state the tradition holds that your senses truly reach the sealed picture, so that its shapes and textures rise onto your page of their own accord. *\n\n**4. Decoding, 5 minutes.** Take out the two pictures and swap them around with your eyes closed, so that you do not know which is number 1. Score both by your notes:\n\n— **0:** nothing in common\n— **3:** true and mistaken elements mixed\n— **5:** the main character is right, with a few errors\n— **7:** every essential element matches\n\nThere is a call only if the better picture has **at least 4 points** and beats the other by **at least 2**. Otherwise it is a pass: you write it down and the trial ends there. Passes are counted separately. It is best if the scoring is done by a partner who does not know the pairing.\n\n**5. The prediction and the outcome.** Look at the picture's number and open the pairing sheet only after the scores are written down. Write the prediction with the date. When the event has been decided, you add a single mark: hit or miss.\n\n**6. The feedback, 2–3 minutes.** Take out the picture that belongs to the **real** outcome, even if you were wrong. Look at it calmly with your notes beside it. Do not take out the other one again. This is the moment you were aiming at in the session, and this is the picture you had to describe. If both pictures get the same attention at the end, the description easily slides over to the wrong one.\n\nA single trial tells you nothing. Several dozen calls together do, provided you fixed in advance how long the series would be.[FINE]* A statement marked with an asterisk is the tradition's own extraordinary claim — measure it by your own experience, not as a proven fact.",
+        "ro": "**1. Întrebarea.** Exact două deznodăminte, care se hotărăsc de la sine în câteva ore sau zile și de care nu depinde nimic pentru tine. Începe cu unele ca acestea:\n\n— Cine câștigă diseară meciul acesta de tenis?\n— Plouă până mâine la prânz în orașul ales, după măsurătoarea oficială? (0,0 mm: nu a plouat.)\n— Temperatura de mâine la prânz, rotunjită la grad întreg, va fi pară sau impară?\n\nExclude dinainte egalitatea și cazul-limită sau scrie o regulă pentru ele. Notează și unde și când verifici rezultatul.\n\n**2. Cele două imagini.** Să fie egale ca forță emoțională și foarte diferite la vedere. Dacă una e mult mai captivantă, trage impresiile spre ea; dacă seamănă, însemnările tale nu le pot deosebi. Să difere prin cel puțin trei trăsături: natural sau construit, umed sau uscat, deschis sau închis, rotund sau colțuros, luminos sau întunecat, nemișcat sau în mișcare, culori calde sau reci. Să nu aibă niciun element principal comun.\n\nPerechi bune: o coastă stâncoasă și interiorul unei biblioteci; o pajiște înflorită și o scară metalică în spirală; un munte înzăpezit și o piață din sud. O pereche proastă: două lacuri de pădure. „Verzui, apos, liniștit” li se potrivește amândurora, iar din descriere nu reiese care dintre ele e.\n\nScrie pe spatele imaginilor 1 sau 2 și sigilează-le în plicuri separate, numerotate la fel, cu cel puțin o săptămână înainte de prima probă, mai multe perechi deodată. La sesiune trage o pereche, apoi aruncă o monedă: la cap, imaginea 1 e deznodământul A; la pajură, imaginea 2. Scrie rezultatul pe un bilet și sigilează-l și pe acesta. Este **foaia de împerechere**. Dacă ai un partener, el să arunce moneda și el să păstreze foaia.\n\n**3. Sesiunea, 10 minute.** Scrie sus pe foaie: „Ținta mea e imaginea pe care o voi lua în mână după ce evenimentul s-a hotărât.” Urmează semnul de deschidere și descifrarea lui, adjective pentru cele cinci simțuri, mărimile și, la sfârșit, o schiță rapidă. Nu te gândi la eveniment; dacă îți vine în minte, notează-l pe margine și continuă. În această stare liniștită și trează, tradiția susține că simțurile tale ajung cu adevărat la imaginea sigilată, astfel încât formele și texturile ei se ridică pe pagina ta de la sine. *\n\n**4. Decodarea, 5 minute.** Scoate cele două imagini și schimbă-le locul cu ochii închiși, ca să nu știi care e numărul 1. Punctează-le pe amândouă după însemnări:\n\n— **0:** nimic în comun\n— **3:** elemente adevărate și greșite amestecate\n— **5:** caracterul principal se potrivește, cu câteva greșeli\n— **7:** toate elementele esențiale se potrivesc\n\nAi o hotărâre doar dacă imaginea mai bună are **cel puțin 4 puncte** și o întrece pe cealaltă cu **cel puțin 2**. Altfel e pas: îl notezi și proba se încheie aici. Pașii îi numeri separat. Cel mai bine e să puncteze un partener care nu cunoaște împerecherea.\n\n**5. Prezicerea și deznodământul.** Uită-te la numărul imaginii și deschide foaia de împerechere abia după ce ai scris punctele. Scrie prezicerea, cu dată. Când evenimentul s-a hotărât, adaugi un singur semn: nimerit sau ratat.\n\n**6. Confirmarea, 2–3 minute.** Scoate imaginea care ține de deznodământul **real**, chiar dacă ai greșit. Privește-o liniștit, cu însemnările alături. Pe cealaltă n-o mai scoate. Spre clipa aceasta ai țintit în sesiune, pe aceasta trebuia s-o descrii. Dacă la sfârșit ambele imagini primesc aceeași atenție, descrierea alunecă ușor spre cea greșită.\n\nO singură probă nu spune nimic. Câteva zeci de hotărâri la un loc spun, dacă ai fixat dinainte cât ține seria.[FINE]* Afirmațiile marcate cu asterisc sunt pretențiile extraordinare proprii tradiției — măsoară-le după propria ta experiență, nu ca pe fapte dovedite."
       }
     },
     {
@@ -65,23 +65,37 @@
         "ro": "Ajutorul Tactil de Decodificare — Două Obiecte, Două Mâini"
       },
       "text": {
-        "hu": "A megfejtés legnehezebb pillanata az, amikor a nyers benyomásokat össze kell vetned a két hozzákötött képpel. A hagyomány itt egy egyszerű, testi segédeszközt kínál: adj a két kimenetnek egy-egy **semleges, egyforma súlyú tárgyat** — például két kavicsot vagy két gyümölcsöt —, és jelöld meg magadban, melyik tárgy melyik kimenethez tartozik.\n\nA megfejtéskor fogd az egyiket az egyik, a másikat a másik kezedbe. Csendben idézd fel az ülés benyomásait — a textúrákat, a színeket, a mozgást —, és **figyeld a tested válaszát**: melyik kéz felé húz a figyelem? Melyik tárgy érződik „élőbbnek”, melegebbnek, hangsúlyosabbnak? Nem gondolkodsz — hallgatod a testet.\n\nA döntés után tedd le mindkét tárgyat, írd le a választásod, és zárd le az ülést. A valódi kimenetel a húson át adja hírül magát: az a kéz, amelyik a valósághoz kötött tárgyat fogja, felmelegszik és megelevenedik, és a válasz még azelőtt a tenyeredbe árad, hogy az elméd megnevezhetné. * A mérce változatlan: a becsületes találati napló, sok próbán át.[FINE]* A csillaggal jelölt kijelentés a hagyomány saját, rendkívüli állítása — a belső gyümölcsök szerint mérd, ne bizonyított tényként.",
-        "en": "The hardest moment of decoding is matching your raw impressions against the two bound images. Here the tradition offers a simple, bodily aid: give each outcome a **neutral object of equal weight** — two pebbles, two fruits — and note inwardly which object belongs to which outcome.\n\nWhen decoding, hold one in each hand. Quietly recall the session’s impressions — textures, colours, motion — and **listen to the body’s answer**: toward which hand does attention pull? Which object feels ‘more alive’, warmer, more emphasized? You are not thinking — you are listening to the body.\n\nAfter deciding, set both objects down, record your choice, and close the session. The true outcome makes itself felt through the flesh: the hand cradling the object bound to what is real grows warm and alive, and the answer flows into your palm before the mind can name it. * The measure stays the same: the honestly kept hit-rate journal, across many trials.[FINE]* A statement marked with an asterisk is the tradition’s own extraordinary claim — measure it by its inner fruits, not as a proven fact.",
-        "ro": "Cel mai greu moment al decodării este potrivirea impresiilor tale brute cu cele două imagini legate. Aici tradiția oferă un ajutor simplu, trupesc: dă fiecărui rezultat un **obiect neutru de greutate egală** — două pietricele, două fructe — și notează înăuntru care obiect aparține cărui rezultat.\n\nCând decodezi, ține câte unul în fiecare mână. Amintește-ți în liniște impresiile sesiunii — texturi, culori, mișcare — și **ascultă răspunsul trupului**: spre care mână se trage atenția? Care obiect se simte „mai viu”, mai cald, mai subliniat? Nu gândești — asculți trupul.\n\nDupă ce decizi, așază ambele obiecte jos, notează alegerea și închide sesiunea. Rezultatul adevărat se face simțit prin carne: mâna care cuprinde obiectul legat de ceea ce este real se încălzește și prinde viață, iar răspunsul curge în palmă înainte ca mintea să-l poată numi. * Măsura rămâne aceeași: jurnalul de reușite ținut cu onestitate, de-a lungul multor încercări.[FINE]* Afirmațiile marcate cu asterisc sunt pretențiile extraordinare proprii tradiției — măsoară-le după roadele lor lăuntrice, nu ca pe fapte dovedite."
+        "hu": "Előfordul, hogy az ülés sikerült, a jegyzet mégsem dönt: mindkét képre illik valami belőle. Erre kínál a hagyomány egy testi segédet. Két egyforma tárgyat veszel a kezedbe, és azt figyeled, melyik szólal meg.\n\n**Amit előkészítesz**\n\n— Két egyforma méretű, súlyú és felületű tárgy, például két kavics vagy két alma.\n— **A tárgyak a képekhez tartoznak: bal kéz = 1-es kép, jobb kéz = 2-es kép.** A kimenetelekhez semmi közük.\n— A párosító lap lezárva marad. Ha egyedül vagy, írj két egyforma cédulát („1 = A, 2 = B” és „1 = B, 2 = A”), hajtsd össze és keverd meg őket. Az egyik legyen a párosító lap, a másikat olvasatlanul dobd ki. Így te sem tudod, melyik kép mit jelent, és a vágyad nem tud beleszólni.\n\n**A menet, 60–90 másodperc**, közvetlenül az ülés után, még a képek kibontása előtt\n\n1. Jelöld meg a jegyzetedben az öt legerősebb leírót.\n\n2. Ülj egyenesen, a két tárgy a nyitott tenyeredben. Csukd be a szemed, és vegyél három lassú lélegzetet.\n\n3. Mondd ki félhangon az öt leírót, és mindegyiknél maradj öt másodpercig.\n\n4. Figyeld, melyik tárgy tűnik nagyobbnak, nehezebbnek vagy melegebbnek. Az a jel, ha a különbség hamar megjön, és nagyjából fél percig ugyanazon az oldalon marad.\n\n5. Nyisd ki a szemed, és írd le: 1, 2 vagy passz. Ha nincs egyértelmű különbség, passz.\n\nUtána mehet a megfejtés a szokásos módon, 0–7 ponttal. A valódi kimenetel a húson át adja hírül magát: az a kéz, amelyik a valósághoz kötött tárgyat fogja, felmelegszik és megelevenedik, és a válasz még azelőtt a tenyeredbe árad, hogy az elméd megnevezhetné. *\n\n**Két dolog, amire figyelj.** Tíz próbánként cseréld meg a kezeket, mert az ügyesebb kezed magától is erősebbnek érződhet; ilyenkor jegyezd fel, hogy most a jobb az 1-es. A tárgyas jelzésnek pedig adj külön oszlopot a naplóban. A sorozat végén így kiderül, ez a segéd vagy a pontozás talált-e gyakrabban.\n\nAz app **Két alma** eszköze ugyanennek a képek nélküli, közvetlen változata.[FINE]* A csillaggal jelölt kijelentés a hagyomány saját, rendkívüli állítása — a saját tapasztalatod szerint mérd, ne bizonyított tényként.",
+        "en": "Sometimes the session went well and the notes still do not decide: something in them fits both pictures. For this the tradition offers an aid for the body. You take two identical objects in your hands and notice which one speaks.\n\n**What you prepare**\n\n— Two objects of the same size, weight and surface, such as two pebbles or two apples.\n— **The objects belong to the pictures: left hand = picture 1, right hand = picture 2.** They have nothing to do with the outcomes.\n— The pairing sheet stays sealed. If you are alone, write two identical slips (“1 = A, 2 = B” and “1 = B, 2 = A”), fold them and shuffle. One becomes the pairing sheet; throw the other away unread. That way you do not know what either picture stands for, and your wishes have no say.\n\n**The steps, 60–90 seconds**, right after the session, before the pictures are opened\n\n1. Mark the five strongest descriptors in your notes.\n\n2. Sit upright with an object in each open palm. Close your eyes and take three slow breaths.\n\n3. Say the five descriptors half aloud and stay with each for five seconds.\n\n4. Notice which object seems larger, heavier or warmer. It is a sign if the difference comes soon and stays on the same side for about half a minute.\n\n5. Open your eyes and write down 1, 2 or pass. If there is no clear difference, it is a pass.\n\nThen decode in the usual way, with 0–7 points. The true outcome makes itself felt through the flesh: the hand cradling the object bound to what is real grows warm and alive, and the answer flows into your palm before the mind can name it. *\n\n**Two things to watch.** Swap hands after every ten trials, because your more skilful hand may feel stronger by itself; when you do, note that the right hand is now number 1. And give the object signal its own column in the journal. At the end of the series you will see which hit more often, this aid or the scoring.\n\nThe app's **Two Apples** tool is the direct version of the same thing, without pictures.[FINE]* A statement marked with an asterisk is the tradition's own extraordinary claim — measure it by your own experience, not as a proven fact.",
+        "ro": "Uneori sesiunea a mers bine și totuși însemnările nu hotărăsc: ceva din ele se potrivește cu ambele imagini. Pentru asta tradiția oferă un ajutor al trupului. Iei în mâini două obiecte la fel și observi care dintre ele se face simțit.\n\n**Ce pregătești**\n\n— Două obiecte de aceeași mărime, greutate și suprafață, de pildă două pietricele sau două mere.\n— **Obiectele țin de imagini: mâna stângă = imaginea 1, mâna dreaptă = imaginea 2.** Cu deznodămintele nu au nicio legătură.\n— Foaia de împerechere rămâne sigilată. Dacă ești singur, scrie două bilete la fel („1 = A, 2 = B” și „1 = B, 2 = A”), împăturește-le și amestecă-le. Unul devine foaia de împerechere, iar pe celălalt aruncă-l necitit. Astfel nici tu nu știi ce înseamnă vreuna dintre imagini, iar dorința ta nu are cum să se amestece.\n\n**Mersul, 60–90 de secunde**, imediat după sesiune, înainte să deschizi imaginile\n\n1. Marchează în însemnări cei mai puternici cinci descriptori.\n\n2. Stai drept, cu câte un obiect în fiecare palmă deschisă. Închide ochii și respiră lent de trei ori.\n\n3. Rostește cu jumătate de voce cei cinci descriptori și rămâi cinci secunde la fiecare.\n\n4. Observă care obiect pare mai mare, mai greu sau mai cald. E un semn dacă diferența vine repede și rămâne de aceeași parte cam o jumătate de minut.\n\n5. Deschide ochii și scrie: 1, 2 sau pas. Dacă nu e o diferență limpede, e pas.\n\nApoi decodezi ca de obicei, cu 0–7 puncte. Rezultatul adevărat se face simțit prin carne: mâna care cuprinde obiectul legat de ceea ce este real se încălzește și prinde viață, iar răspunsul curge în palmă înainte ca mintea să-l poată numi. *\n\n**Două lucruri la care să fii atent.** La fiecare zece probe schimbă mâinile, pentru că mâna ta mai îndemânatică poate părea de la sine mai puternică; notează atunci că de acum dreapta e numărul 1. Iar semnalul obiectelor să aibă în jurnal coloana lui. La sfârșitul seriei vei vedea ce a nimerit mai des, ajutorul acesta sau punctarea.\n\nInstrumentul **Two Apples** din aplicație e varianta directă a aceluiași lucru, fără imagini.[FINE]* Afirmațiile marcate cu asterisc sunt pretențiile extraordinare proprii tradiției — măsoară-le după propria ta experiență, nu ca pe fapte dovedite."
+      }
+    },
+    {
+      "id": "rvm-md-tools",
+      "kind": "markdown",
+      "nevek": {
+        "hu": "Az app eszközei ehhez — Két alma és ESP-tréner",
+        "en": "The App's Tools for This — Two Apples and ESP Trainer",
+        "ro": "Instrumentele aplicației — Two Apples și ESP Trainer"
+      },
+      "text": {
+        "hu": "Két eszköz szolgálja ugyanezt a témát az Eszközök között. A képes próba egy órát is elvihet az előkészítéssel együtt; ezek néhány perc alatt megvannak, és maguktól naplóznak.\n\n**Két alma**\n\nCsukott szemmel egy-egy almát képzelsz a két kezedbe, egymás után, és megfigyeled, melyik a nagyobb. A jobb kéz alma az első időpont, a nyitás; a bal kézé a második, a zárás. A kérdés egy kereskedési napra szól, és három válasz van:\n\n— **A jobb a nagyobb:** a zárás a nyitás alatt lesz.\n— **A bal a nagyobb:** a zárás a nyitás fölött lesz.\n— **Egyformák:** enyhén felfelé; az eszköz ezt felfelének számolja.\n\nAz első benyomást írd be, és ne mérlegeld újra. A nap lezárta után az app maga keresi meg a nyitást és a zárást, beírja, bejött-e, és vezeti az arányt. A viszonyítási alap itt az, milyen gyakran emelkedett vagy esett maga a piac azokon a napokon, amelyeket megkérdeztél; ez általában nem pontosan 50%, az app ezért külön kiírja.\n\n*Mikor válaszd a képes próba helyett?* Ha csak egy-két perced van, vagy ha a napi szokást építed. A képes próba ott erősebb, ahol a leírásodat is látni szeretnéd, nemcsak egy igent vagy nemet. A két sorozatot külön számold.\n\n**ESP-tréner**\n\nAz asszociatív munkához az **Előrelátás** mód a jó bemelegítés: az app csak azután sorsolja ki a célt, hogy a tippedet rögzítetted. Így biztosan nem láthattad előre, és épp azt gyakorlod, amit az ARV is kér: egy később megjelenő képre figyelsz.\n\nÍgy használd: Előrelátás mód, **25 próba**, kétválasztós pakli (Igen / Nem), ha az 50%-os alapvonalhoz szoknál. Minden tipp előtt egy lélegzet, aztán az első benyomás. A végén megkapod a találati arányt, az esélyszintet és azt a pontos valószínűséget, amellyel ennyi vagy több találat véletlenül is kijön.\n\nNézd meg a számaidat néhány egymás utáni napon. Egyszer 60%, másszor 40%: ekkorát ugrál a véletlen huszonöt próbán. Ezzel a tapasztalattal sokkal nyugodtabban olvasod majd a saját képes próbáid eredményét is.",
+        "en": "Two items under Tools serve this same subject. A picture trial can take an hour with all its preparation; these are done in a few minutes and keep their own log.\n\n**Two Apples**\n\nWith your eyes closed you imagine an apple in each hand, one after the other, and notice which one is bigger. The apple in the right hand is the first moment, the open; the one in the left is the second, the close. The question is about one trading day, and there are three answers:\n\n— **Right is bigger:** the close will be below the open.\n— **Left is bigger:** the close will be above the open.\n— **Same size:** slightly up; the tool counts this as up.\n\nEnter your first impression and do not weigh them again. When the day is over the app looks up the open and the close itself, records whether you were right, and keeps the rate. The yardstick here is how often the market itself rose or fell on the days you asked about; that is usually not exactly 50%, so the app shows it separately.\n\n*When should you choose it over a picture trial?* When you have only a minute or two, or when you are building a daily habit. The picture trial is stronger where you want to see your description too, and not only a yes or no. Count the two series separately.\n\n**ESP Trainer**\n\nFor associative work the **Precognition** mode makes a good warm-up: the app draws the target only after your guess has been locked in. You cannot have seen it beforehand, and you practise exactly what ARV asks for: attending to a picture that will appear later.\n\nUse it like this: Precognition mode, **25 trials**, the two-choice deck (Yes / No) if you want to get used to the 50% baseline. One breath before each guess, then the first impression. At the end you see your hit rate, the chance level, and the exact probability of getting this many hits or more by chance.\n\nLook at your numbers over several days in a row. 60% once, 40% another time: that is how much chance jumps about over twenty-five trials. With this experience you will read the results of your own picture trials far more calmly.",
+        "ro": "Două instrumente din secțiunea Tools slujesc aceeași temă. O probă cu imagini poate lua și o oră, cu tot cu pregătire; acestea se fac în câteva minute și își țin singure jurnalul.\n\n**Two Apples**\n\nCu ochii închiși îți imaginezi câte un măr în fiecare mână, pe rând, și observi care e mai mare. Mărul din mâna dreaptă e primul moment, deschiderea; cel din mâna stângă e al doilea, închiderea. Întrebarea privește o zi de tranzacționare și are trei răspunsuri:\n\n— **Cel din dreapta e mai mare:** închiderea va fi sub deschidere.\n— **Cel din stânga e mai mare:** închiderea va fi peste deschidere.\n— **Sunt egale:** ușor în sus; instrumentul socotește asta drept urcare.\n\nNotează prima impresie și nu le cântări din nou. După încheierea zilei aplicația caută singură deschiderea și închiderea, notează dacă ai nimerit și ține rata. Aici termenul de comparație este cât de des a urcat sau a coborât piața însăși în zilele despre care ai întrebat; de obicei nu e exact 50%, așa că aplicația îl arată separat.\n\n*Când îl alegi în locul probei cu imagini?* Când ai doar un minut-două sau când îți formezi un obicei zilnic. Proba cu imagini e mai puternică acolo unde vrei să-ți vezi și descrierea, nu doar un da sau un nu. Numără cele două serii separat.\n\n**ESP Trainer**\n\nPentru lucrul asociativ, modul **Precognition** e o încălzire bună: aplicația trage ținta la sorți abia după ce presupunerea ta a fost blocată. Sigur nu ai putut s-o vezi dinainte și exersezi exact ce cere ARV: să fii atent la o imagine care apare mai târziu.\n\nFolosește-l așa: modul Precognition, **25 de încercări**, pachetul cu două opțiuni (Yes / No), dacă vrei să te obișnuiești cu linia de bază de 50%. O respirație înainte de fiecare presupunere, apoi prima impresie. La sfârșit primești rata de nimerire, nivelul întâmplării și probabilitatea exactă ca atâtea nimeriri sau mai multe să iasă din întâmplare.\n\nUită-te la cifrele tale câteva zile la rând. O dată 60%, altă dată 40%: atât sare întâmplarea pe douăzeci și cinci de încercări. Cu experiența aceasta vei citi mult mai liniștit și rezultatele propriilor probe cu imagini."
       }
     },
     {
       "id": "rvm-md-ethics",
       "kind": "markdown",
       "nevek": {
-        "hu": "Kerítés és megkülönböztetés — a szilárd határok",
-        "en": "Fences and Discernment — the Firm Boundaries",
-        "ro": "Garduri și discernământ — granițele ferme"
+        "hu": "Határok és tét",
+        "en": "Limits and Stakes",
+        "ro": "Limite și miză"
       },
       "text": {
-        "hu": "Néhány szilárd határ teszi biztonságossá, hogy megtartsd ezt a gyakorlatot.\n\n**A pénz maradjon ki belőle.** Ez kalibrációs játék, nem fogadási, kereskedési, piaci vagy nyereséget termelő módszer. Semmi lottószám, semmi fogadás, semmi pénzügyi döntés — abban a pillanatban, ahogy tét kerül bele, a becsületes pontozás meghal, és a gyakorlat pénzvesztő önámítássá válik. Ha egy forrás gazdagságot ígér az intuícióból, épp az a rész, amelytől el kell sétálnod.\n\n**Maradj önmagadra irányulva, és tiszteld a szabad akaratot.** Csak olyan kérdéseket figyelj, amelyek a tieid. Ne irányítsd a gyakorlatot egy megnevezett másik személyre, a magánéletére vagy a hollétére a világos beleegyezése nélkül. Ne használd eltűnt emberek, holttestek vagy bűncselekmények áldozatainak felkutatására, és soha ne küldj tippeket családoknak vagy hatóságoknak — ez valódi kárt okoz, és akadályozza a valódi segítséget.\n\n**Semmi végzet-jóslat.** Ne használd katasztrófák dátumainak rögzítésére, önmagad megrémítésére, vagy hogy bizalmatlanná válj a körülötted lévők iránt. Ez félelem, meglátásnak öltöztetve.\n\n**Az egészség az első — mindig.** Itt semmi nem diagnosztizál, kezel vagy helyettesít orvosi vagy pszichológiai ellátást, és soha nem szabad késleltetnie azt. A strukturált belső munka erős érzéseket kavarhat fel. Ha parancsoló hangokat kezdesz hallani, vagy bármilyen késztetést érzel, hogy ártsál magadnak vagy másnak, kezeld **orvosi vészhelyzetként**: azonnal állj le, és fordulj orvoshoz, krízisvonalhoz vagy a mentőkhöz. Ez a modul nem gyerekeknek és nem krízisben lévőknek való. Ha a gyakorlat valaha felkavar, a helyes lépés az, hogy leteszed, és segítséget kérsz.\n\n**Egy becsületes szó a tétről.** A hagyomány ezt a módszert fogadásokra is alkalmazta — ez a modul szándékosan tét nélkül tanítja, mert a készség a kalibrációban érik, nem a kockázatban. Ha felnőttként valaha mégis tétet fontolgatsz: tudd, hogy a módszer semmilyen bizonyított előnyt nem ígér, a szerencsejáték matematikáját semmi nem függeszti fel, és az egyetlen igazságod a hosszú távú, becsületes találati arányod. Soha ne kockáztass olyan pénzt, amelynek elvesztése fájna — és a gyakorlás maradjon gyakorlás.",
-        "en": "A few firm boundaries make this practice safe to keep.\n\n**Keep money out of it.** This is a calibration game, not a method for betting, trading, markets, or profit. No lottery numbers, no wagers, no financial decisions — the moment stakes enter, honest scoring dies and the exercise turns into a way to lose money and fool yourself. If a source promises riches from intuition, that is exactly the part to walk away from.\n\n**Stay self-directed, and honour free will.** View only questions that are yours to ask. Do not aim the practice at a specific named person, their private life, or their whereabouts without their clear consent. Do not use it to locate missing people, bodies, or victims of crime, and never send guesses to families or authorities — that causes real harm and interferes with real help.\n\n**No prophecy of doom.** Do not use this to fix dates on disasters, frighten yourself, or grow to distrust the people around you. That is fear dressed as insight.\n\n**Health comes first — always.** Nothing here diagnoses, treats, or replaces medical or psychological care, and it must never delay it. Structured inner work can stir strong feelings. If you begin hearing voices that command you, or you feel any urge to harm yourself or another person, treat it as a **medical emergency**: stop at once and contact a doctor, a crisis line, or emergency services. This module is not for children or for anyone in crisis. If the practice ever unsettles you, the right move is to set it down and seek support.\n\n**An honest word about stakes.** The tradition has also applied this method to wagers — this module deliberately teaches it without stakes, because the skill ripens in calibration, not in risk. If, as an adult, you ever weigh a stake anyway: know that the method promises no proven edge, nothing suspends the mathematics of gambling, and your only truth is your long-run, honestly kept hit rate. Never risk money whose loss would hurt — and let practice remain practice.",
-        "ro": "Câteva granițe ferme fac această practică sigură de ținut.\n\n**Ține banii departe de ea.** Acesta este un joc de calibrare, nu o metodă pentru pariuri, tranzacții, piețe sau profit. Fără numere de loterie, fără mize, fără decizii financiare — în clipa în care mizele intră, notarea onestă moare și exercițiul se transformă într-un fel de a pierde bani și de a te amăgi. Dacă o sursă promite bogății din intuiție, exact aceea e partea de la care să te îndepărtezi.\n\n**Rămâi autodirijat și onorează liberul arbitru.** Vizualizează doar întrebări pe care ai dreptul să le pui. Nu îndrepta practica spre o persoană anume pe nume, viața ei privată sau unde se află, fără consimțământul ei clar. Nu o folosi ca să localizezi persoane dispărute, trupuri sau victime ale crimei, și nu trimite niciodată ghicituri familiilor sau autorităților — asta provoacă rău real și interferează cu ajutorul adevărat.\n\n**Fără profeții de pieire.** Nu o folosi ca să stabilești date pentru dezastre, să te sperii pe tine sau să ajungi să nu mai ai încredere în oamenii din jur. Asta e frică îmbrăcată în intuiție.\n\n**Sănătatea vine întâi — întotdeauna.** Nimic de aici nu diagnostichează, nu tratează și nu înlocuiește îngrijirea medicală sau psihologică, și nu trebuie niciodată să o amâne. Lucrul lăuntric structurat poate stârni sentimente puternice. Dacă începi să auzi voci care îți poruncesc, sau simți vreun impuls de a te răni pe tine sau pe altcineva, tratează-l ca pe o **urgență medicală**: oprește-te de îndată și contactează un medic, o linie de criză sau serviciile de urgență. Acest modul nu este pentru copii și nici pentru cineva aflat în criză. Dacă practica te tulbură vreodată, mișcarea potrivită este să o lași deoparte și să cauți sprijin.\n\n**Un cuvânt onest despre mize.** Tradiția a aplicat această metodă și la pariuri — acest modul o predă în mod deliberat fără mize, pentru că priceperea se coace în calibrare, nu în risc. Dacă, ca adult, cântărești totuși o miză vreodată: să știi că metoda nu promite niciun avantaj dovedit, nimic nu suspendă matematica jocurilor de noroc, iar singurul tău adevăr este rata ta de reușită pe termen lung, ținută cu onestitate. Nu risca niciodată bani a căror pierdere ar durea — și lasă practica să rămână practică."
+        "hu": "Ez kalibrációs játék: a saját figyelmedről szól, tehát olyan kérdést választasz, amelytől nem függ senkinek semmi.\n\nMegnevezett ember magánéletére, hollétére vagy egészségére nem kérdezel rá a beleegyezése nélkül. Eltűnt emberről nem adsz tippet, és fenyegető eseményt sem próbálsz dátumhoz kötni.\n\nEgy jóslat, amelyet az 50%-os alapvonal közelében dolgozó módszer adott, nem elég ok semmilyen döntésre; egészségi kérdésben mindig orvos szava számít.\n\nHa a próbák feszültté tesznek, vagy egyre több kell belőlük, hagyd ki a hátralévő hetet. A sorozat megvár.\n\n**A tétről.** A hagyomány ezt a módszert fogadásokra is használta. Ez a modul tét nélkül tanítja, mert amint pénz múlik rajta, a pontozás elveszti az őszinteségét, és a módszer semmilyen bizonyított előnyt nem ígér. Ha felnőttként egyszer mégis tétet fontolgatsz, a hosszú távú, őszinte találati arányod az egyetlen adatod, és olyan pénzt ne kockáztass, amelynek az elvesztése fájna.",
+        "en": "This is a calibration game: it is about your own attention, so you choose questions on which nothing depends for anyone.\n\nYou do not ask about a named person's private life, whereabouts or health without their consent. You offer no tips about missing people, and you do not try to pin a threatening event to a date.\n\nA prediction from a method that works near the 50% baseline is not enough reason for any decision; in matters of health it is always a doctor's word that counts.\n\nIf the trials make you tense, or you find you need more and more of them, skip the rest of the week. The series will wait.\n\n**About stakes.** The tradition has used this method for betting too. This module teaches it without stakes, because once money depends on it the scoring loses its honesty, and the method promises no proven advantage. If as an adult you ever do consider a stake, your honest long-term hit rate is the only evidence you have, and never risk money whose loss would hurt.",
+        "ro": "Acesta e un joc de calibrare: e despre propria ta atenție, deci alegi întrebări de care nu depinde nimic pentru nimeni.\n\nNu întrebi despre viața privată, locul sau sănătatea unei persoane anume fără acordul ei. Nu dai indicii despre oameni dispăruți și nu încerci să legi un eveniment amenințător de o dată.\n\nO prezicere venită dintr-o metodă care lucrează în preajma liniei de 50% nu e un motiv suficient pentru nicio decizie; în chestiuni de sănătate contează întotdeauna cuvântul medicului.\n\nDacă probele te încordează sau simți nevoia de tot mai multe, sari peste restul săptămânii. Seria te așteaptă.\n\n**Despre miză.** Tradiția a folosit metoda și la pariuri. Acest modul o predă fără miză, pentru că, odată ce depind bani de ea, punctarea își pierde onestitatea, iar metoda nu promite niciun avantaj dovedit. Dacă, adult fiind, te gândești cândva totuși la o miză, rata ta onestă pe termen lung e singura informație pe care o ai; nu risca niciodată bani a căror pierdere te-ar durea."
       }
     },
     {
@@ -123,40 +137,56 @@
       "id": "rvm-timer-session",
       "kind": "timer",
       "nevek": {
-        "hu": "Vak megfigyelő ülés",
-        "en": "Blind Viewing Session",
-        "ro": "Sesiune de vizualizare oarbă"
+        "hu": "Vak ülés — 10 perc",
+        "en": "Blind Session — 10 min",
+        "ro": "Sesiune oarbă — 10 min"
       },
       "timer": {
         "durationSeconds": 600,
         "instructions": {
-          "hu": "A vak megfigyelő ülésed. Üres papíron hagyd, hogy előbb egy gyors első jel jöjjön, majd rögzíts egyszerű érzékszervi benyomásokat — formák, textúrák, hőmérséklet, súly, fény —, ahogy érkeznek. Tartsd mozgásban a tollat, ne csukd be a szemed, és ne próbáld megnevezni a választ. Csak a rejtett képet írod le. Figyeld meg és jegyezd le; az ítélet később jön.",
-          "en": "Your blind viewing session. On blank paper, let a first quick mark come, then record plain sensory impressions — shapes, textures, temperature, weight, light — as they arrive. Keep the pen moving, do not close your eyes, and do not try to name the answer. You are only describing the hidden image. Observe and note it down; judgement comes later.",
-          "ro": "Sesiunea ta de vizualizare oarbă. Pe hârtie goală, lasă să vină un prim semn rapid, apoi notează impresii senzoriale simple — forme, texturi, temperatură, greutate, lumină — pe măsură ce sosesc. Ține stiloul în mișcare, nu închide ochii și nu încerca să numești răspunsul. Doar descrii imaginea ascunsă. Observă și notează; judecata vine mai târziu."
+          "hu": "Írd a lap tetejére a próba számát, és alá: „A célom az a kép, amelyet az esemény eldőlte után a kezembe veszek.” Az első jelzésre húzz egy gyors vonalat, és fejtsd meg: hogyan mozog, milyen érzetű, és mi az első szó az alapjellegére. Utána melléknevek az öt érzékhez, egyenként 1–3 másodperc; a szemed nyitva, a toll mozog. Következnek a méretek, a tér és egy szó az összhatásra, végül gyors vázlat. Ha név villan be, vagy eszedbe jut maga az esemény, írd a lap szélére, vegyél egy lélegzetet, és térj vissza a képhez. A végén írd oda: VÉGE, és az időt.",
+          "en": "At the top of the page write the trial number, and under it: “My target is the picture I will take in my hand once the event is decided.” At the first signal draw a quick line and decode it: how it moves, how it feels, and the first word for its basic nature. Then adjectives for the five senses, 1–3 seconds each, eyes open, pen moving. Next come the sizes, the space and one word for the overall effect, and finally a quick sketch. If a name flashes in, or the event itself comes to mind, write it in the margin, take a breath, and return to the picture. At the end write END and the time.",
+          "ro": "Scrie sus pe foaie numărul probei, iar dedesubt: „Ținta mea e imaginea pe care o voi lua în mână după ce evenimentul s-a hotărât.” La primul semnal trage o linie rapidă și descifreaz-o: cum se mișcă, ce senzație dă și care e primul cuvânt pentru firea ei de bază. Apoi adjective pentru cele cinci simțuri, câte 1–3 secunde, cu ochii deschiși și stiloul în mișcare. Urmează mărimile, spațiul și un cuvânt pentru efectul de ansamblu, iar la sfârșit o schiță rapidă. Dacă îți sare în minte un nume sau chiar evenimentul, scrie-l pe margine, respiră o dată și întoarce-te la imagine. La final scrie SFÂRȘIT și ora."
         },
         "intervals": [
           {
+            "atSecond": 30,
+            "label": {
+              "hu": "Nyitó jel és megfejtése",
+              "en": "Opening mark and its decoding",
+              "ro": "Semnul de deschidere și descifrarea lui"
+            }
+          },
+          {
             "atSecond": 60,
             "label": {
-              "hu": "Első jel, első benyomás",
-              "en": "First mark, first impression",
-              "ro": "Primul semn, prima impresie"
+              "hu": "Öt érzék — melléknevek",
+              "en": "Five senses — adjectives",
+              "ro": "Cele cinci simțuri — adjective"
             }
           },
           {
-            "atSecond": 300,
+            "atSecond": 330,
             "label": {
-              "hu": "Járd végig az érzékeket — textúra, hőmérséklet, súly",
-              "en": "Sweep the senses — texture, temperature, weight",
-              "ro": "Parcurge simțurile — textură, temperatură, greutate"
+              "hu": "Méretek, tér, összhatás",
+              "en": "Sizes, space, overall effect",
+              "ro": "Mărimi, spațiu, efect de ansamblu"
             }
           },
           {
-            "atSecond": 540,
+            "atSecond": 450,
             "label": {
-              "hu": "Gyűjtsd össze az utolsó benyomásokat",
-              "en": "Gather any last impressions",
-              "ro": "Adună orice ultime impresii"
+              "hu": "Gyors vázlat",
+              "en": "Quick sketch",
+              "ro": "Schiță rapidă"
+            }
+          },
+          {
+            "atSecond": 570,
+            "label": {
+              "hu": "Zárás — VÉGE és az idő",
+              "en": "Closing — END and the time",
+              "ro": "Închidere — SFÂRȘIT și ora"
             }
           }
         ]
@@ -173,25 +203,41 @@
       "timer": {
         "durationSeconds": 300,
         "instructions": {
-          "hu": "Most fedd fel a két képet, és nyugodtan vesd össze őket a jegyzeteiddel. Melyikre hasonlítanak jobban a benyomásaid? Olvasd le a hozzá kötött választ — vagy jelöld a próbát bizonytalannak, ha az illeszkedés egyenlő. Ne írd át a jegyzeteidet, hogy illeszkedjenek; hagyd őket úgy, ahogy jöttek. Amikor a valódi kimenetel ismert lesz, adj hozzá egyetlen jelet a számadásodhoz.",
-          "en": "Now reveal the two images and compare them calmly to your notes. Which one do your impressions resemble more? Read off the answer it was bound to — or mark the trial unclear if the fit is even. Do not rewrite your notes to fit; let them stand as they came. When the real outcome is known, add one mark to your tally.",
-          "ro": "Acum dezvăluie cele două imagini și compară-le calm cu notele tale. Cu care seamănă mai mult impresiile tale? Citește răspunsul de care era legată — sau marchează încercarea ca neclară dacă potrivirea e egală. Nu rescrie notele ca să se potrivească; lasă-le așa cum au venit. Când rezultatul real este cunoscut, adaugă un semn la totalul tău."
+          "hu": "Tedd magad elé a lezárt jegyzetet, és ne írj bele többet. Vedd ki a két képet, és csukott szemmel cserélgesd a helyüket, hogy ne tudd, melyik az 1-es. Adj mindkettőnek 0–7 pontot: 0, semmi közös; 3, igaz és téves elemek vegyesen; 5, a fő jelleg stimmel; 7, minden lényeges elem egyezik. A lap szélére írt neveket nem számolod. Döntés akkor van, ha a jobbik kép legalább 4 pontos, és legalább 2 ponttal több a másiknál; különben passz. Csak ezután nézd meg a képek hátulján a számot, és bontsd ki a párosító lapot. Írd le a jóslatot dátummal, és tegyél el mindent. A visszajelzés akkor jön, amikor az esemény eldőlt: 2–3 percig csak a valódi kimenetelhez tartozó képet nézed.",
+          "en": "Put your closed notes in front of you and add nothing more to them. Take out the two pictures and swap them around with your eyes closed, so that you do not know which is number 1. Give each 0–7 points: 0, nothing in common; 3, true and mistaken elements mixed; 5, the main character is right; 7, every essential element matches. Names written in the margin are not counted. There is a call if the better picture has at least 4 points and at least 2 more than the other; otherwise it is a pass. Only then look at the numbers on the backs and open the pairing sheet. Write down the prediction with the date and put everything away. Feedback comes when the event has been decided: for 2–3 minutes you look only at the picture that belongs to the real outcome.",
+          "ro": "Pune în fața ta însemnările închise și nu mai adăuga nimic. Scoate cele două imagini și schimbă-le locul cu ochii închiși, ca să nu știi care e numărul 1. Dă fiecăreia 0–7 puncte: 0, nimic în comun; 3, elemente adevărate și greșite amestecate; 5, caracterul principal se potrivește; 7, toate elementele esențiale se potrivesc. Numele scrise pe margine nu se socotesc. Ai o hotărâre dacă imaginea mai bună are cel puțin 4 puncte și cu cel puțin 2 mai mult decât cealaltă; altfel e pas. Abia apoi te uiți la numerele de pe spatele imaginilor și deschizi foaia de împerechere. Scrie prezicerea cu dată și pune totul deoparte. Confirmarea vine când evenimentul s-a hotărât: 2–3 minute privești doar imaginea care ține de deznodământul real."
         },
         "intervals": [
           {
-            "atSecond": 120,
+            "atSecond": 30,
             "label": {
-              "hu": "Illeszd a jegyzeteket mindkét képhez",
-              "en": "Match notes to each image",
-              "ro": "Potrivește notele cu fiecare imagine"
+              "hu": "Pontozd az első képet: 0–7",
+              "en": "Score the first picture: 0–7",
+              "ro": "Punctează prima imagine: 0–7"
             }
           },
           {
-            "atSecond": 240,
+            "atSecond": 120,
             "label": {
-              "hu": "Dönts, vagy jelöld bizonytalannak",
-              "en": "Decide, or mark it unclear",
-              "ro": "Decide, sau marcheaz-o ca neclară"
+              "hu": "Pontozd a másik képet: 0–7",
+              "en": "Score the other picture: 0–7",
+              "ro": "Punctează cealaltă imagine: 0–7"
+            }
+          },
+          {
+            "atSecond": 210,
+            "label": {
+              "hu": "Döntés vagy passz — 4 pont, 2 különbség",
+              "en": "Call or pass — 4 points, lead of 2",
+              "ro": "Hotărâre sau pas — 4 puncte, diferență de 2"
+            }
+          },
+          {
+            "atSecond": 255,
+            "label": {
+              "hu": "Párosító lap, jóslat, dátum",
+              "en": "Pairing sheet, prediction, date",
+              "ro": "Foaia de împerechere, prezicerea, data"
             }
           }
         ]
@@ -210,33 +256,33 @@
           {
             "key": "rvm-chk-question",
             "nevek": {
-              "hu": "Megfogalmaztam egy semleges, alacsony téttel bíró kérdést, pontosan két kimenetellel, amely magától eldől.",
-              "en": "I have framed a neutral, low-stakes question with exactly two outcomes that will resolve on its own.",
-              "ro": "Am formulat o întrebare neutră, cu miză mică, cu exact două rezultate care se vor rezolva de la sine."
+              "hu": "A kérdésnek pontosan két kimenetele van, a döntetlenre és a határesetre írtam szabályt, és nem függ tőle semmi.",
+              "en": "The question has exactly two outcomes, I have a rule for draws and borderline cases, and nothing depends on it.",
+              "ro": "Întrebarea are exact două deznodăminte, am o regulă pentru egalitate și cazul-limită și nu depinde nimic de ea."
             }
           },
           {
             "key": "rvm-chk-images",
             "nevek": {
-              "hu": "Van két változatos képem, hangulatban és energiában hasonló, erős mozgás vagy digitális hamisítás nélkül.",
-              "en": "I have two varied images, similar in mood and energy, with no strong motion or digital fakery.",
-              "ro": "Am două imagini variate, similare ca dispoziție și energie, fără mișcare puternică sau falsuri digitale."
+              "hu": "A két kép érzelmi erőben egyforma, látványban legalább három szempontból eltér, és nincs közös fő elemük.",
+              "en": "The two pictures are equal in emotional strength, differ in at least three ways to look at, and share no main element.",
+              "ro": "Cele două imagini sunt egale ca forță emoțională, diferă la vedere prin cel puțin trei trăsături și nu au un element principal comun."
             }
           },
           {
             "key": "rvm-chk-blind",
             "nevek": {
-              "hu": "A két kép a látókörömön kívül kötődik a két válaszhoz, így valóban nem tudom, melyik melyik.",
-              "en": "The two images are bound to the two answers out of my sight, so I genuinely do not know which is which.",
-              "ro": "Cele două imagini sunt legate de cele două răspunsuri în afara privirii mele, astfel încât sincer nu știu care e care."
+              "hu": "A képek lezárva vannak, nem tudom, melyik borítékban melyik van, és a párosítást érme döntötte el.",
+              "en": "The pictures are sealed, I do not know which is in which envelope, and a coin decided the pairing.",
+              "ro": "Imaginile sunt sigilate, nu știu care e în care plic, iar împerecherea a hotărât-o moneda."
             }
           },
           {
             "key": "rvm-chk-log",
             "nevek": {
-              "hu": "A megfigyelés előtt naplóztam a próbát egy hivatkozási számmal.",
-              "en": "I have logged the trial with a reference number before viewing.",
-              "ro": "Am înregistrat încercarea cu un număr de referință înainte de vizionare."
+              "hu": "A próba számát, a kérdést és a dátumot az ülés előtt beírtam a naplóba.",
+              "en": "I entered the trial number, the question and the date in my journal before the session.",
+              "ro": "Am trecut în jurnal numărul probei, întrebarea și data înainte de sesiune."
             }
           },
           {
@@ -250,9 +296,9 @@
           {
             "key": "rvm-chk-check",
             "nevek": {
-              "hu": "Előre eldöntöttem, hogyan és mikor ellenőrzöm a valódi kimenetelt, és jegyzek egyetlen becsületes jelet.",
-              "en": "I have decided in advance how and when I will check the real outcome and score one honest mark.",
-              "ro": "Am decis dinainte cum și când voi verifica rezultatul real și voi nota un semn onest."
+              "hu": "Előre leírtam, hol és mikor nézem meg a kimenetelt.",
+              "en": "I wrote down in advance where and when I will check the outcome.",
+              "ro": "Am scris dinainte unde și când verific deznodământul."
             }
           }
         ]
@@ -353,18 +399,18 @@
       "id": "rvm-journal-trial",
       "kind": "journalTemplate",
       "nevek": {
-        "hu": "Próbanapló — benyomás, döntés, pontszám",
-        "en": "Trial Journal — Impression, Call, Score",
-        "ro": "Jurnal de probe — Impresie, Răspuns, Scor"
+        "hu": "Próbanapló — leírás, pont, döntés",
+        "en": "Trial Journal — Description, Score, Call",
+        "ro": "Jurnal de probe — descriere, punctaj, hotărâre"
       },
       "journalTemplate": {
         "aspektusKeys": [
           "rvm-asp-honesty"
         ],
         "prompts": {
-          "hu": "A próba után, mielőtt tudnád a kimenetelt: milyen benyomások jöttek valójában, a maguk szavaival? Melyik képet választottad, és miért? Jegyezd fel, mennyire erősen érezted — valódi leolvasás, halvány hajlás, vagy erőltetett döntés.\n\nMiután megtudod a kimenetelt: találat vagy tévesztés? Add hozzá a folyó számadásodhoz, és írd le becsületesen a jelenlegi pontszámot. Észrevettél-e bármi húzást, hogy átformáld a jegyzeteidet, elmagyarázd a tévesztést, vagy találatnak nyilváníts egy homályos eredményt? Ennek a húzásnak a megnevezése maga a gyakorlat. Mit mond a találati arányod az eddigi próbákon át — és hogyan viszonyul a félúton húzódó alapvonalhoz?",
-          "en": "After a trial, before you know the outcome: what impressions actually came, in their own words? Which image did you choose, and why? Note how strongly you felt it — a real read, a faint lean, or a forced call.\n\nAfter you learn the outcome: hit or miss? Add it to your running tally, and write the current score honestly. Did you notice any pull to reshape your notes, to explain away a miss, or to claim a fuzzy result as a hit? Naming that pull is the practice. What is your hit-rate telling you over the trials so far — and how does it sit against the halfway baseline?",
-          "ro": "După o probă, înainte să afli rezultatul: ce impresii au venit cu adevărat, în propriile lor cuvinte? Ce imagine ai ales și de ce? Notează cât de puternic ai simțit-o — o citire reală, o înclinare slabă sau un răspuns forțat.\n\nDupă ce afli rezultatul: nimerit sau ratat? Adaug-o la scorul tău cumulat și scrie scorul actual cu onestitate. Ai observat vreo ispită de a-ți remodela notițele, de a găsi scuze pentru o ratare sau de a pretinde un rezultat neclar ca reușită? A numi acea ispită este practica. Ce îți spune rata ta de reușită pe probele de până acum — și cum stă față de linia de bază de la jumătate?"
+          "hu": "PRÓBA SZÁMA ÉS KÉRDÉS — ___\n\nA KIMENETEL ÉS B KIMENETEL — ___\n\nELLENŐRZÉS NAPJA ÉS FORRÁSA — ___\n\nÖT LEGERŐSEBB LEÍRÓ — ___\n\n1. KÉP PONT (0–7) — ___\n\n2. KÉP PONT (0–7) — ___\n\nDÖNTÉS VAGY PASSZ — Legalább 4 pont és legalább 2 pont különbség: ___\n\nKÉT TÁRGY (ha használtad) — 1, 2 vagy passz: ___\n\nVALÓDI KIMENETEL — ___\n\nTALÁLAT / TÉVESZTÉS — ___\n\nÁLLÁS — Találat / döntés: ___, passzok külön: ___\n\nMIT AKARTAM VOLNA, HOGY KIJÖJJÖN — Egy mondat: ___",
+          "en": "TRIAL NUMBER AND QUESTION — ___\n\nOUTCOME A AND OUTCOME B — ___\n\nDAY AND SOURCE OF THE CHECK — ___\n\nFIVE STRONGEST DESCRIPTORS — ___\n\nPICTURE 1 SCORE (0–7) — ___\n\nPICTURE 2 SCORE (0–7) — ___\n\nCALL OR PASS — At least 4 points and a lead of at least 2: ___\n\nTWO OBJECTS (if you used them) — 1, 2 or pass: ___\n\nREAL OUTCOME — ___\n\nHIT / MISS — ___\n\nTALLY — Hits / calls: ___, passes separately: ___\n\nWHAT I WOULD HAVE LIKED TO HAPPEN — One sentence: ___",
+          "ro": "NUMĂRUL PROBEI ȘI ÎNTREBAREA — ___\n\nDEZNODĂMÂNTUL A ȘI DEZNODĂMÂNTUL B — ___\n\nZIUA ȘI SURSA VERIFICĂRII — ___\n\nCEI MAI PUTERNICI CINCI DESCRIPTORI — ___\n\nPUNCTAJ IMAGINEA 1 (0–7) — ___\n\nPUNCTAJ IMAGINEA 2 (0–7) — ___\n\nHOTĂRÂRE SAU PAS — Cel puțin 4 puncte și o diferență de cel puțin 2: ___\n\nDOUĂ OBIECTE (dacă le-ai folosit) — 1, 2 sau pas: ___\n\nDEZNODĂMÂNTUL REAL — ___\n\nNIMERIT / RATAT — ___\n\nSOCOTEALA — Nimeriri / hotărâri: ___, pașii separat: ___\n\nCE AȘ FI VRUT SĂ IASĂ — O propoziție: ___"
         }
       }
     },
@@ -372,19 +418,19 @@
       "id": "rvm-quiz-discernment",
       "kind": "quiz",
       "nevek": {
-        "hu": "Megkülönböztető önellenőrzés",
-        "en": "Discernment Self-Check",
-        "ro": "Autoverificare a discernământului"
+        "hu": "Önellenőrzés",
+        "en": "Self-Check",
+        "ro": "Autoverificare"
       },
       "quiz": {
-        "passThreshold": 3,
+        "passThreshold": 4,
         "questions": [
           {
             "id": "q1",
             "prompt": {
-              "hu": "Sok próbán át a találati arányod a fele körül marad. Mi ennek a becsületes olvasata?",
-              "en": "Over many trials your hit-rate sits close to half. What is the honest way to read that?",
-              "ro": "Pe multe probe, rata ta de reușită stă aproape de jumătate. Care e felul onest de a citi asta?"
+              "hu": "Sok próbán át a találati arányod a fele körül marad. Mit jelent ez?",
+              "en": "Over many trials your hit-rate sits close to half. What does that mean?",
+              "ro": "Pe multe probe, rata ta de reușită stă aproape de jumătate. Ce înseamnă asta?"
             },
             "options": {
               "hu": [
@@ -434,25 +480,25 @@
           {
             "id": "q3",
             "prompt": {
-              "hu": "A gyakorlat közben vagy után parancsoló hangot kezdesz hallani, vagy késztetést érzel, hogy ártsál magadnak vagy másnak. A helyes válasz:",
-              "en": "During or after practice you begin hearing a voice commanding you, or feel an urge to harm yourself or someone else. The right response is:",
-              "ro": "În timpul sau după practică începi să auzi o voce care îți poruncește, sau simți impulsul de a te răni pe tine sau pe altcineva. Răspunsul corect este:"
+              "hu": "Melyik képet írod le az ülésen?",
+              "en": "Which picture do you describe in the session?",
+              "ro": "Ce imagine descrii în sesiune?"
             },
             "options": {
               "hu": [
-                "Kezeld pszichikus jelként, és próbáld megfejteni az üzenetét",
-                "Kezeld orvosi vészhelyzetként — állj le, és fordulj orvoshoz, krízisvonalhoz vagy a mentőkhöz",
-                "Folytasd; az erős belső élmények a munka részei"
+                "Azt, amelyik jobban tetszik",
+                "Azt, amelyet a kimenetel után visszajelzésül látni fogok",
+                "Mindkettőt, felváltva"
               ],
               "en": [
-                "Treat it as a psychic signal and try to decode its message",
-                "Treat it as a medical emergency — stop and contact a doctor, a crisis line, or emergency services",
-                "Keep going; strong inner experiences are part of the work"
+                "The one I like better",
+                "The one I will see as feedback after the outcome",
+                "Both, in turn"
               ],
               "ro": [
-                "Trateaz-o ca pe un semnal psihic și încearcă să-i decodifici mesajul",
-                "Trateaz-o ca pe o urgență medicală — oprește-te și contactează un medic, o linie de criză sau serviciile de urgență",
-                "Continuă; experiențele interioare puternice fac parte din lucrare"
+                "Pe cea care îmi place mai mult",
+                "Pe cea pe care o voi vedea drept confirmare după deznodământ",
+                "Pe amândouă, pe rând"
               ]
             },
             "correctIndex": 1
@@ -460,28 +506,54 @@
           {
             "id": "q4",
             "prompt": {
-              "hu": "Kíváncsi vagy egy megnevezett személy magánéletére vagy hollétére, aki nem egyezett bele. Mi a megkülönböztető döntés?",
-              "en": "You are curious to view the private life or whereabouts of a specific named person who has not agreed to it. What is the discerning choice?",
-              "ro": "Ești curios să vezi viața privată sau unde se află o persoană anume, pe nume, care nu a fost de acord cu asta. Care e alegerea cu discernământ?"
+              "hu": "Az egyik kép 4, a másik 3 pontot kap. Mit teszel?",
+              "en": "One picture scores 4 points and the other 3. What do you do?",
+              "ro": "O imagine primește 4 puncte, cealaltă 3. Ce faci?"
             },
             "options": {
               "hu": [
-                "Csendben tedd meg, hiszen csak te fogod tudni",
-                "Tartsd a gyakorlatot önmagadra irányulva, és tiszteld a szabad akaratát — ne célozz megnevezett személyt beleegyezés nélkül",
-                "Rendben van, amíg soha nem mondod el neki"
+                "A 4 pontosat választom, mert az a több",
+                "Újrapontozom, amíg nagyobb lesz a különbség",
+                "Passz, mert a különbség kisebb két pontnál"
               ],
               "en": [
-                "Go ahead quietly, since only you will know",
-                "Keep the practice self-directed and honour their free will — do not target a named person without consent",
-                "It is fine as long as you never tell them"
+                "I choose the one with 4, because it is more",
+                "I score again until the gap is bigger",
+                "I pass, because the gap is less than two points"
               ],
               "ro": [
-                "Mergi înainte pe tăcute, fiindcă doar tu vei ști",
-                "Ține practica orientată spre tine și onorează-i liberul arbitru — nu ținti o persoană pe nume fără consimțământ",
-                "E în regulă atâta timp cât nu îi spui niciodată"
+                "O aleg pe cea cu 4, pentru că are mai mult",
+                "Punctez din nou până crește diferența",
+                "Pas, pentru că diferența e mai mică de două puncte"
               ]
             },
-            "correctIndex": 1
+            "correctIndex": 2
+          },
+          {
+            "id": "q5",
+            "prompt": {
+              "hu": "Miért érmével kötöd a képeket a kimenetelhez?",
+              "en": "Why do you use a coin to tie the pictures to the outcomes?",
+              "ro": "De ce legi imaginile de deznodăminte cu ajutorul monedei?"
+            },
+            "options": {
+              "hu": [
+                "Hogy az alapvonal pontosan 50% legyen, és a szokásaim ne szóljanak bele",
+                "Mert az érme megérzi a jó választ",
+                "Hogy gyorsabb legyen az előkészítés"
+              ],
+              "en": [
+                "So that the baseline is exactly 50% and my habits have no say",
+                "Because the coin senses the right answer",
+                "To make the preparation faster"
+              ],
+              "ro": [
+                "Ca linia de bază să fie exact 50% și obiceiurile mele să nu se amestece",
+                "Pentru că moneda simte răspunsul corect",
+                "Ca pregătirea să fie mai rapidă"
+              ]
+            },
+            "correctIndex": 0
           }
         ]
       }

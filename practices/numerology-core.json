@@ -26,40 +26,40 @@
       },
       "modszer": [
         {
-          "hu": "Írd le papírra a teljes születési dátumodat számjegyekkel: év, hónap, nap.",
-          "en": "Write your full birth date on paper in digits: year, month, day.",
-          "ro": "Scrie pe hârtie data ta completă de naștere în cifre: an, lună, zi."
+          "hu": "Írd le papírra a teljes születési dátumodat számjegyekkel: év, hónap, nap, a nullákkal együtt.",
+          "en": "On paper write your full date of birth in digits: day, month, year, the zeros included.",
+          "ro": "Scrie pe hârtie data completă a nașterii în cifre: zi, lună, an, cu tot cu zerouri."
         },
         {
-          "hu": "Add össze az összes számjegyet egyetlen összeggé — például 1990. 07. 14. esetén 1+9+9+0+0+7+1+4 = 31.",
-          "en": "Add up all the digits into a single sum — for 1990-07-14, for example, 1+9+9+0+0+7+1+4 = 31.",
-          "ro": "Adună toate cifrele într-o singură sumă — pentru 1990-07-14, de exemplu, 1+9+9+0+0+7+1+4 = 31."
+          "hu": "Add össze minden számjegyet egyetlen összeggé. 1990. 07. 14. esetén: 1+9+9+0+0+7+1+4 = 31.",
+          "en": "Add every digit into a single sum. For 14 July 1990: 1+4+0+7+1+9+9+0 = 31.",
+          "ro": "Adună toate cifrele într-o singură sumă. Pentru 14.07.1990: 1+4+0+7+1+9+9+0 = 31."
         },
         {
-          "hu": "Redukáld egyjegyűre: add össze az eredmény számjegyeit, amíg egy jegy marad (31 → 3+1 = 4).",
-          "en": "Reduce to a single digit: keep adding the digits of the result until one digit remains (31 → 3+1 = 4).",
-          "ro": "Redu la o singură cifră: continuă să aduni cifrele rezultatului până rămâne o singură cifră (31 → 3+1 = 4)."
+          "hu": "Redukálj: add össze az eredmény számjegyeit, amíg egy jegy marad (31 → 3+1 = 4).",
+          "en": "Reduce: add up the digits of the result until one digit remains (31 → 3+1 = 4).",
+          "ro": "Redu: adună cifrele rezultatului până rămâne una singură (31 → 3+1 = 4)."
         },
         {
-          "hu": "Ha közben 11 vagy 22 adódik ki, jegyezd fel külön is — a hagyomány ezeket mesterszámként nem redukálja tovább.",
-          "en": "If an 11 or a 22 turns up along the way, note it separately as well — the tradition treats these as master numbers and does not reduce them further.",
-          "ro": "Dacă pe parcurs apare un 11 sau un 22, notează-l și separat — tradiția le tratează ca numere maestru și nu le reduce mai departe."
+          "hu": "Ha út közben 11 vagy 22 jön ki, állj meg, mert a hagyomány ezeket mesterszámnak tekinti. 1990. 06. 04. esetén: 29 → 2+9 = 11. Írd mellé a redukált jegyet is: 11 (2).",
+          "en": "If 11 or 22 comes up along the way, stop, because the tradition regards these as master numbers. For 4 June 1990: 29 → 2+9 = 11. Write the reduced digit beside it too: 11 (2).",
+          "ro": "Dacă pe parcurs iese 11 sau 22, oprește-te, fiindcă tradiția le socotește numere maestre. Pentru 04.06.1990: 29 → 2+9 = 11. Scrie alături și cifra redusă: 11 (2)."
         },
         {
-          "hu": "Másnap számold újra frissen; csak az egyező eredményt tekintsd véglegesnek.",
-          "en": "Recalculate the next day with fresh eyes; treat only a matching result as final.",
-          "ro": "Recalculează a doua zi cu ochi proaspeți; tratează ca final doar un rezultat care se potrivește."
+          "hu": "Másnap számold újra, az első papír nélkül. Az egyező eredmény a végleges.",
+          "en": "Count it again the next day, without the first sheet. The matching result is final.",
+          "ro": "A doua zi socotește din nou, fără prima foaie. Rezultatul care se potrivește e cel definitiv."
         },
         {
-          "hu": "Írd be a naplóba: életút-szám = ___ — jelentés nélkül, egyelőre csak a tényt.",
-          "en": "Enter into the journal: life path number = ___ — without meaning, for now just the fact.",
-          "ro": "Notează în jurnal: numărul căii vieții = ___ — fără înțeles, deocamdată doar faptul."
+          "hu": "Írd a naplóba: „életút-szám = ___, teljes összeg = ___”. A jelentését egyelőre ne nézd meg, ha a Barnum-próbát is meg akarod csinálni.",
+          "en": "Write in the journal: “life path number = ___, full sum = ___”. For now do not look up its meaning if you also want to do the Barnum test.",
+          "ro": "Scrie în jurnal: „numărul căii vieții = ___, suma întreagă = ___”. Deocamdată nu-i căuta semnificația, dacă vrei să faci și testul Barnum."
         }
       ],
       "keret": {
-        "hu": "A számítás konvenció — olyan, mint egy játékszabály: pontosan követhető, és mindenki ugyanarra az eredményre jut. A jelentés-réteg már a hagyomány elbeszélése. A szám önmagában semleges; azzá lesz, amit a reflexiód kihoz belőle.",
-        "en": "The calculation is a convention — like the rule of a game: precisely followable, and everyone arrives at the same result. The meaning layer is the tradition's narrative. The number in itself is neutral; it becomes what your reflection draws out of it.",
-        "ro": "Calculul este o convenție — ca regula unui joc: se poate urma cu precizie, și toată lumea ajunge la același rezultat. Stratul de sens este narațiunea tradiției. Numărul în sine este neutru; devine ceea ce reflexia ta scoate din el."
+        "hu": "Tíz perc, és egyszer kell megcsinálni jól. A számítás konvenció, mint egy játékszabály: aki ugyanezzel a módszerrel számol, ugyanoda jut. Aki előbb külön redukálja az évet, a hónapot és a napot, annál a mesterszám eltűnhet, ezért maradj végig ennél az egy módnál. Gyakori hiba a kihagyott számjegy: számold meg, hogy nyolc jegyet adtál-e össze. A szám önmagában semleges, a munka a leírásnál és a naplónál kezdődik.",
+        "en": "Ten minutes, and it needs to be done well only once. The calculation is a convention, like the rule of a game: whoever counts by this same method arrives at the same place. For those who first reduce the year, month and day separately a master number may vanish, so stay with this one way throughout. A common mistake is a digit left out: count whether you have added eight digits. The number in itself is neutral; the work begins with the description and the journal.",
+        "ro": "Zece minute, și trebuie făcut bine o singură dată. Calculul e o convenție, ca regula unui joc: cine socotește cu aceeași metodă ajunge în același loc. La cine reduce întâi separat anul, luna și ziua, numărul maestru poate să dispară, așa că rămâi până la capăt la acest singur mod. O greșeală frecventă e cifra sărită: numără dacă ai adunat opt cifre. Numărul în sine e neutru; lucrul începe cu descrierea și cu jurnalul."
       },
       "sorszam": 1
     },
@@ -75,46 +75,46 @@
         "ro": "Tabelul literelor și numărul de expresie"
       },
       "cel": {
-        "hu": "A pithagoraszi betű-tábla használatának begyakorlása és a kifejezés-szám kiszámítása a teljes születési névből.",
-        "en": "To practise using the Pythagorean letter table and to calculate the expression number from the full birth name.",
-        "ro": "Să exersezi folosirea tabelului pitagoreic al literelor și să calculezi numărul de expresie din numele complet de naștere."
+        "hu": "Megtanulni a pithagoraszi betű-táblát, és kiszámolni a teljes születési nevedből a kifejezés-számot. Negyedóra ma, öt perc holnap.",
+        "en": "Learning the Pythagorean letter table, and working out the expression number from your full birth name. A quarter of an hour today, five minutes tomorrow.",
+        "ro": "Să înveți tabelul pitagoreic al literelor și să calculezi numărul expresiei din numele tău complet de naștere. Un sfert de oră azi, cinci minute mâine."
       },
       "modszer": [
         {
-          "hu": "Írd fel a táblát: A J S = 1, B K T = 2, C L U = 3, D M V = 4, E N W = 5, F O X = 6, G P Y = 7, H Q Z = 8, I R = 9.",
-          "en": "Write out the table: A J S = 1, B K T = 2, C L U = 3, D M V = 4, E N W = 5, F O X = 6, G P Y = 7, H Q Z = 8, I R = 9.",
-          "ro": "Scrie tabelul: A J S = 1, B K T = 2, C L U = 3, D M V = 4, E N W = 5, F O X = 6, G P Y = 7, H Q Z = 8, I R = 9."
+          "hu": "Írd fel egy lap tetejére a táblát: A J S = 1, B K T = 2, C L U = 3, D M V = 4, E N W = 5, F O X = 6, G P Y = 7, H Q Z = 8, I R = 9.",
+          "en": "Write the table at the top of a sheet: A J S = 1, B K T = 2, C L U = 3, D M V = 4, E N W = 5, F O X = 6, G P Y = 7, H Q Z = 8, I R = 9.",
+          "ro": "Scrie tabelul sus pe o foaie: A J S = 1, B K T = 2, C L U = 3, D M V = 4, E N W = 5, F O X = 6, G P Y = 7, H Q Z = 8, I R = 9."
         },
         {
-          "hu": "Írd le a teljes születési nevedet, ahogy az anyakönyvben áll; az ékezetes betűt vedd az alapbetűjének (á → a, ő → o), az y-t mindig mássalhangzóként kezeld, a kettős betűket (gy, ny, sz, cs) pedig az alkotó latin betűnként számold (gy = g+y) — ez a mi rögzített konvenciónk.",
-          "en": "Write down your full birth name as it stands on the birth record; treat an accented letter as its base letter (á → a, ő → o), always treat y as a consonant, and count digraphs (gy, ny, sz, cs) as their component Latin letters (gy = g+y) — this is our fixed convention.",
-          "ro": "Scrie numele tău complet de naștere așa cum apare pe certificatul de naștere; tratează o literă accentuată ca pe litera ei de bază (á → a, ő → o), tratează întotdeauna y ca pe o consoană, și numără digrafele (gy, ny, sz, cs) ca literele lor latine componente (gy = g+y) — aceasta este convenția noastră fixă."
+          "hu": "Próbáld ki egy ismert eredményű néven. Kovács Anna: 2+6+4+1+3+1 = 17 és 1+5+5+1 = 12, együtt 29, abból 2+9 = 11. Ha ez kijött, jöhet a sajátod.",
+          "en": "Try it on a name whose result is known. Kovács Anna: 2+6+4+1+3+1 = 17 and 1+5+5+1 = 12, together 29, and from that 2+9 = 11. If this came out, your own can follow.",
+          "ro": "Încearcă-l pe un nume cu rezultat cunoscut. Kovács Anna: 2+6+4+1+3+1 = 17 și 1+5+5+1 = 12, împreună 29, iar de aici 2+9 = 11. Dacă ți-a ieșit, poate urma al tău."
         },
         {
-          "hu": "Rendelj minden betűhöz számot, és add össze mindet.",
-          "en": "Assign a number to every letter and add them all up.",
-          "ro": "Atribuie un număr fiecărei litere și adună-le pe toate."
+          "hu": "Írd le a teljes születési nevedet nyomtatott betűkkel, ahogy az anyakönyvben áll. Számold meg a betűit, és írd a sor végére.",
+          "en": "Write your full birth name in capitals, as it stands in the birth register. Count its letters, and write the figure at the end of the line.",
+          "ro": "Scrie-ți cu majuscule numele complet de naștere, așa cum stă în registrul stării civile. Numără-i literele și scrie numărul la capătul rândului."
         },
         {
-          "hu": "Redukáld egyjegyűre; a 11-et és a 22-t itt is jegyezd fel külön.",
-          "en": "Reduce to a single digit; note an 11 or a 22 separately here as well.",
-          "ro": "Redu la o singură cifră; notează un 11 sau un 22 și aici separat."
+          "hu": "Írd minden betű alá a számát. Az ékezetes betű az alapbetűje (á → a, ő → o), a kettős betűt betűnként vedd (gy = g+y).",
+          "en": "Under each letter write its number. An accented letter counts as its base letter (á → a, ő → o), and take a double letter letter by letter (gy = g+y).",
+          "ro": "Sub fiecare literă scrie numărul ei. Litera cu semn diacritic e litera ei de bază (ă → a, ț → t), iar literele duble le iei una câte una (gy = g+y)."
         },
         {
-          "hu": "Ellenőrizd az összeadást a betűkön visszafelé haladva is.",
-          "en": "Check the addition by working back through the letters in reverse.",
-          "ro": "Verifică adunarea parcurgând literele în sens invers."
+          "hu": "Add össze a számokat. Az eredmény számjegyeit addig add össze, amíg egy jegy marad; ha 11 vagy 22 jön ki, ott állj meg.",
+          "en": "Add up the numbers. Keep adding the digits of the result until one digit is left; if 11 or 22 comes out, stop there.",
+          "ro": "Adună numerele. Adună cifrele rezultatului până rămâne una singură; dacă iese 11 sau 22, oprește-te acolo."
         },
         {
-          "hu": "Jegyezd a naplóba: kifejezés-szám = ___.",
-          "en": "Enter into the journal: expression number = ___.",
-          "ro": "Notează în jurnal: numărul de expresie = ___."
+          "hu": "Másnap számold ki újra, tiszta lapon. Az egyező eredményt írd a naplóba: „kifejezés-szám = ___, teljes összeg = ___”. A teljes összegre a lélek-számnál szükséged lesz.",
+          "en": "The next day work it out again on a clean sheet. Write the result that agrees in your journal: “expression number = ___, full total = ___”. You will need the full total for the soul number.",
+          "ro": "A doua zi calculează din nou, pe o foaie curată. Rezultatul care coincide scrie-l în jurnal: „numărul expresiei = ___, suma întreagă = ___”. De suma întreagă vei avea nevoie la numărul sufletului."
         }
       ],
       "keret": {
-        "hu": "A betű–szám hozzárendelés rendszerfüggő: a káldeus tábla ugyanerre a névre más számot ad. Ez önmagában megmutatja, hogy konvencióval dolgozol, nem természeti törvénnyel — és éppen ez teszi tisztává a szimbólum-munkát: tudod, mit tartasz a kezedben.",
-        "en": "The letter-number assignment is system-dependent: the Chaldean table gives a different number for the very same name. That alone shows you are working with a convention, not a law of nature — and exactly this keeps the symbol work clean: you know what you are holding.",
-        "ro": "Atribuirea literă-număr depinde de sistem: tabelul caldeean dă un număr diferit pentru același nume. Doar atât arată că lucrezi cu o convenție, nu cu o lege a naturii — și tocmai asta menține munca cu simbolul curată: știi ce ții în mână."
+        "hu": "Akkor kész, ha két különböző napon ugyanaz jött ki. Ha eltér, először a betűk számát nézd: a leggyakoribb hiba egy kihagyott betű. Ha házasság után más nevet viselsz, itt a születésivel dolgozz. Más könyvben más tábla is lehet: a káldeus tábla Kovács Annának 7-et ad. Válassz egyet, és maradj annál. A hagyomány ezt a számot a kibontakozásra váró képességeid térképének olvassa.",
+        "en": "It is done when the same result has come out on two different days. If they differ, look at the letter count first: the most common mistake is a letter left out. If you bear another name since your marriage, work here with your birth name. Another book may have another table: the Chaldean one gives Kovács Anna 7. Choose one, and stay with it. The tradition reads this number as a map of the abilities waiting to unfold in you.",
+        "ro": "E gata când în două zile diferite a ieșit același rezultat. Dacă diferă, uită-te întâi la numărul literelor: cea mai frecventă greșeală e o literă sărită. Dacă după căsătorie porți alt nume, lucrează aici cu cel de naștere. În altă carte poate fi alt tabel: cel caldeean îi dă lui Kovács Anna 7. Alege unul și rămâi la el. Tradiția citește numărul acesta ca pe o hartă a capacităților care așteaptă să se desfășoare."
       },
       "sorszam": 2
     },
@@ -130,41 +130,46 @@
         "ro": "Numărul sufletului — vocalele"
       },
       "cel": {
-        "hu": "A harmadik szám kiszámítása a név magánhangzóiból, és a három szám együttes rögzítése egy helyen.",
-        "en": "To calculate the third number from the vowels of the name, and to record all three numbers together in one place.",
-        "ro": "Să calculezi al treilea număr din vocalele numelui și să notezi toate cele trei numere împreună într-un singur loc."
+        "hu": "A neved magánhangzóiból a lélek-számot, mássalhangzóiból a személyiség-számot kiszámolni, és a kettőt egy valódi helyzettel összevetni. Húsz perc.",
+        "en": "Working out the soul number from the vowels of your name and the personality number from its consonants, and setting the two against a real situation. Twenty minutes.",
+        "ro": "Să calculezi numărul sufletului din vocalele numelui tău și numărul personalității din consoanele lui, apoi să le pui pe amândouă față în față cu o situație reală. Douăzeci de minute."
       },
       "modszer": [
         {
-          "hu": "Vedd elő a betű-táblát és a teljes születési nevedet az előző gyakorlatból.",
-          "en": "Take out the letter table and your full birth name from the previous practice.",
-          "ro": "Scoate tabelul literelor și numele tău complet de naștere din practica anterioară."
+          "hu": "Vedd elő a betű-táblát és a teljes születési nevedet. Húzd alá a magánhangzókat; az y itt mindig mássalhangzó.",
+          "en": "Take out the letter table and your full birth name. Underline the vowels; here y is always a consonant.",
+          "ro": "Scoate tabelul literelor și numele tău complet de naștere. Subliniază vocalele; aici y e întotdeauna consoană."
         },
         {
-          "hu": "Húzd alá a magánhangzókat (a, e, i, o, u, ö, ü és ékezetes változataik — az y konvenciónk szerint mindig mássalhangzó, ezért nem számít ide), és csak azokhoz rendelj számot.",
-          "en": "Underline the vowels (a, e, i, o, u, ö, ü and their accented forms — by our convention y is always a consonant, so it does not count here) and assign numbers only to those.",
-          "ro": "Subliniază vocalele (a, e, i, o, u, ö, ü și formele lor accentuate — după convenția noastră y este întotdeauna consoană, deci nu se numără aici) și atribuie numere doar acestora."
+          "hu": "Írd a számokat az aláhúzott betűk fölé, a többi betű számát pedig a betűk alá.",
+          "en": "Write the numbers above the underlined letters, and the numbers of the other letters below them.",
+          "ro": "Scrie numerele deasupra literelor subliniate, iar numerele celorlalte litere dedesubt."
         },
         {
-          "hu": "Add össze, és redukáld egyjegyűre — a mesterszámokat itt is jegyezd fel külön.",
-          "en": "Add them up and reduce to a single digit — noting master numbers separately here as well.",
-          "ro": "Adună-le și redu la o singură cifră — notând și aici numerele maestru separat."
+          "hu": "Add össze a felső sort, aztán külön az alsót. Kovács Annánál ez 9 és 20.",
+          "en": "Add up the upper row, then separately the lower one. With Kovács Anna these are 9 and 20.",
+          "ro": "Adună rândul de sus, apoi separat pe cel de jos. La Kovács Anna acestea sunt 9 și 20."
         },
         {
-          "hu": "Ha kedved tartja, számold ki a mássalhangzókból a személyiség-számot is — kiegészítésként.",
-          "en": "If you feel like it, calculate the personality number from the consonants as well — as a supplement.",
-          "ro": "Dacă ai chef, calculează și numărul personalității din consoane — ca un supliment."
+          "hu": "Ellenőrizd: a két összeg együtt a kifejezés-szám redukálás előtti összege. Kovács Annánál 9+20 = 29. Ha nálad nem egyezik, keresd meg a kimaradt vagy kétszer vett betűt.",
+          "en": "Check: the two sums together give the total of the expression number before reduction. With Kovács Anna 9+20 = 29. If yours do not agree, find the letter that was left out or taken twice.",
+          "ro": "Verifică: cele două sume dau împreună suma numărului expresiei dinainte de reducere. La Kovács Anna 9+20 = 29. Dacă la tine nu se potrivește, caută litera sărită sau socotită de două ori."
         },
         {
-          "hu": "Jegyezd fel mindhárom számodat egy helyre a naplóban: életút, kifejezés, lélek.",
-          "en": "Record all three of your numbers in one place in the journal: life path, expression, soul.",
-          "ro": "Notează toate cele trei numere ale tale într-un singur loc în jurnal: calea vieții, expresia, sufletul."
+          "hu": "Redukáld mindkettőt egy jegyre; 11-nél és 22-nél állj meg. Írd fel egy helyre mind a négy számodat: életút, kifejezés, lélek, személyiség.",
+          "en": "Reduce both to one digit; stop at 11 and at 22. Write all four of your numbers in one place: life path, expression, soul, personality.",
+          "ro": "Redu-le pe amândouă la o cifră; la 11 și la 22 oprește-te. Scrie într-un singur loc toate cele patru numere ale tale: calea vieții, expresia, sufletul, personalitatea."
+        },
+        {
+          "hu": "Olvasd el a modulban a lélek- és a személyiség-számod leírását. Írj öt percig erre: „Hol látnak engem másnak, mint amilyennek belülről érzem magam?” Legyen benne egy helyzet az elmúlt hétből.",
+          "en": "Read the descriptions of your soul number and your personality number in the module. Write for five minutes to this: “Where do others see me as different from how I feel inside?” Put in a situation from the past week.",
+          "ro": "Citește în modul descrierea numărului sufletului și a numărului personalității tale. Scrie cinci minute la întrebarea: „Unde mă văd ceilalți altfel decât mă simt eu pe dinăuntru?” Pune în text o situație din ultima săptămână."
         }
       ],
       "keret": {
-        "hu": "A hagyomány a lélek-számot a legbelső mozgatóként olvassa — mi kérdésként használjuk: „mi mozgat legbelül?\" A kérdést a napló teszi fel, és te válaszolsz rá, nem a szám.",
-        "en": "The tradition reads the soul number as the innermost motive — we use it as a question: 'what moves me deepest down?' The journal asks the question, and you answer it, not the number.",
-        "ro": "Tradiția citește numărul sufletului ca pe motivul cel mai lăuntric — noi îl folosim ca pe o întrebare: «ce mă mișcă cel mai adânc?» Jurnalul pune întrebarea, iar tu răspunzi, nu numărul."
+        "hu": "Sikerült, ha kijött az ellenőrző összeg, és a naplóban áll egy helyzet szereplővel és időponttal. Ha a két szám egyforma, így kérdezz: „Mi az, amit mások is pontosan úgy látnak bennem, ahogy én?” Ha a leírás nem illik rád, azt is írd le, példával. A hagyomány a lélek-számot a legbelső vágyadnak, a személyiség-számot a kívülről látható rétegnek olvassa. A négy szám egy helyen kell majd a „Rezonancia-napló — egy hét” gyakorlathoz.",
+        "en": "It worked if the check sum came out, and in your journal there is a situation with a person and a time in it. If the two numbers are the same, ask this instead: “What do others see in me exactly as I do?” If the description does not fit you, write that down too, with an example. The tradition reads the soul number as your innermost desire, and the personality number as the layer visible from outside. You will need the four numbers in one place for the practice “Resonance journal — one week”.",
+        "ro": "A reușit dacă a ieșit suma de verificare și dacă în jurnal stă o situație cu un om și o oră. Dacă cele două numere sunt la fel, întreabă așa: „Ce văd ceilalți în mine exact cum văd și eu?” Dacă descrierea nu ți se potrivește, scrie și asta, cu un exemplu. Tradiția citește numărul sufletului ca pe dorința ta cea mai lăuntrică, iar numărul personalității ca pe stratul văzut din afară. De cele patru numere într-un singur loc vei avea nevoie la practica „Jurnal de rezonanță — o săptămână”."
       },
       "sorszam": 3
     },
@@ -179,46 +184,46 @@
         "ro": "Prima lectură în oglindă"
       },
       "cel": {
-        "hu": "A számod hagyomány-minőségének első, szerkezetes elolvasása — három oszloppal, konkrét élet-példákkal, benyomások helyett.",
-        "en": "A first, structured reading of your number's traditional quality — with three columns and concrete life examples instead of impressions.",
-        "ro": "O primă lectură structurată a calității tradiționale a numărului tău — cu trei coloane și exemple concrete din viață în loc de impresii."
+        "hu": "Három oszlopban átnézni a saját számod leírását, és minden sorhoz valódi életpéldát keresni. Fél óra, egyszer.",
+        "en": "To go through the description of your own number in three columns and find a real example from life for each line. Half an hour, once.",
+        "ro": "Să treci descrierea numărului tău prin trei coloane și să găsești la fiecare rând un exemplu real din viață. O jumătate de oră, o singură dată."
       },
       "modszer": [
         {
-          "hu": "Olvasd el a modul minőség-szótárából a saját életút-számod hagyomány-minőségét.",
-          "en": "Read your own life path number's traditional quality from the module's dictionary of qualities.",
-          "ro": "Citește calitatea tradițională a numărului tău al căii vieții din dicționarul de calități al modulului."
+          "hu": "Olvasd el a modul minőség-leckéjében az életút-számod leírását. Mesterszámnál a redukált jegyét is.",
+          "en": "In the module’s lesson on qualities read the description of your life path number. For a master number read the reduced digit as well.",
+          "ro": "Citește în lecția despre calități a modulului descrierea numărului căii tale. La un număr maestru citește și cifra redusă."
         },
         {
-          "hu": "Nyiss három oszlopot a naplóban: „stimmel\" — „nem stimmel\" — „részben\".",
-          "en": "Open three columns in the journal: 'fits' — 'does not fit' — 'partly'.",
-          "ro": "Deschide trei coloane în jurnal: 'se potrivește' — 'nu se potrivește' — 'parțial'."
+          "hu": "Bontsd szét egyes állításokra, és írd őket egymás alá: „szereti a rendet”, „nehezen kér segítséget”.",
+          "en": "Break it into single statements and list them: “likes order”, “finds it hard to ask for help”.",
+          "ro": "Desparte-o în afirmații simple și scrie-le una sub alta: „îi place ordinea”, „cere greu ajutor”."
         },
         {
-          "hu": "Minden „stimmel\" mellé írj egy konkrét élet-példát; ne érzésre hivatkozz, hanem helyzetre.",
-          "en": "Next to every 'fits' write one concrete life example; cite a situation, not a feeling.",
-          "ro": "Lângă fiecare 'se potrivește' scrie un exemplu concret din viață; citează o situație, nu un sentiment."
+          "hu": "Húzz melléjük három oszlopot: igaz, nem igaz, részben.",
+          "en": "Draw three columns beside them: true, not true, partly.",
+          "ro": "Trage lângă ele trei coloane: adevărat, neadevărat, parțial."
         },
         {
-          "hu": "A „nem stimmel\" oszlopot ugyanilyen gonddal töltsd ki — ez ugyanolyan informatív.",
-          "en": "Fill the 'does not fit' column with the same care — it is every bit as informative.",
-          "ro": "Completează coloana 'nu se potrivește' cu aceeași grijă — este la fel de informativă."
+          "hu": "Minden sorhoz írj egy helyzetet az elmúlt fél évből, hellyel és idővel. Ha nem találsz ilyet, a sor a „nem igaz” oszlopba kerül, akkor is, ha tetszik.",
+          "en": "For each line write a situation from the past half year, with place and time. If you find none, the line goes under “not true”, even if you like it.",
+          "ro": "La fiecare rând scrie o situație din ultima jumătate de an, cu loc și timp. Dacă nu găsești niciuna, rândul trece la „neadevărat”, chiar dacă îți place."
         },
         {
-          "hu": "Zárd egyetlen mondattal: mit tudtam meg magamról ebből az olvasásból?",
-          "en": "Close with a single sentence: what did I learn about myself from this reading?",
-          "ro": "Încheie cu o singură propoziție: ce am învățat despre mine din această lectură?"
+          "hu": "Kérdezd meg egy közeli ismerősödet két sorról: ő mit mondana? Írd mellé a válaszát.",
+          "en": "Ask someone close to you about two of the lines: what would they say? Write the answer beside them.",
+          "ro": "Întreabă pe cineva apropiat despre două rânduri: el ce ar spune? Scrie răspunsul alături."
+        },
+        {
+          "hu": "Zárd két mondattal: mit láttam meg magamon, amit eddig nem mondtam ki? Melyik „nem igaz” sor zavart a legjobban?",
+          "en": "Close with two sentences: what did I see in myself that I had not put into words before? Which “not true” line bothered me most?",
+          "ro": "Încheie cu două propoziții: ce am văzut la mine ce nu spusesem până acum? Care rând „neadevărat” m-a deranjat cel mai mult?"
         }
       ],
       "keret": {
-        "hu": "A leírás tükör-prompt: amit felismersz benne, az rólad beszél, nem a számról. A cél nem az egyezés megtalálása, hanem az őszinte szétválogatás — a tiltakozásod ugyanolyan értékes anyag, mint a ráismerésed.",
-        "en": "The description is a mirror prompt: what you recognize in it speaks about you, not about the number. The goal is not to find agreement but to sort honestly — your protest is material just as valuable as your recognition.",
-        "ro": "Descrierea este un impuls-oglindă: ceea ce recunoști în ea vorbește despre tine, nu despre număr. Scopul nu este să găsești acordul, ci să sortezi cu onestitate — protestul tău este un material la fel de prețios ca recunoașterea."
-      },
-      "etika": {
-        "hu": "A leírás nem sors és nem diagnózis: se magadról, se másról ne állíts fel belőle ítéletet. Ha az olvasás nyugtalanít, tedd le, és térj vissza máskor — tartós nyugtalanságnál beszélj szakemberrel.",
-        "en": "The description is neither fate nor diagnosis: pass no verdict from it on yourself or on anyone else. If the reading unsettles you, put it down and return another time — with persistent unease, talk to a professional.",
-        "ro": "Descrierea nu este nici soartă, nici diagnostic: nu da verdicte din ea asupra ta sau asupra altcuiva. Dacă lectura te tulbură, las-o deoparte și revino altă dată — iar dacă neliniștea persistă, vorbește cu un specialist."
+        "hu": "Jól csináltad, ha mindhárom oszlopban van valami, és legalább öt valódi helyzetet leírtál. Ha minden sor igaznak tűnik, túl tág az állítás: írd át olyanra, amely valakire biztosan nem illik. Ha egy sor bánt, hagyd ott, és nézd meg újra egy hét múlva. A „nem igaz” oszlop ugyanannyit mond rólad, mint a másik kettő. Mielőtt továbblépsz a két pólushoz, csináld meg a Barnum-próbát, ha még nem ismered a többi szám leírását.",
+        "en": "You did it well if there is something in all three columns and you wrote down at least five real situations. If every line seems true, the statement is too broad: rewrite it so that it would certainly not fit someone. If a line hurts, leave it and look again in a week. The “not true” column says as much about you as the other two. Before moving on to the two poles, do the Barnum test if you do not yet know the descriptions of the other numbers.",
+        "ro": "Ai lucrat bine dacă în toate cele trei coloane e ceva și ai scris cel puțin cinci situații reale. Dacă toate rândurile par adevărate, afirmația e prea largă: rescrie-o astfel încât sigur să nu i se potrivească cuiva. Dacă un rând te rănește, lasă-l și uită-te din nou peste o săptămână. Coloana „neadevărat” spune despre tine la fel de mult ca celelalte două. Înainte să treci la cei doi poli, fă testul Barnum, dacă nu cunoști încă descrierile celorlalte numere."
       },
       "sorszam": 4
     },
@@ -234,41 +239,51 @@
         "ro": "Testul Barnum — un contraexperiment onest"
       },
       "cel": {
-        "hu": "Saját tapasztalatban megmérni, mennyire általánosak a szám-leírások — és ebből megtanulni, hol folyik valójában az önismereti munka.",
-        "en": "To measure in your own experience how general the number descriptions are — and to learn from this where the work of self-knowledge actually happens.",
-        "ro": "Ca să măsori din propria experiență cât de generale sunt descrierile numerelor — și să înveți din asta unde se petrece cu adevărat munca de cunoaștere de sine."
+        "hu": "Vakon megmérni, hogy a saját számod leírása jobban illik-e rád, mint a többi nyolc, és ebből megtanulni, hol folyik valójában az önismereti munka.",
+        "en": "To measure blind whether the description of your own number fits you better than the other eight, and to learn from this where the work of self-knowledge really happens.",
+        "ro": "Să măsori orbește dacă descrierea propriului număr ți se potrivește mai bine decât celelalte opt și să înveți din asta unde se petrece de fapt lucrul de autocunoaștere."
       },
       "modszer": [
         {
-          "hu": "Mielőtt a saját számod leírását újraolvasnád, olvasd el egy MÁSIK szám minőség-leírását úgy, mintha a tiéd volna.",
-          "en": "Before re-reading your own number's description, read ANOTHER number's quality description as if it were yours.",
-          "ro": "Înainte să recitiești descrierea numărului tău, citește descrierea calităților ALTUI număr ca și cum ar fi a ta."
+          "hu": "Kérj meg egy segítőt, hogy a két minőség-leckéből az 1–9. szám öt minőségét, érett formáját és árnyékát külön cédulákra másolja, szám és név nélkül. A hátoldalra csak egy betűt írjon, és nála maradjon a lista, melyik betű melyik szám.",
+          "en": "Ask a helper to copy from the two lessons on the qualities the five qualities, mature form and shadow of numbers 1–9 onto separate slips, without number or title. On the back they write only a letter, and they keep the list of which letter is which number.",
+          "ro": "Roagă un ajutor să copieze din cele două lecții despre calități, pentru numerele 1–9, cele cinci calități, forma matură și umbra pe bilete separate, fără număr și fără titlu. Pe spate scrie doar o literă și păstrează la el lista cu ce literă e ce număr."
         },
         {
-          "hu": "Jegyezd fel, hány eleme „talál\" rád — jellemzően meglepően sok fog.",
-          "en": "Note how many of its elements 'hit' you — typically a surprising number will.",
-          "ro": "Notează câte dintre elementele ei te 'nimeresc' — de obicei un număr surprinzător de mare."
+          "hu": "Keverd meg a kilenc cédulát, és olvasd el mindet egyszer, pontozás nélkül.",
+          "en": "Shuffle the nine slips and read them all once, without scoring.",
+          "ro": "Amestecă cele nouă bilete și citește-le pe toate o dată, fără să le punctezi."
         },
         {
-          "hu": "Ezután olvasd el a saját számod leírását, és jegyezd ugyanígy a találatokat.",
-          "en": "Then read your own number's description and note the hits the same way.",
-          "ro": "Apoi citește descrierea numărului tău și notează nimeririle în același fel."
+          "hu": "Olvasd el őket másodszor is, és adj mindegyiknek 0–10 pontot aszerint, mennyire illik rád. Írd fel a betűt és a pontot. Holtversenynél döntsd el, melyik áll előrébb.",
+          "en": "Read them a second time and give each 0–10 points according to how well it fits you. Write down the letter and the score. In a tie decide which one stands ahead.",
+          "ro": "Citește-le a doua oară și dă fiecăruia 0–10 puncte după cât ți se potrivește. Notează litera și punctajul. La egalitate hotărăște care stă în față."
         },
         {
-          "hu": "Hasonlítsd össze a két találat-arányt, és írd le, mit mutat ez a leírások általánosságáról.",
-          "en": "Compare the two hit rates and write down what this shows about the generality of the descriptions.",
-          "ro": "Compară cele două rate de nimerire și scrie ce arată asta despre generalitatea descrierilor."
+          "hu": "Állítsd sorba őket, és csak most kérd el a listát. Hányadik helyen áll az életút-számod leírása? Mesterszámnál a redukált számot nézd: 11-nél a 2-est, 22-nél a 4-est, 33-nál a 6-ost.",
+          "en": "Put them in order, and only now ask for the list. In which place is the description of your life path number? With a master number look at the reduced one: 2 for 11, 4 for 22, 6 for 33.",
+          "ro": "Așază-le în ordine și abia acum cere lista. Pe ce loc e descrierea numărului căii vieții tale? La un număr maestru uită-te la cel redus: 2 pentru 11, 4 pentru 22, 6 pentru 33."
         },
         {
-          "hu": "Fogalmazd meg a tanulságot a naplóban: a ráismerés a te munkád, nem a szám tulajdonsága — és éppen ezért használható a szám tükörnek.",
-          "en": "Formulate the lesson in the journal: the recognition is your work, not a property of the number — and exactly for that reason the number can serve as a mirror.",
-          "ro": "Formulează lecția în jurnal: recunoașterea este munca ta, nu o proprietate a numărului — și tocmai de aceea numărul poate sluji ca oglindă."
+          "hu": "Számold meg azt is, hány leírás kapott 6 vagy több pontot. Ez a Barnum-hatás mértéke nálad.",
+          "en": "Count also how many descriptions received 6 points or more. This is the measure of the Barnum effect in you.",
+          "ro": "Numără și câte descrieri au primit 6 puncte sau mai mult. Aceasta e măsura efectului Barnum la tine."
+        },
+        {
+          "hu": "Csináltasd meg legalább három ismerősöddel is, és átlagoljátok a helyezéseket. Puszta véletlennel az átlag 5 körül lenne.",
+          "en": "Have at least three acquaintances do it too, and average the places. By pure chance the average would be around 5.",
+          "ro": "Pune cel puțin trei cunoscuți să o facă și faceți media locurilor. Din pură întâmplare media ar fi în jur de 5."
+        },
+        {
+          "hu": "Írd a naplóba: a helyezés, a 6 pont fölötti leírások száma, és egy mondat arról, melyik idegen leírásban ismertél leginkább magadra.",
+          "en": "Write in the journal: the place, the number of descriptions above 6 points, and one sentence on which other number’s description you recognised yourself in most.",
+          "ro": "Scrie în jurnal: locul, numărul descrierilor cu peste 6 puncte și o propoziție despre descrierea străină în care te-ai recunoscut cel mai mult."
         }
       ],
       "keret": {
-        "hu": "Ez a Barnum-hatás saját bőrön megélt leckéje, és egyben oltás is: rokona a mentalizmus-pajzsnak — aki ismeri a hatáskeltés működését, arra az nem hat észrevétlenül. A próba nem rontja el a tükör-munkát, hanem megtisztítja: tudni fogod, mit csinálsz, amikor ráismersz valamire.",
-        "en": "This is the Barnum effect learned on your own skin, and an inoculation at the same time: a cousin of the mentalism shield — whoever knows how an effect works is not swayed by it unnoticed. The test does not spoil the mirror work, it cleans it: you will know what you are doing when you recognize something.",
-        "ro": "Acesta este efectul Barnum învățat pe pielea ta și, totodată, un vaccin: o rudă a scutului de mentalism — cine știe cum funcționează un efect nu se lasă clătinat de el pe neobservate. Testul nu strică munca cu oglinda, o curăță: vei ști ce faci când recunoști ceva."
+        "hu": "Negyven perc, egyszer. Azért kell vakon, mert ha tudod, melyik a tiéd, a pontszám magától feljebb csúszik. Ha már kívülről ismered a leírásokat, te legyél a segítő, és egy ismerősöd pontozzon. Egyetlen első hely kilencből egyszer véletlenül is kijön, ezért a több emberből vett átlag mond többet. A próba a tükör-munkát tisztítja: ha idegen leírásban is magadra ismersz, a felismerés tőled jön, és pont ezért érdemes naplózni.",
+        "en": "Forty minutes, once. It has to be blind because, when you know which one is yours, the score slides up by itself. If you already know the descriptions by heart, be the helper and let an acquaintance do the scoring. A single first place comes up by chance once in nine, so the average of several people says more. The test cleans the mirror work: if you recognise yourself in another number’s description as well, the recognition comes from you, and that is exactly why it is worth journaling.",
+        "ro": "Patruzeci de minute, o dată. Trebuie făcut orbește, fiindcă, dacă știi care e a ta, punctajul alunecă singur în sus. Dacă știi deja descrierile pe dinafară, fii tu ajutorul și lasă un cunoscut să puncteze. Un singur loc întâi iese și din întâmplare o dată din nouă, de aceea media mai multor oameni spune mai mult. Testul curăță lucrul cu oglinda: dacă te recunoști și în descrierea altui număr, recunoașterea vine de la tine, și tocmai de aceea merită notată."
       },
       "sorszam": 5
     },
@@ -284,43 +299,103 @@
         "ro": "Jurnal de rezonanță — o săptămână"
       },
       "cel": {
-        "hu": "Egyhetes naplós munka a számod minőségeivel: napi egy minőség, napi egy konkrét helyzet — és a hét végén a saját mintáid kirajzolódása.",
-        "en": "A week of journal work with your number's qualities: one quality a day, one concrete situation a day — and at the week's end your own patterns taking shape.",
-        "ro": "O săptămână de lucru în jurnal cu calitățile numărului tău: o calitate pe zi, o situație concretă pe zi — iar la finalul săptămânii, propriile tipare care prind contur."
+        "hu": "Egy hét napló a számod leírásával: öt nap egy-egy minőség, egy nap az árnyék, egy nap a visszaolvasás, mindig konkrét helyzettel.",
+        "en": "A week of journaling with the description of your number: five days one quality each, one day the shadow, one day reading back, always with a concrete situation.",
+        "ro": "O săptămână de jurnal cu descrierea numărului tău: cinci zile câte o calitate, o zi umbra, o zi recitirea, mereu cu o situație concretă."
       },
       "modszer": [
         {
-          "hu": "Egy héten át minden este nyisd meg a modul szám-tükör napló-sablonját.",
-          "en": "For one week, open the module's number mirror journal template every evening.",
-          "ro": "Timp de o săptămână, deschide în fiecare seară șablonul de jurnal-oglindă al numărului din modul."
+          "hu": "Az első estén írd ki egy oldalra a számod öt számozott minőségét és az árnyékát. Mesterszámnál a mesterszám leírását vedd.",
+          "en": "On the first evening write out on one page the five numbered qualities of your number and its shadow. With a master number take the description of the master number.",
+          "ro": "În prima seară scrie pe o pagină cele cinci calități numerotate ale numărului tău și umbra lui. La un număr maestru ia descrierea numărului maestru."
         },
         {
-          "hu": "Válassz naponta egyetlen minőséget a számod leírásából, és keresd meg a nap egy konkrét helyzetét, ahol megjelent — vagy épp feltűnően hiányzott.",
-          "en": "Each day choose a single quality from your number's description and find one concrete situation of the day where it appeared — or was conspicuously absent.",
-          "ro": "În fiecare zi alege o singură calitate din descrierea numărului tău și găsește o situație concretă din ziua respectivă în care a apărut — sau a lipsit în mod izbitor."
+          "hu": "Az 1–5. napon az aznapi sorszámú minőséggel dolgozz. Reggel olvasd el egyszer, aztán engedd el.",
+          "en": "On days 1–5 work with the quality that has the number of the day. Read it once in the morning, then let it go.",
+          "ro": "În zilele 1–5 lucrează cu calitatea care poartă numărul zilei. Citește-o o dată dimineața, apoi las-o."
         },
         {
-          "hu": "Írd le: „ma ebben ismertem magamra / ebben nem\" — mindig helyzettel, ne címkével.",
-          "en": "Write: 'today I recognized myself in this / not in this' — always with a situation, never with a label.",
-          "ro": "Scrie: 'azi m-am recunoscut în asta / nu m-am recunoscut în asta' — întotdeauna cu o situație, niciodată cu o etichetă."
+          "hu": "Este öt perc a szám-tükör naplóval: keress egy helyzetet a napból, ahol a minőség megjelent, vagy feltűnően hiányzott. Időpont, hely, mit tettél.",
+          "en": "In the evening five minutes with the number mirror journal: find a situation from the day where the quality appeared, or was strikingly missing. Time, place, what you did.",
+          "ro": "Seara, cinci minute cu jurnalul oglinzii numerelor: caută o situație din zi în care calitatea a apărut sau a lipsit vizibil. Ora, locul, ce ai făcut."
         },
         {
-          "hu": "A hét végén olvasd vissza mind a hét bejegyzést egyben.",
-          "en": "At the end of the week, read all seven entries back in one sitting.",
-          "ro": "La finalul săptămânii, recitiți toate cele șapte însemnări dintr-o singură ședință."
+          "hu": "Így néz ki egy jó bejegyzés (4-es, 2. nap, kitartás): „Délután háromkor abbahagytam a jelentést, mert unalmas volt, és este befejeztem. Nem rend hajtott, hanem hogy ne szóljanak érte. Hiányzott.”",
+          "en": "A good entry looks like this (number 4, day 2, perseverance): “At three in the afternoon I stopped the report because it was dull, and finished it in the evening. It was not order that drove me but the wish to avoid a remark. Missing.”",
+          "ro": "O însemnare bună arată așa (numărul 4, ziua 2, perseverență): „La trei după-amiaza am lăsat raportul, fiindcă era plictisitor, și l-am terminat seara. Nu ordinea m-a împins, ci dorința să nu mi se facă observație. A lipsit.”"
         },
         {
-          "hu": "Írj záró összegzést: mely minták tértek vissza tőlem — a számtól függetlenül is?",
-          "en": "Write a closing summary: which patterns kept returning from me — even independently of the number?",
-          "ro": "Scrie un rezumat de încheiere: care tipare s-au tot întors din mine — chiar independent de număr?"
+          "hu": "A 6. napon az árnyékhoz keress egy helyzetet az elmúlt hónapból. Írd oda, mi billentett ki: fáradtság, félelem vagy megszokás.",
+          "en": "On day 6 look for a situation from the past month for the shadow. Write what tipped you over: tiredness, fear or habit.",
+          "ro": "În ziua a 6-a caută pentru umbră o situație din ultima lună. Scrie ce te-a dezechilibrat: oboseala, frica sau obișnuința."
+        },
+        {
+          "hu": "A 7. napon olvasd vissza mind a hatot, és jelöld: megjelent, hiányzott, részben. Írj három mondatot arról, mi tér vissza a számtól függetlenül is.",
+          "en": "On day 7 read back all six and mark them: appeared, missing, partly. Write three sentences on what recurs regardless of the number.",
+          "ro": "În ziua a 7-a recitește-le pe toate șase și marchează: a apărut, a lipsit, parțial. Scrie trei propoziții despre ce revine indiferent de număr."
         }
       ],
       "keret": {
-        "hu": "A hét anyaga a tiéd: a szám csak a lencse volt, ami a figyelmedet naponta egy pontra gyűjtötte. A visszaolvasásnál már nem a számot látod, hanem magadat — és pontosan ez volt a cél.",
-        "en": "The week's material is yours: the number was only the lens that gathered your attention to one point each day. Reading back, you no longer see the number but yourself — and that was exactly the goal.",
-        "ro": "Materialul săptămânii este al tău: numărul a fost doar lentila care ți-a adunat atenția într-un singur punct în fiecare zi. Recitind, nu mai vezi numărul, ci pe tine — și exact acesta a fost scopul."
+        "hu": "Napi öt-hat perc, egy héten át. Ha kimarad egy este, másnap folytasd ugyanazzal a sorszámmal. Akkor sikerült, ha legalább négy bejegyzésben van időpont és cselekvés. Gyakori hiba a címke helyzet nélkül („ma türelmes voltam”): ilyenkor kérdezd meg, mikor, kivel, mi történt. Ellenpróbának egy hónap múlva csináld végig egy másik szám leírásával. Ha ugyanannyi helyzetet találsz, a leírás általános, a naplód viszont akkor is rólad szól.",
+        "en": "Five or six minutes a day for a week. If an evening is missed, go on the next day with the same number. It has worked if at least four entries contain a time and an action. A common mistake is a label without a situation (“I was patient today”): then ask when, with whom, what happened. As a counter-check go through it a month later with the description of another number. If you find just as many situations, the description is a general one, but your journal is still about you.",
+        "ro": "Cinci-șase minute pe zi, timp de o săptămână. Dacă sari o seară, continuă a doua zi cu același număr de ordine. A reușit dacă în cel puțin patru însemnări există o oră și o faptă. O greșeală frecventă este eticheta fără situație („azi am fost răbdător”): atunci întreabă când, cu cine, ce s-a întâmplat. Ca verificare, parcurge-o peste o lună cu descrierea altui număr. Dacă găsești tot atâtea situații, descrierea e generală, dar jurnalul tău tot despre tine vorbește."
       },
       "sorszam": 6
+    },
+    {
+      "id": "nm-havi-ciklus",
+      "mester": "Numerológia — a számok tükre",
+      "szint": "kezdo",
+      "sik": "lelek",
+      "elem": "Ido",
+      "cim": {
+        "hu": "Havi ciklus-kérdés",
+        "en": "Monthly cycle question",
+        "ro": "Întrebarea ciclului lunar"
+      },
+      "cel": {
+        "hu": "A személyes hónap témájából egyetlen kérdést kapni a hónap elején, és a végén megnézni, mi lett belőle.",
+        "en": "To receive a single question from the theme of your personal month at its start, and to look at the end at what came of it.",
+        "ro": "Să primești la începutul lunii o singură întrebare din tema lunii personale și să te uiți la sfârșit ce a ieșit din ea."
+      },
+      "modszer": [
+        {
+          "hu": "A hónap első napján számold ki a személyes évedet: a születési hónapod, a napod és a folyó év számjegyei együtt, egyjegyűre redukálva. Július 14. és 2027 esetén: 23 → 5.",
+          "en": "On the first day of the month work out your personal year: the digits of your birth month, your birth day and the current year together, reduced to one digit. For 14 July and 2027: 23 → 5.",
+          "ro": "În prima zi a lunii calculează-ți anul personal: cifrele lunii de naștere, ale zilei și ale anului în curs, împreună, reduse la o cifră. Pentru 14 iulie și 2027: 23 → 5."
+        },
+        {
+          "hu": "Add hozzá a hónap számát, és redukáld. Ugyanitt márciusban 5+3 = 8, októberben 5+10 = 15 → 6.",
+          "en": "Add the number of the month and reduce. In the same case March gives 5+3 = 8, October 5+10 = 15 → 6.",
+          "ro": "Adaugă numărul lunii și redu. În același caz martie dă 5+3 = 8, iar octombrie 5+10 = 15 → 6."
+        },
+        {
+          "hu": "Keresd ki a téma kérdését a ciklus-leckéből, írd le, és válaszolj rá egyetlen mondatban, igével: „Végigviszem a felújítás papírjait.”",
+          "en": "Look up the question of the theme in the lesson on cycles, write it down, and answer it in a single sentence with a verb: “I will carry the renovation paperwork through.”",
+          "ro": "Caută întrebarea temei în lecția despre cicluri, scrie-o și răspunde într-o singură propoziție, cu verb: „Duc până la capăt hârtiile renovării.”"
+        },
+        {
+          "hu": "Hetente egyszer, vasárnap este, nézz rá egy percre, és írj mellé egy szót: halad, áll, változott.",
+          "en": "Once a week, on Sunday evening, look at it for a minute and write one word beside it: moving, standing, changed.",
+          "ro": "O dată pe săptămână, duminică seara, uită-te la ea un minut și scrie alături un cuvânt: merge, stă, s-a schimbat."
+        },
+        {
+          "hu": "A hónap utolsó napján írd le három mondatban, miről szólt valójában a hónap. A témát közben ne nézd.",
+          "en": "On the last day of the month write in three sentences what the month was really about. Do not look at the theme while you do so.",
+          "ro": "În ultima zi a lunii scrie în trei propoziții despre ce a fost de fapt luna. Nu te uita la temă în timpul acesta."
+        },
+        {
+          "hu": "Ellenőrzés: add oda a három mondatot és a kilenc téma listáját valakinek, aki nem tudja a számodat, és kérd meg, hogy tippeljen egyet. Jegyezd fel, eltalálta-e.",
+          "en": "Check: give the three sentences and the list of the nine themes to someone who does not know your number, and ask them to guess one. Note whether they hit it.",
+          "ro": "Verificare: dă cele trei propoziții și lista celor nouă teme cuiva care nu-ți știe numărul și roagă-l să ghicească una. Notează dacă a nimerit."
+        }
+      ],
+      "keret": {
+        "hu": "Tíz perc a hónap elején, tíz a végén, egy évig. Tizenkét hónapból véletlenül egy-két találat várható; négytől érdemes felfigyelni rá, és még egy évig folytatni. Számolj vele, hogy a hónap eleji mondatod maga is a téma felé terel, és ez is hozhat találatot. A gyakorlat haszna ettől független: tizenkét leírt szándék és tizenkét visszanézés. Gyakori hiba, hogy a kérdésből jóslat lesz („ez pénzes hónap”). Ha ezt veszed észre, fogalmazd vissza kérdéssé. Januárban új személyes évet számolj.",
+        "en": "Ten minutes at the start of the month, ten at the end, for a year. Out of twelve months one or two hits are expected by chance; from four on it is worth taking notice and going on for another year. Bear in mind that your sentence at the start of the month itself steers you toward the theme, and this too can bring hits. The use of the practice does not depend on this: twelve intentions written down and twelve looks back. A common mistake is that the question turns into a prediction (“this is a money month”). When you notice this, turn it back into a question. In January work out a new personal year.",
+        "ro": "Zece minute la începutul lunii, zece la sfârșit, timp de un an. Din douăsprezece luni se așteaptă din întâmplare una-două nimeriri; de la patru în sus merită atenție și încă un an de urmărire. Ține cont că și propoziția de la începutul lunii te îndreaptă spre temă, iar asta poate aduce la rândul ei nimeriri. Folosul practicii nu depinde de asta: douăsprezece intenții scrise și douăsprezece priviri înapoi. O greșeală frecventă este ca întrebarea să devină prezicere („asta e o lună cu bani”). Când observi asta, refă din ea o întrebare. În ianuarie calculează un nou an personal."
+      },
+      "sorszam": 7
     },
     {
       "id": "nm-szam-szemlelet",
@@ -340,42 +415,42 @@
       },
       "modszer": [
         {
-          "hu": "Ülj le csendben, végy néhány mély lélegzetet.",
-          "en": "Sit down in silence and take a few deep breaths.",
-          "ro": "Așază-te în tăcere și ia câteva respirații adânci."
+          "hu": "Ülj le csendben, egyenes háttal, és indítsd el a modul tízperces időzítőjét: „Szám-szemlélet — 10 perc”.",
+          "en": "Sit down in quiet with a straight back and start the module’s ten-minute timer: “Number Contemplation — 10 min”.",
+          "ro": "Așază-te în liniște, cu spatele drept, și pornește cronometrul de zece minute al modulului: „Contemplarea Numărului — 10 min”."
         },
         {
-          "hu": "Idézd a belső látóteredbe az életút-számod jegyét mint egyszerű képet — formát, vonalat.",
-          "en": "Bring the digit of your life path number into your inner field of view as a simple image — form, line.",
-          "ro": "Adu cifra numărului tău de cale a vieții în câmpul tău interior de vedere ca pe o imagine simplă — formă, linie."
+          "hu": "Két perc: csukott szemmel figyeld a légzésedet, és engedd le a vállad.",
+          "en": "Two minutes: with eyes closed attend to your breathing and let your shoulders drop.",
+          "ro": "Două minute: cu ochii închiși urmărește-ți respirația și lasă umerii în jos."
         },
         {
-          "hu": "Tartsd rajta nyugodtan a figyelmed; ha elkalandozol, szelíden térj vissza.",
-          "en": "Rest your attention on it calmly; when you drift, return gently.",
-          "ro": "Odihnește-ți atenția pe ea cu calm; când te rătăcești, revino blând."
+          "hu": "Öt perc: képzeld magad elé az életút-számod jegyét, egyszínűen, egyszerű háttér előtt. Kövesd végig a vonalát, ahogy leírnád. Ha elkalandozol, kezdd újra a vonal elejéről.",
+          "en": "Five minutes: picture the digit of your life path number before you, in one colour, on a plain background. Follow its line as if you were writing it. If you wander off, start again from the beginning of the line.",
+          "ro": "Cinci minute: imaginează-ți în față cifra numărului căii vieții tale, într-o singură culoare, pe un fundal simplu. Urmează-i linia ca și cum ai scrie-o. Dacă îți fuge gândul, ia-o de la începutul liniei."
         },
         {
-          "hu": "Engedd, hogy asszociációk merüljenek fel — kép, emlék, szó —, erőltetés nélkül.",
-          "en": "Let associations surface — an image, a memory, a word — without forcing.",
-          "ro": "Lasă asociațiile să iasă la suprafață — o imagine, o amintire, un cuvânt — fără a forța."
+          "hu": "Három perc: engedd el a képet, és figyeld, mi jön helyette: emlék, szó, szín, testérzet. Ne keress hozzá magyarázatot.",
+          "en": "Three minutes: let the image go and watch what comes in its place: a memory, a word, a colour, a bodily sensation. Look for no explanation.",
+          "ro": "Trei minute: lasă imaginea și urmărește ce vine în locul ei: o amintire, un cuvânt, o culoare, o senzație în corp. Nu căuta explicații."
         },
         {
-          "hu": "A végén jegyezd le, ami jött, értékelés nélkül — a napló majd megmutatja, mi tér vissza.",
-          "en": "At the end, write down what came, without evaluating it — the journal will show what keeps returning.",
-          "ro": "La final, notează ce a venit, fără a evalua — jurnalul va arăta ce se tot întoarce."
+          "hu": "Nyisd ki a szemed, nyújtózz, és írj le három szót értékelés nélkül. Írd mellé, hányszor esett szét a kép.",
+          "en": "Open your eyes, stretch, and write down three words without judging them. Beside them write how many times the image fell apart.",
+          "ro": "Deschide ochii, întinde-te și scrie trei cuvinte, fără să le judeci. Notează alături de câte ori s-a destrămat imaginea."
         }
       ],
       "keret": {
-        "hu": "Közeli rokona a bardoni érzékkoncentrációnak: egyetlen egyszerű tárgyon tartott figyelem. Ami az asszociációkban felmerül, az belőled jön — a jegy csendes vetítővászon, nem üzenő fél.",
-        "en": "A close cousin of Bardon's sense-concentration: attention held on a single simple object. What surfaces in the associations comes from you — the digit is a quiet projection screen, not a party sending messages.",
-        "ro": "O rudă apropiată a concentrării senzoriale a lui Bardon: atenția ținută pe un singur obiect simplu. Ce iese la suprafață în asociații vine din tine — cifra este un ecran liniștit de proiecție, nu o parte care trimite mesaje."
+        "hu": "Hetente háromszor, legalább három hétig. Ha a kép szétesik, rajzold le a számot vastagon egy lapra, nézd egy percig, aztán csukott szemmel folytasd. Haladás, ha a jegy fél percig egyben marad, vagy ha hamarabb észreveszed, hogy elkalandoztál. Gyakori hiba, hogy az első perctől jelentést keresel. Közeli rokona a bardoni érzékkoncentrációnak: egyetlen egyszerű tárgyon tartott figyelem. Tíz alkalom után olvasd vissza a szavakat: ami háromszor is előkerült, azzal érdemes a naplóban továbbmenni.",
+        "en": "Three times a week for at least three weeks. If the image falls apart, draw the number thickly on a sheet, look at it for a minute, then go on with eyes closed. It is progress when the digit holds together for half a minute, or when you notice sooner that you have wandered off. A common mistake is to look for a meaning from the first minute. It is a close relative of Bardon’s sense concentration: attention held on a single simple object. After ten sittings read the words back: whatever came up three times is worth following further in the journal.",
+        "ro": "De trei ori pe săptămână, cel puțin trei săptămâni. Dacă imaginea se destramă, desenează numărul gros pe o foaie, privește-l un minut, apoi continuă cu ochii închiși. E progres când cifra rămâne întreagă o jumătate de minut sau când observi mai repede că ți-a fugit gândul. O greșeală frecventă este să cauți o semnificație din primul minut. E ruda apropiată a concentrării senzoriale a lui Bardon: atenție ținută pe un singur obiect simplu. După zece ședințe recitește cuvintele: ce a apărut de trei ori merită urmat mai departe în jurnal."
       },
       "etika": {
-        "hu": "Ha nyomasztó tartalom merülne fel, zárd le nyugodtan a gyakorlatot, és térj vissza a hétköznapi figyelemhez. Tartós nyugtalanságnál beszélj szakemberrel — a gyakorlás sosem előzi meg a jóllétedet.",
-        "en": "If oppressive content surfaces, close the practice calmly and return to ordinary attention. With persistent unease, talk to a professional — practice never comes before your well-being.",
-        "ro": "Dacă iese la suprafață conținut apăsător, închide practica cu calm și revino la atenția obișnuită. Dacă neliniștea persistă, vorbește cu un profesionist — practica nu vine niciodată înaintea stării tale de bine."
+        "hu": "Ha nyomasztó kép jön, nyisd ki a szemed, és hagyd abba mára.",
+        "en": "If an oppressive image comes, open your eyes and leave it for today.",
+        "ro": "Dacă vine o imagine apăsătoare, deschide ochii și oprește-te pentru azi."
       },
-      "sorszam": 7
+      "sorszam": 8
     },
     {
       "id": "nm-arnyek-oldal",
@@ -389,48 +464,48 @@
         "ro": "Cei doi poli ai numărului — lumină și umbră"
       },
       "cel": {
-        "hu": "A számod fő minőségének kétpólusú feltérképezése — érett forma és túlhajtott árnyék — konkrét helyzetekkel, és a minőség tudatos terelése az érett pólus felé.",
-        "en": "To map your number's main quality in two poles — mature form and overdriven shadow — with concrete situations, and to consciously steer the quality toward the mature pole.",
-        "ro": "Să cartografiezi calitatea principală a numărului tău în doi poli — forma matură și umbra exagerată — cu situații concrete, și să orientezi conștient calitatea spre polul matur."
+        "hu": "Megkeresni a számod egyik minőségének érett és túlhajtott formáját a saját elmúlt hónapodban, és egy héten át az érett felé terelni. Húsz perc írás, aztán hét nap.",
+        "en": "To find the mature and the overdriven form of one quality of your number in your own past month, and to steer it towards the mature one for a week. Twenty minutes of writing, then seven days.",
+        "ro": "Să găsești în ultima ta lună forma matură și forma exagerată a unei calități a numărului tău și s-o îndrepți timp de o săptămână spre cea matură. Douăzeci de minute de scris, apoi șapte zile."
       },
       "modszer": [
         {
-          "hu": "Vedd a számod fő minőségét (például a 4-nél: rend), és írd fel a két pólusát: érett formája (megbízhatóság) és túlhajtott árnyéka (merevség).",
-          "en": "Take your number's main quality (for 4, for example: order) and write down its two poles: its mature form (dependability) and its overdriven shadow (rigidity).",
-          "ro": "Ia calitatea principală a numărului tău (pentru 4, de exemplu: ordinea) și notează-i cei doi poli: forma matură (fiabilitatea) și umbra exagerată (rigiditatea)."
+          "hu": "Írd fel a számod egyik minőségét, és a két végét. A 4-nél például a rend: érett formája a megbízhatóság, túlhajtva merevség.",
+          "en": "Write down one quality of your number and its two ends. For 4, for example, order: its mature form is reliability, overdriven it is rigidity.",
+          "ro": "Notează o calitate a numărului tău și cele două capete ale ei. La 4, de pildă, ordinea: forma matură e a fi de încredere, exagerată devine rigiditate."
         },
         {
-          "hu": "Keress az elmúlt hónapból egy-egy konkrét helyzetet mindkét pólusra.",
-          "en": "Find one concrete situation from the past month for each of the two poles.",
-          "ro": "Găsește o situație concretă din ultima lună pentru fiecare dintre cei doi poli."
+          "hu": "Keress az elmúlt hónapból két helyzetet az érett oldalra és kettőt a túlhajtottra. Írd le, ki volt ott, és mit mondtál.",
+          "en": "Find two situations from the past month for the mature side and two for the overdriven one. Write down who was there and what you said.",
+          "ro": "Găsește din ultima lună două situații pentru partea matură și două pentru cea exagerată. Scrie cine era acolo și ce ai spus."
         },
         {
-          "hu": "Írd le, mi billentette a minőséget árnyékba — fáradtság, félelem, megszokás?",
-          "en": "Write down what tipped the quality into shadow — tiredness, fear, habit?",
-          "ro": "Notează ce a basculat calitatea în umbră — oboseala, frica, obiceiul?"
+          "hu": "A két túlhajtott esetnél nézd meg, mi történt tíz perccel előtte: fáradt voltál, sürgettek, féltél valamitől?",
+          "en": "In the two overdriven cases see what happened ten minutes earlier: were you tired, being rushed, afraid of something?",
+          "ro": "La cele două cazuri exagerate vezi ce s-a întâmplat cu zece minute înainte: erai obosit, te grăbea cineva, te temeai de ceva?"
         },
         {
-          "hu": "Fogalmazz meg egy kicsi, konkrét lépést, ami a minőséget az érett pólus felé tereli.",
-          "en": "Formulate one small, concrete step that steers the quality toward the mature pole.",
-          "ro": "Formulează un pas mic, concret, care orientează calitatea spre polul matur."
+          "hu": "Fogalmazz meg egy mondatot arra a pillanatra: „Ha sürgetnek, előbb megkérdezem, mi a legfontosabb.”",
+          "en": "Write a sentence for that moment: “When I am being rushed, I first ask what matters most.”",
+          "ro": "Formulează o propoziție pentru acea clipă: „Când mă grăbește cineva, întreb întâi ce e cel mai important.”"
         },
         {
-          "hu": "Vezesd be mindkét pólust a modul aspektus-tükrébe, és kövesd őket a naplóban.",
-          "en": "Enter both poles into the module's aspect mirror and follow them in the journal.",
-          "ro": "Introdu ambii poli în oglinda de aspecte a modulului și urmărește-i în jurnal."
+          "hu": "Hét napig este jelöld: É, ha az érett oldal győzött, T, ha a túlhajtott, és egy szóval, mi döntött.",
+          "en": "For seven days mark each evening: M if the mature side won, O if the overdriven one, and in one word what decided it.",
+          "ro": "Șapte zile însemnează seara: M dacă a câștigat partea matură, E dacă cea exagerată, și într-un cuvânt ce a hotărât."
+        },
+        {
+          "hu": "A hetedik napon számold össze, és a modul tükör-aspektusai közt jelöld meg ezt a vonásodat.",
+          "en": "On the seventh day add them up, and mark this trait among the module’s mirror aspects.",
+          "ro": "În a șaptea zi numără-le și însemnează această trăsătură între aspectele oglinzii din modul."
         }
       ],
       "keret": {
-        "hu": "Ez a bardoni fekete–fehér lélektükör mozdulata, numerológiai szótárral: nem a szám ítél rólad, hanem te leltározol — két pólusban, ahogy a Bardon-lépések tanítják. A szám itt már csak rendezőelv; a munka a jellemvonásokon folyik.",
-        "en": "This is the movement of Bardon's black-and-white soul mirror, with a numerological vocabulary: the number does not judge you — you take inventory, in two poles, as the Bardon steps teach. Here the number is merely an organizing principle; the work happens on the character traits.",
-        "ro": "Aceasta este mișcarea oglinzii negre-albe a sufletului a lui Bardon, cu un vocabular numerologic: numărul nu te judecă — tu faci inventarul, în doi poli, așa cum învață treptele lui Bardon. Aici numărul este doar un principiu organizator; munca se face pe trăsăturile de caracter."
+        "hu": "Sikerült, ha a hét végére tudod, melyik helyzet billent át, és legalább kétszer eszedbe jutott a mondatod, mielőtt átbillentél volna. Ha csak a túlhajtott oldalra találsz példát, kérdezd meg, ki hálás neked ugyanezért a tulajdonságért: ott az érett formája. Ha a leltár bántásba fordul, írd át úgy, mintha egy barátodról szólna. A szám itt csak a kiindulópontot adja; a munka a saját vonásodon folyik. A következő héten vedd a szám második minőségét.",
+        "en": "It worked if by the end of the week you know which situation tips you over, and your sentence came to mind at least twice before you tipped. If you find examples only for the overdriven side, ask who is grateful to you for this same trait: there is its mature form. If the inventory turns into self-attack, rewrite it as if it were about a friend. The number gives only the starting point here; the work is on your own trait. Next week take the number’s second quality.",
+        "ro": "A reușit dacă la sfârșitul săptămânii știi ce situație te răstoarnă și dacă propoziția ți-a venit în minte de cel puțin două ori înainte. Dacă găsești exemple doar pentru partea exagerată, întreabă-te cine îți e recunoscător tocmai pentru această trăsătură: acolo e forma ei matură. Dacă inventarul devine un atac la tine însuți, rescrie-l ca și cum ar fi despre un prieten. Numărul dă aici doar punctul de plecare; se lucrează la propria trăsătură. Săptămâna viitoare ia a doua calitate a numărului."
       },
-      "etika": {
-        "hu": "Az árnyék-munka önismeret, nem önostorozás: a leltár leírásra való, nem ítéletre. Akut lelki teher idején ne ezt gyakorold — előbb stabilizálódj, szükség esetén szakember segítségével.",
-        "en": "Shadow work is self-knowledge, not self-flagellation: the inventory is for describing, not for sentencing. In times of acute distress do not practise this — stabilize first, with professional help if needed.",
-        "ro": "Lucrul cu umbra este cunoaștere de sine, nu autoflagelare: inventarul e pentru a descrie, nu pentru a condamna. În perioade de suferință acută nu practica asta — stabilizează-te mai întâi, cu ajutor profesionist dacă e nevoie."
-      },
-      "sorszam": 8
+      "sorszam": 9
     },
     {
       "id": "nm-dontes-lencse",
@@ -444,48 +519,48 @@
         "ro": "Lentila deciziei — folosire trează"
       },
       "cel": {
-        "hu": "Megtanulni a szám egyetlen legitim döntés-közeli használatát: kérdést adhat a mérlegeléshez — a döntést és az indoklást mindig te írod.",
-        "en": "To learn the number's single legitimate use near decisions: it may contribute a question to the weighing — the decision and its reasoning are always written by you.",
-        "ro": "Să înveți singura folosire legitimă a numărului pe lângă decizii: poate contribui cu o întrebare la cântărire — decizia și raționamentul ei sunt întotdeauna scrise de tine."
+        "hu": "Egy valódi döntésnél a számod minőségét egyetlen plusz szempontként használni. Húsz perc, olyan ügyben, amelyre van legalább egy heted.",
+        "en": "In a real decision, to use the quality of your number as one additional viewpoint. Twenty minutes, in a matter for which you have at least a week.",
+        "ro": "Într-o hotărâre reală să folosești calitatea numărului tău ca un singur punct de vedere în plus. Douăzeci de minute, într-o chestiune pentru care ai cel puțin o săptămână."
       },
       "modszer": [
         {
-          "hu": "Válassz egy valódi, de nem sürgős mérlegelnivalót.",
-          "en": "Choose a real but non-urgent matter to weigh.",
-          "ro": "Alege o chestiune reală, dar neurgentă, pe care să o cântărești."
+          "hu": "Írd le a kérdést úgy, hogy két vagy három út közül lehessen választani: „Elvállaljam a hétvégi tanfolyamot, halasszam őszre, vagy mondjam le?”",
+          "en": "Write the question so that there are two or three ways to choose from: “Do I take the weekend course, put it off until autumn, or drop it?”",
+          "ro": "Scrie întrebarea astfel încât să fie două sau trei căi de ales: „Mă înscriu la cursul de weekend, îl amân pe toamnă sau renunț?”"
         },
         {
-          "hu": "Írd le a helyzetet a szokásos józan szempontjaiddal: tények, lehetőségek, következmények.",
-          "en": "Write out the situation with your usual sober considerations: facts, options, consequences.",
-          "ro": "Scrie situația cu considerațiile tale obișnuite, treze: fapte, opțiuni, consecințe."
+          "hu": "Mindegyik úthoz írj két érvet mellette, kettőt ellene, és azt, mennyi időbe és pénzbe kerül.",
+          "en": "For each way write two arguments for, two against, and what it costs in time and money.",
+          "ro": "La fiecare cale scrie două argumente pentru, două împotrivă și cât costă în timp și bani."
         },
         {
-          "hu": "Ezután — külön bekezdésben — nézd meg a helyzetet a számod minősége felől mint egyetlen további szemponton át: mit venne észre itt a rend embere, vagy a változásé?",
-          "en": "Then — in a separate paragraph — look at the situation through your number's quality as one additional viewpoint: what would the person of order notice here, or the person of change?",
-          "ro": "Apoi — într-un paragraf separat — privește situația prin calitatea numărului tău ca un punct de vedere suplimentar: ce ar observa aici persoana ordinii, sau persoana schimbării?"
+          "hu": "Adj most egy előzetes választ, és írd mellé, hány százalékig vagy biztos benne.",
+          "en": "Give a provisional answer now, and write beside it how sure you are in per cent.",
+          "ro": "Dă acum un răspuns provizoriu și scrie alături cât de sigur ești, în procente."
         },
         {
-          "hu": "Vesd össze: adott-e a lencse olyan szempontot, ami a józan listádból kimaradt?",
-          "en": "Compare: did the lens contribute a consideration your sober list had missed?",
-          "ro": "Compară: a contribuit lentila cu o considerație pe care lista ta trează o omisese?"
+          "hu": "Nézd meg az egészet a számod szemével. A 4-es azt kérdezné: megvan-e hozzá az alap? Az 5-ös: mi benne az új? A 7-es: mit nem tudok még? Írd le a te számod kérdését és rá a válaszodat.",
+          "en": "Look at the whole thing through the eyes of your number. A 4 would ask: is the foundation there? A 5: what is new in it? A 7: what do I not know yet? Write down your number’s question and your answer to it.",
+          "ro": "Privește totul cu ochii numărului tău. Un 4 ar întreba: există temelia? Un 5: ce e nou în asta? Un 7: ce nu știu încă? Scrie întrebarea numărului tău și răspunsul tău la ea."
         },
         {
-          "hu": "Hozd meg a döntést a teljes listád alapján, és írd le a saját indoklásodat a naplóba — a döntés minden esetben a tiéd.",
-          "en": "Make the decision based on your complete list and write your own reasoning in the journal — the decision is yours in every case.",
-          "ro": "Ia decizia pe baza listei tale complete și scrie-ți propriul raționament în jurnal — decizia este a ta în orice caz."
+          "hu": "Hozott-e olyan szempontot, amely a második lépésből kimaradt? Ha igen, vedd fel az érvek közé.",
+          "en": "Did it bring a viewpoint that was missing from the second step? If so, add it to the arguments.",
+          "ro": "A adus un punct de vedere care lipsea la pasul al doilea? Dacă da, trece-l între argumente."
+        },
+        {
+          "hu": "Dönts, és írd le az okodat két mondatban úgy, hogy a szám ne szerepeljen benne. Egy hónap múlva nézd meg, mi lett belőle.",
+          "en": "Decide, and write your reason in two sentences without mentioning the number. Look in a month at what came of it.",
+          "ro": "Hotărăște și scrie-ți motivul în două propoziții, fără să pomenești numărul. Peste o lună vezi ce a ieșit."
         }
       ],
       "keret": {
-        "hu": "A szám sosem dönt — legfeljebb kérdezni tud. Ha azon kapod magad, hogy azt szeretnéd, döntsön helyetted, az a jel, hogy le kell tenned: a tükör visszakérdez, de nem válaszol helyetted.",
-        "en": "The number never decides — at most it can ask. If you catch yourself wishing it would decide for you, that is the signal to put it down: the mirror asks back, but it does not answer in your place.",
-        "ro": "Numărul nu decide niciodată — cel mult poate întreba. Dacă te prinzi dorind ca el să decidă în locul tău, acesta e semnalul să-l lași deoparte: oglinda întreabă înapoi, dar nu răspunde în locul tău."
+        "hu": "Hasznos volt, ha a lencse legalább egy új kérdést adott, vagy megerősítette, hogy semmit nem hagytál ki. Ha az indokod a szám nélkül nem áll meg, várj vele még néhány napot. Ha azt veszed észre, hogy azt szeretnéd, a szám döntsön, írd le, mitől félsz a választásban: többnyire ott a valódi kérdés. Nagyobb pénzügyi vagy egészségi döntésnél a második lépést olyannal töltsd ki, aki ért hozzá.",
+        "en": "It was useful if the lens gave you at least one new question, or confirmed that you had left nothing out. If your reason does not stand without the number, wait a few more days. If you notice that you would like the number to decide, write down what you fear about the choice: the real question is mostly there. In a larger financial or health decision, fill in the second step with someone who knows the field.",
+        "ro": "A fost de folos dacă lentila ți-a dat măcar o întrebare nouă sau ți-a confirmat că n-ai omis nimic. Dacă motivul tău nu stă în picioare fără număr, mai așteaptă câteva zile. Dacă observi că ai vrea să hotărască numărul, scrie de ce te temi în alegerea asta: de cele mai multe ori acolo e întrebarea adevărată. La o hotărâre mai mare despre bani sau sănătate completează pasul al doilea cu cineva care se pricepe."
       },
-      "etika": {
-        "hu": "Pénzügyi, egészségi vagy más nagy horderejű döntést soha ne alapozz számokra: ilyen kérdésben a tárgyi oldalon orvos, szakértő és józan tervezés dolgozik — a gyakorlat kizárólag az ön-megfigyelést szolgálja. A döntések kiszervezése bármilyen eszköznek ellentétes e modul tanításával.",
-        "en": "Never base a financial, health or other high-stakes decision on numbers: in such matters the substantive side belongs to a doctor, an expert and sober planning — this practice serves self-observation only. Outsourcing decisions to any tool is contrary to this module's teaching.",
-        "ro": "Nu baza niciodată o decizie financiară, de sănătate sau de altă miză mare pe numere: în astfel de chestiuni partea de fond aparține unui medic, unui expert și planificării treze — această practică servește doar auto-observării. Externalizarea deciziilor către orice instrument este contrară învățăturii acestui modul."
-      },
-      "sorszam": 9
+      "sorszam": 10
     }
   ]
 }
